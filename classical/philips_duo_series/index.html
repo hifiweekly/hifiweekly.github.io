@@ -108,6 +108,44 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 .nav { top: 50%; transform: translateY(-50%); background: rgb(0 0 0 / .55); opacity: .75; transition: opacity .15s; }
 .nav.prev { left: 6px; } .nav.next { right: 6px; }
 .nav:hover { opacity: 1; background: rgb(0 0 0 / .75); }
+
+/* streaming links */
+.svc { display: flex; gap: 6px; margin: 8px 0 0; min-height: 26px; }
+.svc-b { width: 26px; height: 26px; border-radius: 50%; border: 1px solid var(--line); background: var(--panel); padding: 0;
+  display: grid; place-items: center; cursor: pointer; color: var(--c); transition: transform .12s ease, background .12s ease, border-color .12s; }
+.svc-b svg { width: 15px; height: 15px; fill: currentColor; }
+.svc-b:hover, .svc-b:focus-visible { transform: translateY(-1px); background: var(--c); border-color: var(--c); color: #fff; outline: none; }
+.svc-b[data-svc="spotify"] { --c: #1db954; } .svc-b[data-svc="apple"] { --c: #fa243c; }
+.svc-b[data-svc="ytm"] { --c: #ff0000; } .svc-b[data-svc="amazon"] { --c: #1aa6b2; }
+.dlg .info .svc { margin: 0 0 14px; }
+.dlg .info .svc-b { width: 30px; height: 30px; } .dlg .info .svc-b svg { width: 17px; height: 17px; }
+.card .cover + .svc + .k { margin-top: 6px; }
+
+/* player */
+#player { width: min(760px, 94vw); }
+.pl-head { display: flex; align-items: center; gap: 12px; padding: 14px 60px 12px 18px; border-bottom: 1px solid var(--line); }
+.pl-head img { width: 44px; height: 44px; border-radius: 4px; object-fit: cover; flex: none; }
+.pl-head .pl-t { min-width: 0; flex: 1; }
+.pl-head .pl-t b { display: block; font-size: 14.5px; line-height: 1.3; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pl-head .pl-t span { font-size: 12.5px; color: var(--muted); }
+.pl-tabs { display: flex; gap: 6px; flex-wrap: wrap; padding: 10px 18px; align-items: center; }
+.pl-tabs button { display: inline-flex; align-items: center; gap: 6px; border: 1px solid var(--line); background: var(--bg); color: var(--text);
+  font: inherit; font-size: 13px; padding: 5px 11px 5px 8px; border-radius: 999px; cursor: pointer; }
+.pl-tabs button svg { width: 15px; height: 15px; fill: var(--c); }
+.pl-tabs button[aria-pressed="true"] { background: var(--c); border-color: var(--c); color: #fff; }
+.pl-tabs button[aria-pressed="true"] svg { fill: #fff; }
+.pl-tabs button[data-svc="spotify"] { --c: #1db954; } .pl-tabs button[data-svc="apple"] { --c: #fa243c; }
+.pl-tabs button[data-svc="ytm"] { --c: #ff0000; } .pl-tabs button[data-svc="amazon"] { --c: #1aa6b2; }
+.pl-tabs a { margin-left: auto; font-size: 12.5px; color: var(--muted); text-decoration: none; }
+.pl-tabs a:hover { color: var(--accent); }
+.pl-frame { padding: 0 18px 18px; }
+.pl-launch { display: flex; gap: 18px; align-items: center; padding: 22px; border-radius: 12px; background: var(--bg); }
+.pl-launch img { width: 120px; height: 120px; border-radius: 6px; object-fit: cover; }
+.pl-launch p { margin: 0 0 12px; font-size: 13.5px; color: var(--muted); line-height: 1.5; }
+.pl-launch button { display: inline-flex; align-items: center; gap: 8px; border: 0; border-radius: 999px; padding: 9px 16px; cursor: pointer;
+  background: #ff0000; color: #fff; font: inherit; font-weight: 600; }
+.pl-launch button svg { width: 18px; height: 18px; fill: #fff; }
+.pl-frame iframe { display: block; width: 100%; border: 0; border-radius: 12px; background: var(--bg); }
 @media (max-width: 760px) {
   .dlg { grid-template-columns: 1fr; overflow: auto; }
   .dlg .art img { max-height: 60vh; }
@@ -162,7 +200,22 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
   </div>
 </dialog>
 
+
+<dialog id="player" aria-label="Play album">
+  <button class="x" id="pclose" aria-label="Close player">×</button>
+  <div class="pl-head"><img id="pimg" alt=""><div class="pl-t"><b id="ptitle"></b><span id="psub"></span></div></div>
+  <div class="pl-tabs" id="ptabs"></div>
+  <div class="pl-frame"><iframe id="pframe" title="Album player" allow="autoplay; encrypted-media; clipboard-write; fullscreen; picture-in-picture" loading="lazy"></iframe>
+    <div class="pl-launch" id="plaunch" hidden></div></div>
+</dialog>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-spotify" viewBox="0 0 24 24"><path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/></symbol>
+  <symbol id="i-apple" viewBox="0 0 24 24"><path d="M23.994 6.124a9.23 9.23 0 00-.24-2.19c-.317-1.31-1.062-2.31-2.18-3.043a5.022 5.022 0 00-1.877-.726 10.496 10.496 0 00-1.564-.15c-.04-.003-.083-.01-.124-.013H5.986c-.152.01-.303.017-.455.026-.747.043-1.49.123-2.193.4-1.336.53-2.3 1.452-2.865 2.78-.192.448-.292.925-.363 1.408-.056.392-.088.785-.1 1.18 0 .032-.007.062-.01.093v12.223c.01.14.017.283.027.424.05.815.154 1.624.497 2.373.65 1.42 1.738 2.353 3.234 2.801.42.127.856.187 1.293.228.555.053 1.11.06 1.667.06h11.03a12.5 12.5 0 001.57-.1c.822-.106 1.596-.35 2.295-.81a5.046 5.046 0 001.88-2.207c.186-.42.293-.87.37-1.324.113-.675.138-1.358.137-2.04-.002-3.8 0-7.595-.003-11.393zm-6.423 3.99v5.712c0 .417-.058.827-.244 1.206-.29.59-.76.962-1.388 1.14-.35.1-.706.157-1.07.173-.95.045-1.773-.6-1.943-1.536a1.88 1.88 0 011.038-2.022c.323-.16.67-.25 1.018-.324.378-.082.758-.153 1.134-.24.274-.063.457-.23.51-.516a.904.904 0 00.02-.193c0-1.815 0-3.63-.002-5.443a.725.725 0 00-.026-.185c-.04-.15-.15-.243-.304-.234-.16.01-.318.035-.475.066-.76.15-1.52.303-2.28.456l-2.325.47-1.374.278c-.016.003-.032.01-.048.013-.277.077-.377.203-.39.49-.002.042 0 .086 0 .13-.002 2.602 0 5.204-.003 7.805 0 .42-.047.836-.215 1.227-.278.64-.77 1.04-1.434 1.233-.35.1-.71.16-1.075.172-.96.036-1.755-.6-1.92-1.544-.14-.812.23-1.685 1.154-2.075.357-.15.73-.232 1.108-.31.287-.06.575-.116.86-.177.383-.083.583-.323.6-.714v-.15c0-2.96 0-5.922.002-8.882 0-.123.013-.25.042-.37.07-.285.273-.448.546-.518.255-.066.515-.112.774-.165.733-.15 1.466-.296 2.2-.444l2.27-.46c.67-.134 1.34-.27 2.01-.403.22-.043.442-.088.663-.106.31-.025.523.17.554.482.008.073.012.148.012.223.002 1.91.002 3.822 0 5.732z"/></symbol>
+  <symbol id="i-ytm" viewBox="0 0 24 24"><path d="M12 0C5.376 0 0 5.376 0 12s5.376 12 12 12 12-5.376 12-12S18.624 0 12 0zm0 19.104c-3.924 0-7.104-3.18-7.104-7.104S8.076 4.896 12 4.896s7.104 3.18 7.104 7.104-3.18 7.104-7.104 7.104zm0-13.332c-3.432 0-6.228 2.796-6.228 6.228S8.568 18.228 12 18.228s6.228-2.796 6.228-6.228S15.432 5.772 12 5.772zM9.684 15.54V8.46L15.816 12l-6.132 3.54z"/></symbol>
+  <symbol id="i-amazon" viewBox="0 0 24 24"><path d="M.045 18.02c.072-.116.187-.124.348-.022 3.636 2.11 7.594 3.166 11.87 3.166 2.852 0 5.668-.533 8.447-1.595l.315-.14c.138-.06.234-.1.293-.13.226-.088.39-.046.525.13.12.174.09.336-.12.48-.256.19-.6.41-1.006.654-1.244.743-2.64 1.316-4.185 1.726a17.617 17.617 0 01-10.951-.577 17.88 17.88 0 01-5.43-3.35c-.1-.074-.151-.15-.151-.22 0-.047.021-.09.051-.13zm6.565-6.218c0-1.005.247-1.863.743-2.577.495-.71 1.17-1.25 2.04-1.615.796-.335 1.756-.575 2.912-.72.39-.046 1.033-.103 1.92-.174v-.37c0-.93-.105-1.558-.3-1.875-.302-.43-.78-.65-1.44-.65h-.182c-.48.046-.896.196-1.246.46-.35.27-.575.63-.675 1.096-.06.3-.206.465-.435.51l-2.52-.315c-.248-.06-.372-.18-.372-.39 0-.046.007-.09.022-.15.247-1.29.855-2.25 1.82-2.88.976-.616 2.1-.975 3.39-1.05h.54c1.65 0 2.957.434 3.888 1.29.135.15.27.3.405.48.12.165.224.314.283.45.075.134.15.33.195.57.06.254.105.42.135.51.03.104.062.3.076.615.01.313.02.493.02.553v5.28c0 .376.06.72.165 1.036.105.313.21.54.315.674l.51.674c.09.136.136.256.136.36 0 .12-.06.226-.18.314-1.2 1.05-1.86 1.62-1.963 1.71-.165.135-.375.15-.63.045a6.062 6.062 0 01-.526-.496l-.31-.347a9.391 9.391 0 01-.317-.42l-.3-.435c-.81.886-1.603 1.44-2.4 1.665-.494.15-1.093.227-1.83.227-1.11 0-2.04-.343-2.76-1.034-.72-.69-1.08-1.665-1.08-2.94l-.05-.076zm3.753-.438c0 .566.14 1.02.425 1.364.285.34.675.512 1.155.512.045 0 .106-.007.195-.02.09-.016.134-.023.166-.023.614-.16 1.08-.553 1.424-1.178.165-.28.285-.58.36-.91.09-.32.12-.59.135-.8.015-.195.015-.54.015-1.005v-.54c-.84 0-1.484.06-1.92.18-1.275.36-1.92 1.17-1.92 2.43l-.035-.02zm9.162 7.027c.03-.06.075-.11.132-.17.362-.243.714-.41 1.05-.5a8.094 8.094 0 011.612-.24c.14-.012.28 0 .41.03.65.06 1.05.168 1.172.33.063.09.099.228.099.39v.15c0 .51-.149 1.11-.424 1.8-.278.69-.664 1.248-1.156 1.68-.073.06-.14.09-.197.09-.03 0-.06 0-.09-.012-.09-.044-.107-.12-.064-.24.54-1.26.806-2.143.806-2.64 0-.15-.03-.27-.087-.344-.145-.166-.55-.257-1.224-.257-.243 0-.533.016-.87.046-.363.045-.7.09-1 .135-.09 0-.148-.014-.18-.044-.03-.03-.036-.047-.02-.077 0-.017.006-.03.02-.063v-.06z"/></symbol>
+</svg>
 <script src="albums.js"></script>
+<script src="streaming.js"></script>
 <script>
 (() => {
   const A = window.ALBUMS.slice().sort((a, b) => a.id.localeCompare(b.id));
@@ -201,15 +254,32 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
       (!state.f || keyFor[state.f.k](a).includes(state.f.v)));
   }
 
+
+  // streaming services
+  const S = window.STREAMING || {};
+  const SVC = {
+    spotify: { name: 'Spotify', h: 552, embed: id => `https://open.spotify.com/embed/album/${id}`, open: id => `https://open.spotify.com/album/${id}` },
+    apple:   { name: 'Apple Music', h: 450, embed: id => `https://embed.music.apple.com/us/album/${id}`, open: id => `https://music.apple.com/us/album/${id}` },
+    ytm:     { name: 'YouTube Music', popup: true, open: id => `https://music.youtube.com/playlist?list=${id}` },
+    amazon:  { name: 'Amazon Music', h: 552, embed: id => `https://music.amazon.com/embed/${id}`, open: id => `https://music.amazon.com/albums/${id}` },
+  };
+  const svcOf = a => Object.keys(SVC).filter(k => S[a.id] && S[a.id][k]);
+  const ico = k => `<svg aria-hidden="true"><use href="#i-${k}"/></svg>`;
+  function svcRow(a) {
+    const ks = svcOf(a);
+    return ks.length ? `<div class="svc">${ks.map(k => `<button class="svc-b" data-svc="${k}" data-id="${a.id}" title="Play on ${SVC[k].name}" aria-label="Play on ${SVC[k].name}">${ico(k)}</button>`).join('')}</div>` : '';
+  }
+
   function card(a) {
     const who = a.composers.length ? a.composers.map(lastName).join(', ') : 'Various composers';
     const perf = a.performers.slice(0, 2).join(', ');
-    return `<button class="card" data-id="${a.id}">
+    return `<div class="card" role="button" tabindex="0" data-id="${a.id}">
       <div class="cover"><img loading="lazy" src="thumbs/${a.id}_front.jpg" alt="${esc(a.title)} — front cover">${a.back ? `<img class="back" loading="lazy" src="thumbs/${a.id}_back.jpg" alt="">` : ''}</div>
+      ${svcRow(a)}
       <div class="k">${esc(who)}</div>
       <div class="t">${esc(a.title)}</div>
       <div class="c">${esc(perf)}</div>
-      <div class="n">${a.id}${a.year ? ' · ' + a.year : ''}${a.pg ? ` <span class="pg" title="Back cover carries a PG ${a.pg} mark">PG ${a.pg}</span>` : ''}</div></button>`;
+      <div class="n">${a.id}${a.year ? ' · ' + a.year : ''}${a.pg ? ` <span class="pg" title="Back cover carries a PG ${a.pg} mark">PG ${a.pg}</span>` : ''}</div></div>`;
   }
 
   let order = [];
@@ -279,6 +349,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
       <div class="cat">PHILIPS DUO · ${cur.id}${cur.year ? ' · ' + (cur.yearInferred ? 'c. ' : '℗ ') + cur.year : ''}${cur.sound ? ' · ' + esc(cur.sound) : ''}</div>
       <h3>${esc(cur.title)}</h3>
       <p class="comp">${esc(cur.composers.join(', ') || 'Various composers')}</p>
+      ${svcRow(cur)}
       <p class="desc">${cur.pg ? `<span class="pg" title="Back cover carries a PG ${cur.pg} mark">PG ${cur.pg}</span> ` : ''}${esc(cur.desc)}</p>
       <h5 class="sec">Track list <small>from the back cover</small></h5>
       ${trackList(cur)}
@@ -305,7 +376,51 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
     open(order[(i + d + order.length) % order.length].id);
   }
 
+
+  // player dialog
+  const pdlg = $('#player');
+  let pAlbum = null;
+  function play(id, k) {
+    pAlbum = A.find(a => a.id === id);
+    const ks = svcOf(pAlbum);
+    if (!ks.includes(k)) k = ks[0];
+    const sid = S[id][k], sv = SVC[k];
+    $('#pimg').src = `thumbs/${id}_front.jpg`;
+    $('#ptitle').textContent = pAlbum.title;
+    $('#psub').textContent = `${pAlbum.composers.map(lastName).join(', ')} · ${pAlbum.performers.slice(0, 2).join(', ')} · ${id}`;
+    $('#ptabs').innerHTML = ks.map(x => `<button data-svc="${x}" aria-pressed="${x === k}">${ico(x)}${SVC[x].name}</button>`).join('') +
+      `<a href="${sv.open(sid)}" target="_blank" rel="noopener">Open in ${sv.name} ↗</a>`;
+    const f = $('#pframe');
+    f.hidden = !!sv.popup; $('#plaunch').hidden = !sv.popup;
+    if (sv.popup) {
+      f.src = 'about:blank';
+      $('#plaunch').innerHTML = `<img src="thumbs/${id}_front.jpg" alt=""><div><p>${sv.name} doesn’t allow its album player inside other sites, so it opens in its own window.</p>
+        <button data-svc="${k}">${ico(k)}Play in ${sv.name}</button></div>`;
+    } else {
+      f.style.height = `min(${sv.h}px, 70vh)`;
+      f.src = sv.embed(sid);
+    }
+    if (!pdlg.open) pdlg.showModal();
+  }
+  // services that refuse to be framed open in a real popup window
+  function popup(id, k) {
+    const w = 520, h = Math.min(820, screen.availHeight - 60);
+    const win = window.open(SVC[k].open(S[id][k]), 'duo-' + k,
+      `popup,width=${w},height=${h},left=${Math.round(screen.availWidth - w - 40)},top=40`);
+    if (win) win.focus();
+  }
+  $('#plaunch').addEventListener('click', e => { const b = e.target.closest('button'); if (b) popup(pAlbum.id, b.dataset.svc); });
+  pdlg.addEventListener('close', () => { $('#pframe').src = 'about:blank'; });
+  $('#pclose').onclick = () => pdlg.close();
+  pdlg.addEventListener('click', e => { if (e.target === pdlg) pdlg.close(); });
+  $('#ptabs').addEventListener('click', e => { const b = e.target.closest('button'); if (b) play(pAlbum.id, b.dataset.svc); });
+  document.addEventListener('click', e => {
+    const b = e.target.closest('.svc-b'); if (!b) return;
+    e.stopPropagation();
+    if (SVC[b.dataset.svc].popup) popup(b.dataset.id, b.dataset.svc); else play(b.dataset.id, b.dataset.svc);
+  }, true);
   $('#out').addEventListener('click', e => { const c = e.target.closest('.card'); if (c) open(c.dataset.id); });
+  $('#out').addEventListener('keydown', e => { const c = e.target.closest('.card'); if (c && e.target === c && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); open(c.dataset.id); } });
   $('#group').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.g = b.dataset.g; render(); scrollTo({ top: 0 }); } });
   $('#filter').addEventListener('click', e => { if (e.target.closest('button')) { state.f = null; render(); } });
   let t; $('#q').addEventListener('input', e => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value; render(); }, 120); });
@@ -319,6 +434,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
   $('#next').onclick = () => step(1);
   dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
   document.addEventListener('keydown', e => {
+    if (pdlg.open) return;
     if (dlg.open) {
       if (e.key === 'ArrowLeft') step(-1);
       else if (e.key === 'ArrowRight') step(1);
