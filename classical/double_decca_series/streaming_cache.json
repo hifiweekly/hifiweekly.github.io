@@ -1157,5 +1157,397 @@
   },
   "albumlink": {},
   "ytm": null
+ },
+ "448 191-2": {
+  "upc": [
+   "028944819120"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "448 194-2": {
+  "upc": [
+   "028944819427"
+  ],
+  "apple": {
+   "id": 1452330878,
+   "name": "Haydn: The Paris Symphonies",
+   "artist": "Philharmonia Hungarica & Antal Doráti",
+   "tracks": 24,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_mhZwZCIY0coLW-UjGLDaFJRNThvW22HKU"
+ },
+ "448 197-2": {
+  "upc": [
+   "028944819724"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "448 200-2": {
+  "upc": [
+   "028944820027"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "448 252-2": {
+  "upc": [
+   "028944825220"
+  ],
+  "apple": {
+   "id": 1452797990,
+   "name": "Khachaturian: Piano Concerto, Violin Concerto, Masquerade Suite, Symphony No. 2",
+   "artist": "Anatole Fistoulari, Rafael Frühbeck de Burgos & Stanley Black",
+   "tracks": 15,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_mydfVjMxbd3x7kIkrawQQTO-57bt7HdNs"
+ },
+ "448 255-2": {
+  "upc": [
+   "028944825527"
+  ],
+  "apple": {
+   "id": 1452562133,
+   "name": "Janácek: Sinfonietta - Taras Bulba- Mládi, Etc.",
+   "artist": "Sir Charles Mackerras & Vienna Philharmonic",
+   "tracks": 32,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "448 258-2": {
+  "upc": [
+   "028944825824"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "448 261-2": {
+  "upc": [
+   "028944826128"
+  ],
+  "apple": {
+   "id": 1467954968,
+   "name": "Copland: Appalachian Spring, Lincoln Portrait, Fanfare, Rodeo, Etc.",
+   "artist": "Zubin Mehta, Antal Doráti & Neville Marriner",
+   "tracks": 30,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_ldMcJ6o-vicyWwl1cy1MRg937s3MKwwUM"
+ },
+ "448 264-2": {
+  "upc": [
+   "028944826425"
+  ],
+  "apple": {
+   "id": 1467914594,
+   "name": "Martin: Petite symphonie concertante; Violin Concerto; in terra pax, etc.",
+   "artist": "Orchestre de la Suisse Romande, Ernest Ansermet, Stuttgart Chamber Orchestra & Karl Münchinger",
+   "tracks": 26,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "448 270-2": {
+  "upc": [
+   "028944827026"
+  ],
+  "apple": {
+   "id": 1452138966,
+   "name": "Poulenc: Piano Concerto - Organ Concerto - Gloria",
+   "artist": "Pascal Rogé, Charles Dutoit, George Malcolm & Philharmonia Orchestra",
+   "tracks": 29,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_mgR2GM_Duuwqqxjb2eRj1m7zi5Xc7Zr_k"
+ },
+ "448 276-2": {
+  "upc": [
+   "028944827620"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "448 279-2": {
+  "upc": [
+   "028944827927"
+  ],
+  "apple": {
+   "id": 1452161522,
+   "name": "Schoenberg: Verklarte Nacht & 5 Pieces for Orchestra & Chamber Symphony",
+   "artist": "Various Artists",
+   "tracks": 23,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "448 725-2": {
+  "upc": [
+   "028944872521"
+  ],
+  "apple": {
+   "id": 1452231607,
+   "name": "Puccini: La Bohème",
+   "artist": "Renata Tebaldi, Carlo Bergonzi, Coro Dell'Accademia Nazionale Di Santa Cecilia, Ettore Bastianini, Orchestra dell'Accademia Nazionale di Santa Cecilia & Tullio Serafin",
+   "tracks": 31,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "448 734-2": {
+  "upc": [
+   "028944873429"
+  ],
+  "apple": {
+   "id": 1452234357,
+   "name": "Mozart: Die Zauberflöte (The Magic Flute)",
+   "artist": "Karl Böhm & Vienna Philharmonic",
+   "tracks": 36,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "448 743-2": {
+  "upc": [
+   "028944874327"
+  ],
+  "apple": {
+   "id": 1452137162,
+   "name": "Verdi: Il Trovatore",
+   "artist": "Renata Tebaldi, Giulietta Simionato, Mario del Monaco, Coro del Maggio Musicale Fiorentino, L'Orchestre du Grand Théâtre de Genève & Alberto Erede",
+   "tracks": 40,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_k1UhKYa7-jUJbrRafW7FHV1fIcPUay9jI"
+ },
+ "448 902-2": {
+  "upc": [
+   "028944890228"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "448 921-2": {
+  "upc": [
+   "028944892123"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "448 924-2": {
+  "upc": [
+   "028944892420"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "448 927-2": {
+  "upc": [
+   "028944892727"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "448 930-2": {
+  "upc": [
+   "028944893021"
+  ],
+  "apple": {
+   "id": 1452506203,
+   "name": "Schumann: The Symphonies",
+   "artist": "Vienna Philharmonic & Sir Georg Solti",
+   "tracks": 21,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "448 933-2": {
+  "upc": [
+   "028944893328"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "448 942-2": {
+  "upc": [
+   "028944894226"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "452 167-2": {
+  "upc": [
+   "028945216720"
+  ],
+  "apple": {
+   "id": 1452201543,
+   "name": "Chopin: Polonaises",
+   "artist": "Vladimir Ashkenazy",
+   "tracks": 28,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_mFs5cXzcenJReu33WcHOS9lHTRbojp_hY"
+ },
+ "452 170-2": {
+  "upc": [
+   "028945217024"
+  ],
+  "apple": {
+   "id": 1452269185,
+   "name": "Byrd: 3 Masses - Taverner: Western Wind Mass etc.",
+   "artist": "The Choir of King's College, Cambridge & Sir David Willcocks",
+   "tracks": 26,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_njFxJrQOM7ldVi3g1B-y5IYf4G-SbJVC8"
+ },
+ "452 173-2": {
+  "upc": [
+   "028945217321"
+  ],
+  "apple": {
+   "id": 1452553851,
+   "name": "John Williams Guitar Recital (2 CDs)",
+   "artist": "John Williams",
+   "tracks": 26,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "452 179-2": {
+  "upc": [
+   "028945217925"
+  ],
+  "apple": {
+   "id": 1467937823,
+   "name": "Mascagni: Cavalleria rusticana - Leoncavallo: Pagliacci",
+   "artist": "Elena Suliotis, Mario del Monaco, Tito Gobbi, Silvio Varviso, James McCracken, Pilar Lorengar, Robert Merrill & Lamberto Gardelli",
+   "tracks": 33,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "452 182-2": {
+  "upc": [
+   "028945218229"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "452 185-2": {
+  "upc": [
+   "028945218526"
+  ],
+  "apple": {
+   "id": 1452173067,
+   "name": "Adam: Giselle",
+   "artist": "Orchestra of the Royal Opera House & Richard Bonynge",
+   "tracks": 34,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_kYZiEw3pk84u6JXwVX6BI4Qtx0uQoh03Q"
+ },
+ "452 188-2": {
+  "upc": [
+   "028945218823"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "452 214-2": {
+  "upc": [
+   "028945221427"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "452 235-2": {
+  "upc": [
+   "028945223520"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "452 252-2": {
+  "upc": [
+   "028945225227"
+  ],
+  "apple": {
+   "id": 1452793492,
+   "name": "Abide With Me - 50 Favourite Hymns (2 CDs)",
+   "artist": "Various Artists",
+   "tracks": 50,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "452 256-2": {
+  "upc": [
+   "028945225623"
+  ],
+  "apple": {
+   "id": 1452270573,
+   "name": "Haydn: The \"London\" Symphonies, Vol. 1",
+   "artist": "Philharmonia Hungarica & Antal Doráti",
+   "tracks": 24,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "452 259-2": {
+  "upc": [
+   "028945225920"
+  ],
+  "apple": {
+   "id": 1452626710,
+   "name": "Haydn: The \"London\" Symphonies, Vol. 2",
+   "artist": "Philharmonia Hungarica & Antal Doráti",
+   "tracks": 24,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "452 262-2": {
+  "upc": [
+   "028945226224"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "452 328-2": {
+  "upc": [
+   "028945232829"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "452 329-2": {
+  "upc": [
+   "028945232928"
+  ],
+  "apple": null,
+  "ytm": null
  }
 }
