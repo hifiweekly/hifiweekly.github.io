@@ -1549,5 +1549,278 @@
   ],
   "apple": null,
   "ytm": null
+ },
+ "452 332-2": {
+  "upc": [
+   "028945233222"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "452 335-2": {
+  "upc": [
+   "028945233529"
+  ],
+  "apple": {
+   "id": 1452790707,
+   "name": "Brahms: Piano Concertos Nos. 1 & 2 - Violin Concerto",
+   "artist": "Boris Belkin, Radu Lupu, London Symphony Orchestra, Vladimir Ashkenazy, London Philharmonic Orchestra, Zubin Mehta, Iván Fischer & Edo de Waart",
+   "tracks": 10,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "452 338-2": {
+  "upc": [
+   "028945233826"
+  ],
+  "apple": {
+   "id": 1452152435,
+   "name": "Brahms: Handel Variations, Paganini Variations, Piano Sonata No. 3, etc.",
+   "artist": "Julius Katchen",
+   "tracks": 21,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "452 341-2": {
+  "upc": [
+   "028945234120"
+  ],
+  "apple": {
+   "id": 1467927058,
+   "name": "Brahms: Masterworks 5",
+   "artist": "Various Artists",
+   "tracks": 20,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "452 344-2": {
+  "upc": [
+   "028945234427"
+  ],
+  "apple": {
+   "id": 1467939808,
+   "name": "Brahms: Ein Deutsches Requiem; Vier ernste Gesänge, etc.",
+   "artist": "Various Artists",
+   "tracks": 20,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "452 396-2": {
+  "upc": [
+   "028945239620"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "452 402-2": {
+  "upc": [
+   "028945240220"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "452 405-2": {
+  "upc": [
+   "028945240527"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "452 410-2": {
+  "upc": [
+   "028945241029"
+  ],
+  "apple": {
+   "id": 1467937467,
+   "name": "Mendelssohn: Piano Concertos",
+   "artist": "Peter Katin, John Ogdon & Jorge Bolet",
+   "tracks": 15,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "452 472-2": {
+  "upc": [
+   "028945247229"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "452 576-2": {
+  "upc": [
+   "028945257624"
+  ],
+  "apple": {
+   "id": 1452138804,
+   "name": "Sibelius: Finlandia - Luonnotar - Tapiola and Other Works",
+   "artist": "Elisabeth Söderström, Philharmonia Orchestra, Horst Stein, Vladimir Ashkenazy & Orchestre de la Suisse Romande",
+   "tracks": 13,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_mXhBi260dX0zR5Fl7BWPPpR75fngypEnU"
+ },
+ "452 579-2": {
+  "upc": [
+   "028945257921"
+  ],
+  "apple": {
+   "id": 1452168908,
+   "name": "Chopin: Nocturnes & Four Ballades",
+   "artist": "Vladimir Ashkenazy",
+   "tracks": 25,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_m6weSpAMU9zZv_dmJYoDd0XCPDv1XmfWs"
+ },
+ "452 582-2": {
+  "upc": [
+   "028945258225"
+  ],
+  "apple": {
+   "id": 1467920445,
+   "name": "Brahms: Choral Works",
+   "artist": "Various Artists",
+   "tracks": 20,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "452 585-2": {
+  "upc": [
+   "028945258522"
+  ],
+  "apple": {
+   "id": 1452572626,
+   "name": "Harp Concertos",
+   "artist": "Various Artists",
+   "tracks": 18,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "452 588-2": {
+  "upc": [
+   "028945258829"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "452 591-2": {
+  "upc": [
+   "028945259123"
+  ],
+  "apple": {
+   "id": 1452193037,
+   "name": "Rossini: Il Barbiere Di Siviglia",
+   "artist": "Teresa Berganza, Fernando Corena, Manuel Ausensi, Nicolai Ghiaurov, Ugo Benelli, Orchestra Rossini Di Napoli & Silvio Varviso",
+   "tracks": 30,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "452 594-2": {
+  "upc": [
+   "028945259420"
+  ],
+  "apple": {
+   "id": 1468007200,
+   "name": "Puccini: Madama Butterfly",
+   "artist": "Renata Tebaldi, Carlo Bergonzi, Fiorenza Cossotto, Enzo Sordello, Coro Dell'Accademia Nazionale Di Santa Cecilia, Orchestra dell'Accademia Nazionale di Santa Cecilia & Tullio Serafin",
+   "tracks": 43,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_l8lqAeQVESAQfCAkhWrjWxYdmb2nCzZuI"
+ },
+ "452 611-2": {
+  "upc": [
+   "028945261126"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "452 614-2": {
+  "upc": [
+   "028945261423"
+  ],
+  "apple": {
+   "id": 1452324529,
+   "name": "Tchaikovsky: The String Quartets, Souvenir de Florence",
+   "artist": "Gabrieli String Quartet, Academy of St Martin in the Fields & Neville Marriner",
+   "tracks": 16,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_ksg27huEOd5FOVHmJZTWBnRLhGyMrCQGI"
+ },
+ "452 617-2": {
+  "upc": [
+   "028945261720"
+  ],
+  "apple": {
+   "id": 1452133289,
+   "name": "Villa-Lobos: The Five Piano Concertos",
+   "artist": "Cristina Ortiz, Royal Philharmonic Orchestra & Miguel Gomez-Martinez",
+   "tracks": 20,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_kGZCB8lcMoLjrWyhKXbT4r8RbD5IpTRGw"
+ },
+ "452 620-2": {
+  "upc": [
+   "028945262024"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "452 707-2": {
+  "upc": [
+   "028945270722"
+  ],
+  "apple": {
+   "id": 1452168489,
+   "name": "Fantasia On Greensleeves",
+   "artist": "Academy of St Martin in the Fields & Neville Marriner",
+   "tracks": 28,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_n_s1mvzcUi10kMOZqR6nI3on7ux7OfEsg"
+ },
+ "452 717-2": {
+  "upc": [
+   "028945271729"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "452 907-2": {
+  "upc": [
+   "028945290720"
+  ],
+  "apple": {
+   "id": 1452795410,
+   "name": "Brass Band Gala",
+   "artist": "The Fairey Band & Kenneth Dennison",
+   "tracks": 31,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
  }
 }
