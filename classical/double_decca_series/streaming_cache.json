@@ -1,0 +1,1161 @@
+{
+ "433 413-2": {
+  "upc": [
+   "028943341325"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "440 606-2": {
+  "upc": [
+   "028944060621"
+  ],
+  "apple": {
+   "id": 1452139732,
+   "name": "Wagner: Orchestral Favourites",
+   "artist": "Vienna Philharmonic & Sir Georg Solti",
+   "tracks": 10,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHOGS4"
+  },
+  "ytm": null
+ },
+ "433 419-2": {
+  "upc": [
+   "028943341929"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "433 905-2": {
+  "upc": [
+   "028943390521"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "433 908-2": {
+  "upc": [
+   "028943390828"
+  ],
+  "apple": {
+   "id": 1452279867,
+   "name": "Falla: Orchestral Music",
+   "artist": "Various Artists",
+   "tracks": 18,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_kWYkBbEmoD8Ep7k1DcvDBa0Rml8OJkSlE"
+ },
+ "433 914-2": {
+  "upc": [
+   "028943391429"
+  ],
+  "apple": {
+   "id": 1467947963,
+   "name": "Victoria: Requiem; Tenebrae Responsories; O quam gloriosum",
+   "artist": "The Choir of King's College, Cambridge, Choir of St John’s College, Cambridge & Choristers Of Westminster Cathedral",
+   "tracks": 39,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_kKDERbe9gkVFgWTk3oimK0Y0ncgUGYJ58"
+ },
+ "433 917-2": {
+  "upc": [
+   "028943391726"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "433 920-2": {
+  "upc": [
+   "028943392020"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "433 923-2": {
+  "upc": [
+   "028943392327"
+  ],
+  "apple": {
+   "id": 1452529136,
+   "name": "Spanish Music for Piano II - Albéniz/Granados (2 CDs)",
+   "artist": "Alicia de Larrocha",
+   "tracks": 25,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "433 926-2": {
+  "upc": [
+   "028943392624"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "433 929-2": {
+  "upc": [
+   "028943392921"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "433 932-2": {
+  "upc": [
+   "028943393225"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "433 935-2": {
+  "upc": [
+   "028943393522"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "433 938-2": {
+  "upc": [
+   "028943393829"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "436 486-2": {
+  "upc": [
+   "028943648622"
+  ],
+  "apple": {
+   "id": 1452525923,
+   "name": "Fauré: Requiem - Duruflé: Requiem - Poulenc: Motets",
+   "artist": "Choir of St John’s College, Cambridge, Academy of St Martin in the Fields, George Guest & Robert King",
+   "tracks": 33,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "440 609-2": {
+  "upc": [
+   "028944060928"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "440 612-2": {
+  "upc": [
+   "028944061222"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "440 615-2": {
+  "upc": [
+   "028944061529"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "440 618-2": {
+  "upc": [
+   "028944061826"
+  ],
+  "apple": {
+   "id": 1452450460,
+   "name": "Strauss, R.: Ein Heldenleben; Also Sprach Zarathustra; Don Juan, etc. (2 CDs)",
+   "artist": "Vienna Philharmonic, Bavarian Radio Symphony Orchestra, Chicago Symphony Orchestra & Sir Georg Solti",
+   "tracks": 37,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "440 624-2": {
+  "upc": [
+   "028944062427"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "440 627-2": {
+  "upc": [
+   "028944062724"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "440 630-2": {
+  "upc": [
+   "028944063028"
+  ],
+  "apple": {
+   "id": 1452155867,
+   "name": "Tchaikovsky: Swan Lake - Prokofiev: Romeo and Juliet Suite",
+   "artist": "Orchestre de la Suisse Romande & Ernest Ansermet",
+   "tracks": 32,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0015ZRF2K"
+  },
+  "ytm": "OLAK5uy_l9GgPBHgLSXS4mvAvMkvjayJ8lQ6eKSNU"
+ },
+ "440 836-2": {
+  "upc": [
+   "028944083620"
+  ],
+  "apple": {
+   "id": 1467927261,
+   "name": "Ravel: Piano Works (2 CDs)",
+   "artist": "Pascal Rogé",
+   "tracks": 37,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "440 839-2": {
+  "upc": [
+   "028944083927"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "443 000-2": {
+  "upc": [
+   "028944300024"
+  ],
+  "apple": {
+   "id": 1452788415,
+   "name": "Verdi: La Traviata (2 CDs)",
+   "artist": "Pilar Lorengar, Giacomo Aragall, Chor der Deutschen Oper Berlin, Orchester der Deutschen Oper Berlin & Lorin Maazel",
+   "tracks": 24,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0051U8APG"
+  },
+  "ytm": "OLAK5uy_ml9KfDi6qfWTuYXtdP9gmvptMInJ7Sna0"
+ },
+ "443 003-2": {
+  "upc": [
+   "028944300321"
+  ],
+  "apple": {
+   "id": 1452631046,
+   "name": "Tchaikovsky: Overtures and Tone Poems",
+   "artist": "Antal Doráti, National Symphony Orchestra, Kennedy Center & Detroit Symphony Orchestra",
+   "tracks": 9,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0015RQWCC"
+  },
+  "ytm": "OLAK5uy_n3flgrwKnzu1sg9-4stInObUNgOpLqBzo"
+ },
+ "443 006-2": {
+  "upc": [
+   "028944300628"
+  ],
+  "apple": {
+   "id": 1452217295,
+   "name": "Kodály: Háry János Suite, Dances of Galánta, Peacock Variations, etc.",
+   "artist": "Philharmonia Hungarica & Antal Doráti",
+   "tracks": 24,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B003TYOOGK"
+  },
+  "ytm": "OLAK5uy_mbvMvp1PDxMes6dWMh16E_157EozOh6h0"
+ },
+ "443 009-2": {
+  "upc": [
+   "028944300925"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "443 012-2": {
+  "upc": [
+   "028944301229"
+  ],
+  "apple": {
+   "id": 1452246041,
+   "name": "Beethoven: Piano Sonatas No. 14, 15, 17, 21-24 & 32",
+   "artist": "Friedrich Gulda",
+   "tracks": 22,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B001610U66"
+  },
+  "ytm": "OLAK5uy_njhEOFe6Dd0B6-eS8JKbDIJxl_yJYosME"
+ },
+ "443 015-2": {
+  "upc": [
+   "028944301526"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "443 018-2": {
+  "upc": [
+   "028944301823"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "443 021-2": {
+  "upc": [
+   "028944302127"
+  ],
+  "apple": {
+   "id": 1452507592,
+   "name": "Debussy: Piano Works",
+   "artist": "Pascal Rogé",
+   "tracks": 38,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_nQwKeoLjcDY47eCLZ546_LbOifUYCM9_s"
+ },
+ "443 024-2": {
+  "upc": [
+   "028944302424"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "443 027-2": {
+  "upc": [
+   "028944302721"
+  ],
+  "apple": {
+   "id": 1452857452,
+   "name": "Haydn: Salve Regina, Die Schöpfung",
+   "artist": "Antal Doráti, Brighton Festival Chorus & Royal Philharmonic Orchestra",
+   "tracks": 24,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHMIFC"
+  },
+  "ytm": "OLAK5uy_lyzXBqYrntspThLQMJyll5bTP9H7nThmU"
+ },
+ "443 030-2": {
+  "upc": [
+   "028944303025"
+  ],
+  "apple": {
+   "id": 1452192535,
+   "name": "Mahler: Symphonies Nos. 1 & 3",
+   "artist": "Maureen Forrester, Israel Philharmonic Orchestra, Los Angeles Philharmonic & Zubin Mehta",
+   "tracks": 10,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHKK2A"
+  },
+  "ytm": "OLAK5uy_mqevs68_fg00wacb-R83QNIPXLwAH4pM8"
+ },
+ "443 033-2": {
+  "upc": [
+   "028944303322"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "443 048-2": {
+  "upc": [
+   "028944304824"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "443 372-2": {
+  "upc": [
+   "028944337228"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "443 458-2": {
+  "upc": [
+   "028944345827"
+  ],
+  "apple": {
+   "id": 1468001385,
+   "name": "Mozart: Eine Kleine Nachtmusik; Serenata Notturna etc.",
+   "artist": "Wiener Mozart Ensemble & Willi Boskovsky",
+   "tracks": 30,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01M1MCA14"
+  },
+  "ytm": "OLAK5uy_lHBIvFEIbZJyg76YFmTIb6FvhIr0Q6XnU"
+ },
+ "443 461-2": {
+  "upc": [
+   "028944346121"
+  ],
+  "apple": {
+   "id": 1452414378,
+   "name": "Berlioz: L'Enfance du Christ; La Mort de Cléopâtre; La Mort d'Ophélie etc",
+   "artist": "Sir Colin Davis, Elsie Morison, Sir Peter Pears, John Cameron & Joseph Rouleau",
+   "tracks": 24,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B073JKNK59"
+  },
+  "ytm": "OLAK5uy_laOY2JTxINSW-Jgii9bbwAL399dTkw51M"
+ },
+ "443 462-2": {
+  "upc": [
+   "028944346220"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "443 464-2": {
+  "upc": [
+   "028944346428"
+  ],
+  "apple": {
+   "id": 1452530878,
+   "name": "Rimsky-Korsakov: Scheherazade, Etc.",
+   "artist": "Orchestre de la Suisse Romande",
+   "tracks": 14,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VI1FHS"
+  },
+  "ytm": "OLAK5uy_nkT3iuGKi4g4q_Z6rIIh4FP5YGhpihSck"
+ },
+ "443 470-2": {
+  "upc": [
+   "028944347029"
+  ],
+  "apple": {
+   "id": 1467949836,
+   "name": "Handel: Israel in Egypt - Chandos Anthems",
+   "artist": "Elizabeth Gale, Lillian Watson, James Bowman, Ian Partridge, Tom McDonnell, Alan Watt, Choir of Christ Church Cathedral, Oxford, English Chamber Orchestra & Simon Preston",
+   "tracks": 39,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01M0NQJ66"
+  },
+  "ytm": null
+ },
+ "443 473-2": {
+  "upc": [
+   "028944347326"
+  ],
+  "apple": {
+   "id": 1452221720,
+   "name": "Strauss, J.II: Waltzes (2 CDs)",
+   "artist": "Vienna Philharmonic & Willi Boskovsky",
+   "tracks": 17,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHOC4M"
+  },
+  "ytm": null
+ },
+ "443 476-2": {
+  "upc": [
+   "028944347623"
+  ],
+  "apple": {
+   "id": 1452546020,
+   "name": "Vivaldi: L'estro armonico",
+   "artist": "Academy of St Martin in the Fields & Neville Marriner",
+   "tracks": 41,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_neQq3rFiFyh6ZNJXgc4_j3oyjVJMX9G1U"
+ },
+ "443 479-2": {
+  "upc": [
+   "028944347920"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "443 482-2": {
+  "upc": [
+   "028944348224"
+  ],
+  "apple": {
+   "id": 1452522760,
+   "name": "Monteverdi: Vespro della Beata Vergine, 1610, etc. (2 CDs)",
+   "artist": "Monteverdi Choir, Monteverdi Orchestra & John Eliot Gardiner",
+   "tracks": 32,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHKE2Q"
+  },
+  "ytm": null
+ },
+ "443 485-2": {
+  "upc": [
+   "028944348521"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "443 488-2": {
+  "upc": [
+   "028944348828"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "443 491-2": {
+  "upc": [
+   "028944349122"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "443 756-2": {
+  "upc": [
+   "028944375626"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "443 759-2": {
+  "upc": [
+   "028944375923"
+  ],
+  "apple": {
+   "id": 1452513160,
+   "name": "The Essential Respighi",
+   "artist": "Various Artists",
+   "tracks": 32,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "443 765-2": {
+  "upc": [
+   "028944376524"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "443 768-2": {
+  "upc": [
+   "028944376821"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "443 838-2": {
+  "upc": [
+   "028944383829"
+  ],
+  "apple": {
+   "id": 1452355940,
+   "name": "Rossini: 6 String Sonatas",
+   "artist": "Academy of St Martin in the Fields & Neville Marriner",
+   "tracks": 24,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_nIZhesXRALD9eHXMdPf18jgsGyWut7qkY"
+ },
+ "443 841-2": {
+  "upc": [
+   "028944384123"
+  ],
+  "apple": {
+   "id": 1452233586,
+   "name": "Rachmaninov: 24 Preludes; Piano Sonata No. 2",
+   "artist": "Vladimir Ashkenazy",
+   "tracks": 27,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHIUL8"
+  },
+  "ytm": "OLAK5uy_kUmj8wS6nsyQF0ijMqUxEbasytG_kvsyU"
+ },
+ "443 844-2": {
+  "upc": [
+   "028944384420"
+  ],
+  "apple": {
+   "id": 1452200522,
+   "name": "Tchaikovsky: Symphonies Nos. 4, 5 & 6",
+   "artist": "Philharmonia Orchestra & Vladimir Ashkenazy",
+   "tracks": 12,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_kq-rWoZzZRnsc3nwIrAdwNqDNi6eAUcFQ"
+ },
+ "443 847-2": {
+  "upc": [
+   "028944384727"
+  ],
+  "apple": {
+   "id": 1452555829,
+   "name": "Bach, J.S. : Brandenburg Concertos Nos. 1-6",
+   "artist": "English Chamber Orchestra, Academy of St Martin in the Fields, Benjamin Britten, Carmel Kaine, Emanuel Hurwitz, Neville Marriner, Sir Philip Ledger, Tess Miller & William Bennett",
+   "tracks": 25,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHOHFG"
+  },
+  "ytm": "OLAK5uy_mJmdoPpkjEtknWVcyC5yoDUHgV8KlT9mw"
+ },
+ "443 850-2": {
+  "upc": [
+   "028944385021"
+  ],
+  "apple": {
+   "id": 1452305541,
+   "name": "Rossini: 14 Overtures",
+   "artist": "National Philharmonic Orchestra & Riccardo Chailly",
+   "tracks": 14,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHPY30"
+  },
+  "ytm": "OLAK5uy_kbefoUUonXOEeYspy0AJDx6NYPYJO2lz4"
+ },
+ "443 853-2": {
+  "upc": [
+   "028944385328"
+  ],
+  "apple": {
+   "id": 1452188344,
+   "name": "Verdi: Rigoletto (2 CDs)",
+   "artist": "Dame Joan Sutherland, Renato Cioni, Cornell MacNeil, Coro Dell'Accademia Nazionale Di Santa Cecilia, Orchestra dell'Accademia Nazionale di Santa Cecilia & Nino Sanzogno",
+   "tracks": 29,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0051U7K7U"
+  },
+  "ytm": "OLAK5uy_mIIIlHI8HCtC1iwTo9Z8SP19arU74wyXc"
+ },
+ "443 856-2": {
+  "upc": [
+   "028944385625"
+  ],
+  "apple": {
+   "id": 1452238857,
+   "name": "Elgar: Symphonies 1 & 2 - in the South (Alassio) - Cockaigne",
+   "artist": "London Philharmonic Orchestra",
+   "tracks": 10,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0015RZOMG"
+  },
+  "ytm": "OLAK5uy_nUtK6v6PeiuOWIL35b0KDJrXsmLR2_eQw"
+ },
+ "443 859-2": {
+  "upc": [
+   "028944385922"
+  ],
+  "apple": {
+   "id": 1452510920,
+   "name": "Bach: Johannes-Passion",
+   "artist": "Benjamin Britten, Sir Peter Pears, English Chamber Orchestra & Wandsworth School Boys' Choir",
+   "tracks": 39,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHKIQ8"
+  },
+  "ytm": "OLAK5uy_kumCZsrcapl4Q7ZPqbx3BEurpxhF744iI"
+ },
+ "443 862-2": {
+  "upc": [
+   "028944386226"
+  ],
+  "apple": {
+   "id": 1452236740,
+   "name": "Corelli: 12 Concerti Grossi, Op. 6",
+   "artist": "Academy of St Martin in the Fields & Neville Marriner",
+   "tracks": 46,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHMG9U"
+  },
+  "ytm": "OLAK5uy_nIjEMiI5uKtyzPseasjg8f_gLurHQeDZA"
+ },
+ "443 865-2": {
+  "upc": [
+   "028944386523"
+  ],
+  "apple": {
+   "id": 1884775476,
+   "name": "Saint-Saens: Piano Concertos Nos. 1-5",
+   "artist": "Pascal Rogé, Royal Philharmonic Orchestra, Philharmonia Orchestra & Charles Dutoit",
+   "tracks": 14,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0GT7YJ1LN"
+  },
+  "ytm": "OLAK5uy_kq7fZSq7IqOHV-Lqjrj8qx5eKgYhQq1nM"
+ },
+ "443 868-2": {
+  "upc": [
+   "028944386820"
+  ],
+  "apple": {
+   "id": 1453087768,
+   "name": "Pergolesi: Stabat Mater, Etc.",
+   "artist": "Various Artists",
+   "tracks": 41,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHOBP2"
+  },
+  "ytm": null
+ },
+ "443 871-2": {
+  "upc": [
+   "028944387124"
+  ],
+  "apple": {
+   "id": 1467939592,
+   "name": "Bizet: Carmen",
+   "artist": "Regina Resnik, Dame Joan Sutherland, Orchestre de la Suisse Romande, Mario del Monaco & Thomas Schippers",
+   "tracks": 36,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0D2J675TM"
+  },
+  "ytm": "OLAK5uy_mXT4xfWSV4dipzbOFy9RcgZtKHS4naa1s"
+ },
+ "444 323-2": {
+  "upc": [
+   "028944432329"
+  ],
+  "apple": {
+   "id": 1452506621,
+   "name": "Mozart: Symphonies Nos. 25, 29, 38 & 40",
+   "artist": "English Chamber Orchestra",
+   "tracks": 18,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHKFGQ"
+  },
+  "ytm": "OLAK5uy_nxQTct7Hhga3pqpEblApWpB0uI0SnGM20"
+ },
+ "444 543-2": {
+  "upc": [
+   "028944454321"
+  ],
+  "apple": {
+   "id": 1467925659,
+   "name": "The Essential Handel (2 CDs)",
+   "artist": "Various Artists",
+   "tracks": 36,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "444 549-2": {
+  "upc": [
+   "028944454925"
+  ],
+  "apple": {
+   "id": 1467950215,
+   "name": "The Essential Holst",
+   "artist": "Various Artists",
+   "tracks": 24,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "444 552-2": {
+  "upc": [
+   "028944455229"
+  ],
+  "apple": {
+   "id": 1452177380,
+   "name": "Essential Saint-Saëns",
+   "artist": "Charles Dutoit, Kyung-Wha Chung & Zubin Mehta",
+   "tracks": 29,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "444 555-2": {
+  "upc": [
+   "028944455526"
+  ],
+  "apple": {
+   "id": 1452802304,
+   "name": "The Essential Puccini",
+   "artist": "Various Artists",
+   "tracks": 28,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "444 564-2": {
+  "upc": [
+   "028944456424"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "444 762-2": {
+  "upc": [
+   "028944476224"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "444 821-2": {
+  "upc": [
+   "028944482126"
+  ],
+  "apple": {
+   "id": 1452145875,
+   "name": "Vivaldi: \"La stravaganza\"",
+   "artist": "Academy of St Martin in the Fields, Alan Loveday, Neville Marriner & Carmel Kaine",
+   "tracks": 36,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VIT70K"
+  },
+  "ytm": "OLAK5uy_n8B2XLeU9a_UvkJ0ouXhD3-z-mcR6iewM"
+ },
+ "444 824-2": {
+  "upc": [
+   "028944482423"
+  ],
+  "apple": {
+   "id": 1423669403,
+   "name": "Handel: Messiah, HWV 56",
+   "artist": "Neville Marriner & Academy of St Martin in the Fields",
+   "tracks": 37,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0CY4KY7D1"
+  },
+  "ytm": "OLAK5uy_n5bHXAmvD_xHoc9FwUDMAKQoMSF9e1lq0"
+ },
+ "444 827-2": {
+  "upc": [
+   "028944482720"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "444 830-2": {
+  "upc": [
+   "028944483024"
+  ],
+  "apple": {
+   "id": 1452244263,
+   "name": "Chopin: Favorite Piano Works",
+   "artist": "Vladimir Ashkenazy",
+   "tracks": 27,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHMD66"
+  },
+  "ytm": "OLAK5uy_kXFrn6hy_PZ2ZfxSYU3Xtj8_5mZbQE43w"
+ },
+ "444 833-2": {
+  "upc": [
+   "028944483321"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "444 836-2": {
+  "upc": [
+   "028944483628"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "444 839-2": {
+  "upc": [
+   "028944483925"
+  ],
+  "apple": {
+   "id": 1452157480,
+   "name": "Rachmaninov: Piano Concertos No. 1-4",
+   "artist": "Vladimir Ashkenazy, André Previn & London Symphony Orchestra",
+   "tracks": 12,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHMFUK"
+  },
+  "ytm": "OLAK5uy_nc_6_sALrC45KRffYmPmi-ZqIrs9QtJL8"
+ },
+ "444 842-2": {
+  "upc": [
+   "028944484229"
+  ],
+  "apple": {
+   "id": 1469548003,
+   "name": "Rossini: Petite Messe Solenelle/Respighi: Deite Silvane etc.",
+   "artist": "Laszlo Heltay",
+   "tracks": 27,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0051U769C"
+  },
+  "ytm": null
+ },
+ "444 845-2": {
+  "upc": [
+   "028944484526"
+  ],
+  "apple": {
+   "id": 1452567523,
+   "name": "Rachmaninov: Music for two pianos (2 CDs)",
+   "artist": "Vladimir Ashkenazy & André Previn",
+   "tracks": 21,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "444 848-2": {
+  "upc": [
+   "028944484823"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "444 849-2": {
+  "upc": [
+   "028944484922"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "444 851-2": {
+  "upc": [
+   "028944485127"
+  ],
+  "apple": {
+   "id": 1452140764,
+   "name": "Liszt: Liebestraum - Favourite Piano Works",
+   "artist": "Jorge Bolet",
+   "tracks": 18,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VI1FLY"
+  },
+  "ytm": null
+ },
+ "444 915-2": {
+  "upc": [
+   "028944491524"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "444 995-2": {
+  "upc": [
+   "028944499520"
+  ],
+  "apple": {
+   "id": 1452298259,
+   "name": "Canteloube: Chants d'Auvergne- Villa-Lobos: Bachianas Brasileiras No. 5",
+   "artist": "Dame Kiri Te Kanawa, English Chamber Orchestra, Lynn Harrell & Jeffrey Tate",
+   "tracks": 28,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0015S58N0"
+  },
+  "ytm": "OLAK5uy_kKTnKlFSXfeDV5vHXuydQRr3v55fRZM1A"
+ },
+ "448 086-2": {
+  "upc": [
+   "028944808629"
+  ],
+  "apple": {
+   "id": 1452703449,
+   "name": "Chopin: Mazurkas",
+   "artist": "Vladimir Ashkenazy",
+   "tracks": 59,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0015RW8F2"
+  },
+  "ytm": "OLAK5uy_lJl3BQ57HTvC4dXOzpEI4k238o1u0E6x0"
+ },
+ "448 089-2": {
+  "upc": [
+   "028944808926"
+  ],
+  "apple": {
+   "id": 1452567640,
+   "name": "Dvorak: Requiem Mass/Mass in D (2 CDs)",
+   "artist": "London Symphony Orchestra, István Kertész, Choir of Christ Church Cathedral, Oxford & Simon Preston",
+   "tracks": 19,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0051U7FIE"
+  },
+  "ytm": null
+ },
+ "448 092-2": {
+  "upc": [
+   "028944809220"
+  ],
+  "apple": {
+   "id": 1452531848,
+   "name": "Brahms: Piano Trio Nos. 1-3, Cello Sonata No. 2, Scherzo",
+   "artist": "Josef Suk, János Starker & Julius Katchen",
+   "tracks": 17,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B073H4ZP8W"
+  },
+  "ytm": "OLAK5uy_lbRjOVZ6AstREf1JCMP28sL9Ze7HXwfjo"
+ },
+ "448 095-2": {
+  "upc": [
+   "028944809527"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "448 098-2": {
+  "upc": [
+   "028944809824"
+  ],
+  "apple": {
+   "id": 1452133128,
+   "name": "Bruckner: Symphonies Nos. 3 & 4",
+   "artist": "Vienna Philharmonic & Karl Böhm",
+   "tracks": 8,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B073HX5PGS"
+  },
+  "ytm": null
+ },
+ "448 101-2": {
+  "upc": [
+   "028944810127"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "448 104-2": {
+  "upc": [
+   "028944810424"
+  ],
+  "apple": {
+   "id": 1380342660,
+   "name": "Beethoven: Fidelio, Op. 72",
+   "artist": "Birgit Nilsson, James McCracken, Wiener Philharmoniker & Lorin Maazel",
+   "tracks": 25,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_k4E44SOcg0JCElku6EuBDPTmhZRSU-E98"
+ },
+ "448 107-2": {
+  "upc": [
+   "028944810721"
+  ],
+  "apple": {
+   "id": 1452791646,
+   "name": "Tchaikovsky: Piano Concerto Nos. 1-3 - Violin Concerto",
+   "artist": "Charles Dutoit, Viktoria Postnikova, Gennady Rozhdestvensky, Kyung-Wha Chung, Vienna Symphony & Orchestre Symphonique de Montréal",
+   "tracks": 10,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_nB_RNkMvPQmM6Hg3AA8yyj-SdaXVNIYLQ"
+ },
+ "448 110-2": {
+  "upc": [
+   "028944811025"
+  ],
+  "apple": {
+   "id": 1452285375,
+   "name": "Vivaldi: \"La cetra\"",
+   "artist": "Academy of St Martin in the Fields & Iona Brown",
+   "tracks": 38,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHMHFS"
+  },
+  "ytm": "OLAK5uy_kTmXX4E9p4JFTY-Ppi20TFM7_PqtSAROI"
+ },
+ "448 113-2": {
+  "upc": [
+   "028944811322"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "448 116-2": {
+  "upc": [
+   "028944811629"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "448 170-2": {
+  "upc": [
+   "028944817027"
+  ],
+  "apple": {
+   "id": 1452165062,
+   "name": "Elgar: The Dream of Gerontius - Delius: Sea Drift - Holst: Hymn of Jesus",
+   "artist": "Benjamin Britten, Sir Adrian Boult, Frederick Delius, Richard Hickox & John Shirley-Quirk",
+   "tracks": 18,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ }
+}
