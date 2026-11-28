@@ -1,0 +1,334 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMI Double Forte Series — Album Art | Hifiweekly</title>
+<meta name="description" content="A browsable gallery of EMI Classics Double Forte 2-CD album art, grouped by year, composer, performer and instrument.">
+<link rel="stylesheet" href="../../style.css">
+<style>
+main { max-width: 1280px; }
+header.top { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+header.top a { color: var(--muted); font-size: 13px; text-decoration: none; }
+header.top a:hover { color: var(--accent); }
+
+/* toolbar */
+.bar { position: sticky; top: 0; z-index: 5; background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  padding: 10px 0; margin: 0 0 8px; display: flex; gap: 10px; flex-wrap: wrap; align-items: center; border-bottom: 1px solid var(--line); }
+.search { flex: 1 1 260px; position: relative; }
+.search input { width: 100%; padding: 9px 12px 9px 34px; border: 1px solid var(--line); border-radius: 10px;
+  background: var(--panel); color: var(--text); font: inherit; }
+.search input:focus { outline: 2px solid var(--accent); outline-offset: -1px; }
+.search svg { position: absolute; left: 11px; top: 50%; transform: translateY(-50%); color: var(--muted); }
+.seg { display: inline-flex; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 3px; }
+.seg button { border: 0; background: transparent; color: var(--muted); font: inherit; font-size: 13px; padding: 6px 11px;
+  border-radius: 7px; cursor: pointer; white-space: nowrap; }
+.seg button:hover { color: var(--text); }
+.seg button[aria-pressed="true"] { background: var(--accent); color: var(--accent-text); }
+.seg-label { font-size: 12px; color: var(--muted); margin-right: 2px; }
+.count { font-size: 13px; color: var(--muted); margin-left: auto; white-space: nowrap; }
+.chip-active { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; background: var(--accent-soft); color: var(--accent);
+  border-radius: 999px; padding: 4px 6px 4px 11px; }
+.chip-active button { border: 0; background: transparent; color: inherit; cursor: pointer; font-size: 15px; line-height: 1; padding: 0 4px; }
+
+/* group index */
+.jump { display: flex; flex-wrap: wrap; gap: 4px 6px; margin: 6px 0 14px; font-size: 12.5px; }
+.jump a { color: var(--muted); text-decoration: none; padding: 2px 8px; border-radius: 6px; border: 1px solid var(--line); background: var(--panel); }
+.jump a:hover { color: var(--accent); border-color: var(--accent); }
+.jump a span { opacity: .6; margin-left: 3px; }
+
+/* groups + grid */
+section.group { margin: 0 0 26px; scroll-margin-top: 70px; }
+section.group > h2 { font-size: 15px; font-weight: 600; margin: 0 0 10px; display: flex; align-items: baseline; gap: 8px;
+  padding-bottom: 6px; border-bottom: 1px solid var(--line); }
+section.group > h2 small { color: var(--muted); font-weight: 400; font-size: 12.5px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(168px, 1fr)); gap: 18px 16px; align-items: start; }
+.card { display: flex; flex-direction: column; justify-content: flex-start; align-self: start; cursor: pointer; border: 0; background: none; padding: 0; text-align: left; color: inherit; font: inherit; }
+.cover { aspect-ratio: 1; border-radius: 6px; overflow: hidden; background: var(--bar-bg); position: relative;
+  box-shadow: 0 1px 2px rgb(0 0 0 / .08), 0 6px 18px -8px rgb(0 0 0 / .25); transition: transform .18s ease, box-shadow .18s ease; }
+.cover img { width: 100%; height: 100%; object-fit: cover; display: block; transition: opacity .25s ease; }
+.cover img.back { position: absolute; inset: 0; opacity: 0; }
+.card:hover .cover, .card:focus-visible .cover { transform: translateY(-3px); box-shadow: 0 2px 4px rgb(0 0 0 / .1), 0 14px 28px -10px rgb(0 0 0 / .35); }
+.card:hover .cover img.back { opacity: 1; }
+.card:focus-visible { outline: none; }
+.card:focus-visible .cover { outline: 2px solid var(--accent); outline-offset: 2px; }
+.card .k { font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin: 9px 0 1px;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.card .t { font-size: 13.5px; font-weight: 600; margin: 0 0 2px; line-height: 1.3; }
+.card .c { font-size: 12.5px; color: var(--muted); line-height: 1.3; }
+.card .n { font-size: 11px; color: var(--muted); opacity: .8; font-variant-numeric: tabular-nums; margin-top: 2px; }
+.empty { padding: 60px 0; text-align: center; color: var(--muted); }
+
+/* dialog */
+dialog { border: 0; padding: 0; background: var(--panel); color: var(--text); border-radius: 14px; width: min(1060px, 94vw);
+  max-height: 92vh; box-shadow: 0 30px 80px -20px rgb(0 0 0 / .5); overflow: hidden; }
+dialog::backdrop { background: rgb(10 10 12 / .72); backdrop-filter: blur(3px); }
+.dlg { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); max-height: 92vh; }
+.dlg .art { background: #0e0e10; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 18px; gap: 12px; min-height: 0; }
+.dlg .art img { max-width: 100%; max-height: calc(92vh - 90px); object-fit: contain; border-radius: 4px; cursor: zoom-in; }
+.dlg .art .seg { background: #1c1c20; border-color: #333; }
+.dlg .art .seg button { color: #aaa; }
+.dlg .art .seg button[aria-pressed="true"] { background: #fff; color: #111; }
+.dlg .info { padding: 22px 24px; overflow: auto; }
+.dlg .info .cat { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; letter-spacing: .03em; }
+.dlg .info h3 { font-size: 20px; margin: 4px 0 4px; line-height: 1.25; letter-spacing: -0.01em; }
+.dlg .info .comp { color: var(--accent); font-weight: 600; margin: 0 0 12px; }
+.dlg .info p.desc { margin: 0 0 16px; line-height: 1.55; }
+dl.meta { display: grid; grid-template-columns: auto 1fr; gap: 6px 14px; margin: 0 0 16px; font-size: 13.5px; }
+dl.meta dt { color: var(--muted); }
+dl.meta dd { margin: 0; }
+.tag { display: inline-block; border: 1px solid var(--line); border-radius: 999px; padding: 1px 9px; margin: 0 4px 4px 0;
+  font-size: 12.5px; color: var(--text); background: var(--bg); cursor: pointer; font-family: inherit; }
+.tag:hover { border-color: var(--accent); color: var(--accent); }
+h5.sec { font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--muted);
+  margin: 18px 0 8px; padding-top: 12px; border-top: 1px solid var(--line); }
+h5.sec small { text-transform: none; letter-spacing: 0; font-weight: 400; opacity: .8; margin-left: 4px; }
+.tl { display: grid; gap: 14px; }
+.tl-disc h4 { margin: 0 0 6px; font-size: 12px; font-weight: 700; color: var(--accent); letter-spacing: .04em; }
+.tl-work { margin: 0 0 9px; }
+.tl-head { display: flex; justify-content: space-between; gap: 10px; font-size: 13.5px; font-weight: 600; line-height: 1.35; }
+.tl-head .tl-n { font-weight: 400; }
+.tl-n { color: var(--muted); font-variant-numeric: tabular-nums; font-size: 12px; white-space: nowrap; }
+.tl ol { list-style: none; margin: 3px 0 0; padding: 0; }
+.tl li { display: flex; gap: 8px; font-size: 13px; line-height: 1.45; color: var(--text); opacity: .88; }
+.tl li .tl-n { min-width: 1.6em; text-align: right; }
+.tl-note, .tl-none { font-size: 13.5px; margin: 0 0 6px; }
+.tl-none { color: var(--muted); font-style: italic; }
+p.credits { font-size: 13px; line-height: 1.55; color: var(--muted); margin: 0; }
+.pg { display: inline-block; font: 600 10.5px/1 ui-sans-serif, system-ui, sans-serif; letter-spacing: .04em; padding: 2px 5px; border: 1px solid currentColor; border-radius: 3px; color: var(--muted); vertical-align: 1px; }
+.hint { font-size: 11.5px; color: var(--muted); border-bottom: 1px dotted var(--muted); cursor: help; }
+details.ocr { font-size: 12.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 10px; }
+details.ocr summary { cursor: pointer; }
+details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Regular, Menlo, monospace; max-height: 260px; overflow: auto;
+  background: var(--bg); padding: 10px; border-radius: 8px; }
+.x, .nav { position: absolute; border: 0; background: rgb(255 255 255 / .12); color: #fff; width: 36px; height: 36px; border-radius: 50%;
+  cursor: pointer; font-size: 18px; display: grid; place-items: center; }
+.x { top: 12px; right: 12px; background: var(--bg); color: var(--text); z-index: 2; }
+.nav { top: 50%; transform: translateY(-50%); background: rgb(0 0 0 / .55); opacity: .75; transition: opacity .15s; }
+.nav.prev { left: 6px; } .nav.next { right: 6px; }
+.nav:hover { opacity: 1; background: rgb(0 0 0 / .75); }
+@media (max-width: 760px) {
+  .dlg { grid-template-columns: 1fr; overflow: auto; }
+  .dlg .art img { max-height: 60vh; }
+  .grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 14px 12px; }
+  .count { margin-left: 0; }
+}
+</style>
+</head>
+<body>
+<main>
+  <header class="top">
+    <h1>EMI Double Forte Series</h1>
+    <a href="../../index.html">← Hifiweekly</a>
+  </header>
+  <p class="sub" id="sub">Front and back art of the EMI Classics <em>Double ƒƒorte</em> 2-CD reissues (1995–2003). Hover a cover to see its back; click for details. Album data from <a href="https://www.discogs.com/label/510073-Double-%C6%92%C6%92orte" target="_blank" rel="noopener">Discogs</a>.</p>
+
+  <div class="bar" role="toolbar">
+    <label class="search">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="Search title, composer, performer, catalog no., cover text…" autocomplete="off">
+    </label>
+    <span class="seg-label">Group</span>
+    <div class="seg" id="group">
+      <button data-g="none">All</button>
+      <button data-g="year">Year</button>
+      <button data-g="composer">Composer</button>
+      <button data-g="performer">Performer</button>
+      <button data-g="instrument">Instrument</button>
+    </div>
+    <span id="filter"></span>
+    <span class="count" id="count"></span>
+  </div>
+  <nav class="jump" id="jump"></nav>
+  <div id="out"></div>
+</main>
+
+<dialog id="dlg" aria-label="Album details">
+  <button class="x" id="close" aria-label="Close">×</button>
+  <div class="dlg">
+    <div class="art">
+      <div style="position:relative;display:flex;align-items:center;justify-content:center;width:100%;min-height:0">
+        <button class="nav prev" id="prev" aria-label="Previous album">‹</button>
+        <a id="full" target="_blank" rel="noopener"><img id="dimg" alt=""></a>
+        <button class="nav next" id="next" aria-label="Next album">›</button>
+      </div>
+      <div class="seg" id="side">
+        <button data-s="front" aria-pressed="true">Front</button>
+        <button data-s="back">Back</button>
+      </div>
+    </div>
+    <div class="info" id="info"></div>
+  </div>
+</dialog>
+
+<script src="albums.js"></script>
+<script>
+(() => {
+  const A = window.ALBUMS.slice().sort((a, b) => a.id.localeCompare(b.id));
+  const $ = s => document.querySelector(s);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const slug = s => 'g-' + String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-');
+  const lastName = n => { const p = n.replace(/\s*\(.*\)$/, '').split(' '); return p[p.length - 1]; };
+
+  // Precompute a lowercase search blob per album.
+  for (const a of A) {
+    a._s = [a.id, a.title, a.composers, a.performers, a.instruments, a.genre, a.year, a.desc, a.catalog, a.tracktext, a.credits, a.ocr]
+      .flat().join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
+  }
+
+  const st = new URLSearchParams(location.hash.slice(1));
+  const state = { g: st.get('g') || 'none', q: st.get('q') || '', f: st.get('f') ? JSON.parse(st.get('f')) : null };
+  $('#q').value = state.q;
+
+  const keyFor = {
+    year: a => [a.year ? String(a.year) : 'Unknown'],
+    composer: a => a.composers.length ? a.composers : ['Various'],
+    performer: a => a.performers.length ? a.performers : ['Various'],
+    instrument: a => a.instruments.length ? a.instruments : ['Other'],
+  };
+  const sortKeys = {
+    year: (x, y) => x.localeCompare(y),
+    composer: (x, y) => lastName(x).localeCompare(lastName(y)) || x.localeCompare(y),
+    performer: (x, y) => x.localeCompare(y),
+    instrument: (x, y) => x.localeCompare(y),
+  };
+
+  function filtered() {
+    const q = state.q.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim();
+    const terms = q ? q.split(/\s+/) : [];
+    return A.filter(a => terms.every(t => a._s.includes(t)) &&
+      (!state.f || keyFor[state.f.k](a).includes(state.f.v)));
+  }
+
+  function card(a) {
+    const who = a.composers.length ? a.composers.map(lastName).join(', ') : 'Various composers';
+    const perf = a.performers.slice(0, 2).join(', ');
+    return `<button class="card" data-id="${a.id}">
+      <div class="cover"><img loading="lazy" src="thumbs/${a.file}_front.jpg" alt="${esc(a.title)} — front cover">${a.back ? `<img class="back" loading="lazy" src="thumbs/${a.file}_back.jpg" alt="">` : ''}</div>
+      <div class="k">${esc(who)}</div>
+      <div class="t">${esc(a.title)}</div>
+      <div class="c">${esc(perf)}</div>
+      <div class="n">${a.id}${a.year ? ' · ' + a.year : ''}${a.pg ? ` <span class="pg" title="Back cover carries a PG ${a.pg} mark">PG ${a.pg}</span>` : ''}</div></button>`;
+  }
+
+  let order = [];
+  function render() {
+    const list = filtered();
+    document.querySelectorAll('#group button').forEach(b => b.setAttribute('aria-pressed', b.dataset.g === state.g));
+    $('#filter').innerHTML = state.f ? `<span class="chip-active">${esc(state.f.k)}: ${esc(state.f.v)}<button aria-label="Clear filter">×</button></span>` : '';
+    $('#count').textContent = `${list.length} of ${A.length} albums`;
+    let html = '', jump = '';
+    order = [];
+    if (state.g === 'none') {
+      html = list.length ? `<div class="grid">${list.map(card).join('')}</div>` : '';
+      order = list;
+    } else {
+      const groups = new Map();
+      for (const a of list) for (const k of keyFor[state.g](a)) {
+        if (!groups.has(k)) groups.set(k, []);
+        groups.get(k).push(a);
+      }
+      const keys = [...groups.keys()].sort(sortKeys[state.g]);
+      for (const k of keys) {
+        const items = groups.get(k);
+        jump += `<a href="#${slug(k)}">${esc(k)}<span>${items.length}</span></a>`;
+        html += `<section class="group" id="${slug(k)}"><h2>${esc(k)} <small>${items.length} album${items.length > 1 ? 's' : ''}</small></h2><div class="grid">${items.map(card).join('')}</div></section>`;
+        order.push(...items);
+      }
+    }
+    $('#jump').innerHTML = jump;
+    $('#jump').hidden = !jump;
+    $('#out').innerHTML = html || `<p class="empty">No albums match.</p>`;
+    const h = new URLSearchParams();
+    if (state.g !== 'none') h.set('g', state.g);
+    if (state.q) h.set('q', state.q);
+    if (state.f) h.set('f', JSON.stringify(state.f));
+    history.replaceState(null, '', h.toString() ? '#' + h : location.pathname);
+  }
+
+  // dialog
+  const dlg = $('#dlg');
+  let cur = null, side = 'front';
+  function showSide(s) {
+    side = s;
+    const src = `${cur.file}_${s}.jpg`;
+    $('#dimg').src = src; $('#dimg').alt = `${cur.title} — ${s} cover`;
+    $('#full').href = src;
+    document.querySelectorAll('#side button').forEach(b => b.setAttribute('aria-pressed', b.dataset.s === s));
+  }
+  function trackList(a) {
+    if (!a.tracks || !a.tracks.length) {
+      return `<p class="tl-none">${a.back ? 'The scanned back cover is a booklet back and has no track list.' : 'No back cover was scanned, so the track list isn’t available.'}</p>`;
+    }
+    return `<div class="tl">${a.tracks.map(d => `
+      <section class="tl-disc">
+        ${d.disc ? `<h4>CD ${d.disc}</h4>` : ''}
+        ${d.items.map(it => it.note !== undefined
+          ? `<p class="tl-note">${esc(it.note)}</p>`
+          : `<div class="tl-work"><div class="tl-head"><span>${esc(it.title)}</span>${it.range ? `<span class="tl-n">${it.range}</span>` : ''}</div>
+             ${it.tracks.length ? `<ol>${it.tracks.map(([n, t]) => `<li><span class="tl-n">${n}</span>${esc(t)}</li>`).join('')}</ol>` : ''}</div>`).join('')}
+      </section>`).join('')}</div>`;
+  }
+  const tags = (k, arr) => arr.map(v => `<button class="tag" data-k="${k}" data-v="${esc(v)}">${esc(v)}</button>`).join('');
+  function open(id) {
+    cur = A.find(a => a.id === id);
+    $('#side').hidden = !cur.back;
+    showSide('front');
+    $('#info').innerHTML = `
+      <div class="cat">EMI DOUBLE FORTE · ${cur.id}${cur.year ? ' · ' + cur.year : ''}${cur.sound ? ' · ' + esc(cur.sound) : ''}</div>
+      <h3>${esc(cur.title)}</h3>
+      <p class="comp">${esc(cur.composers.join(', ') || 'Various composers')}</p>
+      <p class="desc">${cur.pg ? `<span class="pg" title="Back cover carries a PG ${cur.pg} mark">PG ${cur.pg}</span> ` : ''}${esc(cur.desc)}</p>
+      <h5 class="sec">Track list <small>from Discogs</small></h5>
+      ${trackList(cur)}
+      ${cur.credits && cur.credits.length ? `<h5 class="sec">Credits</h5><p class="credits">${cur.credits.map(esc).join(' · ')}</p>` : ''}
+      <h5 class="sec">Details</h5>
+      <dl class="meta">
+        ${cur.performers.length ? `<dt>Performers</dt><dd>${tags('performer', cur.performers)}</dd>` : ''}
+        ${cur.instruments.length ? `<dt>Instrument</dt><dd>${tags('instrument', cur.instruments)}</dd>` : ''}
+        ${cur.composers.length ? `<dt>Composer</dt><dd>${tags('composer', cur.composers)}</dd>` : ''}
+        ${cur.year ? `<dt>Released</dt><dd>${tags('year', [String(cur.year)])}${cur.yearInferred ? '<span class="hint" title="Not legible on the scans; estimated from neighbouring catalogue numbers">estimated</span>' : ''}</dd>` : ''}
+        ${cur.genre ? `<dt>Genre</dt><dd>${esc(cur.genre)}</dd>` : ''}
+        ${cur.recorded ? `<dt>Original ℗</dt><dd>${esc(cur.recorded)}</dd>` : ''}
+        ${cur.sound ? `<dt>Sound</dt><dd>${esc(cur.sound)}</dd>` : ''}
+        ${cur.catalog && cur.catalog.length ? `<dt>Catalogue</dt><dd>${cur.catalog.map(esc).join('<br>')}</dd>` : ''}
+        ${cur.discogs && cur.discogs.length ? `<dt>Discogs</dt><dd>${cur.discogs.map((u, i) => `<a href="${u}" target="_blank" rel="noopener">release ${i + 1}</a>`).join(' · ')}</dd>` : ''}
+      </dl>
+      ${cur.ocr ? `<details class="ocr"><summary>Release notes (Discogs)</summary><pre>${esc(cur.ocr)}</pre></details>` : ''}`;
+    if (!dlg.open) dlg.showModal();
+    history.replaceState(null, '', '#a=' + cur.id);
+  }
+  dlg.addEventListener('close', () => render());
+  function step(d) {
+    const i = order.findIndex(a => a.id === cur.id);
+    if (i < 0) return;
+    open(order[(i + d + order.length) % order.length].id);
+  }
+
+  $('#out').addEventListener('click', e => { const c = e.target.closest('.card'); if (c) open(c.dataset.id); });
+  $('#group').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.g = b.dataset.g; render(); scrollTo({ top: 0 }); } });
+  $('#filter').addEventListener('click', e => { if (e.target.closest('button')) { state.f = null; render(); } });
+  let t; $('#q').addEventListener('input', e => { clearTimeout(t); t = setTimeout(() => { state.q = e.target.value; render(); }, 120); });
+  $('#side').addEventListener('click', e => { const b = e.target.closest('button'); if (b) showSide(b.dataset.s); });
+  $('#info').addEventListener('click', e => {
+    const b = e.target.closest('.tag'); if (!b) return;
+    state.f = { k: b.dataset.k, v: b.dataset.v }; dlg.close(); render(); scrollTo({ top: 0 });
+  });
+  $('#close').onclick = () => dlg.close();
+  $('#prev').onclick = () => step(-1);
+  $('#next').onclick = () => step(1);
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+  document.addEventListener('keydown', e => {
+    if (dlg.open) {
+      if (e.key === 'ArrowLeft') step(-1);
+      else if (e.key === 'ArrowRight') step(1);
+      else if ((e.key === 'f' || e.key === ' ') && cur.back) { e.preventDefault(); showSide(side === 'front' ? 'back' : 'front'); }
+    } else if (e.key === '/' && document.activeElement !== $('#q')) { e.preventDefault(); $('#q').focus(); }
+  });
+  render();
+  if (st.get('a') && A.some(a => a.id === st.get('a'))) open(st.get('a'));
+})();
+</script>
+</body>
+</html>
