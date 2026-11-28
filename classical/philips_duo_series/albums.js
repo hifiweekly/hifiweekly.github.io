@@ -196,7 +196,8 @@ window.ALBUMS = [
   "sound": "ADD",
   "desc": "I Musici's complete Brandenburg Concertos (BWV 1046–1051) paired with Bach's violin concertos — warm, unhurried Italian string playing from the late 1950s and mid-60s.",
   "back": true,
-  "ocr": "[Front]\nBach\nBrandenburg\ng Concertos\nIMusici\n(complete)\nViolin Concertos\n(complete)\n\n[Back]\nDigitally Remastered\n438317-2\nBACH·BRANDENBURG CONCERTI·VIOLIN CONCERTI·I MUSICI\n438317-2\nJohann Sebastian Bach\n1685-1750\nBrandenburg Concerti\nViolin Concerti\nBrandenburg Concerto No. 1 in F,\nBrandenburg Concerto No.4 in G,\nBWV1046\nBWV 1049\n(Allegro)\n1\nAllegro\n2Adagio\nAndante\n3 Allegro\n3\nPresto\nTotal playing-time:2.23'21\"\nMenuetto Polacca\nBrandenburg Concerto No. 5 in D,\n1958,1965\nBrandenburg Concerto No. 2 in F,\nBWV1050\nThis compilation1993\nBWV1047\nAllegro\nPhilips Classics Productions\n5(Allegro)\n5Affettuoso\nAndante\nAllegro\nAllegro assai\n8\nBrandenburg Concerto No.6 in B flat,\nBrandenburg Concerto No. 3 in G,\nBWV1051\n3\n2894\nBWV 1048\n(Allegro)\n(Allegro)\nAdagio ma non tanto\nAndante\nAllegro\n Allegro\nViolin Concerto in A minor,\n1993 Philips Classics Productions\nViolin Concerto in E,BWV 1042\nBWV1041\nPrinted in Germany\nAllegro\n0(Allegro)\nImprime en Allemagne\n2Adagio\nAndante\nMade in Germany\n13 Allegro assai\n2Allegro assai\n438317-2\nMaurice Andre/Felix Ayo/Frans Bruggen/Severino Gazzelloni\nMaria Teresa Garatti/Heinz Holliger etc.\nI Musici"
+  "ocr": "[Front]\nBach\nBrandenburg\ng Concertos\nIMusici\n(complete)\nViolin Concertos\n(complete)\n\n[Back]\nDigitally Remastered\n438317-2\nBACH·BRANDENBURG CONCERTI·VIOLIN CONCERTI·I MUSICI\n438317-2\nJohann Sebastian Bach\n1685-1750\nBrandenburg Concerti\nViolin Concerti\nBrandenburg Concerto No. 1 in F,\nBrandenburg Concerto No.4 in G,\nBWV1046\nBWV 1049\n(Allegro)\n1\nAllegro\n2Adagio\nAndante\n3 Allegro\n3\nPresto\nTotal playing-time:2.23'21\"\nMenuetto Polacca\nBrandenburg Concerto No. 5 in D,\n1958,1965\nBrandenburg Concerto No. 2 in F,\nBWV1050\nThis compilation1993\nBWV1047\nAllegro\nPhilips Classics Productions\n5(Allegro)\n5Affettuoso\nAndante\nAllegro\nAllegro assai\n8\nBrandenburg Concerto No.6 in B flat,\nBrandenburg Concerto No. 3 in G,\nBWV1051\n3\n2894\nBWV 1048\n(Allegro)\n(Allegro)\nAdagio ma non tanto\nAndante\nAllegro\n Allegro\nViolin Concerto in A minor,\n1993 Philips Classics Productions\nViolin Concerto in E,BWV 1042\nBWV1041\nPrinted in Germany\nAllegro\n0(Allegro)\nImprime en Allemagne\n2Adagio\nAndante\nMade in Germany\n13 Allegro assai\n2Allegro assai\n438317-2\nMaurice Andre/Felix Ayo/Frans Bruggen/Severino Gazzelloni\nMaria Teresa Garatti/Heinz Holliger etc.\nI Musici",
+  "pg": "925"
  },
  {
   "id": "438320-2",
@@ -371,7 +372,60 @@ window.ALBUMS = [
   "sound": "ADD",
   "desc": "All four Rachmaninoff piano concertos plus the Rhapsody on a Theme of Paganini, played with fiery virtuosity by Rafael Orozco with Edo de Waart and the RPO (1973).",
   "back": true,
-  "ocr": "[Front]\nRachmaninoff\nComplete Works\nRafael Orozco\nfor Piano\nRoyal Philharmonic\nOrchestra\nand Orchestra\nEdo de Waart\n\n[Back]\nDigitallyRemastered\n438326-2\nRACHMANINOFF·WORKSFOR PIANO AND ORCHESTRA·OROZCO\n438326-2\nSerge Rachmaninoff\n1873-1943\nComplete Works for Piano and Orchestra\nPiano Concerto No.2 in C minor, Op. 18\nKlavierkonzert c-moll Concerto en ut mineur pour piano et orchestre\nModerato\nAdagio sostenuto\nAllegro scherzando\n3\nPiano Concerto No.3 in D minor, Op.30\nTotal playing-time: 2.29'56\"\nKlavierkonzert d-moll Concerto en re mineur pour piano et orchestre\nAllegro ma non tanto\n1973\n4\nPhilips Classics Productions\n5\n5\nIntermezzo (Adagio)\nFinale (Alla breve)\n6\n6\nPiano Concerto No. 1 in F sharp minor, Op.1\nKlavierkonzert fis-moll· Concerto en fa diesemineur pour piano et orchestre\nVivace\n3\nAndante\n3\nAllegro vivace\n8\nPiano Concerto No.4 in G minor,Op.40\nKlavierkonzert g-moll  Concerto en sol mineur pour piano et orchestre\n1993 Philips Classics Productions\nAllegro vivace (Alla breve)\nPrinted in Germany\n5Largo\nImprime en Allemagne\nAllegro vivace\nMade in Germany\nRhapsody on a Theme by Paganini, Op.43\n438326-2\nRhapsodie uber ein Thema von Paganini Rhapsodie sur un theme de Paganini\nRafael Orozco\nRoyal Philharmonic Orchestra\nEdo de Waart"
+  "ocr": "[Front]\nRachmaninoff\nComplete Works\nRafael Orozco\nfor Piano\nRoyal Philharmonic\nOrchestra\nand Orchestra\nEdo de Waart\n\n[Back]\nDigitallyRemastered\n438326-2\nRACHMANINOFF·WORKSFOR PIANO AND ORCHESTRA·OROZCO\n438326-2\nSerge Rachmaninoff\n1873-1943\nComplete Works for Piano and Orchestra\nPiano Concerto No.2 in C minor, Op. 18\nKlavierkonzert c-moll Concerto en ut mineur pour piano et orchestre\nModerato\nAdagio sostenuto\nAllegro scherzando\n3\nPiano Concerto No.3 in D minor, Op.30\nTotal playing-time: 2.29'56\"\nKlavierkonzert d-moll Concerto en re mineur pour piano et orchestre\nAllegro ma non tanto\n1973\n4\nPhilips Classics Productions\n5\n5\nIntermezzo (Adagio)\nFinale (Alla breve)\n6\n6\nPiano Concerto No. 1 in F sharp minor, Op.1\nKlavierkonzert fis-moll· Concerto en fa diesemineur pour piano et orchestre\nVivace\n3\nAndante\n3\nAllegro vivace\n8\nPiano Concerto No.4 in G minor,Op.40\nKlavierkonzert g-moll  Concerto en sol mineur pour piano et orchestre\n1993 Philips Classics Productions\nAllegro vivace (Alla breve)\nPrinted in Germany\n5Largo\nImprime en Allemagne\nAllegro vivace\nMade in Germany\nRhapsody on a Theme by Paganini, Op.43\n438326-2\nRhapsodie uber ein Thema von Paganini Rhapsodie sur un theme de Paganini\nRafael Orozco\nRoyal Philharmonic Orchestra\nEdo de Waart",
+  "pg": "925"
+ },
+ {
+  "id": "438329-2",
+  "title": "Complete Works for Piano and Orchestra",
+  "composers": [
+   "Pyotr Ilyich Tchaikovsky"
+  ],
+  "performers": [
+   "Werner Haas",
+   "Orchestre National de l'Opéra de Monte-Carlo",
+   "Eliahu Inbal"
+  ],
+  "instruments": [
+   "Piano",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "tracks": [],
+  "credits": [],
+  "tracktext": "",
+  "year": 1993,
+  "yearInferred": false,
+  "recorded": "",
+  "sound": "ADD",
+  "desc": "Werner Haas plays all of Tchaikovsky's works for piano and orchestra — the three concertos and the Concert Fantasia — with Eliahu Inbal and the Monte-Carlo Opera orchestra, from the early 1970s.",
+  "back": false,
+  "ocr": "[Front]\nDigitally Remastered\n438 329-2 ADD\n℗ 1993 Philips Classics Productions\nPrinted and made in Germany\nDesign: Helmut Ebnet, Milan\nTchaikovsky\nComplete Works\nfor Piano\nand Orchestra\nWerner Haas\nOrchestre National\nde l'Opéra\nde Monte-Carlo\nEliahu Inbal"
+ },
+ {
+  "id": "438332-2",
+  "title": "The Last 5 Symphonies",
+  "composers": [
+   "W. A. Mozart"
+  ],
+  "performers": [
+   "Sir Neville Marriner",
+   "Academy of St Martin in the Fields"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "tracks": [],
+  "credits": [],
+  "tracktext": "",
+  "year": 1993,
+  "yearInferred": true,
+  "recorded": "",
+  "sound": "",
+  "desc": "Sir Neville Marriner and the Academy of St Martin in the Fields in Mozart's last five symphonies — the 'Haffner', 'Linz', 'Prague', No. 40 and the 'Jupiter'.",
+  "back": false,
+  "ocr": "[Front]\nMozart\nThe Last\n5 Symphonies\nAcademy of St Martin\nin the Fields\nSir Neville Marriner"
  },
  {
   "id": "438335-2",
@@ -512,7 +566,8 @@ window.ALBUMS = [
   "sound": "ADD",
   "desc": "Claudio Arrau plays both Chopin concertos and the four shorter concertante works (Krakowiak, Variations Op. 2, Fantasy on Polish Airs, Andante spianato & Grande Polonaise) with Inbal and the LPO, 1970s.",
   "back": true,
-  "ocr": "[Front]\nChopin\nComplete Works\nClaudio Arrau\nfor Piano\nLondon Philharmonic\nOrchestra\nand Orchestra\nEliahu Inbal\n\n[Back]\nDigitally Remastered\n438338-2\nFrederic Chopin\n1810-1849\nComplete Works for Piano and Orchestra\nPiano Concerto No. 1 in E minor,\n2 Piano Concerto No.2 in F minor,\nOp.11\nOp.21\nKlavierkonzert e-moll\nKlavierkonzert f-moll\nConcerto en mi mineur pour piano et orchestre\nConcerto en fa mineur pour piano et orchestre\nAllegro maestoso\nMaestoso\n2Romance (Larghetto)\n2Larghetto\nTotal playing-time: 2.37'37”\n3Rondo (Vivace)\nAllegro vivace\n1971,1972,1981\nVariations in B flat,Op.2\nKrakowiak\nThis compilation1993\non 《La ci darem la mano>\nConcerto Rondo in F,Op.14\nPhilips Classics Productions\nVariationen B-dur\nKonzertrondoF-dur\n8\nVariations en si bemol majeur\nGrand rondo de concert en fa majeur\n3\n3\npour piano et orchestre\nIntroduction (Andantino quasi allegretto\n8\nImpromptus\nNo.1in A flat,Op.29\nMolto allegro)- Rondeau\n3\nAs-dur·en la bemol majeur\n(Allegro non troppo)\nNo.2in F sharp,Op.36\n8\nFis-dur·en fa diese majeur\nAndante spianato and Grande Polonaise\nNo.3in G flat,Op.51\nbrillante in E flat, Op.22\nGes-dur·en sol bemol majeur\nEs-dur·en mi bemol majeur\n1993 Philips ClassicsProductions\nManufactured andMarketed\nFantasy on Polish Airs in A,Op.13\nbyPolyGram Classics&Jazz.\nGrobeFantasie uiber polnische Lieder in A-dur\nA DivisionofPolyGram Records\nFantaisie sur des airs polonais en la majeur\nInc.NewYork,NewYork.\nPrinted in U.S.A.\nClaudio Arrau\nLondon Philharmonic Orchestra\nEliahu Inbal"
+  "ocr": "[Front]\nChopin\nComplete Works\nClaudio Arrau\nfor Piano\nLondon Philharmonic\nOrchestra\nand Orchestra\nEliahu Inbal\n\n[Back]\nDigitally Remastered\n438338-2\nFrederic Chopin\n1810-1849\nComplete Works for Piano and Orchestra\nPiano Concerto No. 1 in E minor,\n2 Piano Concerto No.2 in F minor,\nOp.11\nOp.21\nKlavierkonzert e-moll\nKlavierkonzert f-moll\nConcerto en mi mineur pour piano et orchestre\nConcerto en fa mineur pour piano et orchestre\nAllegro maestoso\nMaestoso\n2Romance (Larghetto)\n2Larghetto\nTotal playing-time: 2.37'37”\n3Rondo (Vivace)\nAllegro vivace\n1971,1972,1981\nVariations in B flat,Op.2\nKrakowiak\nThis compilation1993\non 《La ci darem la mano>\nConcerto Rondo in F,Op.14\nPhilips Classics Productions\nVariationen B-dur\nKonzertrondoF-dur\n8\nVariations en si bemol majeur\nGrand rondo de concert en fa majeur\n3\n3\npour piano et orchestre\nIntroduction (Andantino quasi allegretto\n8\nImpromptus\nNo.1in A flat,Op.29\nMolto allegro)- Rondeau\n3\nAs-dur·en la bemol majeur\n(Allegro non troppo)\nNo.2in F sharp,Op.36\n8\nFis-dur·en fa diese majeur\nAndante spianato and Grande Polonaise\nNo.3in G flat,Op.51\nbrillante in E flat, Op.22\nGes-dur·en sol bemol majeur\nEs-dur·en mi bemol majeur\n1993 Philips ClassicsProductions\nManufactured andMarketed\nFantasy on Polish Airs in A,Op.13\nbyPolyGram Classics&Jazz.\nGrobeFantasie uiber polnische Lieder in A-dur\nA DivisionofPolyGram Records\nFantaisie sur des airs polonais en la majeur\nInc.NewYork,NewYork.\nPrinted in U.S.A.\nClaudio Arrau\nLondon Philharmonic Orchestra\nEliahu Inbal",
+  "pg": "925"
  },
  {
   "id": "438341-2",
@@ -643,7 +698,8 @@ window.ALBUMS = [
   "sound": "ADD",
   "desc": "Eliahu Inbal's complete Schumann symphonies (Nos. 1–4) with the New Philharmonia Orchestra, recorded 1971–72.",
   "back": true,
-  "ocr": "[Front]\nSchumann\nComplete Symphonies\nNew Philharmonia\nOrchestra\nEliahu Inbal\n\n[Back]\nRemastered\n438341-2\nSCHUMANN·SYMPHONIES·INBAL\nRobert Schumann\n438341-2\n1810-1856\nComplete Symphonies\n①Symphony No.1in B flat,\n②SymphonyNo.3in E flat,\nOp.38Spring\nOp.97《Rhenish\nB-dur aFrihlingssymphonies\nEs-dur aRheinisches\nen sibemolmajeur elePrintemps\nen mi bemolmajeur Rhenane\nAndante un pocomaestoso\nLebhaft\n2Scherzo(Sehr miBig)\nTotal playing-time:2.2105\"\nAllegromolto vivace\nNicht schnell\n[Larghetto\n1971,1972\n[Scherzo (Molto vivace)\nFeierlich\nThis compilation1993\nAllegr animato grazioso\nLebhaft\nPhilips Classis Productions\nSymphonyNo.2inC,Op.61\nSymphony No.4in Dminor,Op.120\nC-dur-enutmajcur\ndmoll-en re mineur\n3\nZiemlich langsam-Lebhaft\n8\nSostnutoassaUpocopivivac\nRomanze-Ziemlich langsam\n3\nAllegromanon troppo\nSYMPHONIES·INBAL\n寸\nScherzo(Allero vivace)\nScherzo (Lebhaft)\n9\nAdagio espressvo\nLangsam-Lebhaft\n8\nAllegromoltovivace\n1993Philips ClassicsProductions\nPrintedin Germany\nImprime en Allemagne\nMadeinGermany\nSCHUMANN·\n438341-2\nNew Philharmonia Orchestra\nEliahuInbal"
+  "ocr": "[Front]\nSchumann\nComplete Symphonies\nNew Philharmonia\nOrchestra\nEliahu Inbal\n\n[Back]\nRemastered\n438341-2\nSCHUMANN·SYMPHONIES·INBAL\nRobert Schumann\n438341-2\n1810-1856\nComplete Symphonies\n①Symphony No.1in B flat,\n②SymphonyNo.3in E flat,\nOp.38Spring\nOp.97《Rhenish\nB-dur aFrihlingssymphonies\nEs-dur aRheinisches\nen sibemolmajeur elePrintemps\nen mi bemolmajeur Rhenane\nAndante un pocomaestoso\nLebhaft\n2Scherzo(Sehr miBig)\nTotal playing-time:2.2105\"\nAllegromolto vivace\nNicht schnell\n[Larghetto\n1971,1972\n[Scherzo (Molto vivace)\nFeierlich\nThis compilation1993\nAllegr animato grazioso\nLebhaft\nPhilips Classis Productions\nSymphonyNo.2inC,Op.61\nSymphony No.4in Dminor,Op.120\nC-dur-enutmajcur\ndmoll-en re mineur\n3\nZiemlich langsam-Lebhaft\n8\nSostnutoassaUpocopivivac\nRomanze-Ziemlich langsam\n3\nAllegromanon troppo\nSYMPHONIES·INBAL\n寸\nScherzo(Allero vivace)\nScherzo (Lebhaft)\n9\nAdagio espressvo\nLangsam-Lebhaft\n8\nAllegromoltovivace\n1993Philips ClassicsProductions\nPrintedin Germany\nImprime en Allemagne\nMadeinGermany\nSCHUMANN·\n438341-2\nNew Philharmonia Orchestra\nEliahuInbal",
+  "pg": "925"
  },
  {
   "id": "438344-2",
@@ -901,7 +957,8 @@ window.ALBUMS = [
   "sound": "ADD",
   "desc": "The complete 'Il cimento dell'armonia e dell'inventione', Op. 8 — including The Four Seasons — from I Musici, the ensemble that popularised Vivaldi; recorded 1959 and 1962.",
   "back": true,
-  "ocr": "[Front]\nVivaldi\n12 Concerti Op.8\nIMusici\nincluding\nThe Four Seasons\n\n[Back]\nRemaslered\n438344-2\nAntonio Vivaldi\n1678-1741\nPG923\n12 Concerti Op.8 for Violin,Strings and Continuo\nONo.1inE\nNo.5inEflat\nNo.9in Dminor\nsLaprimverae\nela tempestadimare\nAkegro\nAlro\n③Allegro\n[②]Largo\n①Aero\n@Larpo\n[③]Alegro\nAllegro\nToul playing.time:2.0425\"\nNo.10inBflat\nNo.2inGminor\nNo.6inC\neLacacia\n国Akgro\n1959,1962\naL'estateo\nll piaceree\nThis cot1990\nAllgro son moloAlgo\nAllero\n回Adgo\nPhipsClarsisProdsctiors\n[5]Adaio-Preto-Adapo\n2ABegro\n回Preno\nNo.11inD\nNo.3inF\n②No.7inDminor\n回]ABegro\naL'autunnoo\nLrgo\nAlegro\n②Largo\nADegro\nAdapiomolto\n③Allero\n[Allero\nNo.12inC\nNo.8inGminor\n国Alego\nNo.4inFminor\n回Lrso\n1993 PhilipsClasics Prodactions\nGLrgo\n回Alkgro\nPrited in Germuns\nsL'invernae\nABeronmolto\nLmpioe en Alemane\n回Laro\nMadeinGemag\nAllgro\nIMusici\nFelix Ayo\nMariaTeresa Garatti"
+  "ocr": "[Front]\nVivaldi\n12 Concerti Op.8\nIMusici\nincluding\nThe Four Seasons\n\n[Back]\nRemaslered\n438344-2\nAntonio Vivaldi\n1678-1741\nPG923\n12 Concerti Op.8 for Violin,Strings and Continuo\nONo.1inE\nNo.5inEflat\nNo.9in Dminor\nsLaprimverae\nela tempestadimare\nAkegro\nAlro\n③Allegro\n[②]Largo\n①Aero\n@Larpo\n[③]Alegro\nAllegro\nToul playing.time:2.0425\"\nNo.10inBflat\nNo.2inGminor\nNo.6inC\neLacacia\n国Akgro\n1959,1962\naL'estateo\nll piaceree\nThis cot1990\nAllgro son moloAlgo\nAllero\n回Adgo\nPhipsClarsisProdsctiors\n[5]Adaio-Preto-Adapo\n2ABegro\n回Preno\nNo.11inD\nNo.3inF\n②No.7inDminor\n回]ABegro\naL'autunnoo\nLrgo\nAlegro\n②Largo\nADegro\nAdapiomolto\n③Allero\n[Allero\nNo.12inC\nNo.8inGminor\n国Alego\nNo.4inFminor\n回Lrso\n1993 PhilipsClasics Prodactions\nGLrgo\n回Alkgro\nPrited in Germuns\nsL'invernae\nABeronmolto\nLmpioe en Alemane\n回Laro\nMadeinGemag\nAllgro\nIMusici\nFelix Ayo\nMariaTeresa Garatti",
+  "pg": "925"
  },
  {
   "id": "438347-2",
@@ -1175,7 +1232,8 @@ window.ALBUMS = [
   "sound": "ADD",
   "desc": "The Firebird, Petrushka and The Rite of Spring with Haitink and the LPO, plus Apollon musagète under Igor Markevitch — Stravinsky's four landmark ballet scores.",
   "back": true,
-  "ocr": "[Front]\nStravinsky\nThe GreatBallets\nLondon Philharmonic\nFirebird·Petroushka\nOrchestra\nRite of Spring\nApollo\nBernard Haitink\nLondon Symphony\nOrchestra\nIgorMarkevitch\n\n[Back]\nSTRAVINSKY·THEGREAT\n438350-2\nIgor Stravinsky\n438350-2\n1882-1971\nPG|925\nThe Great Ballets\nL'Oiseau de feu\nApollonmusagete\nIntroduction\n1st Scene(Prologue)\n(the Ballerinaand the Moo)\nBALLETS·HAITINK\n2]Kashchei's enchanted garden\nBirth of Apollo\nThe Shrovetid fairevening)\nAppearnc o thFirebid\n2ndScene\nLeSacre du printemps\nIvanTarevichcaptures\nVariationof Apollo\nPasdaction\n(Apolloand the Muses)\nPartI\nThe Adorationof the Earth\nTotlplyng-ti:2.3053\nHAITINK·MARKEVITCH\nSulitif thFirbd\ntheFirebird\n(Apollo and the three Muses)\nIntroduction\nGamesf theprinceses with\nVariationof Calliope\nTheharbingersof spring\n1964,1973,1974\nthe golden apples\n(the Alexandrine)\nMock abduction\nPhilipsClassicsProductions\nThis compilation1993\n·MARKEVITCH\nSuddenappeaance of\n②Variationof Polyhymia\n2Spring rounds\nIvanTsarevich\nVaritiofTerpsichore\nGaesof heriv rbes\nRound dance of the\n2Varition ofApolo\nProxessonof the Sge\n3\nPrincesses\nAdorionof thecarth\nGREATBALLETS\nDaybrcak\n(The sage)\n3\nMagiccrilon\nPartIl\nDancefKshe’sti\nCoda\nIntroduction\nThe Sacrifice\n8\n[Inferal dance of all\nMystical circle of the\nLullaby of theFirebid\nKashchei's subjects\nadolescents\n@1993PhilipsClassics Productions\n5]Collapse ofKashchei'spalace\nPetrouchka\nGlorification of the\nPrinted inGermany\nSTRAVINSKY·THE\n0\nouoposspue\nThe Shrovetide fair\nchosen one\nImprim cnAllemagne\nRusian Dance\nEvotiof testors\nMadeinGermany\nReanimation of the petrified\nIn Petrouchka’ Booth\nRitual of thencestors\nprisoners\nIn the Moor's Booth\n2Sacrificial dance\n438350-2\nGeneralrejoicing\nDance of the Ballrina\n(The chosen one)\nLondon Philharmonic Orchestra/London Symphony Orchestra\nBernardHaitink/IgorMarkevitch"
+  "ocr": "[Front]\nStravinsky\nThe GreatBallets\nLondon Philharmonic\nFirebird·Petroushka\nOrchestra\nRite of Spring\nApollo\nBernard Haitink\nLondon Symphony\nOrchestra\nIgorMarkevitch\n\n[Back]\nSTRAVINSKY·THEGREAT\n438350-2\nIgor Stravinsky\n438350-2\n1882-1971\nPG|925\nThe Great Ballets\nL'Oiseau de feu\nApollonmusagete\nIntroduction\n1st Scene(Prologue)\n(the Ballerinaand the Moo)\nBALLETS·HAITINK\n2]Kashchei's enchanted garden\nBirth of Apollo\nThe Shrovetid fairevening)\nAppearnc o thFirebid\n2ndScene\nLeSacre du printemps\nIvanTarevichcaptures\nVariationof Apollo\nPasdaction\n(Apolloand the Muses)\nPartI\nThe Adorationof the Earth\nTotlplyng-ti:2.3053\nHAITINK·MARKEVITCH\nSulitif thFirbd\ntheFirebird\n(Apollo and the three Muses)\nIntroduction\nGamesf theprinceses with\nVariationof Calliope\nTheharbingersof spring\n1964,1973,1974\nthe golden apples\n(the Alexandrine)\nMock abduction\nPhilipsClassicsProductions\nThis compilation1993\n·MARKEVITCH\nSuddenappeaance of\n②Variationof Polyhymia\n2Spring rounds\nIvanTsarevich\nVaritiofTerpsichore\nGaesof heriv rbes\nRound dance of the\n2Varition ofApolo\nProxessonof the Sge\n3\nPrincesses\nAdorionof thecarth\nGREATBALLETS\nDaybrcak\n(The sage)\n3\nMagiccrilon\nPartIl\nDancefKshe’sti\nCoda\nIntroduction\nThe Sacrifice\n8\n[Inferal dance of all\nMystical circle of the\nLullaby of theFirebid\nKashchei's subjects\nadolescents\n@1993PhilipsClassics Productions\n5]Collapse ofKashchei'spalace\nPetrouchka\nGlorification of the\nPrinted inGermany\nSTRAVINSKY·THE\n0\nouoposspue\nThe Shrovetide fair\nchosen one\nImprim cnAllemagne\nRusian Dance\nEvotiof testors\nMadeinGermany\nReanimation of the petrified\nIn Petrouchka’ Booth\nRitual of thencestors\nprisoners\nIn the Moor's Booth\n2Sacrificial dance\n438350-2\nGeneralrejoicing\nDance of the Ballrina\n(The chosen one)\nLondon Philharmonic Orchestra/London Symphony Orchestra\nBernardHaitink/IgorMarkevitch",
+  "pg": "925"
  },
  {
   "id": "438353-2",
@@ -1203,6 +1261,38 @@ window.ALBUMS = [
   "desc": "Werner Haas's complete solo piano music of Ravel — Gaspard de la nuit, Miroirs, Le tombeau de Couperin and more — with both piano concertos under Alceo Galliera.",
   "back": false,
   "ocr": "[Front]\nRavel\nComplete Music\nWernerHaas\nfor Piano Solo\nComplete\nOrchestre National\ndel'Opera\nPiano Concertos\ndeMonte-Carlo\nAlceo Galliera"
+ },
+ {
+  "id": "438356-2",
+  "title": "Messiah",
+  "composers": [
+   "G. F. Handel"
+  ],
+  "performers": [
+   "Heather Harper",
+   "Helen Watts",
+   "John Wakefield",
+   "John Shirley-Quirk",
+   "London Symphony Orchestra",
+   "London Symphony Chorus",
+   "Sir Colin Davis"
+  ],
+  "instruments": [
+   "Voice",
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Oratorio",
+  "tracks": [],
+  "credits": [],
+  "tracktext": "",
+  "year": 1993,
+  "yearInferred": true,
+  "recorded": "",
+  "sound": "ADD",
+  "desc": "Sir Colin Davis's 1966 LSO Messiah — brisk, lean and dramatic, with Harper, Watts, Wakefield and Shirley-Quirk.",
+  "back": false,
+  "ocr": "[Front]\nHandel\nMessiah\nHarper · Watts\nWakefield\nShirley-Quirk\nLondon Symphony\nOrchestra\nand Chorus\nSir Colin Davis"
  },
  {
   "id": "438359-2",
@@ -1265,7 +1355,8 @@ window.ALBUMS = [
   "sound": "ADD",
   "desc": "Complete Tosca from 1976: Montserrat Caballé, José Carreras and Ingvar Wixell with the Royal Opera House, Covent Garden under Sir Colin Davis.",
   "back": true,
-  "ocr": "[Front]\nPuccini\nTosca\nMontserrat Caballe\nJose Carreras\nIngvar Wixell\nOrchestra of the\nRoyal Opera House\nCovent Garden\nSir Colin Davis\n\n[Back]\nDigitally Remastered\n438359-2\nPUCCINI·TOSCA·DAVIS\n438359-2\nGiacomo Puccini\n1858-1924\nTosca\nOpera in three acts by Giuseppe Giacosa and Luigi Illica after Victorien Sardou\nOper in drei Akten von Giuseppe Giacosa und Luigi Illica nach Victorien Sardou\nOpera en trois actes de Giuseppe Giacosa et Luigi Illica,dapres Victorien Sardou\nAct One/Act Two\nAct Two (concl.)/Act Three\nTotal playing-time: 1.58'10\"\nFloria Tosca: MONTSERRAT CABALLE\n1976\n3\nPhilips Classics Productions\nMario Cavaradossi:JOSE CARRERAS\n2894383592\nScarpia:INGVAR WIXELL\nCesare Angelotti:SAMUEL RAMEY\nSpoletta:PIERO DE PALMA\nPUCCINI·TOSCA·DAVIS\nSciarrone/A gaoler:WILLIAM ELVIN\n1993Philips ClassicsProductions\nPrinted in Germany\nIl sagrestano:DOMENICO TRIMARCHI\nImprime en Allemagne\nMade in Germany\nUn pastore:ANN MURRAY\n438359-2\nChorus and Orchestra of the Royal Opera House,\nCovent Garden\nSir Colin Davis"
+  "ocr": "[Front]\nPuccini\nTosca\nMontserrat Caballe\nJose Carreras\nIngvar Wixell\nOrchestra of the\nRoyal Opera House\nCovent Garden\nSir Colin Davis\n\n[Back]\nDigitally Remastered\n438359-2\nPUCCINI·TOSCA·DAVIS\n438359-2\nGiacomo Puccini\n1858-1924\nTosca\nOpera in three acts by Giuseppe Giacosa and Luigi Illica after Victorien Sardou\nOper in drei Akten von Giuseppe Giacosa und Luigi Illica nach Victorien Sardou\nOpera en trois actes de Giuseppe Giacosa et Luigi Illica,dapres Victorien Sardou\nAct One/Act Two\nAct Two (concl.)/Act Three\nTotal playing-time: 1.58'10\"\nFloria Tosca: MONTSERRAT CABALLE\n1976\n3\nPhilips Classics Productions\nMario Cavaradossi:JOSE CARRERAS\n2894383592\nScarpia:INGVAR WIXELL\nCesare Angelotti:SAMUEL RAMEY\nSpoletta:PIERO DE PALMA\nPUCCINI·TOSCA·DAVIS\nSciarrone/A gaoler:WILLIAM ELVIN\n1993Philips ClassicsProductions\nPrinted in Germany\nIl sagrestano:DOMENICO TRIMARCHI\nImprime en Allemagne\nMade in Germany\nUn pastore:ANN MURRAY\n438359-2\nChorus and Orchestra of the Royal Opera House,\nCovent Garden\nSir Colin Davis",
+  "pg": "925"
  },
  {
   "id": "438362-2",
@@ -1421,7 +1512,40 @@ window.ALBUMS = [
   "sound": "ADD",
   "desc": "Beethoven's two Masses under Sir Colin Davis with the LSO and Chorus; soloists include Tomowa-Sintow, Payne, Tear and Lloyd (Missa solemnis) and Eda-Pierre and Moll (Mass in C).",
   "back": true,
-  "ocr": "[Front]\nDigitally Remaslered\n438362-2\nBeethoven\nMissa solemnis\nMass in C\nTomowa-Sintow\nPayne · Tear ·Lloyd\nEda-Pierre·Moll\n1993\nLondonSymphony\nPhilips Classics Productions\nPrinted andmadeinGermany\nOrchestra&Chorus\nDesign:HemutbnetMian\nSir Colin Davis\n\n[Back]\nDigitallyRemastered\n438362-2\nBEETHOVEN·MASSES·DAVIS\nLudwig van Beethoven\n438362-2\n1770-1827\nMissa solemnis ·Mass in C\nMissa solemnis, Op.123\nMass in C, Op. 86\nKyrie\nKyrie\nGloria\nGloria\n[2Gloria in excelsis Deo\n[5Gloria in excelsis Deo\n[3Qui tollis peccata mundi\nQui tollis pecata mundi\n[4Quoniam tu solus sanctus\n[Quoniam tu solus sanctus\nTotal playing-time: 2.16'10\"\nCredo\nCredo\n1978\nThis compilation1993\n[5Credo in unum Deum\n[Credo in unum Deum\nPhilips Classics Productions\nEt incarnatus est\n[9Et incarnatus est\nEt ascendit in coelum\nSanctus\nSanctus\n0Sanctus Dominus Deus Sabaoth\nSanctus Dominus Deus Sabaoth\n8\nBenedictus\nPreludium-Benedictus\nAgnus Dei\nBEETHOVEN·MASSES·DAVIS\n②Agnus Dei\n8\nAgnus Dei\n[2Dona nobis pacem\nAgnus Dei\n1993Philips Classics Productions\nPrinted in Germany\nImprime en Allemagne\nMade in Germany\nAnna Tomowa-Sintow (Op. 123)Christiane Eda-Pierre (Op. 86)\nPatricia Payne\n438362-2\nRobert Tear\nRobert Lloyd (Op.123)/Kurt Moll (Op.86)\nLondon Symphony Orchestra & Chorus\nSir Colin Davis"
+  "ocr": "[Front]\nDigitally Remaslered\n438362-2\nBeethoven\nMissa solemnis\nMass in C\nTomowa-Sintow\nPayne · Tear ·Lloyd\nEda-Pierre·Moll\n1993\nLondonSymphony\nPhilips Classics Productions\nPrinted andmadeinGermany\nOrchestra&Chorus\nDesign:HemutbnetMian\nSir Colin Davis\n\n[Back]\nDigitallyRemastered\n438362-2\nBEETHOVEN·MASSES·DAVIS\nLudwig van Beethoven\n438362-2\n1770-1827\nMissa solemnis ·Mass in C\nMissa solemnis, Op.123\nMass in C, Op. 86\nKyrie\nKyrie\nGloria\nGloria\n[2Gloria in excelsis Deo\n[5Gloria in excelsis Deo\n[3Qui tollis peccata mundi\nQui tollis pecata mundi\n[4Quoniam tu solus sanctus\n[Quoniam tu solus sanctus\nTotal playing-time: 2.16'10\"\nCredo\nCredo\n1978\nThis compilation1993\n[5Credo in unum Deum\n[Credo in unum Deum\nPhilips Classics Productions\nEt incarnatus est\n[9Et incarnatus est\nEt ascendit in coelum\nSanctus\nSanctus\n0Sanctus Dominus Deus Sabaoth\nSanctus Dominus Deus Sabaoth\n8\nBenedictus\nPreludium-Benedictus\nAgnus Dei\nBEETHOVEN·MASSES·DAVIS\n②Agnus Dei\n8\nAgnus Dei\n[2Dona nobis pacem\nAgnus Dei\n1993Philips Classics Productions\nPrinted in Germany\nImprime en Allemagne\nMade in Germany\nAnna Tomowa-Sintow (Op. 123)Christiane Eda-Pierre (Op. 86)\nPatricia Payne\n438362-2\nRobert Tear\nRobert Lloyd (Op.123)/Kurt Moll (Op.86)\nLondon Symphony Orchestra & Chorus\nSir Colin Davis",
+  "pg": "925"
+ },
+ {
+  "id": "438365-2",
+  "title": "Complete Trios",
+  "composers": [
+   "Johannes Brahms"
+  ],
+  "performers": [
+   "Beaux Arts Trio",
+   "Arthur Grumiaux",
+   "Francis Orval",
+   "György Sebők",
+   "George Pieterson"
+  ],
+  "instruments": [
+   "Violin",
+   "Cello",
+   "Piano",
+   "Clarinet",
+   "Horn"
+  ],
+  "genre": "Chamber",
+  "tracks": [],
+  "credits": [],
+  "tracktext": "",
+  "year": 1993,
+  "yearInferred": true,
+  "recorded": "",
+  "sound": "",
+  "desc": "The Beaux Arts Trio's Brahms: the three piano trios, joined by Grumiaux, Orval, Sebok and Pieterson for the Horn Trio, Clarinet Trio and related works.",
+  "back": false,
+  "ocr": "[Front]\nBrahms\nComplete Trios\nBeaux Arts Trio\nGrumiaux\nOrval · Sebok\nPieterson"
  },
  {
   "id": "438368-2",
@@ -1492,7 +1616,8 @@ window.ALBUMS = [
   "sound": "ADD",
   "desc": "Mendelssohn's oratorio Elijah sung in the original German, with Theo Adam in the title role, Elly Ameling and Peter Schreier; Sawallisch conducts the Leipzig forces (1968).",
   "back": true,
-  "ocr": "[Front]\nMendelssohn\nElias\nAdam·Ameling\nBurmeister·Schreier\nRundfunkchor Leipzig\nGewandhausorchester\nLeipzig\nWolfgang Sawallisch\n\n[Back]\nJigitallyRemaslered\nMENDELSSOHN·ELIAS·SAWALLISCH\nFelixMendelssohn Bartholdy\n438368-2\n1809-1847\nElias,Op.70\nOratorium nachWorten des Alten Testaments\nOratorio after words from the OldTestament\nOratorio d'apresdestextes del'AncienTestament\nPartI(Introduction/Overture/Nos.1-20)\nPart II(Nos.21-42)\nTotal playing-time:2.1117\"\n1968\nSoprano I:ELLY AMELING\nPhilips Classis Productions\nThe WidowTheAngelA Scraph\nSoprano II:RENATEKRAHMER\n36\nThe Boy-A Seraph\nContraltoI:ANNELIESBURMEISTER\nAnAngel-A Seraph\nContralto IIGISELA SCHROTER\nThc Queen-A Seraph\nTenorI:PETERSCHREIER\nObadiah\nTenor II:HANS.JOACHIMROTZSCH\nAhab\n1993 Philips Classics Productions\nBassI:THEOADAM\nPrinted in Germany\nEliah(Elias)\nImprimeen Allemagne\nBassII:HERMANN-CHRISTIANPOLSTER\nMadcinGermany\nCHRISTELKLUG-ROSWITHATREXLER-INGRIDWANDELT\n438368.2\nRundfunkchorund Gewandhausorchester Leipzig\nWolfgang Sawallisch"
+  "ocr": "[Front]\nMendelssohn\nElias\nAdam·Ameling\nBurmeister·Schreier\nRundfunkchor Leipzig\nGewandhausorchester\nLeipzig\nWolfgang Sawallisch\n\n[Back]\nJigitallyRemaslered\nMENDELSSOHN·ELIAS·SAWALLISCH\nFelixMendelssohn Bartholdy\n438368-2\n1809-1847\nElias,Op.70\nOratorium nachWorten des Alten Testaments\nOratorio after words from the OldTestament\nOratorio d'apresdestextes del'AncienTestament\nPartI(Introduction/Overture/Nos.1-20)\nPart II(Nos.21-42)\nTotal playing-time:2.1117\"\n1968\nSoprano I:ELLY AMELING\nPhilips Classis Productions\nThe WidowTheAngelA Scraph\nSoprano II:RENATEKRAHMER\n36\nThe Boy-A Seraph\nContraltoI:ANNELIESBURMEISTER\nAnAngel-A Seraph\nContralto IIGISELA SCHROTER\nThc Queen-A Seraph\nTenorI:PETERSCHREIER\nObadiah\nTenor II:HANS.JOACHIMROTZSCH\nAhab\n1993 Philips Classics Productions\nBassI:THEOADAM\nPrinted in Germany\nEliah(Elias)\nImprimeen Allemagne\nBassII:HERMANN-CHRISTIANPOLSTER\nMadcinGermany\nCHRISTELKLUG-ROSWITHATREXLER-INGRIDWANDELT\n438368.2\nRundfunkchorund Gewandhausorchester Leipzig\nWolfgang Sawallisch",
+  "pg": "925"
  },
  {
   "id": "438371-2",
@@ -1617,7 +1742,162 @@ window.ALBUMS = [
   "sound": "ADD",
   "desc": "All nineteen Hungarian Rhapsodies in brilliant, idiomatic performances by the Italian virtuoso Michele Campanella (1974).",
   "back": true,
-  "ocr": "[Front]\nLiszt\nMichele Campanella\nComplete Hungarian\nRhapsodies\n\n[Back]\nLISZT·HUNGARIAN RHAPSODIES·CAMPANELLA\n438371-2\nFranzLiszt\n438371-2\n1811-1886\nPG923\n[ADD]\nComplete Hungarian Rhapsodies\nNo.1in C sharp minor\nNo.8in F sharp minor\nNo.13inAminor\ncis-mollnut diese mineur\nmoll-cnlamineur\nNo.2inCsharpminor\nNo.9inEflat\nNo.14in Fminor\n(Pester Karneval)\nf-moll-cnfamineur\nTotal playing-time:2.24'54\"\ncis-moll-en ut diesemineur\nEsdurenmi bemolmajur\nNo.3in Bflat\nNo.15inAminor\n1974\nB-dur-ensi bemolmajur\n②\n(Rikoczy March)\nPhilips Classics Productions\nNo.10inE\na-moll-enlamineut\nNo.4inEflat\n(Preludio)\nEs-dur-enmi bemolmajur\nNo.16inA minor\n3\namollen lamineur\nNo.5inEminor\n(Heroide Elegiaque)\nNo.11in Aminor\namoll en la mineur\nNo.17inDminor\nemoll-enmimncu\nNo.12inCsharp minor\nd-moll-enremineur\nNo.6inDflat\nNo.18in Fsharp minor\nfismolln fadieemineur\nDes-dur-en re bemol majeur\n1993Philips Classics Productions\n[No.7in Dminor\nNo.19in Dminor\nPrintedin Germany\nImprimc en Allemagne\nd-moll-en re mineur\nd-moll-enne mineur\nMadein Germany\n438371-2\nMichele Campanella"
+  "ocr": "[Front]\nLiszt\nMichele Campanella\nComplete Hungarian\nRhapsodies\n\n[Back]\nLISZT·HUNGARIAN RHAPSODIES·CAMPANELLA\n438371-2\nFranzLiszt\n438371-2\n1811-1886\nPG923\n[ADD]\nComplete Hungarian Rhapsodies\nNo.1in C sharp minor\nNo.8in F sharp minor\nNo.13inAminor\ncis-mollnut diese mineur\nmoll-cnlamineur\nNo.2inCsharpminor\nNo.9inEflat\nNo.14in Fminor\n(Pester Karneval)\nf-moll-cnfamineur\nTotal playing-time:2.24'54\"\ncis-moll-en ut diesemineur\nEsdurenmi bemolmajur\nNo.3in Bflat\nNo.15inAminor\n1974\nB-dur-ensi bemolmajur\n②\n(Rikoczy March)\nPhilips Classics Productions\nNo.10inE\na-moll-enlamineut\nNo.4inEflat\n(Preludio)\nEs-dur-enmi bemolmajur\nNo.16inA minor\n3\namollen lamineur\nNo.5inEminor\n(Heroide Elegiaque)\nNo.11in Aminor\namoll en la mineur\nNo.17inDminor\nemoll-enmimncu\nNo.12inCsharp minor\nd-moll-enremineur\nNo.6inDflat\nNo.18in Fsharp minor\nfismolln fadieemineur\nDes-dur-en re bemol majeur\n1993Philips Classics Productions\n[No.7in Dminor\nNo.19in Dminor\nPrintedin Germany\nImprimc en Allemagne\nd-moll-en re mineur\nd-moll-enne mineur\nMadein Germany\n438371-2\nMichele Campanella",
+  "pg": "925"
+ },
+ {
+  "id": "438374-2",
+  "title": "The Late Piano Sonatas · Opp. 90, 101, 106, 109, 110 & 111",
+  "composers": [
+   "Ludwig van Beethoven"
+  ],
+  "performers": [
+   "Alfred Brendel"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Solo piano",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Sonata No. 27 in E minor, Op. 90",
+      "tracks": [
+       [
+        1,
+        "Mit Lebhaftigkeit und durchaus mit Empfindung und Ausdruck"
+       ],
+       [
+        2,
+        "Nicht zu geschwind und sehr singbar vorgetragen"
+       ]
+      ],
+      "range": "1–2"
+     },
+     {
+      "title": "Sonata No. 28 in A, Op. 101",
+      "tracks": [
+       [
+        3,
+        "Etwas lebhaft und mit der innigsten Empfindung (Allegretto ma non troppo)"
+       ],
+       [
+        4,
+        "Lebhaft, marschmäßig (Vivace alla marcia)"
+       ],
+       [
+        5,
+        "Langsam und sehnsuchtsvoll (Adagio ma non troppo, con affetto)"
+       ],
+       [
+        6,
+        "Geschwind, doch nicht zu sehr und mit Entschlossenheit (Allegro)"
+       ]
+      ],
+      "range": "3–6"
+     },
+     {
+      "title": "Sonata No. 30 in E, Op. 109",
+      "tracks": [
+       [
+        7,
+        "Vivace, ma non troppo · Adagio espressivo · Tempo I"
+       ],
+       [
+        8,
+        "Prestissimo"
+       ],
+       [
+        9,
+        "Gesangvoll, mit innigster Empfindung (Andante molto cantabile ed espressivo)"
+       ]
+      ],
+      "range": "7–9"
+     },
+     {
+      "title": "Sonata No. 31 in A flat, Op. 110",
+      "tracks": [
+       [
+        10,
+        "Moderato cantabile molto espressivo"
+       ],
+       [
+        11,
+        "Allegro molto"
+       ],
+       [
+        12,
+        "Adagio ma non troppo –"
+       ],
+       [
+        13,
+        "Fuga (Allegro ma non troppo)"
+       ]
+      ],
+      "range": "10–13"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Sonata No. 29 in B flat, Op. 106 «Hammerklavier»",
+      "tracks": [
+       [
+        1,
+        "Allegro"
+       ],
+       [
+        2,
+        "Scherzo (Assai vivace)"
+       ],
+       [
+        3,
+        "Adagio sostenuto"
+       ],
+       [
+        4,
+        "Largo · Allegro risoluto"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Sonata No. 32 in C minor, Op. 111",
+      "tracks": [
+       [
+        5,
+        "Maestoso –"
+       ],
+       [
+        6,
+        "Allegro con brio ed appassionato"
+       ],
+       [
+        7,
+        "Arietta (Adagio molto semplice e cantabile)"
+       ]
+      ],
+      "range": "5–7"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Alfred Brendel"
+  ],
+  "tracktext": "Sonata No. 27 in E minor, Op. 90  Mit Lebhaftigkeit und durchaus mit Empfindung und Ausdruck Nicht zu geschwind und sehr singbar vorgetragen Sonata No. 28 in A, Op. 101  Etwas lebhaft und mit der innigsten Empfindung (Allegretto ma non troppo) Lebhaft, marschmäßig (Vivace alla marcia) Langsam und sehnsuchtsvoll (Adagio ma non troppo, con affetto) Geschwind, doch nicht zu sehr und mit Entschlossenheit (Allegro) Sonata No. 30 in E, Op. 109  Vivace, ma non troppo · Adagio espressivo · Tempo I Prestissimo Gesangvoll, mit innigster Empfindung (Andante molto cantabile ed espressivo) Sonata No. 31 in A flat, Op. 110  Moderato cantabile molto espressivo Allegro molto Adagio ma non troppo – Fuga (Allegro ma non troppo) Sonata No. 29 in B flat, Op. 106 «Hammerklavier»  Allegro Scherzo (Assai vivace) Adagio sostenuto Largo · Allegro risoluto Sonata No. 32 in C minor, Op. 111  Maestoso – Allegro con brio ed appassionato Arietta (Adagio molto semplice e cantabile) ",
+  "year": 1993,
+  "yearInferred": false,
+  "recorded": "1971–1975",
+  "sound": "ADD",
+  "desc": "Alfred Brendel's 1970s analogue cycle of Beethoven's last six sonatas, from Op. 90 through the 'Hammerklavier' to Op. 111.",
+  "back": true,
+  "ocr": "[Front]\nBeethoven\nThe Late Piano Sonatas\nOpus 90, 101, 106, 109,\n110 & 111\nAlfred Brendel\n\n[Back]\nDigitally Remastered\nLudwig van Beethoven\n1770-1827\nThe Late Piano Sonatas · Op. 90, 101, 106, 109, 110, 111\n438 374-2 PM2 PG 925 ADD\nNo. 27 in E minor, Op. 90\nNo. 28 in A, Op. 101\nNo. 30 in E, Op. 109\nNo. 31 in A flat, Op. 110\nNo. 29 in B flat, Op. 106 «Hammerklavier»\nNo. 32 in C minor, Op. 111\nTotal playing-time: 2.28'10\n℗ 1971, 1974, 1975\nThis compilation ℗ 1993\nPhilips Classics Productions\n© 1993 Philips Classics Productions\nAlfred Brendel",
+  "pg": "925"
  },
  {
   "id": "438377-2",
@@ -1823,7 +2103,8 @@ window.ALBUMS = [
   "sound": "ADD",
   "desc": "A Boccherini sampler: the famous Minuet from the String Quintet Op. 13/5, the Cello Concerto in B flat (Maurice Gendron/Pablo Casals), the 'Fandango' and 'La ritirata di Madrid' guitar quintets with Pepe Romero, a string quartet and two symphonies — plus a flute concerto once attributed to Boccherini (Gazzelloni).",
   "back": true,
-  "ocr": "[Front]\nThe Best of\nBoccherini\nincluding the\nSeverino Gazzelloni\nMaurice Gendron\nMinuet\nPepeRomero\nQuartettoItaliano\nIMusici\nAcademyofStMartin\nin theFields\nChamberEnsemble\nNewPhilharmonia\nOrchestra\nOrchestredes\nConcertsLamoureux\nPablo Casals\nRaymond Leppard\n\n[Back]\n438377-2\nTHEBESTOFBOCCHERINI\nLuigi Boccherini\n438377-2\n1743-1805\nTheBest ofBoccherini\nFranzX.Pokorny*\nStringQuartet in D,\nGuitarQuintet No.9\nFlute Concerto in D,\nD-dur·enre majeur\nOp.6/1\nLa Ritirata diMadrid\nOp.27\nAllegrovace\nC-dur·enut majeur\nD-dur·enremajeur\nAdagio\nAllgomaestoso assai\nAllgromoderato\nMinuetin Rondeau\nAndantino\nTotal playing-time:2.27'56”\n2]Adagio\nAllegretto\n③Rondeau\n1960,1972,1973,1977,1979,\nCelloConcerto inBflat\nLa Ritirata di Madrid\nThis compilation1993\n1980,1983\nLuigi Boccherini\nB-duren si bemolmajeur\nPhilips ClassicsProductions\nStringQuintetin E,\nAllegromoderato\nSymphony No.5\nOp.13/5\n2Andantino grazioso\nin Bflat,Op.12\n3\n8\n3Rondo (Allegro)\nB-dur-en sibemolmajeur\nMinuet\nAllegro con spirito\n3\n②Symphony No.3in C,\nAdagio non tanto\n4\n9\nGuitarQuintet No.4\nOp.12\nMinuetto\n8\ninDFandango\nC-dur·en ut majeur\n2Prestissimo\nTHEBESTOFBOCCHERINI\nD-dur-enremajeur\nAllegro conmolto\n5Pastorale\n2Andantino amoroso\n1993Philips Classics Productions\nAllgromaestoso\nTempodiminue\n*formerlyatributedto\nPrinted inGermany\nGrave assi-Fandango\nPrestomanon tanto\nLuigi Boccherini\nImprime en Allemagne\nMade inGermany\nSeverinoGazzelloni/MauriceGendron/PepeRomero\n438377-2\nQuartettoItaliano/IMusici/Academy ofStMartin in theFields\nChamber Ensemble\nNewPhilharmonia Orchestra/Orchestredes ConcertsLamoureux\nPabloCasals/RaymondLeppard"
+  "ocr": "[Front]\nThe Best of\nBoccherini\nincluding the\nSeverino Gazzelloni\nMaurice Gendron\nMinuet\nPepeRomero\nQuartettoItaliano\nIMusici\nAcademyofStMartin\nin theFields\nChamberEnsemble\nNewPhilharmonia\nOrchestra\nOrchestredes\nConcertsLamoureux\nPablo Casals\nRaymond Leppard\n\n[Back]\n438377-2\nTHEBESTOFBOCCHERINI\nLuigi Boccherini\n438377-2\n1743-1805\nTheBest ofBoccherini\nFranzX.Pokorny*\nStringQuartet in D,\nGuitarQuintet No.9\nFlute Concerto in D,\nD-dur·enre majeur\nOp.6/1\nLa Ritirata diMadrid\nOp.27\nAllegrovace\nC-dur·enut majeur\nD-dur·enremajeur\nAdagio\nAllgomaestoso assai\nAllgromoderato\nMinuetin Rondeau\nAndantino\nTotal playing-time:2.27'56”\n2]Adagio\nAllegretto\n③Rondeau\n1960,1972,1973,1977,1979,\nCelloConcerto inBflat\nLa Ritirata di Madrid\nThis compilation1993\n1980,1983\nLuigi Boccherini\nB-duren si bemolmajeur\nPhilips ClassicsProductions\nStringQuintetin E,\nAllegromoderato\nSymphony No.5\nOp.13/5\n2Andantino grazioso\nin Bflat,Op.12\n3\n8\n3Rondo (Allegro)\nB-dur-en sibemolmajeur\nMinuet\nAllegro con spirito\n3\n②Symphony No.3in C,\nAdagio non tanto\n4\n9\nGuitarQuintet No.4\nOp.12\nMinuetto\n8\ninDFandango\nC-dur·en ut majeur\n2Prestissimo\nTHEBESTOFBOCCHERINI\nD-dur-enremajeur\nAllegro conmolto\n5Pastorale\n2Andantino amoroso\n1993Philips Classics Productions\nAllgromaestoso\nTempodiminue\n*formerlyatributedto\nPrinted inGermany\nGrave assi-Fandango\nPrestomanon tanto\nLuigi Boccherini\nImprime en Allemagne\nMade inGermany\nSeverinoGazzelloni/MauriceGendron/PepeRomero\n438377-2\nQuartettoItaliano/IMusici/Academy ofStMartin in theFields\nChamber Ensemble\nNewPhilharmonia Orchestra/Orchestredes ConcertsLamoureux\nPabloCasals/RaymondLeppard",
+  "pg": "925"
  },
  {
   "id": "438380-2",
@@ -2069,7 +2350,8 @@ window.ALBUMS = [
   "sound": "ADD",
   "desc": "Grieg highlights centred on Stephen Kovacevich's Piano Concerto with Sir Colin Davis, plus Peer Gynt, the Holberg Suite and Lyric Pieces (Kocsis), 1971–82.",
   "back": true,
-  "ocr": "[Front]\nThe Best of Grieg\nincluding the\nPiano Concerto\nZoltan Kocsis\ninAminor\nStephen Kovacevich\nBBC Symphony\nOrchestra\nEnglish Chamber\nOrchestra\nPhilharmonia\nOrchestra\nSir Colin Davis\nRaymond Leppard\n\n[Back]\nJigitallyRenaslered\n438380-2\nTHE BEST OF GRIEG\nEdvard Grieg\n438380-2\n1843-1907\nThe Best of Grieg\n①Peer Gynt\nLyric Suite, Op. 54\nLyric Pieces, Op. 43\nSuite No. 1, Op. 46\n2 Shepherd's Boy\nButterfly\nMorning Mood\nNorwegian Rustic March\nSolitary Traveller\n[Ase's Death\nMarch of the Dwarfs\n In my Native Country\nAnitra’s Dance\n Little Bird\nTotal playing-time: 2.34'34\"\nIn the Hall of the\n② Holberg Suite, Op. 40\nErotikon\nPraludium\nTo Spring\nMountain King\n1971,1976,1980,1982\n2Sarabande\nThis compilation1993\n Gavotte - Musette - Gavotte\nPhilips Classics Productions\nSuite No.2, Op.55\nSymphonic Dances,\nOp.64\nThe Abduction\n④Air\n No. 1in G\n(Ingrid's Lament)\nRigaudon\n8\n②No.2inA\n6\nArabian Dance\n②No.3in D\n8\n7\nPeer Gynt's Return\nLyric Pieces, Op. 12\nSolveig's Song\nArietta\n②No. 4 in A minor\n[Waltz\nPiano Concerto in\nWatchman's Song\nA minor, Op. 16\n9\nFairy Dance\n[ Allegro molto moderato\n[ Popular Melody\n[10Adagio\nNorwegian Melody\n1993Philips ClassicsProductions\nTHE BEST OF GRIEG\n Allegro moderato molto e\n2Album Leaf\nManufactured andMarketed\n[National Song\nby PolyGram Classics & Jazz.\nmarcato - Quasi presto -\nA DivisionofPolyGramRecords\nAndante maestoso\nInc. New York, New York.\nPrinted in U.S.A.\n438380-2\nZoltan Kocsis/Steven Kovacevich\nBBC Symphony Orchestra/English Chamber Orchestra\nPhilharmonia Orchestra/Sir Colin Davis/Raymond Leppard"
+  "ocr": "[Front]\nThe Best of Grieg\nincluding the\nPiano Concerto\nZoltan Kocsis\ninAminor\nStephen Kovacevich\nBBC Symphony\nOrchestra\nEnglish Chamber\nOrchestra\nPhilharmonia\nOrchestra\nSir Colin Davis\nRaymond Leppard\n\n[Back]\nJigitallyRenaslered\n438380-2\nTHE BEST OF GRIEG\nEdvard Grieg\n438380-2\n1843-1907\nThe Best of Grieg\n①Peer Gynt\nLyric Suite, Op. 54\nLyric Pieces, Op. 43\nSuite No. 1, Op. 46\n2 Shepherd's Boy\nButterfly\nMorning Mood\nNorwegian Rustic March\nSolitary Traveller\n[Ase's Death\nMarch of the Dwarfs\n In my Native Country\nAnitra’s Dance\n Little Bird\nTotal playing-time: 2.34'34\"\nIn the Hall of the\n② Holberg Suite, Op. 40\nErotikon\nPraludium\nTo Spring\nMountain King\n1971,1976,1980,1982\n2Sarabande\nThis compilation1993\n Gavotte - Musette - Gavotte\nPhilips Classics Productions\nSuite No.2, Op.55\nSymphonic Dances,\nOp.64\nThe Abduction\n④Air\n No. 1in G\n(Ingrid's Lament)\nRigaudon\n8\n②No.2inA\n6\nArabian Dance\n②No.3in D\n8\n7\nPeer Gynt's Return\nLyric Pieces, Op. 12\nSolveig's Song\nArietta\n②No. 4 in A minor\n[Waltz\nPiano Concerto in\nWatchman's Song\nA minor, Op. 16\n9\nFairy Dance\n[ Allegro molto moderato\n[ Popular Melody\n[10Adagio\nNorwegian Melody\n1993Philips ClassicsProductions\nTHE BEST OF GRIEG\n Allegro moderato molto e\n2Album Leaf\nManufactured andMarketed\n[National Song\nby PolyGram Classics & Jazz.\nmarcato - Quasi presto -\nA DivisionofPolyGramRecords\nAndante maestoso\nInc. New York, New York.\nPrinted in U.S.A.\n438380-2\nZoltan Kocsis/Steven Kovacevich\nBBC Symphony Orchestra/English Chamber Orchestra\nPhilharmonia Orchestra/Sir Colin Davis/Raymond Leppard",
+  "pg": "925"
  },
  {
   "id": "438383-2",
@@ -2185,7 +2467,177 @@ window.ALBUMS = [
   "sound": "ADD",
   "desc": "Rachmaninoff favourites: the Second Piano Concerto and the Paganini Rhapsody (Rafael Orozco, RPO/de Waart), the Second Symphony and The Isle of the Dead (Rotterdam/de Waart), and Zoltán Kocsis in the Vocalise, Liebesleid and two famous preludes.",
   "back": true,
-  "ocr": "[Front]\nThe Best of\nRachmaninoff\nRafael Orozco\nRoyal Philharmonic\nOrchestra\nEdo de Waart\nZoltan Kocsis\nRotterdam\nPhilharmonic\nOrchestra\nEdo de Waart\n\n[Back]\nDigiltally Roemaslered\n438383-2\nSerge Rachmaninoff\n1873-1943\nThe Best of Rachmaninoff\nPrelude in C sharp minor, Op.3/2\nPiano Concerto No. 2 in C minor,\nOp.18\nPrelude cis-moll·enut diese mineur\nKlavierkonzert c-moll\nConcerto en ut mineur pour piano et orchestre\nPrelude in G minor, Op.23/5\nModerato\nPrelude g-moll ·en sol mineur\nTotal playing-time: 2.32'28\"\n2Adagio sostenuto\n3Allgro scherzando\n②Symphony No. 2,Op.27\n1973,1978,1980,1985\nLargo-Allegro moderato\nThis compilation1993\nRhapsody on a Theme by Paganini,\n[2Allegro molto\nPhilips Classics Productions\nOp.43\n3Adagio\n3\nRhapsodie uber ein Thema von Paganini\nAllegro vivace\n8\n3\nRhapsodie sur un theme de Paganini\n8\n5The Isle of the Dead, Op.29\nVocalise, Op. 34/14\n3\nDie Toteninsel\n4\n(Kocsis)\nL'Ile desmorts\n8\nLiebesleid\n(Kreisler/Rachmaninoff)\n1993Philips ClassicsProductions\nManufactured and Marketed\nby PolyGram Classics & Jazz.\nA Division ofPolyGram Records\nInc.New York, New York.\nPrinted in U.S.A.\nRafael Orozco/Zoltan Kocsis\nRoyal Philharmonic Orchestra/Rotterdam Philharmonic Orchestra\nEdo de Waart"
+  "ocr": "[Front]\nThe Best of\nRachmaninoff\nRafael Orozco\nRoyal Philharmonic\nOrchestra\nEdo de Waart\nZoltan Kocsis\nRotterdam\nPhilharmonic\nOrchestra\nEdo de Waart\n\n[Back]\nDigiltally Roemaslered\n438383-2\nSerge Rachmaninoff\n1873-1943\nThe Best of Rachmaninoff\nPrelude in C sharp minor, Op.3/2\nPiano Concerto No. 2 in C minor,\nOp.18\nPrelude cis-moll·enut diese mineur\nKlavierkonzert c-moll\nConcerto en ut mineur pour piano et orchestre\nPrelude in G minor, Op.23/5\nModerato\nPrelude g-moll ·en sol mineur\nTotal playing-time: 2.32'28\"\n2Adagio sostenuto\n3Allgro scherzando\n②Symphony No. 2,Op.27\n1973,1978,1980,1985\nLargo-Allegro moderato\nThis compilation1993\nRhapsody on a Theme by Paganini,\n[2Allegro molto\nPhilips Classics Productions\nOp.43\n3Adagio\n3\nRhapsodie uber ein Thema von Paganini\nAllegro vivace\n8\n3\nRhapsodie sur un theme de Paganini\n8\n5The Isle of the Dead, Op.29\nVocalise, Op. 34/14\n3\nDie Toteninsel\n4\n(Kocsis)\nL'Ile desmorts\n8\nLiebesleid\n(Kreisler/Rachmaninoff)\n1993Philips ClassicsProductions\nManufactured and Marketed\nby PolyGram Classics & Jazz.\nA Division ofPolyGram Records\nInc.New York, New York.\nPrinted in U.S.A.\nRafael Orozco/Zoltan Kocsis\nRoyal Philharmonic Orchestra/Rotterdam Philharmonic Orchestra\nEdo de Waart",
+  "pg": "925"
+ },
+ {
+  "id": "438386-2",
+  "title": "The Best of Tchaikovsky",
+  "composers": [
+   "Pyotr Ilyich Tchaikovsky"
+  ],
+  "performers": [
+   "Werner Haas",
+   "Midori",
+   "Henryk Szeryng",
+   "London Philharmonic Orchestra",
+   "London Symphony Orchestra",
+   "Orchestre National de l'Opéra de Monte-Carlo",
+   "Royal Concertgebouw Orchestra",
+   "Antal Dorati",
+   "Bernard Haitink",
+   "Eliahu Inbal",
+   "Igor Markevitch",
+   "Pierre Monteux",
+   "Leonard Slatkin",
+   "Leopold Stokowski"
+  ],
+  "instruments": [
+   "Orchestra",
+   "Piano",
+   "Violin"
+  ],
+  "genre": "Anthology",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Piano Concerto No. 1 in B flat minor, Op. 23",
+      "tracks": [
+       [
+        1,
+        "Allegro non troppo e molto maestoso · Allegro con spirito"
+       ],
+       [
+        2,
+        "Andantino semplice · Prestissimo · Tempo I"
+       ],
+       [
+        3,
+        "Allegro con fuoco"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Serenade for Strings in C, Op. 48",
+      "tracks": [
+       [
+        4,
+        "Pezzo in forma sonatina: Andante non troppo · Allegro moderato"
+       ],
+       [
+        5,
+        "Walzer: Moderato (Tempo di Valse)"
+       ],
+       [
+        6,
+        "Élégie: Larghetto elegiaco"
+       ],
+       [
+        7,
+        "Finale (Tema russo): Andante · Allegro con spirito"
+       ]
+      ],
+      "range": "4–7"
+     },
+     {
+      "title": "Capriccio italien, Op. 45",
+      "tracks": [],
+      "range": "8"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Valse-Scherzo, Op. 34",
+      "tracks": [],
+      "range": "1"
+     },
+     {
+      "title": "The Nutcracker, Op. 71a",
+      "tracks": [
+       [
+        2,
+        "Waltz of the Flowers"
+       ]
+      ],
+      "range": "2"
+     },
+     {
+      "title": "Swan Lake, Op. 20",
+      "tracks": [
+       [
+        3,
+        "Pas d'action (Odette et le Prince)"
+       ]
+      ],
+      "range": "3"
+     },
+     {
+      "title": "The Sleeping Beauty, Op. 66",
+      "tracks": [
+       [
+        4,
+        "Pas d'action (Adagio de la Rose)"
+       ]
+      ],
+      "range": "4"
+     },
+     {
+      "title": "Violin Concerto in D, Op. 35",
+      "tracks": [
+       [
+        5,
+        "Allegro moderato"
+       ],
+       [
+        6,
+        "Canzonetta (Andante) –"
+       ],
+       [
+        7,
+        "Finale (Allegro vivacissimo)"
+       ]
+      ],
+      "range": "5–7"
+     },
+     {
+      "title": "Ouverture solennelle «1812», Op. 49",
+      "tracks": [],
+      "range": "8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Werner Haas",
+   "Midori",
+   "Henryk Szeryng",
+   "London Philharmonic Orchestra",
+   "London Symphony Orchestra",
+   "Orchestre National de l'Opéra de Monte-Carlo",
+   "Royal Concertgebouw Orchestra",
+   "Antal Dorati",
+   "Bernard Haitink",
+   "Eliahu Inbal",
+   "Igor Markevitch",
+   "Pierre Monteux",
+   "Leonard Slatkin",
+   "Leopold Stokowski"
+  ],
+  "tracktext": "Piano Concerto No. 1 in B flat minor, Op. 23  Allegro non troppo e molto maestoso · Allegro con spirito Andantino semplice · Prestissimo · Tempo I Allegro con fuoco Serenade for Strings in C, Op. 48  Pezzo in forma sonatina: Andante non troppo · Allegro moderato Walzer: Moderato (Tempo di Valse) Élégie: Larghetto elegiaco Finale (Tema russo): Andante · Allegro con spirito Capriccio italien, Op. 45  Valse-Scherzo, Op. 34  The Nutcracker, Op. 71a  Waltz of the Flowers Swan Lake, Op. 20  Pas d'action (Odette et le Prince) The Sleeping Beauty, Op. 66  Pas d'action (Adagio de la Rose) Violin Concerto in D, Op. 35  Allegro moderato Canzonetta (Andante) – Finale (Allegro vivacissimo) Ouverture solennelle «1812», Op. 49  ",
+  "year": 1993,
+  "yearInferred": false,
+  "recorded": "1962–1988",
+  "sound": "ADD",
+  "desc": "A two-disc Tchaikovsky sampler: Haas in the First Piano Concerto, Szeryng in the Violin Concerto, Midori's Valse-Scherzo, plus Serenade, ballet highlights and the '1812'.",
+  "back": true,
+  "ocr": "[Front]\nThe Best of\nTchaikovsky\nHaas · Midori\nSzeryng\nLondon Philharmonic Orchestra\nLondon Symphony Orchestra\nOrchestre National de l'Opéra de Monte-Carlo\nRoyal Concertgebouw Orchestra\nDorati · Haitink\nInbal · Monteux\nSlatkin · Stokowski\n\n[Back]\nDigitally Remastered\nPeter Ilyich Tchaikovsky\n1840-1893\nThe Best of Tchaikovsky\n438 386-2 PM2 PG 925 ADD\nPiano Concerto No. 1 in B flat minor, Op. 23\nSerenade for Strings in C, Op. 48\nCapriccio italien, Op. 45\nValse-Scherzo, Op. 34\nThe Nutcracker, Op. 71a · Waltz of the Flowers\nSwan Lake, Op. 20 · Pas d'action (Odette et le Prince)\nThe Sleeping Beauty, Op. 66 · Pas d'action (Adagio de la Rose)\nViolin Concerto in D, Op. 35\nOuverture solennelle «1812», Op. 49\nTotal playing-time: 2.32'36\"\n℗ 1962, 1965, 1970, 1974, 1975, 1977, 1981, 1988\nThis compilation ℗ 1993\nPhilips Classics Productions\nWerner Haas/Midori/Henryk Szeryng\nLondon Philharmonic Orchestra/London Symphony Orchestra\nOrchestre National de l'Opéra de Monte-Carlo\nRoyal Concertgebouw Orchestra\nAntal Dorati/Bernard Haitink/Eliahu Inbal/Igor Markevitch\nPierre Monteux/Leonard Slatkin/Leopold Stokowski",
+  "pg": "925"
  },
  {
   "id": "438700-2",
@@ -2847,6 +3299,118 @@ window.ALBUMS = [
   "ocr": "[Front]\nDebussy\nCompletePianoMusic\nWemerHaas\nNodLee\nVolume2\nincluding\nEtudes·Enblancetnoir\nSuiteBergamasque"
  },
  {
+  "id": "438724-2",
+  "title": "The 3 Symphonies · The Rock",
+  "composers": [
+   "Sergei Rachmaninoff"
+  ],
+  "performers": [
+   "Rotterdam Philharmonic Orchestra",
+   "Edo de Waart"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Symphony No. 2 in E minor, Op. 27",
+      "tracks": [
+       [
+        1,
+        "Largo · Allegro moderato"
+       ],
+       [
+        2,
+        "Allegro molto"
+       ],
+       [
+        3,
+        "Adagio"
+       ],
+       [
+        4,
+        "Allegro vivace"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No. 1 in D minor, Op. 13",
+      "tracks": [
+       [
+        5,
+        "Grave · Allegro ma non troppo"
+       ],
+       [
+        6,
+        "Allegro animato"
+       ]
+      ],
+      "range": "5–6"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Symphony No. 1 in D minor, Op. 13 (cont.)",
+      "tracks": [
+       [
+        1,
+        "Larghetto"
+       ],
+       [
+        2,
+        "Allegro con fuoco"
+       ]
+      ],
+      "range": "1–2"
+     },
+     {
+      "title": "Symphony No. 3 in A minor, Op. 44",
+      "tracks": [
+       [
+        3,
+        "Lento · Allegro moderato"
+       ],
+       [
+        4,
+        "Adagio ma non troppo"
+       ],
+       [
+        5,
+        "Allegro"
+       ]
+      ],
+      "range": "3–5"
+     },
+     {
+      "title": "The Rock, Op. 7 — Fantasy for orchestra",
+      "tracks": [],
+      "range": "6"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Rotterdam Philharmonic Orchestra",
+   "Edo de Waart"
+  ],
+  "tracktext": "Symphony No. 2 in E minor, Op. 27  Largo · Allegro moderato Allegro molto Adagio Allegro vivace Symphony No. 1 in D minor, Op. 13  Grave · Allegro ma non troppo Allegro animato Symphony No. 1 in D minor, Op. 13 (cont.)  Larghetto Allegro con fuoco Symphony No. 3 in A minor, Op. 44  Lento · Allegro moderato Adagio ma non troppo Allegro The Rock, Op. 7 — Fantasy for orchestra  ",
+  "year": 1993,
+  "yearInferred": false,
+  "recorded": "1977–1979",
+  "sound": "ADD",
+  "desc": "Edo de Waart and the Rotterdam Philharmonic in all three Rachmaninoff symphonies plus the early fantasy The Rock.",
+  "back": true,
+  "ocr": "[Front]\nRachmaninoff\nThe 3 Symphonies\nThe Rock Op.7\n150 min.+\nRotterdam\nPhilharmonic\nOrchestra\nEdo de Waart\n\n[Back]\nDigitally Remastered\nSerge Rachmaninoff\n1873-1943\nThe 3 Symphonies · The Rock\n438 724-2 PM2 ADD\nSymphony No. 2 in E minor, Op. 27\nSymphony No. 1 in D minor, Op. 13\nSymphony No. 3 in A minor, Op. 44\nThe Rock, Op. 7\nFantasy for orchestra\nTotal playing-time: 2.34'15\"\n℗ 1977, 1978, 1979\nThis compilation ℗ 1993\nPhilips Classics Productions\nRotterdam Philharmonic Orchestra\nEdo de Waart"
+ },
+ {
   "id": "438727-2",
   "title": "The Paris Symphonies Nos. 82–87",
   "composers": [
@@ -3016,6 +3580,164 @@ window.ALBUMS = [
   "desc": "The six 'Paris' symphonies — including The Bear, The Hen and The Queen — from Marriner and the Academy of St Martin in the Fields (1976–82).",
   "back": true,
   "ocr": "[Front]\nHaydn\n135 min.+\nThe Paris Symphonies\nAcademyof StMartin\nintheFields\nNos.82-87\nSirNevilleMarriner\nincluding\nTheBear·The Hen\n& TheQueen\n\n[Back]\nRemaslered\nJoseph Haydn\n438727-2\n1732-1809\nTheParisSymphoniesNos.82-87\nSdnIHA\nSymphonyNo.82inCTheBear\n②SymphonyNo.85inBflatThe Queen\nB-durDieKonigins\n[1.Vivace assai\nen sibemolmajeur da Reines\n[2]2.Allegretto\n1.Adagio vivace\n[3.Menet\n[2]2.Romanc(Allgretto）\nTotal playing-time:2.1624”\n[4.Finale (Vivace)\n33.Menuetto(Allegretto）\n[]4.Finale (Presto）\n1976,1978,1982\nSymphony No.83inG minor\nThis compilation1993\nTheHen\nSymphony No.86in D\nPhilips ClassicsProductions\ngmollDic Hennecn solmineur daPoul\nD-dur·en re majeur\n[5]1.Allegro spiritoso\n[5]1.Adagio-Allegro spiritoso\n2.Andante\n2.Capricco(Largo)\n[3.Menuet (Alegretto）\n[3.Menuet (Allegretto)\n[4.Finale (Vivace)\n84.Finale (Allegro con spirit)\nSymphony No.84in Eflat\nSymphony No.87 in A\n1.Largo-Allgro\nEs-durenmi bemolmajeur\nA-duren lamajeur\n1.Vivace\nPrintedinGermany\n1993Philips Classics Productions\n[3.Menuet (Alegro)\n[2.Andante\n[02.Adagio\nImprine enAllemagne\n3.Menuet\n[24.Finale (Vivace)\n[4.Finale(Vivace)\nMadein Germany\nAcademy ofStMartinintheFields\nSirNevilleMarriner"
+ },
+ {
+  "id": "438730-2",
+  "title": "Favourite Piano Sonatas",
+  "composers": [
+   "Ludwig van Beethoven"
+  ],
+  "performers": [
+   "Alfred Brendel"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Solo piano",
+  "tracks": [],
+  "credits": [],
+  "tracktext": "",
+  "year": 1993,
+  "yearInferred": true,
+  "recorded": "",
+  "sound": "",
+  "desc": "Alfred Brendel in seven of Beethoven's best-loved sonatas: the 'Pathétique', 'Moonlight', 'Pastoral', 'Tempest', 'Waldstein', 'Appassionata' and 'Les Adieux'.",
+  "back": false,
+  "ocr": "[Front]\nBeethoven\nFavourite\nPiano Sonatas\nincluding the\nPathétique · Waldstein\nAppassionata · Pastoral\nTempest · Moonlight\n& Les Adieux\n150' min.+\nAlfred Brendel"
+ },
+ {
+  "id": "438733-2",
+  "title": "Music for Wind Ensemble (complete) · Oboe Concerto",
+  "composers": [
+   "Richard Strauss"
+  ],
+  "performers": [
+   "Heinz Holliger",
+   "Edo de Waart",
+   "Netherlands Wind Ensemble",
+   "New Philharmonia Orchestra"
+  ],
+  "instruments": [
+   "Oboe",
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Serenade for Wind Instruments, Op. 7",
+      "tracks": [
+       [
+        1,
+        "Andante"
+       ]
+      ],
+      "range": "1"
+     },
+     {
+      "title": "Suite in B flat for 13 Wind Instruments, Op. 4",
+      "tracks": [
+       [
+        2,
+        "Praeludium (Allegretto)"
+       ],
+       [
+        3,
+        "Romanze (Andante)"
+       ],
+       [
+        4,
+        "Gavotte (Allegro)"
+       ],
+       [
+        5,
+        "Introduction and Fugue (Andante cantabile – Allegro con brio)"
+       ]
+      ],
+      "range": "2–5"
+     },
+     {
+      "title": "Sonatine No. 1 in F for Wind Instruments \"From an Invalid's Workshop\"",
+      "tracks": [
+       [
+        6,
+        "Allegro moderato"
+       ],
+       [
+        7,
+        "Romance and Minuet (Andante – Tempo di menuetto)"
+       ],
+       [
+        8,
+        "Finale (Molto allegro – Meno mosso – Tempo primo – Presto)"
+       ]
+      ],
+      "range": "6–8"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Symphony for Wind Instruments \"The Happy Workshop\"",
+      "tracks": [
+       [
+        1,
+        "Allegro con brio"
+       ],
+       [
+        2,
+        "Andantino, sehr gemächlich (assai commodo)"
+       ],
+       [
+        3,
+        "Menuet (Etwas lebhaft) (Un poco vivace)"
+       ],
+       [
+        4,
+        "Einleitung (Andante) und Allegro"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Oboe Concerto in D",
+      "tracks": [
+       [
+        5,
+        "Allegro moderato"
+       ],
+       [
+        6,
+        "Andante"
+       ],
+       [
+        7,
+        "Vivace – Allegro"
+       ]
+      ],
+      "range": "5–7"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Heinz Holliger",
+   "Netherlands Wind Ensemble",
+   "New Philharmonia Orchestra",
+   "Edo de Waart"
+  ],
+  "tracktext": "Serenade for Wind Instruments, Op. 7  Andante Suite in B flat for 13 Wind Instruments, Op. 4  Praeludium (Allegretto) Romanze (Andante) Gavotte (Allegro) Introduction and Fugue (Andante cantabile – Allegro con brio) Sonatine No. 1 in F for Wind Instruments \"From an Invalid's Workshop\"  Allegro moderato Romance and Minuet (Andante – Tempo di menuetto) Finale (Molto allegro – Meno mosso – Tempo primo – Presto) Symphony for Wind Instruments \"The Happy Workshop\"  Allegro con brio Andantino, sehr gemächlich (assai commodo) Menuet (Etwas lebhaft) (Un poco vivace) Einleitung (Andante) und Allegro Oboe Concerto in D  Allegro moderato Andante Vivace – Allegro ",
+  "year": 1993,
+  "yearInferred": false,
+  "recorded": "1971–1972",
+  "sound": "ADD",
+  "desc": "Edo de Waart and the Netherlands Wind Ensemble in all of Strauss's music for winds — from the youthful Serenade and Suite to the two late 'Workshop' sonatinas — plus Heinz Holliger in the Oboe Concerto with the New Philharmonia.",
+  "back": true,
+  "ocr": "[Front]\nRichard Strauss\nMusic\nfor Wind Ensemble\n(complete)\nOboe Concerto\n130 min.+\nHeinz Holliger\nNetherlands\nWind Ensemble\nNew Philharmonia\nOrchestra\nEdo de Waart\n\n[Back]\nDigitally Remastered\nRichard Strauss\n1864-1949\nMusic for Wind Ensemble · Oboe Concerto\n438 733-2 ADD\nSerenade for Wind Instruments, Op. 7\nAndante\nSuite in B flat for 13 Wind Instruments, Op. 4\n1. Praeludium (Allegretto)\n2. Romanze (Andante)\n3. Gavotte (Allegro)\n4. Introduction and Fugue\nSonatine No. 1 in F for Wind Instruments «From an Invalid's Workshop»\n1. Allegro moderato\n2. Romance and Minuet\n3. Finale\nSymphony for Wind Instruments «The Happy Workshop»\n1. Allegro con brio\n2. Andantino, sehr gemächlich\n3. Menuet (Etwas lebhaft)\n4. Einleitung (Andante) und Allegro\nOboe Concerto in D\nAllegro moderato\nAndante\nVivace - Allegro\nTotal playing-time: 2.11'40\"\n℗ 1971, 1972\nThis compilation ℗ 1993 Philips Classics Productions\nHeinz Holliger\nNetherlands Wind Ensemble/New Philharmonia Orchestra\nEdo de Waart"
  },
  {
   "id": "438736-2",
@@ -4154,6 +4876,162 @@ window.ALBUMS = [
   "desc": "Pepe Romero and the Academy Chamber Ensemble in Boccherini's guitar quintets, including the 'Fandango' and the evocative 'La ritirata di Madrid'.",
   "back": false,
   "ocr": "[Front]\nDigialyRemastered\nBoccherini\n438769-2\n155 min.+\nThe Guitar Quintets\nPepe Romero\nincluding\nAcademy of St Martin\nin the Fields\nLa ritirata di Madrid\nChamberEnsemble\n& Fandango\n?1993\nPhilips ClassicsProductions\nPrinted andmade inGermany\nDesign:HemutEbnet,Miln"
+ },
+ {
+  "id": "438797-2",
+  "title": "Violin Concertos · Cello Concertos",
+  "composers": [
+   "Joseph Haydn"
+  ],
+  "performers": [
+   "Salvatore Accardo",
+   "Christine Walevska",
+   "Bruno Canino",
+   "Edo de Waart",
+   "English Chamber Orchestra"
+  ],
+  "instruments": [
+   "Violin",
+   "Cello",
+   "Harpsichord",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Violin Concerto in C, H. VIIa No. 1",
+      "tracks": [
+       [
+        1,
+        "Allegro moderato"
+       ],
+       [
+        2,
+        "Adagio"
+       ],
+       [
+        3,
+        "Finale (Presto)"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Violin Concerto in A, H. VIIa No. 3",
+      "tracks": [
+       [
+        4,
+        "Moderato"
+       ],
+       [
+        5,
+        "Adagio"
+       ],
+       [
+        6,
+        "Finale (Allegro)"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Violin Concerto in G, H. VIIa No. 4",
+      "tracks": [
+       [
+        7,
+        "Allegro moderato"
+       ],
+       [
+        8,
+        "Adagio"
+       ],
+       [
+        9,
+        "Allegro"
+       ]
+      ],
+      "range": "7–9"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Concerto for Violin and Harpsichord in F, H. XVIII No. 6",
+      "tracks": [
+       [
+        1,
+        "Allegro moderato"
+       ],
+       [
+        2,
+        "Largo"
+       ],
+       [
+        3,
+        "Allegro"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Cello Concerto in C, H. VIIb No. 1",
+      "tracks": [
+       [
+        4,
+        "Moderato"
+       ],
+       [
+        5,
+        "Adagio"
+       ],
+       [
+        6,
+        "Allegro molto"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Cello Concerto in D, Op. 101, H. VIIb No. 2 (version F. A. Gevaert/H. R. Zilcher)",
+      "tracks": [
+       [
+        7,
+        "Allegro moderato"
+       ],
+       [
+        8,
+        "Adagio"
+       ],
+       [
+        9,
+        "Rondo (Allegro)"
+       ]
+      ],
+      "range": "7–9"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Salvatore Accardo",
+   "Bruno Canino",
+   "Christine Walevska",
+   "English Chamber Orchestra",
+   "Edo de Waart"
+  ],
+  "tracktext": "Violin Concerto in C, H. VIIa No. 1  Allegro moderato Adagio Finale (Presto) Violin Concerto in A, H. VIIa No. 3  Moderato Adagio Finale (Allegro) Violin Concerto in G, H. VIIa No. 4  Allegro moderato Adagio Allegro Concerto for Violin and Harpsichord in F, H. XVIII No. 6  Allegro moderato Largo Allegro Cello Concerto in C, H. VIIb No. 1  Moderato Adagio Allegro molto Cello Concerto in D, Op. 101, H. VIIb No. 2 (version F. A. Gevaert/H. R. Zilcher)  Allegro moderato Adagio Rondo (Allegro) ",
+  "year": 1993,
+  "yearInferred": false,
+  "recorded": "1972–1981",
+  "sound": "ADD",
+  "desc": "Salvatore Accardo directs the English Chamber Orchestra in Haydn's three violin concertos and the double concerto with Bruno Canino; Christine Walevska plays both cello concertos under Edo de Waart.",
+  "back": true,
+  "ocr": "[Front]\nHaydn\nViolin Concertos\nCello Concertos\n140 min.+\nSalvatore Accardo\nChristine Walevska\nEnglish Chamber\nOrchestra\nEdo de Waart\n\n[Back]\nDigitally Remastered\nJoseph Haydn\n1732-1809\nViolin & Cello Concertos\n438 797-2 ADD\nViolin Concerto in C, H. VIIa No. 1\n(Cadenzas: Franco Tamponi)\nViolin Concerto in A, H. VIIa No. 3\nViolin Concerto in G, H. VIIa No. 4\nConcerto for Violin and Harpsichord in F, H. XVIII No. 6\nCello Concerto in C, H. VIIb No. 1\nCello Concerto in D, Op. 101 H. VIIb No. 2\nVersion/Fassung: F.A. Gevaert/H.R. Zilcher\n(Cadenza: Emanuel Feuermann)\nTotal playing-time: 2.22'18\"\n℗ 1972, 1981\nThis compilation ℗ 1993 Philips Classics Productions\nSalvatore Accardo/Bruno Canino/Christine Walevska\nEnglish Chamber Orchestra\nSalvatore Accardo/Edo de Waart"
  },
  {
   "id": "438800-2",
@@ -5338,6 +6216,673 @@ window.ALBUMS = [
   "ocr": "[Front]\nHandel\n150 min.+\nConcerti grossi Op.3\nOrgan Concertos Op.4\nEnglishChamber\nOrchestra\nRaymond Leppard\nDaniel Chorzempa\nConcertoAmsterdam\nJaapSchroder\n\n[Back]\nDigitallyRemaslered\nHANDEL·CONCERTIOP.3&4·LEPPARD·CHORZEMPA·SCHRODER\n442263-2\nGeorge FridericHandel\n442263-2\n1685-1759\nConcerti grossi Op.3.Organ Concertos Op.4\nConcerti grossi\n3.Adagio e staccato\nAllegro\nin Bflat,Op.3No.1\nAllegro\nin Dminor,Op.3No.5\nNo.3in Gminor\nCHORZEMPA·SCHRODER\n2Largo\nAndante\n1.Adagio\n③Allegro\nFuga.Allegro\n02.Andante\n2Adagio\n3.Allegro\nTotal playing.time：2.3008\ninBflat,Op.3No.2\n24.Adagio\nVivace\n③5.Gavotte\n1972,1976\ninD,Op.3No.6\nNo.4inF\nThis compilation1994\nAllegro\nVivace\n1.Allegro\nPhilips Classics Productions\n[Allegro\nAllegro\n]2.Andante\n3\n3.Adagio\nHANDEL·CONCERTIOP.3&4·LEPPARD·\n6\ninG,Op.3No.3\nConcerto grosso inF\n4.Allegro\nLargo estaccato\nAllegro\nNo.5inF\n4\nAdagio\n②Organ Concertos,Op.4\n1.Larghetto\n9\n[2]Allegro\nNo.1inGminor\n92.Allegro\n8\ninF,Op.3No.4\n1.Larghettoe stacato\n203.All siciliana\n③Andante\n22.Allegro\n214.Presto\nAllegro\n③3.Adagio\nNo.6in Bflat\n1994PhilipsClassics Productions\n5Andante\n4.Andante\n1.Andante allegro\nPrinted in Germany\n[6Allegro\n2.Larghetto\nImprime en Allemagne\nMinuetto\n51.Atempo ordinarioe\nNo.2inBflat\nMade inGermany\ninF,Op.3No.4bis\n2.Allegro\nstaccato\n442263-2\n9Allegro\nEnglish Chamber Orchestra/RaymondLeppard\nDaniel Chorzempa\nConcerto Amsterdam/Jap Schroder"
  },
  {
+  "id": "442266-2",
+  "title": "The 21 Nocturnes · The 26 Préludes",
+  "composers": [
+   "Frédéric Chopin"
+  ],
+  "performers": [
+   "Adam Harasiewicz"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Solo piano",
+  "tracks": [],
+  "credits": [],
+  "tracktext": "",
+  "year": 1994,
+  "yearInferred": true,
+  "recorded": "",
+  "sound": "ADD",
+  "desc": "Adam Harasiewicz, 1955 Warsaw Chopin Competition winner, in the complete Nocturnes and all 26 Préludes.",
+  "back": false,
+  "ocr": "[Front]\nChopin\nThe 21 Nocturnes\nThe 26 Préludes\n145 min.+\nAdam Harasiewicz"
+ },
+ {
+  "id": "442269-2",
+  "title": "The Great Piano Concertos Vol. 1 · 2 Concert Rondos",
+  "composers": [
+   "W. A. Mozart"
+  ],
+  "performers": [
+   "Alfred Brendel",
+   "Sir Neville Marriner",
+   "Academy of St Martin in the Fields"
+  ],
+  "instruments": [
+   "Piano",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "tracks": [],
+  "credits": [],
+  "tracktext": "",
+  "year": 1994,
+  "yearInferred": true,
+  "recorded": "",
+  "sound": "",
+  "desc": "Alfred Brendel and Sir Neville Marriner's Academy in Mozart's Piano Concertos Nos. 19, 20, 21, 23 and 24, with the two Concert Rondos K. 382 and K. 386.",
+  "back": false,
+  "ocr": "[Front]\nMozart\nThe Great\nPiano Concertos 1\nNos. 19, 20, 21, 23, 24\n2 Concert Rondos\n150 min.+\nAlfred Brendel\nAcademy of St Martin\nin the Fields\nSir Neville Marriner"
+ },
+ {
+  "id": "442272-2",
+  "title": "The Best of Bizet",
+  "composers": [
+   "Georges Bizet"
+  ],
+  "performers": [
+   "Léopold Simoneau",
+   "Jane Rhodes",
+   "Albert Lance",
+   "Gérard Souzay",
+   "Bucquet",
+   "José Carreras",
+   "Antal Dorati",
+   "Orchestre des Concerts Lamoureux",
+   "Vienna Boys' Choir",
+   "Uwe Christian Harrer",
+   "Wiener Symphoniker",
+   "Roberto Benzi",
+   "London Symphony Orchestra",
+   "Jean Fournet"
+  ],
+  "instruments": [
+   "Orchestra",
+   "Voice",
+   "Choir"
+  ],
+  "genre": "Anthology",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Carmen Suite No. 1",
+      "tracks": [
+       [
+        1,
+        "Prélude"
+       ],
+       [
+        2,
+        "Aragonaise"
+       ],
+       [
+        3,
+        "Intermezzo"
+       ],
+       [
+        4,
+        "Les dragons d'Alcala"
+       ],
+       [
+        5,
+        "Les toréadors"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Carmen Suite No. 2",
+      "tracks": [
+       [
+        6,
+        "Marche des contrebandiers"
+       ],
+       [
+        7,
+        "Habanera"
+       ],
+       [
+        8,
+        "Nocturne"
+       ],
+       [
+        9,
+        "La garde montante"
+       ],
+       [
+        10,
+        "Danse bohème"
+       ]
+      ],
+      "range": "6–10"
+     },
+     {
+      "title": "L'Arlésienne Suite No. 1",
+      "tracks": [
+       [
+        11,
+        "Prélude"
+       ],
+       [
+        12,
+        "Minuetto"
+       ],
+       [
+        13,
+        "Adagietto"
+       ],
+       [
+        14,
+        "Carillon"
+       ]
+      ],
+      "range": "11–14"
+     },
+     {
+      "title": "L'Arlésienne Suite No. 2",
+      "tracks": [
+       [
+        15,
+        "Pastorale"
+       ],
+       [
+        16,
+        "Intermezzo"
+       ],
+       [
+        17,
+        "Menuet"
+       ],
+       [
+        18,
+        "Farandole"
+       ]
+      ],
+      "range": "15–18"
+     },
+     {
+      "title": "Chanson d'avril, Op. 21 No. 1",
+      "tracks": [],
+      "range": "19"
+     },
+     {
+      "title": "Les pêcheurs de perles",
+      "tracks": [
+       [
+        20,
+        "Au fond du temple saint"
+       ]
+      ],
+      "range": "20"
+     },
+     {
+      "title": "Jeux d'enfants, Op. 22 – Suite",
+      "tracks": [
+       [
+        21,
+        "Marche: Trompette et tambour"
+       ],
+       [
+        22,
+        "Berceuse: La poupée"
+       ],
+       [
+        23,
+        "Impromptu: La toupie"
+       ],
+       [
+        24,
+        "Duo: Petit mari, petite femme"
+       ],
+       [
+        25,
+        "Galop: Le bal"
+       ]
+      ],
+      "range": "21–25"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Symphony in C",
+      "tracks": [
+       [
+        1,
+        "Allegro. Allegro vivace"
+       ],
+       [
+        2,
+        "Andante. Adagio"
+       ],
+       [
+        3,
+        "Scherzo. Allegro vivace"
+       ],
+       [
+        4,
+        "Finale. Allegro vivace"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Carmen",
+      "tracks": [
+       [
+        5,
+        "La voilà! Voilà la Carmencita! – L'amour est un oiseau rebelle"
+       ],
+       [
+        6,
+        "Près des remparts de Séville"
+       ],
+       [
+        7,
+        "La fleur que tu m'avais jetée"
+       ]
+      ],
+      "range": "5–7"
+     },
+     {
+      "title": "Variations chromatiques",
+      "tracks": [],
+      "range": "8"
+     },
+     {
+      "title": "Agnus Dei",
+      "tracks": [],
+      "range": "9"
+     },
+     {
+      "title": "La jolie fille de Perth – Suite",
+      "tracks": [
+       [
+        10,
+        "Prélude"
+       ],
+       [
+        11,
+        "Sérénade"
+       ],
+       [
+        12,
+        "Marche"
+       ],
+       [
+        13,
+        "Danse bohémienne"
+       ]
+      ],
+      "range": "10–13"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Orchestre des Concerts Lamoureux",
+   "London Symphony Orchestra",
+   "Chœurs et Orchestre du Théâtre National de l'Opéra de Paris",
+   "Wiener Symphoniker",
+   "Gérard Souzay",
+   "Léopold Simoneau",
+   "José Carreras",
+   "Antal Dorati",
+   "Jean Fournet",
+   "Roberto Benzi",
+   "Uwe Christian Harrer"
+  ],
+  "tracktext": "Carmen Suite No. 1  Prélude Aragonaise Intermezzo Les dragons d'Alcala Les toréadors Carmen Suite No. 2  Marche des contrebandiers Habanera Nocturne La garde montante Danse bohème L'Arlésienne Suite No. 1  Prélude Minuetto Adagietto Carillon L'Arlésienne Suite No. 2  Pastorale Intermezzo Menuet Farandole Chanson d'avril, Op. 21 No. 1   Les pêcheurs de perles  Au fond du temple saint Jeux d'enfants, Op. 22 – Suite  Marche: Trompette et tambour Berceuse: La poupée Impromptu: La toupie Duo: Petit mari, petite femme Galop: Le bal Symphony in C  Allegro. Allegro vivace Andante. Adagio Scherzo. Allegro vivace Finale. Allegro vivace Carmen  La voilà! Voilà la Carmencita! – L'amour est un oiseau rebelle Près des remparts de Séville La fleur que tu m'avais jetée Variations chromatiques   Agnus Dei   La jolie fille de Perth – Suite  Prélude Sérénade Marche Danse bohémienne ",
+  "year": 1994,
+  "yearInferred": false,
+  "recorded": "1954–1984",
+  "sound": "ADD",
+  "desc": "A Bizet sampler: both Carmen and L'Arlésienne suites, Jeux d'enfants, the youthful Symphony in C and La jolie fille de Perth suite, with the Pearl Fishers duet (Simoneau/Souzay), Carmen arias and the Agnus Dei sung by the Vienna Boys' Choir.",
+  "back": true,
+  "ocr": "[Front]\nThe Best of Bizet\nincluding\nThe Pearl Fishers duet\nSuites from Carmen\nand L'Arlésienne\nSymphony in C\nAgnus Dei\n150 min.+\nSimoneau · Rhodes\nLance · Souzay\nBucquet\nOrchestre des\nConcerts Lamoureux\nAntal Dorati\nVienna Boys' Choir\nWiener Symphoniker\nUwe Christian Harrer\nLondon Symphony\nOrchestra\nRoberto Benzi\n442 272-2 ADD\n© 1994 Philips Classics Productions\n\n[Back]\nDigitally Remastered\nGeorges Bizet\n1838-1875\nThe Best of Bizet\n442 272-2 ADD\nCarmen Suite No. 1\nCarmen Suite No. 2\nL'Arlésienne Suite No. 1\nL'Arlésienne Suite No. 2\nChanson d'avril, Op. 21 No. 1\nLes pêcheurs de perles\nAu fond du temple saint\nJeux d'enfants, Op. 22 Suite\nSymphony in C\nCarmen\nVariations chromatiques\nAgnus Dei\nLa jolie fille de Perth Suite\nTotal playing-time: 2.30'35\"\n℗ 1954, 1959, 1961, 1963, 1965, 1980, 1984\nThis compilation ℗ 1994 Philips Classics Productions\nOrchestre des Concerts Lamoureux/London Symphony Orchestra · Chœurs et Orchestre du Théâtre National de l'Opéra de Paris/Wiener Symphoniker\nGérard Souzay/Léopold Simoneau/José Carreras Antal Dorati/Jean Fournet/Roberto Benzi/Uwe Christian Harrer, etc."
+ },
+ {
+  "id": "442275-2",
+  "title": "Sinfonias Op. 6, 9, 18 (complete) · Overture 'La calamità'",
+  "composers": [
+   "J. C. Bach"
+  ],
+  "performers": [
+   "David Zinman",
+   "Netherlands Chamber Orchestra"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Sinfonia Op. 6 No. 1 in G",
+      "tracks": [
+       [
+        1,
+        "Allegro con brio"
+       ],
+       [
+        2,
+        "Andante"
+       ],
+       [
+        3,
+        "Allegro assai"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Sinfonia Op. 6 No. 2 in D",
+      "tracks": [
+       [
+        4,
+        "Allegro spiritoso"
+       ],
+       [
+        5,
+        "Andante"
+       ],
+       [
+        6,
+        "Allegro spiritoso"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Sinfonia Op. 6 No. 3 in E flat",
+      "tracks": [
+       [
+        7,
+        "Allegro"
+       ],
+       [
+        8,
+        "Andante"
+       ],
+       [
+        9,
+        "Allegro assai"
+       ]
+      ],
+      "range": "7–9"
+     },
+     {
+      "title": "Sinfonia Op. 6 No. 4 in B flat",
+      "tracks": [
+       [
+        10,
+        "Allegro molto"
+       ],
+       [
+        11,
+        "Andante"
+       ],
+       [
+        12,
+        "Presto"
+       ]
+      ],
+      "range": "10–12"
+     },
+     {
+      "title": "Sinfonia Op. 6 No. 5 in E flat",
+      "tracks": [
+       [
+        13,
+        "Allegro con brio"
+       ],
+       [
+        14,
+        "Andante"
+       ],
+       [
+        15,
+        "Allegro assai"
+       ]
+      ],
+      "range": "13–15"
+     },
+     {
+      "title": "Sinfonia Op. 6 No. 6 in G minor",
+      "tracks": [
+       [
+        16,
+        "Allegro"
+       ],
+       [
+        17,
+        "Andante più tosto adagio"
+       ],
+       [
+        18,
+        "Allegro molto"
+       ]
+      ],
+      "range": "16–18"
+     },
+     {
+      "title": "Sinfonia Op. 18 No. 2 in B flat",
+      "tracks": [
+       [
+        19,
+        "Allegro assai"
+       ],
+       [
+        20,
+        "Andante"
+       ],
+       [
+        21,
+        "Presto"
+       ]
+      ],
+      "range": "19–21"
+     },
+     {
+      "title": "Sinfonia Op. 18 No. 4 in D",
+      "tracks": [
+       [
+        22,
+        "Allegro con brio"
+       ],
+       [
+        23,
+        "Andante"
+       ],
+       [
+        24,
+        "Rondo. Presto"
+       ]
+      ],
+      "range": "22–24"
+     },
+     {
+      "title": "Sinfonia Op. 18 No. 6 in D",
+      "tracks": [
+       [
+        25,
+        "Allegro con spirito"
+       ],
+       [
+        26,
+        "Andante"
+       ],
+       [
+        27,
+        "Allegro"
+       ]
+      ],
+      "range": "25–27"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Sinfonia Op. 18 No. 1 in E flat",
+      "tracks": [
+       [
+        1,
+        "Allegro spiritoso"
+       ],
+       [
+        2,
+        "Andante"
+       ],
+       [
+        3,
+        "Allegro"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Sinfonia Op. 18 No. 3 in D",
+      "tracks": [
+       [
+        4,
+        "Allegro"
+       ],
+       [
+        5,
+        "Andante"
+       ],
+       [
+        6,
+        "Allegro assai"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Sinfonia Op. 18 No. 5 in E",
+      "tracks": [
+       [
+        7,
+        "(Allegro moderato)"
+       ],
+       [
+        8,
+        "Andante"
+       ],
+       [
+        9,
+        "Tempo di minuetto"
+       ]
+      ],
+      "range": "7–9"
+     },
+     {
+      "title": "Sinfonia Op. 9 No. 1 in B flat",
+      "tracks": [
+       [
+        10,
+        "Allegro con spirito"
+       ],
+       [
+        11,
+        "Andante"
+       ],
+       [
+        12,
+        "Presto"
+       ]
+      ],
+      "range": "10–12"
+     },
+     {
+      "title": "Sinfonia Op. 9 No. 2 in E flat",
+      "tracks": [
+       [
+        13,
+        "Allegro"
+       ],
+       [
+        14,
+        "Andante con sordini"
+       ],
+       [
+        15,
+        "Tempo di minuetto"
+       ]
+      ],
+      "range": "13–15"
+     },
+     {
+      "title": "Sinfonia Op. 9 No. 3 in B flat",
+      "tracks": [
+       [
+        16,
+        "Allegro con spirito"
+       ],
+       [
+        17,
+        "Andante"
+       ],
+       [
+        18,
+        "Allegro"
+       ]
+      ],
+      "range": "16–18"
+     },
+     {
+      "title": "Overture in D \"La calamità\"",
+      "tracks": [],
+      "range": "19"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Netherlands Chamber Orchestra",
+   "David Zinman"
+  ],
+  "tracktext": "Sinfonia Op. 6 No. 1 in G  Allegro con brio Andante Allegro assai Sinfonia Op. 6 No. 2 in D  Allegro spiritoso Andante Allegro spiritoso Sinfonia Op. 6 No. 3 in E flat  Allegro Andante Allegro assai Sinfonia Op. 6 No. 4 in B flat  Allegro molto Andante Presto Sinfonia Op. 6 No. 5 in E flat  Allegro con brio Andante Allegro assai Sinfonia Op. 6 No. 6 in G minor  Allegro Andante più tosto adagio Allegro molto Sinfonia Op. 18 No. 2 in B flat  Allegro assai Andante Presto Sinfonia Op. 18 No. 4 in D  Allegro con brio Andante Rondo. Presto Sinfonia Op. 18 No. 6 in D  Allegro con spirito Andante Allegro Sinfonia Op. 18 No. 1 in E flat  Allegro spiritoso Andante Allegro Sinfonia Op. 18 No. 3 in D  Allegro Andante Allegro assai Sinfonia Op. 18 No. 5 in E  (Allegro moderato) Andante Tempo di minuetto Sinfonia Op. 9 No. 1 in B flat  Allegro con spirito Andante Presto Sinfonia Op. 9 No. 2 in E flat  Allegro Andante con sordini Tempo di minuetto Sinfonia Op. 9 No. 3 in B flat  Allegro con spirito Andante Allegro Overture in D \"La calamità\"   ",
+  "year": 1994,
+  "yearInferred": false,
+  "recorded": "1976–1977",
+  "sound": "ADD",
+  "desc": "David Zinman and the Netherlands Chamber Orchestra in all of the 'London' Bach's published sinfonias — Opp. 6, 9 and 18, including the three double-orchestra works — plus the overture to La calamità de' cuori.",
+  "back": true,
+  "ocr": "[Front]\nJ.C. Bach\nSinfonias Op. 6, 9, 18\n(complete)\nOverture «La calamità»\n145 min.+\nNetherlands\nChamber Orchestra\nDavid Zinman\n\n[Back]\nDigitally Remastered\nJohann Christian Bach\n1735-1782\nSinfonias Op. 6, 9, 18 · Overture «La calamità»\n442 275-2 ADD\nOp. 6\nNo. 1 in G\nNo. 2 in D\nNo. 3 in E flat\nNo. 4 in B flat\nNo. 5 in E flat\nNo. 6 in G minor\nOp. 18\nNo. 2 in B flat\nNo. 4 in D\nNo. 6 in D\nNo. 1 in E flat\nNo. 3 in D\nNo. 5 in E\nOp. 9\nNo. 1 in B flat\nNo. 2 in E flat\nNo. 3 in B flat\nOverture in D «La calamità»\nTotal playing-time: 2.25'39\"\n℗ 1976, 1977\nThis compilation ℗ 1994 Philips Classics Productions\nNetherlands Chamber Orchestra\nDavid Zinman"
+ },
+ {
+  "id": "442278-2",
+  "title": "Favourite Orchestral Suites",
+  "composers": [
+   "Sergei Prokofiev"
+  ],
+  "performers": [
+   "Sir Neville Marriner",
+   "London Symphony Orchestra",
+   "Bernard Haitink",
+   "Royal Concertgebouw Orchestra",
+   "André Previn",
+   "Los Angeles Philharmonic Orchestra",
+   "Edo de Waart",
+   "Rotterdam Philharmonic"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "tracks": [],
+  "credits": [],
+  "tracktext": "",
+  "year": 1994,
+  "yearInferred": false,
+  "recorded": "",
+  "sound": "ADD",
+  "desc": "Prokofiev favourites from four orchestras: the Lieutenant Kijé suite, Peter and the Wolf, The Love for Three Oranges suite and the Classical Symphony, under Marriner, Haitink, Previn and de Waart.",
+  "back": false,
+  "ocr": "[Front]\nDigitally Remastered\n442 278-2 ADD\n© 1994 Philips Classics Productions\nPrinted and made in Germany\nDesign: Helmut Ebnet, Milan\nProkofiev\nFavourite\nOrchestral Suites\nincluding Lt. Kijé\nPeter and the Wolf\nLove for Three Oranges\nClassical Symphony\n140 min.+\nLondon Symphony\nOrchestra\nSir Neville Marriner\nRoyal Concertgebouw\nOrchestra\nBernard Haitink\nLos Angeles\nPhilharmonic\nOrchestra\nAndré Previn\nRotterdam\nPhilharmonic\nEdo de Waart"
+ },
+ {
   "id": "442281-2",
   "title": "5 Great Tone Poems",
   "composers": [
@@ -5906,6 +7451,262 @@ window.ALBUMS = [
   "desc": "Sir Colin Davis, the great Berlioz champion, in the Symphonie fantastique, Harold in Italy (with violist Nobuko Imai), the Symphonie funèbre et triomphale and the Carnaval romain and Corsaire overtures, from his LSO Berlioz cycle.",
   "back": true,
   "ocr": "[Front]\nBerlioz\n150min.+\nGreat Orchestral\nWorks\nincluding\nNobuko Imai\nLondonSymphony\nSymphonie fantastique\nOrchestra\nJohnAlldis Choir\nHarold in Italy\nSir Colin Davis\n\n[Back]\nDigilallRemaslered\nPOLYGRAM\n原装进口\n442290-2\n[PMZ]\nHector Berlioz\n激光唱\n1803-1869\nADD]\nGreat OrchestralWorks\nPHIUPS\nSymphonie fantastique,Op.14\n1.Reveries-Pasions Lago-Allegro agitato e appassonato assai)\n2.Un bal (Valse.Allegro non troppo)\n3.Scene aux champs(Adagio）\n4.Marche au supplice(Allegretto non troppo)\n5.Songe dune nuit de sabbat (Larghetto-Allegro-\nRonde du sabbat:Poco meno mosso)\nTel pling-i:2.023\nLe carnaval romain,Op.9(Overture）\n1963,1966,1969,1975\n[Le corsaire,Op.21(Overture）\nPhilips Claics Prodctions\nThis cpilatin1994\nHarold en Italie,Op.16\n1.Harold aux montagnes\n(l-opv)\n[2.Marche des pelerins chantant la priere du soir(Allegretto）\n3.Serenade dun montagnard des Abruzzes a sa maitresse\n4.Orgie desbrigandsfinale （Allegro frenetico-Adagio-\n(Allegro assai -Allegretto)\nAllegro.TempoI)\nSymphonie funebre et triomphale,Op.15\n1994Philp Cls Prdtis\nPiedinGemay\n1.Marche funebre (Moderato un poco lento）\nIpri nAlemae\n2.Oraison funebre (Adagio non tanto-Andantino un poco lento\nesostenuto)\nMadein Gemy\n3.Apotheose(Allegronon troppo c pomposo）\nNobuko Imai/John Alldis Choir\nLondon Symphony Orchestra\nSir Colin Davis"
+ },
+ {
+  "id": "442293-2",
+  "title": "The 6 Cello Suites",
+  "composers": [
+   "J. S. Bach"
+  ],
+  "performers": [
+   "Maurice Gendron"
+  ],
+  "instruments": [
+   "Cello"
+  ],
+  "genre": "Solo",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Suite No. 1 in G, BWV 1007",
+      "tracks": [
+       [
+        1,
+        "Prélude"
+       ],
+       [
+        2,
+        "Allemande"
+       ],
+       [
+        3,
+        "Courante"
+       ],
+       [
+        4,
+        "Sarabande"
+       ],
+       [
+        5,
+        "Menuets I–II"
+       ],
+       [
+        6,
+        "Gigue"
+       ]
+      ],
+      "range": "1–6"
+     },
+     {
+      "title": "Suite No. 4 in E flat, BWV 1010",
+      "tracks": [
+       [
+        7,
+        "Prélude"
+       ],
+       [
+        8,
+        "Allemande"
+       ],
+       [
+        9,
+        "Courante"
+       ],
+       [
+        10,
+        "Sarabande"
+       ],
+       [
+        11,
+        "Bourrées I–II"
+       ],
+       [
+        12,
+        "Gigue"
+       ]
+      ],
+      "range": "7–12"
+     },
+     {
+      "title": "Suite No. 6 in D, BWV 1012",
+      "tracks": [
+       [
+        13,
+        "Prélude"
+       ],
+       [
+        14,
+        "Allemande"
+       ],
+       [
+        15,
+        "Courante"
+       ],
+       [
+        16,
+        "Sarabande"
+       ],
+       [
+        17,
+        "Gavottes I–II"
+       ],
+       [
+        18,
+        "Gigue"
+       ]
+      ],
+      "range": "13–18"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Suite No. 2 in D minor, BWV 1008",
+      "tracks": [
+       [
+        1,
+        "Prélude"
+       ],
+       [
+        2,
+        "Allemande"
+       ],
+       [
+        3,
+        "Courante"
+       ],
+       [
+        4,
+        "Sarabande"
+       ],
+       [
+        5,
+        "Menuets I–II"
+       ],
+       [
+        6,
+        "Gigue"
+       ]
+      ],
+      "range": "1–6"
+     },
+     {
+      "title": "Suite No. 3 in C, BWV 1009",
+      "tracks": [
+       [
+        7,
+        "Prélude"
+       ],
+       [
+        8,
+        "Allemande"
+       ],
+       [
+        9,
+        "Courante"
+       ],
+       [
+        10,
+        "Sarabande"
+       ],
+       [
+        11,
+        "Bourrées I–II"
+       ],
+       [
+        12,
+        "Gigue"
+       ]
+      ],
+      "range": "7–12"
+     },
+     {
+      "title": "Suite No. 5 in C minor, BWV 1011",
+      "tracks": [
+       [
+        13,
+        "Prélude"
+       ],
+       [
+        14,
+        "Allemande"
+       ],
+       [
+        15,
+        "Courante"
+       ],
+       [
+        16,
+        "Sarabande"
+       ],
+       [
+        17,
+        "Gavottes I–II"
+       ],
+       [
+        18,
+        "Gigue"
+       ]
+      ],
+      "range": "13–18"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Maurice Gendron"
+  ],
+  "tracktext": "Suite No. 1 in G, BWV 1007  Prélude Allemande Courante Sarabande Menuets I–II Gigue Suite No. 4 in E flat, BWV 1010  Prélude Allemande Courante Sarabande Bourrées I–II Gigue Suite No. 6 in D, BWV 1012  Prélude Allemande Courante Sarabande Gavottes I–II Gigue Suite No. 2 in D minor, BWV 1008  Prélude Allemande Courante Sarabande Menuets I–II Gigue Suite No. 3 in C, BWV 1009  Prélude Allemande Courante Sarabande Bourrées I–II Gigue Suite No. 5 in C minor, BWV 1011  Prélude Allemande Courante Sarabande Gavottes I–II Gigue ",
+  "year": 1994,
+  "yearInferred": false,
+  "recorded": "1964",
+  "sound": "ADD",
+  "desc": "Maurice Gendron's elegant, aristocratic 1964 recording of Bach's six suites for unaccompanied cello.",
+  "back": true,
+  "ocr": "[Front]\nJ. S. Bach\nThe 6 Cello Suites\n130 min.+\nMaurice Gendron\n\n[Back]\nDigitally Remastered\nJohann Sebastian Bach\n1685-1750\nThe 6 Cello Suites\n442 293-2 PM2 ADD\nSuite No. 1 in G, BWV 1007\nSuite No. 4 in E flat, BWV 1010\nSuite No. 6 in D, BWV 1012\nSuite No. 2 in D minor, BWV 1008\nSuite No. 3 in C, BWV 1009\nSuite No. 5 in C minor, BWV 1011\nPrélude · Allemande · Courante · Sarabande · Menuets I-II · Bourrées I-II · Gavottes I-II · Gigue\nTotal playing-time: 2.18'46\"\n℗ 1964\nPhilips Classics Productions\n© 1994 Philips Classics Productions\nMaurice Gendron"
+ },
+ {
+  "id": "442296-2",
+  "title": "The Best of César Franck",
+  "composers": [
+   "César Franck"
+  ],
+  "performers": [
+   "Arthur Grumiaux",
+   "José Carreras",
+   "István Hajdu",
+   "Pierre Cochereau",
+   "Ester Del Pueyo",
+   "Michel Bucquet",
+   "Royal Concertgebouw Orchestra",
+   "Willem van Otterloo",
+   "Orchestre National de l'Opéra de Monte-Carlo",
+   "Paul Capolongo",
+   "Wiener Symphoniker",
+   "Uwe Christian Harrer"
+  ],
+  "instruments": [
+   "Orchestra",
+   "Violin",
+   "Piano",
+   "Organ",
+   "Voice"
+  ],
+  "genre": "Anthology",
+  "tracks": [],
+  "credits": [],
+  "tracktext": "",
+  "year": 1994,
+  "yearInferred": true,
+  "recorded": "",
+  "sound": "ADD",
+  "desc": "A Franck portrait: the D minor Symphony under van Otterloo, Grumiaux in the Violin Sonata, Carreras in Panis angelicus, the Symphonic Variations and organ music from Cochereau.",
+  "back": false,
+  "ocr": "[Front]\nThe Best of\nCésar Franck\nSymphony in D minor\nPanis Angelicus\nVariations\nSymphoniques\nViolin Sonata ...\n140 min.+\nGrumiaux · Carreras\nHajdu · Cochereau\nDel Pueyo · Bucquet\nRoyal Concertgebouw Orchestra\nWillem van Otterloo\nOrchestre National de l'Opéra de Monte-Carlo\nPaul Capolongo\nWiener Symphoniker\nUwe Christian Harrer"
  },
  {
   "id": "442299-2",
@@ -6553,7 +8354,8 @@ window.ALBUMS = [
   "sound": "ADD",
   "desc": "Bach's two great contrapuntal summations, Die Kunst der Fuge and Das Musikalische Opfer, in Neville Marriner's instrumental realisations with the Academy (1975–79).",
   "back": true,
-  "ocr": "[Front]\nBach\n125 min.+\nThe Art of Fugue\nAcademy of St Martin\nin the Fields\nMusical Offering\nSirNevilleMarriner\n\n[Back]\nRemaslered\nBACH·THEARTOFFUGUE·MUSICALOFFERING·MARRINER\n442556-2\nJohann Sebastian Bach\n442556-2\n1685-1750\nThe Art of Fugue\nMusical Offering\n①TheArt of Fugue,BWV 1080\nFugaa3 Soggetti(unfinshed）\nDieKunst derFugelArt de la fugue\n1\nContrapunctus1\nMusicalOffering,BWV1079\nMusikalischesOpferlOffrandemusicale\nContrapunctus 2\n[Ricercar 1(a3）\nBACH·THEARTOFFUGUE·MUSICALOFFERING·MARRINER\n3\nContrapunctus3\nTotal playing-time: 2.08'56\"\nContrapunctus4\nCanon allaOttava\nCanones diversi superThemaRegium:\n1975,1979\nContrapunctus5\nCanon 1a2(Canon cancricans)\nThis compilation1994\n7\nContrapunctus6,a4imStilefrancese\nCanon 2a 2violini in unisono\nPhilips Classics Productions\nCanon allaDecima,ContrapunctoallaTerza\n9\nCanon3a2permotum contrarium\n8\nDigitalised byBitstream\n9\nContrapunctus7,a4,perAugmentationem\nCanon5a2(Canon circularis per tonos）\n5\net Diminutionem\n5\n回\nContrapunctus 8,a3\nSonata forFlute,Violin and Continuo:\n11\nCanon alla Duodecima in Contrapuncto\n[2 Allegromoderato\nallaQuinta\nAndante larghetto\nContrapunctus9,a4,allaDuodecima\nAllegro\n6\n8\n13\nContrapuntus10,a4allaDecma\n5Canona2quaerendo invenietis\nCanon per Augmentationem in contrariomotu\n15\nContrapunctus 1l,a4\n（Canoncontrarium stricte reversum）)\nCanona4\n1994Philips ClassicsProductions\nContrapunctus13,a3（rectus)\nCanon perpetus\nContrapunctus12,a4(rectus）\nManufactured andMarketed\nFugaa2Clav.\nCanones diversi super Thema Regium:\nbyPolyGram Classics&Jazz.\nCanon4a2per augmentationem,\nADivision of PolyGram Records\nContrapunctus13,a3(inversus)\ncontrario motu\nInc.New York,NewYork.\nContrapunctus12,a4(inversus)\nFuga canonica in epidiapente\nPrinted in U.S.A.\n442556-2\nAliomodo Fuga a 2 Clav.\n0Ricercar2a6\nAcademy ofStMartin in theFields\nSir Neville Marriner"
+  "ocr": "[Front]\nBach\n125 min.+\nThe Art of Fugue\nAcademy of St Martin\nin the Fields\nMusical Offering\nSirNevilleMarriner\n\n[Back]\nRemaslered\nBACH·THEARTOFFUGUE·MUSICALOFFERING·MARRINER\n442556-2\nJohann Sebastian Bach\n442556-2\n1685-1750\nThe Art of Fugue\nMusical Offering\n①TheArt of Fugue,BWV 1080\nFugaa3 Soggetti(unfinshed）\nDieKunst derFugelArt de la fugue\n1\nContrapunctus1\nMusicalOffering,BWV1079\nMusikalischesOpferlOffrandemusicale\nContrapunctus 2\n[Ricercar 1(a3）\nBACH·THEARTOFFUGUE·MUSICALOFFERING·MARRINER\n3\nContrapunctus3\nTotal playing-time: 2.08'56\"\nContrapunctus4\nCanon allaOttava\nCanones diversi superThemaRegium:\n1975,1979\nContrapunctus5\nCanon 1a2(Canon cancricans)\nThis compilation1994\n7\nContrapunctus6,a4imStilefrancese\nCanon 2a 2violini in unisono\nPhilips Classics Productions\nCanon allaDecima,ContrapunctoallaTerza\n9\nCanon3a2permotum contrarium\n8\nDigitalised byBitstream\n9\nContrapunctus7,a4,perAugmentationem\nCanon5a2(Canon circularis per tonos）\n5\net Diminutionem\n5\n回\nContrapunctus 8,a3\nSonata forFlute,Violin and Continuo:\n11\nCanon alla Duodecima in Contrapuncto\n[2 Allegromoderato\nallaQuinta\nAndante larghetto\nContrapunctus9,a4,allaDuodecima\nAllegro\n6\n8\n13\nContrapuntus10,a4allaDecma\n5Canona2quaerendo invenietis\nCanon per Augmentationem in contrariomotu\n15\nContrapunctus 1l,a4\n（Canoncontrarium stricte reversum）)\nCanona4\n1994Philips ClassicsProductions\nContrapunctus13,a3（rectus)\nCanon perpetus\nContrapunctus12,a4(rectus）\nManufactured andMarketed\nFugaa2Clav.\nCanones diversi super Thema Regium:\nbyPolyGram Classics&Jazz.\nCanon4a2per augmentationem,\nADivision of PolyGram Records\nContrapunctus13,a3(inversus)\ncontrario motu\nInc.New York,NewYork.\nContrapunctus12,a4(inversus)\nFuga canonica in epidiapente\nPrinted in U.S.A.\n442556-2\nAliomodo Fuga a 2 Clav.\n0Ricercar2a6\nAcademy ofStMartin in theFields\nSir Neville Marriner",
+  "pg": "925"
  },
  {
   "id": "442559-2",
@@ -7042,6 +8844,107 @@ window.ALBUMS = [
   "desc": "Antal Dorati's complete Nutcracker with the Royal Concertgebouw Orchestra, paired with Sleeping Beauty highlights from Anatole Fistoulari and the LSO.",
   "back": true,
   "ocr": "[Front]\nTchaikovsky\n130 min.+\nThe Nutcracker\nLondon Symphony\nOrchestra\nComplete Ballet\nAntal Dorati\nAnatole Fistoulari\nThe Sleeping Beauty\nHighlights\n\n[Back]\nDigitallyRemastered\nP.1. Tchaikovsky\n442562-2\n1840-1893\nThe Nutcracker.The Sleeping Beauty (highlights)\n0The Nutcracker\n18\nf. Polchinelle（The Clown）\nOverture\n②Tableau III (conclusion)\nActI\n13.Waltz of the Flowers\nTableauI\n14.Pas de Deux:\n1.The Christmas Tree\na.Intrada\n③2.March\n3\nb.Variation I(Tarantella)\n3.Galop and Dance of the Parents\n4\nc.Variation II\nTotal playing-time: 2.12'59\"\n4.Dance Scene-ThePresents of Drosselmeyer\n(Dance of the Sugar-Plum Fairy)\n5.Scene-Grandfather Dance\n5\nd.Coda\n1962,1976\n6.Clara and the Nutcracker\n15.Final Waltz and Apotheosis\nThis compilation1994\n7.TheNutcracker battles against theArmy of\nPhilips Classics Productions\nThe Sleeping Beauty (Highlights)\nDigitalised by Bitstream\nthe MouseKing- He wins and is\nIntroduction&Marche\ntransformed into Prince Charming\n6\nScene (The Palace Garden)\nTableauII\nWaltz\n8.In the Christmas Tree\nAurora’sVariation\n9.Scene andWaltz of the Snowflakes\nPanorama\nActII\n12\nRose Adagio\nTableau III\n13\nPolacca\n10.The Magic Castle on the\n14\nVision of Aurora\nMountain of Sweets\n15\nThe Lilac Fairy\n1994PhilipsClassicsProductions\n11.Clara and Prince Charming\n16\nThe Diamond Fairy\nManufactured and Marketed\n12.CharacterDances(Divertissement):\n17\nPuss in Boots\nbyPolyGram Classics&Jazz.\n13\na.Chocolate (Spanish Dance）\n18\nAdagio\nA Division of PolyGramRecords\n14\nb.Coffee(Arabian Dance)\n19]\nRussian Dance\nInc.New York,New York.\n15\nc.Tea (Chinese Dance)\nPrinted in U.S.A.\n16\nSarabande\nd.Trepak （Russian Dance)\n[21Finale-Apotheosis\n17\ne.Dance of the Reed Pipes\nROYAL CONCERTGEBOUW ORCHESTRA·ANTALDORATI\nLONDONSYMPHONY ORCHESTRA·ANATOLEFISTOULARI"
+ },
+ {
+  "id": "442565-2",
+  "title": "Complete Music for Cello and Piano",
+  "composers": [
+   "Ludwig van Beethoven"
+  ],
+  "performers": [
+   "Mstislav Rostropovich",
+   "Sviatoslav Richter",
+   "Maurice Gendron",
+   "Jean Françaix"
+  ],
+  "instruments": [
+   "Cello",
+   "Piano"
+  ],
+  "genre": "Chamber",
+  "tracks": [],
+  "credits": [],
+  "tracktext": "",
+  "year": 1994,
+  "yearInferred": false,
+  "recorded": "",
+  "sound": "ADD",
+  "desc": "Beethoven's five cello sonatas from Rostropovich and Richter's classic partnership, with the variation sets played by Maurice Gendron and Jean Françaix.",
+  "back": false,
+  "ocr": "[Front]\nDigitally Remastered\n442 565-2 ADD\n℗ 1994 Philips Classics Productions\nPrinted and made in Germany\nDesign: Helmut Ebnet, Milan\nBeethoven\nComplete Music\nfor Cello and Piano\n140 min.+\nMstislav Rostropovich\nSvjatoslav Richter\nMaurice Gendron\nJean Françaix"
+ },
+ {
+  "id": "442568-2",
+  "title": "The Magic Flute",
+  "composers": [
+   "W. A. Mozart"
+  ],
+  "performers": [
+   "Margaret Price",
+   "Luciana Serra",
+   "Peter Schreier",
+   "Kurt Moll",
+   "Mikael Melbye",
+   "Theo Adam",
+   "Maria Venuti",
+   "Armin Ude",
+   "Marie McLaughlin",
+   "Ann Murray",
+   "Hanna Schwarz",
+   "Robert Tear",
+   "Rundfunkchor Leipzig",
+   "Staatskapelle Dresden",
+   "Sir Colin Davis"
+  ],
+  "instruments": [
+   "Voice",
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Opera",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "note": "Act One"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "note": "Act Two"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Kurt Moll (Sarastro)",
+   "Peter Schreier (Tamino)",
+   "Margaret Price (Pamina)",
+   "Luciana Serra (Königin der Nacht)",
+   "Mikael Melbye (Papageno)",
+   "Maria Venuti (Papagena)",
+   "Theo Adam (Sprecher)",
+   "Armin Ude (Zweiter Sprecher)",
+   "Marie McLaughlin (Erste Dame)",
+   "Ann Murray (Zweite Dame)",
+   "Hanna Schwarz (Dritte Dame)",
+   "Robert Tear (Monostatos)",
+   "Rundfunkchor Leipzig",
+   "Staatskapelle Dresden",
+   "Sir Colin Davis"
+  ],
+  "tracktext": " Act One  Act Two ",
+  "year": 1994,
+  "yearInferred": false,
+  "recorded": "1984",
+  "sound": "DDD",
+  "desc": "Sir Colin Davis's 1984 Dresden Zauberflöte, with Margaret Price's Pamina, Schreier's Tamino and Kurt Moll's Sarastro.",
+  "back": true,
+  "ocr": "[Front]\nMozart\nThe Magic Flute\n130 min.+\nMargaret Price\nLuciana Serra\nPeter Schreier\nKurt Moll\nMikael Melbye\nTheo Adam\nRundfunkchor Leipzig\nStaatskapelle Dresden\nSir Colin Davis\n\n[Back]\nDigital Recording\nWolfgang Amadeus Mozart\n1756-1791\nDie Zauberflöte KV 620\n442 568-2 PM2 DDD\nOper in zwei Aufzügen · Opera in two acts · Opéra en deux actes\nLibretto · Livret: Emanuel Schikaneder\nAct One\nAct Two\nSarastro: KURT MOLL\nTamino: PETER SCHREIER\nPamina: MARGARET PRICE\nKönigin der Nacht: LUCIANA SERRA\nPapageno: MIKAEL MELBYE\nPapagena: MARIA VENUTI\nSprecher: THEO ADAM\nZweiter Sprecher: ARMIN UDE\nErste Dame: MARIE McLAUGHLIN\nZweite Dame: ANN MURRAY\nDritte Dame: HANNA SCHWARZ\nMonostatos: ROBERT TEAR\nTotal playing-time: 2.11'55\"\n℗ 1984\nThis compilation ℗ 1994\nPhilips Classics Productions\n© 1994 Philips Classics Productions\nRundfunkchor Leipzig\nStaatskapelle Dresden\nSir Colin Davis"
  },
  {
   "id": "442571-2",
@@ -7832,6 +9735,32 @@ window.ALBUMS = [
   "ocr": "[Front]\nTchaikovsky\n140 min.+\nNew Philharmonia\nComplete\nOrchestra\nTonePoems\nIgor Markevitch\nRSO Frankfurt\nincluding\nEliahu Inbal\nRoyal Concertgebouw\nRomeo and Juliet\nOrchestra\nBernard Haitink\nFrancesca da Rimini\n1812Overture\nBpron\nShake\nante\n\n[Back]\nDigitally Remastered\n442586-2\nTCHAIKOVSKY·COMPLETE TONE POEMS\nPeter Ilyich Tchaikovsky\n442586-2\n1840-1893\nComplete Tone Poems\nFatum,Op.77\nDestin\n2Francesca da Rimini, Op.32 （Fantasy after Dante)\nFantasie nach DanteFantaisie d’apres Dante\nTotal playing-time: 2.21'07\"\nHamlet,Op.67a Fantasy-Overture after Shakespeare)\nFantasie-Ouverture nach ShakespeareOuverture-fantaisie dapres Shakespeare\n1965,1967,1968,1975\nThis compilation 1994\nThe Storm,Op.76(Overture to Ostrovsky's Drama)\nPhilips Classics Productions\nDas Gewitter,Ouvertuire zu Ostrowskys Drama\n25862\nL'Orage,ouverture pour le drame dOstrovsky\nTCHAIKOVSKY·COMPLETETONEPOEMS\nThe Tempest,Op.18 (Symphonic Fantasy after Shakespeare)\n944″\nDer Sturm,Symphonische Fantasie nach Shakespeare\nLa Tempete,antaisie smphonique d’apresShakespeare\n8\n2The Voyevode,Op.78 (Symphonic Ballad)\nDer Wojewode,Symphonische Ballade\nLe Voivode,ballade symphonique\n1994 Philips Classics Productions\nPrinted in Germany\n3Romeo and Juliet (Overture-Fantasy after Shakespeare)\nRomeo und Julia,Fantasie-Ouverture nach Shakespeare\nImprime en Allemagne\nRomeo etJulietteouverture-fantaisiedapres hakespeare\nMade in Germany\nOuverture solennelle《1812》,Op.49\n442586-2\nRadio-Sinfonie-Orchester Frankfurt/Eliahu Inbal\nRoyal Concertgebouw Orchestra/Bernard Haitink/Igor Markevitch\nNew Philharmonia Orchestra/Igor Markevitch"
  },
  {
+  "id": "442589-2",
+  "title": "The Late Piano Music · Handel and Paganini Variations",
+  "composers": [
+   "Johannes Brahms"
+  ],
+  "performers": [
+   "Stephen Kovacevich",
+   "Dinorah Varsi",
+   "Adam Harasiewicz"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Solo piano",
+  "tracks": [],
+  "credits": [],
+  "tracktext": "",
+  "year": 1994,
+  "yearInferred": true,
+  "recorded": "",
+  "sound": "ADD",
+  "desc": "Brahms's late piano pieces (Opp. 116–119) with the Handel and Paganini Variations, shared between Kovacevich, Varsi and Harasiewicz.",
+  "back": false,
+  "ocr": "[Front]\nBrahms\nThe Late\nPiano Music\nHandel and Paganini\nVariations\nStephen Kovacevich\nDinorah Varsi\nAdam Harasiewicz"
+ },
+ {
   "id": "442592-2",
   "title": "Flute Concertos · Oboe Concertos · Solo for Harp",
   "composers": [
@@ -8196,6 +10125,226 @@ window.ALBUMS = [
   "desc": "Brilliantly coloured Rimsky-Korsakov in digital sound from Zinman and Rotterdam (1982–83): Capriccio espagnol, May Night, Sadko, suites from The Snow Maiden, Tsar Saltan (with the Flight of the Bumble-bee) and The Golden Cockerel, the 'Antar' Symphony and the Russian Easter Festival Overture.",
   "back": true,
   "ocr": "[Front]\nRimsky-Korsakov\n140 min.+\nGreat\nRotterdam\nPhilharmonic\nOrchestra\nOrchestral Works\nDavid Zinman\nincluding\nCapriccio espagnol\nThe Tale\nof Tsar Saltan\nThe Golden Cockerel\n\n[Back]\nDigital Recording·Digital-Aufnahme·nregistrement numerigue\n442605-2\nRIMSKY-KORSAKOV·GREAT ORCHESTRALWORKS·ZINMAN\n442605-2\nNicolai Rimsky-Korsakov\n1844-1908\nGreat Orchestral Works\nCapriccio espagnol, Op.34\n3.The Flight of the Bumble-bee\nAlborada-\n154.The Three Wonders\nVariazioni-\n3\nAlborada\nScena en canto gitano\nThe Golden Cockerel (Suite)\n5\nFandango asturiano\nTotal playing-time: 2.21'13\"\nRIMSKY.KORSAKOV·GREAT ORCHESTRAL WORKS·ZINMAN\nDer goldene Hahn·Le coq d’or\n1. Tsar Dodon in his Palace\nMay Night (Overture)\n1982,1983\n[22. Tsar Dodon on Campaign\nDie Mainacht·La nuit de mai\nThis compilation1994\n33.Tsar Dodon as Guest of the\nPhilips Classics Productions\nQueen of Shemakha\nSadko,Op.5\n4.The Wedding and Lamentable End of Dodon\nMusical PictureMusikalisches Bild\n6\nTableau musical\nSymphony No.2,Op.9《Antar>\n[51.Largo-Allegro giocoso-Adagio-Largo\nThe Snow Maiden (Suite)\nSchneeflockchen·Snegourotchka\n（Tempo I)-Allegretto vivace-Adagio\n[81.Introduction\nAllegretto vivace- Largo (Tempo I)\n92.Danse des oiseaux\n62.Allegro-Molto allegro-Meno mosso,\n[103.Cortege\nallargando- Allegro (Tempo I)\n4.Danse des bouffons\n73.Allegro risoluto allamarcia\n1994Philips ClassicsProductions\n[84.Allegretto vivace-Andante amoroso-\nManufactured and Marketed\nAnimato assai-Tempo I\nbyPolyGram Classics &Jazz.\nThe Tale of Tsar Saltan (Suite)\nA Division of PolyGram Records\nDas Marchen vom Zaren Saltan·Tsar Saltan\nRussian Easter Festival Overture, Op.36\n21.Tsar's Farewell and Departure\nInc.New York,New York.\n442605-2\n132.Tsarina in a Barrel at Sea\nOuverture《Grobe russische Ostern>\nPrinted in U.S.A.\nOuverture 《La grande Paque russe》\nRotterdam Philharmonic Orchestra\nDavid Zinman"
+ },
+ {
+  "id": "442608-2",
+  "title": "The Best of Saint-Saëns",
+  "composers": [
+   "Camille Saint-Saëns"
+  ],
+  "performers": [
+   "Henryk Szeryng",
+   "Herman Krebbers",
+   "Bella Davidovich",
+   "Michele Campanella",
+   "Maurice Gendron",
+   "Daniel Chorzempa",
+   "Edouard van Remoortel",
+   "Aldo Ceccato",
+   "André Previn",
+   "Bernard Haitink",
+   "Neeme Järvi",
+   "Edo de Waart",
+   "Orchestre National de l'Opéra de Monte-Carlo",
+   "Pittsburgh Symphony Orchestra",
+   "Royal Concertgebouw Orchestra",
+   "Rotterdam Philharmonic Orchestra"
+  ],
+  "instruments": [
+   "Violin",
+   "Piano",
+   "Cello",
+   "Organ",
+   "Orchestra"
+  ],
+  "genre": "Anthology",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Violin Concerto No. 3 in B minor",
+      "tracks": [
+       [
+        1,
+        "Allegro non troppo"
+       ],
+       [
+        2,
+        "Andantino quasi allegretto"
+       ],
+       [
+        3,
+        "Molto moderato e maestoso"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Le carnaval des animaux",
+      "tracks": [
+       [
+        4,
+        "Introduction et marche royale du lion"
+       ],
+       [
+        5,
+        "Poules et coqs"
+       ],
+       [
+        6,
+        "Hémiones (animaux véloces)"
+       ],
+       [
+        7,
+        "Tortues"
+       ],
+       [
+        8,
+        "L'éléphant"
+       ],
+       [
+        9,
+        "Kangourous"
+       ],
+       [
+        10,
+        "Aquarium"
+       ],
+       [
+        11,
+        "Personnages à longues oreilles"
+       ],
+       [
+        12,
+        "Le coucou au fond des bois"
+       ],
+       [
+        13,
+        "Volières"
+       ],
+       [
+        14,
+        "Pianistes"
+       ],
+       [
+        15,
+        "Fossiles"
+       ],
+       [
+        16,
+        "Le cygne"
+       ],
+       [
+        17,
+        "Finale"
+       ]
+      ],
+      "range": "4–17"
+     },
+     {
+      "title": "Danse macabre",
+      "tracks": [],
+      "range": "18"
+     },
+     {
+      "title": "Piano Concerto No. 2 in G minor",
+      "tracks": [
+       [
+        19,
+        "Andante sostenuto"
+       ],
+       [
+        20,
+        "Allegro scherzando"
+       ],
+       [
+        21,
+        "Presto"
+       ]
+      ],
+      "range": "19–21"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Introduction et Rondo capriccioso",
+      "tracks": [],
+      "range": "1"
+     },
+     {
+      "title": "Le carnaval des animaux: Le cygne",
+      "tracks": [],
+      "range": "2"
+     },
+     {
+      "title": "Piano Concerto No. 4 in C minor",
+      "tracks": [
+       [
+        3,
+        "Allegro moderato"
+       ],
+       [
+        4,
+        "Allegro vivace – Andante – Allegro"
+       ]
+      ],
+      "range": "3–4"
+     },
+     {
+      "title": "Symphony No. 3 in C minor \"Organ\"",
+      "tracks": [
+       [
+        5,
+        "Adagio – Allegro moderato –"
+       ],
+       [
+        6,
+        "Poco adagio"
+       ],
+       [
+        7,
+        "Allegro moderato – Presto – Allegro moderato –"
+       ],
+       [
+        8,
+        "Maestoso – Più allegro – Molto allegro"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Henryk Szeryng",
+   "Herman Krebbers",
+   "Bella Davidovich",
+   "Michele Campanella",
+   "Maurice Gendron",
+   "Daniel Chorzempa",
+   "Orchestre National de l'Opéra de Monte-Carlo",
+   "Pittsburgh Symphony Orchestra",
+   "Royal Concertgebouw Orchestra",
+   "Rotterdam Philharmonic Orchestra",
+   "Edouard van Remoortel",
+   "Aldo Ceccato",
+   "André Previn",
+   "Bernard Haitink",
+   "Neeme Järvi",
+   "Edo de Waart"
+  ],
+  "tracktext": "Violin Concerto No. 3 in B minor  Allegro non troppo Andantino quasi allegretto Molto moderato e maestoso Le carnaval des animaux  Introduction et marche royale du lion Poules et coqs Hémiones (animaux véloces) Tortues L'éléphant Kangourous Aquarium Personnages à longues oreilles Le coucou au fond des bois Volières Pianistes Fossiles Le cygne Finale Danse macabre   Piano Concerto No. 2 in G minor  Andante sostenuto Allegro scherzando Presto Introduction et Rondo capriccioso   Le carnaval des animaux: Le cygne   Piano Concerto No. 4 in C minor  Allegro moderato Allegro vivace – Andante – Allegro Symphony No. 3 in C minor \"Organ\"  Adagio – Allegro moderato – Poco adagio Allegro moderato – Presto – Allegro moderato – Maestoso – Più allegro – Molto allegro ",
+  "year": 1994,
+  "yearInferred": false,
+  "recorded": "1961–1982",
+  "sound": "ADD",
+  "desc": "A Saint-Saëns sampler: the Carnival of the Animals, Danse macabre and the 'Organ' Symphony (Chorzempa/de Waart), with Szeryng in the Third Violin Concerto, Campanella and Davidovich in Piano Concertos Nos. 2 and 4, and Gendron's Swan.",
+  "back": true,
+  "ocr": "[Front]\nThe Best of\nSaint-Saëns\nincluding\nThe Swan\nCarnaval of the Animals\nDanse macabre\nSymphony No. 3\n\"Organ\"\n150 min.+\nSzeryng · Campanella\nOrchestre National\nde l'Opéra\nde Monte-Carlo\nCeccato\nVan Remoortel\nPittsburgh\nSymphony Orchestra\nPrevin · Davidovich\nRoyal Concertgebouw\nOrchestra\nJärvi · Haitink\nGendron · Chorzempa\nRotterdam\nPhilharmonic\nOrchestra\nDe Waart\n\n[Back]\nDigitally Remastered\nCamille Saint-Saëns\n1835-1921\nThe Best of Saint-Saëns\n442 608-2 ADD\nViolin Concerto No. 3 in B minor\nLe carnaval des animaux\nDanse macabre\nPiano Concerto No. 2 in G minor\nIntroduction et Rondo capriccioso\nLe carnaval des animaux: Le cygne\nPiano Concerto No. 4 in C minor\nSymphony No. 3 in C minor «Organ»\nTotal playing-time: 2.31'44\"\n℗ 1961, 1963, 1970, 1977, 1981, 1982\nThis compilation ℗ 1994 Philips Classics Productions\nDigitalised by Bitstream\n© 1994 Philips Classics Productions\nManufactured and Marketed by PolyGram Classics & Jazz.\nPrinted in U.S.A.\nHenryk Szeryng/Herman Krebbers/Bella Davidovich/Michele Campanella\nMaurice Gendron/Daniel Chorzempa\nOrchestre National de l'Opéra de Monte-Carlo/Pittsburgh Symphony Orchestra\nRoyal Concertgebouw Orchestra/Rotterdam Philharmonic Orchestra\nEdouard van Remoortel/Aldo Ceccato/André Previn/Bernard Haitink\nNeeme Järvi/Edo de Waart"
  },
  {
   "id": "442611-2",
@@ -8774,6 +10923,67 @@ window.ALBUMS = [
   "desc": "The first three Tchaikovsky symphonies, 'Winter Daydreams', 'Little Russian' and 'Polish', with Francesca da Rimini — completing Markevitch's LSO cycle.",
   "back": false,
   "ocr": "[Front]\nTchaikovsky\n145min.+\nSymphonies\nLondon Symphony\nOrchestra\nNos.1-3\nIgorMarkevitch\nincluding\n\"Little Russian\nFrancesca da Rimini"
+ },
+ {
+  "id": "446151-2",
+  "title": "Il Trovatore",
+  "composers": [
+   "Giuseppe Verdi"
+  ],
+  "performers": [
+   "Katia Ricciarelli",
+   "José Carreras",
+   "Stefania Toczyska",
+   "Yuri Masurok",
+   "Robert Lloyd",
+   "Orchestra and Chorus of the Royal Opera House, Covent Garden",
+   "Sir Colin Davis"
+  ],
+  "instruments": [
+   "Voice",
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Opera",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "note": "Parts 1 & 2"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "note": "Parts 3 & 4"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Katia Ricciarelli (Leonora)",
+   "José Carreras (Manrico)",
+   "Yuri Masurok (Il conte di Luna)",
+   "Stefania Toczyska (Azucena)",
+   "Robert Lloyd (Ferrando)",
+   "Phyllis Cannan (Ines)",
+   "Robin Leggate (Ruiz)",
+   "John Treleaven (Un messo)",
+   "Roderick Earle (Un vecchio zingaro)",
+   "Orchestra and Chorus of the Royal Opera House, Covent Garden",
+   "Sir Colin Davis"
+  ],
+  "tracktext": " Parts 1 & 2  Parts 3 & 4 ",
+  "year": 1995,
+  "yearInferred": false,
+  "recorded": "1981",
+  "sound": "DDD",
+  "desc": "Sir Colin Davis's 1981 Covent Garden Trovatore, with Carreras as Manrico and Ricciarelli as Leonora.",
+  "back": true,
+  "ocr": "[Front]\nVerdi\nIl Trovatore\n125 min.+\nKatia Ricciarelli\nJosé Carreras\nStefania Toczyska\nYuri Masurok\nOrchestra and Chorus of the Royal Opera House, Covent Garden\nSir Colin Davis\n\n[Back]\nDigital Recording\nGiuseppe Verdi\n1813-1901\nIl Trovatore\n446 151-2 PM2 DDD\nDramma in quattro parti · Opera in four parts\nLibretto: Salvatore Cammarano, Leone Emanuele Bardare\nafter Antonio García Gutiérrez\nParts 1 & 2\nParts 3 & 4\nLeonora: KATIA RICCIARELLI\nManrico: JOSÉ CARRERAS\nIl conte di Luna: YURI MASUROK\nAzucena: STEFANIA TOCZYSKA\nFerrando: ROBERT LLOYD\nInes: PHYLLIS CANNAN\nRuiz: ROBIN LEGGATE\nUn messo: JOHN TRELEAVEN\nUn vecchio zingaro: RODERICK EARLE\nTotal playing-time: 2.08'59\"\n℗ 1981\nPhilips Classics Productions\n© 1995 Philips Classics Productions\nOrchestra and Chorus of the Royal Opera House, Covent Garden\nSir Colin Davis"
  },
  {
   "id": "446154-2",
@@ -9767,6 +11977,82 @@ window.ALBUMS = [
   "ocr": "[Front]\nassic\nBrahms\n130 min.+\nThe Complete\nBerlinPhilharmonic\nOctet\nQuintets\nWernerHaas\nincluding\nThe Clarinet Quintet\nThe Piano Quintet"
  },
  {
+  "id": "446175-2",
+  "title": "The Creation · St Nicholas Mass · Little Organ Mass",
+  "composers": [
+   "Joseph Haydn"
+  ],
+  "performers": [
+   "Agnes Giebel",
+   "Waldemar Kmentt",
+   "Gottlob Frick",
+   "Chor und Orchester des Bayerischen Rundfunks",
+   "Eugen Jochum",
+   "Vienna Boys' Choir",
+   "Chorus Viennensis",
+   "Wiener Dom-Orchester",
+   "Hermann Furthmoser",
+   "Ferdinand Grossmann",
+   "Rudolf Resch",
+   "Alois Buchbauer",
+   "Josef Boehm"
+  ],
+  "instruments": [
+   "Voice",
+   "Choir",
+   "Orchestra",
+   "Organ"
+  ],
+  "genre": "Oratorio",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "note": "Missa brevis Sti. Joannis de Deo, H. XXII No. 7 «Kleine Orgelmesse»"
+     },
+     {
+      "note": "Die Schöpfung, H. XXI No. 2 — Part One / Part Two (Nos. 1–19)"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "note": "Die Schöpfung — Part Two (concl.) / Part Three (Nos. 20–34)"
+     },
+     {
+      "note": "Missa Sti. Nicolai, H. XXII No. 6 «Nicolaimesse»"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Agnes Giebel (Gabriel / Eva)",
+   "Waldemar Kmentt (Uriel)",
+   "Gottlob Frick (Raphael / Adam)",
+   "Chor und Orchester des Bayerischen Rundfunks",
+   "Eugen Jochum",
+   "Rudolf Resch, tenor (H. XXII No. 6)",
+   "Alois Buchbauer, bass (H. XXII No. 6)",
+   "Josef Boehm, organ",
+   "Vienna Boys' Choir",
+   "Chorus Viennensis",
+   "Wiener Dom-Orchester",
+   "Ferdinand Grossmann (H. XXII No. 7)",
+   "Hermann Furthmoser (H. XXII No. 6)"
+  ],
+  "tracktext": " Missa brevis Sti. Joannis de Deo, H. XXII No. 7 «Kleine Orgelmesse»  Die Schöpfung, H. XXI No. 2 — Part One / Part Two (Nos. 1–19)  Die Schöpfung — Part Two (concl.) / Part Three (Nos. 20–34)  Missa Sti. Nicolai, H. XXII No. 6 «Nicolaimesse» ",
+  "year": 1995,
+  "yearInferred": false,
+  "recorded": "1964, 1966",
+  "sound": "ADD",
+  "desc": "Eugen Jochum's Bavarian Radio Creation (sung in German) with Giebel, Kmentt and Frick, coupled with two Haydn masses from the Vienna Boys' Choir.",
+  "back": true,
+  "ocr": "[Front]\nHaydn\nThe Creation\nSt Nicholas Mass\nLittle Organ Mass\n155 min.+\nAgnes Giebel\nWaldemar Kmentt\nGottlob Frick\nOrchestra and Chorus of the Bavarian Radio\nEugen Jochum\nVienna Boys' Choir\nChorus Viennensis\nHermann Furthmoser\nWiener Dom-Orchester\nFerdinand Grossmann\n\n[Back]\nDigitally Remastered\nJoseph Haydn\n1732-1809\nDie Schöpfung\nThe Creation · La Création (Sung in German)\n446 175-2 PM2 ADD\nMissa brevis Sti. Joannis de Deo, H. XXII No. 7 «Kleine Orgelmesse»\nDie Schöpfung, H. XXI No. 2\nOratorium in drei Teilen\nPart One / Part Two (Nos. 1-19)\nPart Two (concl.) / Part Three (Nos. 20-34)\nMissa Sti. Nicolai, H. XXII No. 6 «Nicolaimesse»\nRudolf Resch tenor (H. XXII No. 6)\nAlois Buchbauer bass (H. XXII No. 6)\nJosef Boehm organ (H. XXII Nos. 6, 7)\nVienna Boys Choir (H. XXII Nos. 6, 7)\nChorus Viennensis (H. XXII Nos. 6, 7)\nWiener Dom-Orchester (H. XXII Nos. 6, 7)\nFerdinand Grossmann (H. XXII No. 7)\nHermann Furthmoser (H. XXII No. 6)\nDie Schöpfung:\nGabriel / Eva: Agnes Giebel\nUriel: Waldemar Kmentt\nRaphael / Adam: Gottlob Frick\nChor und Orchester des Bayerischen Rundfunks\nEugen Jochum\nTotal playing-time: 2.37'10\"\n℗ 1964, 1966\nThis compilation ℗ 1995\nPhilips Classics Productions\nDigitalised by BITSTREAM (H. XXII Nos. 6, 7)\n© 1995 Philips Classics Productions"
+ },
+ {
   "id": "446521-2",
   "title": "The Complete Violin Sonatas Vol. 1 · Romances",
   "composers": [
@@ -10273,6 +12559,227 @@ window.ALBUMS = [
   "desc": "Rowicki's second volume of early Dvořák: Symphonies Nos. 4, 5 and 6, with the Hussite overture and the 'My Home' overture (1965–72).",
   "back": true,
   "ocr": "[Front]\nDvorak\n145 min.+\nThe Early Symphonies\nLondon Symphony\nOrchestra\nVol.2\nWitold Rowicki\nHussite Overture, Op. 67\nMy Country, Op. 62\n\n[Back]\nDigitally Pemastered\n446530-2\nDVORAK·THE EARLY SYMPHONIES, VOL. II·ROWICKI\n446 530-2\nAntonin Dvorak\n10\n1841-1904\nThe Early Symphonies, Vol. II\nSymphony No. 4 in D minor, Op. 13\nSymphony No. 6 in D, Op. 60\nSymphonie d-moll·en re mineur\nSymphonie D-dur·en re majeur\n1\n1.Allegro\n1.Allegro non tanto\nTotal playing-time: 2.29'11\"\n1\n2.Andante sostenuto e molto cantabile\n2.Adagio\n3. Scherzo. Allegro feroce\n3.Scherzo.Furiant:Presto\n1965,1967,1971,1972\nDVORAK·THE EARLY SYMPHONIES,VOL. 1I·ROWICKI\n3\nThis compilation@1995\n4.Finale. Allegro con brio\n4.Finale.Allgro con spirito\n4\nPhilips Classics Productions\nHusitska (Hussite)\nSymphony No. 5 in F, Op. 76 (24)\nSymphonie F-dur·en fa majeur\n(Die Hussiten)\n5\n1. Allegro, ma non troppo\nDramatic Overture, Op.67\n6\n2.Andante con moto\nDramatische Ouvertire\n7\n3. Andante con moto - Allegro scherzando\nOuverture dramatique\n4. Allegro molto\n Domov muj (My Country)\n(Mein Heim)·(Mon pays natal)\nOverture, Op.62\n1995PhilipsClassicsProductions\nPrinted in Germany\nOuvertire·Ouverture\nImprime en Allemagne\nMade in Germany\n446530-2\nLondon Symphony Orchestra\nWitold Rowicki"
+ },
+ {
+  "id": "446533-2",
+  "title": "The 4 Orchestral Suites · The Violin Concertos",
+  "composers": [
+   "J. S. Bach"
+  ],
+  "performers": [
+   "Henryk Szeryng",
+   "Maurice Hasson",
+   "William Bennett",
+   "Sir Neville Marriner",
+   "Academy of St Martin in the Fields"
+  ],
+  "instruments": [
+   "Orchestra",
+   "Violin",
+   "Flute"
+  ],
+  "genre": "Orchestral",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Suite No. 1 in C, BWV 1066",
+      "tracks": [
+       [
+        1,
+        "Ouverture"
+       ],
+       [
+        2,
+        "Courante"
+       ],
+       [
+        3,
+        "Gavotte I-II"
+       ],
+       [
+        4,
+        "Forlane"
+       ],
+       [
+        5,
+        "Menuet I-II"
+       ],
+       [
+        6,
+        "Bourrée I-II"
+       ],
+       [
+        7,
+        "Passepied I-II"
+       ]
+      ],
+      "range": "1–7"
+     },
+     {
+      "title": "Suite No. 2 in B minor, BWV 1067",
+      "tracks": [
+       [
+        8,
+        "Ouverture"
+       ],
+       [
+        9,
+        "Rondeau"
+       ],
+       [
+        10,
+        "Sarabande"
+       ],
+       [
+        11,
+        "Bourrée I-II"
+       ],
+       [
+        12,
+        "Polonaise"
+       ],
+       [
+        13,
+        "Menuet"
+       ],
+       [
+        14,
+        "Badinerie"
+       ]
+      ],
+      "range": "8–14"
+     },
+     {
+      "title": "Violin Concerto in A minor, BWV 1041",
+      "tracks": [
+       [
+        15,
+        "(Allegro moderato)"
+       ],
+       [
+        16,
+        "Andante"
+       ],
+       [
+        17,
+        "Allegro assai"
+       ]
+      ],
+      "range": "15–17"
+     },
+     {
+      "title": "Violin Concerto in E, BWV 1042",
+      "tracks": [
+       [
+        18,
+        "Allegro"
+       ],
+       [
+        19,
+        "Adagio"
+       ],
+       [
+        20,
+        "Allegro assai"
+       ]
+      ],
+      "range": "18–20"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Suite No. 3 in D, BWV 1068",
+      "tracks": [
+       [
+        1,
+        "Ouverture"
+       ],
+       [
+        2,
+        "Air"
+       ],
+       [
+        3,
+        "Gavotte I-II"
+       ],
+       [
+        4,
+        "Bourrée"
+       ],
+       [
+        5,
+        "Gigue"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Suite No. 4 in D, BWV 1069",
+      "tracks": [
+       [
+        6,
+        "Ouverture"
+       ],
+       [
+        7,
+        "Bourrée I-II"
+       ],
+       [
+        8,
+        "Gavotte"
+       ],
+       [
+        9,
+        "Menuet I-II"
+       ],
+       [
+        10,
+        "Réjouissance"
+       ]
+      ],
+      "range": "6–10"
+     },
+     {
+      "title": "Concerto for two Violins in D minor, BWV 1043",
+      "tracks": [
+       [
+        11,
+        "Vivace"
+       ],
+       [
+        12,
+        "Largo, ma non tanto"
+       ],
+       [
+        13,
+        "Allegro"
+       ]
+      ],
+      "range": "11–13"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Henryk Szeryng",
+   "Maurice Hasson",
+   "William Bennett",
+   "Academy of St Martin in the Fields",
+   "Sir Neville Marriner"
+  ],
+  "tracktext": "Suite No. 1 in C, BWV 1066  Ouverture Courante Gavotte I-II Forlane Menuet I-II Bourrée I-II Passepied I-II Suite No. 2 in B minor, BWV 1067  Ouverture Rondeau Sarabande Bourrée I-II Polonaise Menuet Badinerie Violin Concerto in A minor, BWV 1041  (Allegro moderato) Andante Allegro assai Violin Concerto in E, BWV 1042  Allegro Adagio Allegro assai Suite No. 3 in D, BWV 1068  Ouverture Air Gavotte I-II Bourrée Gigue Suite No. 4 in D, BWV 1069  Ouverture Bourrée I-II Gavotte Menuet I-II Réjouissance Concerto for two Violins in D minor, BWV 1043  Vivace Largo, ma non tanto Allegro ",
+  "year": 1995,
+  "yearInferred": false,
+  "recorded": "1976–1978",
+  "sound": "ADD",
+  "desc": "Sir Neville Marriner's second Academy set of the four Orchestral Suites (William Bennett in the B minor's flute part), coupled with Henryk Szeryng in the two solo violin concertos and the Double Concerto with Maurice Hasson.",
+  "back": true,
+  "ocr": "[Front]\nBach\nThe 4 Orchestral Suites\nThe Violin Concertos\n130 min.+\nHenryk Szeryng\nMaurice Hasson\nAcademy of St\nMartin in the Fields\nSir Neville Marriner\n\n[Back]\nDigitally Remastered\nJohann Sebastian Bach\n1685-1750\nThe 4 Orchestral Suites · The Violin Concertos\n446 533-2 ADD\nSuite No. 1 in C, BWV 1066\nSuite No. 2 in B minor, BWV 1067\nViolin Concerto in A minor, BWV 1041\nViolin Concerto in E, BWV 1042\nSuite No. 3 in D, BWV 1068\nSuite No. 4 in D, BWV 1069\nConcerto for two Violins in D minor BWV 1043\nTotal playing-time: 2.14'01\"\n℗ 1976, 1978\nThis compilation ℗ 1995 Philips Classics Productions\n© 1995 Philips Classics Productions\nPrinted in Germany\nHenryk Szeryng · Maurice Hasson · William Bennett\nAcademy of St Martin in the Fields · Sir Neville Marriner"
  },
  {
   "id": "446536-2",
@@ -10848,7 +13355,32 @@ window.ALBUMS = [
   "sound": "ADD",
   "desc": "Ton Koopman directs Haydn's keyboard concertos, divertimenti and concertini from the harpsichord with his period ensemble Musica Antiqua Amsterdam (1980–82).",
   "back": true,
-  "ocr": "[Front]\nHaydn\n155 min.+\nLes concertos\nMusica Antiqua\npour clavecin\nAmsterdam\nDivertimenti\nTon Koopman\nConcertini\n\n[Back]\nRemastered\n446 542-2\n32PM2\nPHILIPS·446542-2\nDIGITAL\nJoseph Haydn\n1732-1809\nJoseph Haydn\nComplete Harpsichord Concertos\nConcerto in F,\nConcerto (Divertimento)\n2.Menuetto-Trio-\nHob.XVIII:3\nin G, Hob.XIV:13\nMenuetto\n 1. Allegro\n[ 1. Allegro moderato\n[ 3. Allegro di molto\n[2 2. Largo cantabile\n[ 2. Adagio\nConcertino in F,\n③3. Presto\n[3.Finale.Presto\nHob.XIV:F2\nComplete Harpsichord Concertos\nComplete Harpsichord Concertos\nConcerto in G,\n31. Moderato\nTotal playing-time: 2.37'51\"\nHob.XVIII:4\n②Concertoin D,\n 2. Adagio\n1. Allegro moderato\nHob.XVIII:11\n 3. Allegro assai\n1980,1982\n[2. Adagio cantabile\n1.Vivace\nThis compilation1995\n9\nDivertimento in C,\n3. Rondo. Presto\n2 2. Un poco adagio\nPhilipsClassicsProductions\nHob.XIV:8\n3.Rondo all'Ungherese\nConcerto in F,\n 1. Allegro moderato\nCD1:tracks1-3,13,14\nHob.XVI1I:6\nConcertino in C,\n2.Menuet-Trio-Menuet\nCD2:tracks13-24\n4\ndigitalisedbyBITSTREAM\n5\n 1. Allegro moderato\nHob. XIV:11\n[3. Finale\n6\n2. Largo\n1. Moderato\nDivertimento in F,\n3. Presto\n[ 2. Adagio\n4\nHob. XIV:9\n[ 3. Allegro\n4\nDivertimento in C,\n19\n1. Allegro\n9\nHob. XIV:7\nConcertino in C,\n2.Menuet-Trio-Menuet\n8\n10\n1. Allegro moderato\nHob. XIV:12\n21\n3. Allegro molto\n11\n2.Menuet\n7\n1.Moderato\nDivertimento in C,\n1995PhilipsClassicsProductions\n3.Finale. Presto\n2. Adagio\n12\n8\nHob.XIV:4\nPrinted in Germany\n3.Allegro\nDivertimento in C,\n9\n1.(Allegro moderato)\nImprime en Allemagne\nJoseph Haydn\nHob.XIV No.C2\nConcertino in C,\n23\n2.Menuet-Trio-Menuet\nMadein Germany\n[ 1. Allegro moderato\nHob.XIV:3\n24\n3.Finale\nPHILIPS·446542-2\n2.Menuet\n 1. Allegro moderato\nTon Koopman\nMusica Antiqua Amsterdam/Amsterdam Baroque Orchestra\nDIGITAL\nReinhard Goebel, Alda Stuurop, Charles Medlam\nOnperiodinstruments"
+  "ocr": "[Front]\nHaydn\n155 min.+\nLes concertos\nMusica Antiqua\npour clavecin\nAmsterdam\nDivertimenti\nTon Koopman\nConcertini\n\n[Back]\nRemastered\n446 542-2\n32PM2\nPHILIPS·446542-2\nDIGITAL\nJoseph Haydn\n1732-1809\nJoseph Haydn\nComplete Harpsichord Concertos\nConcerto in F,\nConcerto (Divertimento)\n2.Menuetto-Trio-\nHob.XVIII:3\nin G, Hob.XIV:13\nMenuetto\n 1. Allegro\n[ 1. Allegro moderato\n[ 3. Allegro di molto\n[2 2. Largo cantabile\n[ 2. Adagio\nConcertino in F,\n③3. Presto\n[3.Finale.Presto\nHob.XIV:F2\nComplete Harpsichord Concertos\nComplete Harpsichord Concertos\nConcerto in G,\n31. Moderato\nTotal playing-time: 2.37'51\"\nHob.XVIII:4\n②Concertoin D,\n 2. Adagio\n1. Allegro moderato\nHob.XVIII:11\n 3. Allegro assai\n1980,1982\n[2. Adagio cantabile\n1.Vivace\nThis compilation1995\n9\nDivertimento in C,\n3. Rondo. Presto\n2 2. Un poco adagio\nPhilipsClassicsProductions\nHob.XIV:8\n3.Rondo all'Ungherese\nConcerto in F,\n 1. Allegro moderato\nCD1:tracks1-3,13,14\nHob.XVI1I:6\nConcertino in C,\n2.Menuet-Trio-Menuet\nCD2:tracks13-24\n4\ndigitalisedbyBITSTREAM\n5\n 1. Allegro moderato\nHob. XIV:11\n[3. Finale\n6\n2. Largo\n1. Moderato\nDivertimento in F,\n3. Presto\n[ 2. Adagio\n4\nHob. XIV:9\n[ 3. Allegro\n4\nDivertimento in C,\n19\n1. Allegro\n9\nHob. XIV:7\nConcertino in C,\n2.Menuet-Trio-Menuet\n8\n10\n1. Allegro moderato\nHob. XIV:12\n21\n3. Allegro molto\n11\n2.Menuet\n7\n1.Moderato\nDivertimento in C,\n1995PhilipsClassicsProductions\n3.Finale. Presto\n2. Adagio\n12\n8\nHob.XIV:4\nPrinted in Germany\n3.Allegro\nDivertimento in C,\n9\n1.(Allegro moderato)\nImprime en Allemagne\nJoseph Haydn\nHob.XIV No.C2\nConcertino in C,\n23\n2.Menuet-Trio-Menuet\nMadein Germany\n[ 1. Allegro moderato\nHob.XIV:3\n24\n3.Finale\nPHILIPS·446542-2\n2.Menuet\n 1. Allegro moderato\nTon Koopman\nMusica Antiqua Amsterdam/Amsterdam Baroque Orchestra\nDIGITAL\nReinhard Goebel, Alda Stuurop, Charles Medlam\nOnperiodinstruments",
+  "pg": "925"
+ },
+ {
+  "id": "446545-2",
+  "title": "The Well-tempered Clavier, Book 1",
+  "composers": [
+   "J. S. Bach"
+  ],
+  "performers": [
+   "Friedrich Gulda"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Solo piano",
+  "tracks": [],
+  "credits": [],
+  "tracktext": "",
+  "year": 1995,
+  "yearInferred": true,
+  "recorded": "",
+  "sound": "ADD",
+  "desc": "Friedrich Gulda's crisp, clear-textured piano account of the 24 Preludes and Fugues of Book 1.",
+  "back": false,
+  "ocr": "[Front]\nBach\nThe Well-tempered\nClavier Bk 1\n120 min.+\nFriedrich Gulda"
  },
  {
   "id": "446548-2",
@@ -10936,6 +13468,153 @@ window.ALBUMS = [
   "desc": "Donizetti's bel canto tragedy with Montserrat Caballé, José Carreras and Samuel Ramey, conducted by Jesús López Cobos in a text restored to the original keys (1977).",
   "back": true,
   "ocr": "[Front]\nDonizetti\n140min.+\nLucia di Lammermoor\nMontserrat Caballe\nJose Carreras\nSamuel Ramey\nAmbrosian Opera\nChorus\nNewPhilharmonia\nOrchestra\nJesuis Lopez Cobos\n\n[Back]\nemasterea\n446551-2\n446551-20PM2\nDONIZETTI·LUCIA DI LAMMERMOOR·CABALLE·CARRERAS\nGaetano Donizetti\n1797-1848\nLucia di Lammermoor\nDramma tragico in tre atti·in three acts\nin drei Akten·en trois actes\nLibretto:Salvatore Cammarano\nda.after·nach·d'apres\nWalter Scott\nActs1&2\nTotal playing-time:2.2323\"\n②Acts 2（cont.）&3\n1977\nPhilips Classics Productions\n5\n5\nLucia:MONTSERRAT CABALLE\n9\nEdgardo:JOSE CARRERAS\n44\nArturo:CLAES H.AHNSJO\n8\nEnrico:VICENTE SARDINERO\nRaimondo:SAMUELRAMEY\n1995Philips Classics Productions\nAlisa:ANN MURRAY\nPrinted in Germany\nNormanno:VINCENZO BELLO\nImprime en Allemagne\nMade in Germany\n446551-2\nAmbrosian Opera Chorus·New Philharmonia Orchestra\nJesus Lopez Cobos"
+ },
+ {
+  "id": "446554-2",
+  "title": "The Best of Liszt",
+  "composers": [
+   "Franz Liszt"
+  ],
+  "performers": [
+   "Misha Dichter"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Solo piano",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Mephisto Waltz No. 1",
+      "tracks": [],
+      "range": "1"
+     },
+     {
+      "title": "Die Loreley",
+      "tracks": [],
+      "range": "2"
+     },
+     {
+      "title": "Hungarian Rhapsody No. 11 in A minor",
+      "tracks": [],
+      "range": "3"
+     },
+     {
+      "title": "Harmonies poétiques et religieuses: No. 7 Funérailles",
+      "tracks": [],
+      "range": "4"
+     },
+     {
+      "title": "Schwanengesang: No. 1 Liebesbotschaft",
+      "tracks": [],
+      "range": "5"
+     },
+     {
+      "title": "Années de pèlerinage, Première année: No. 4 Au bord d'une source",
+      "tracks": [],
+      "range": "6"
+     },
+     {
+      "title": "3 Études de concert: No. 3 Un sospiro",
+      "tracks": [],
+      "range": "7"
+     },
+     {
+      "title": "Liebestraum No. 3 in A flat",
+      "tracks": [],
+      "range": "8"
+     },
+     {
+      "title": "Études d'exécution transcendante: No. 3 in G sharp minor «La campanella»",
+      "tracks": [],
+      "range": "9"
+     },
+     {
+      "title": "Hungarian Rhapsody No. 12 in C sharp minor",
+      "tracks": [],
+      "range": "10"
+     },
+     {
+      "title": "3 Études de concert: No. 2 La leggierezza",
+      "tracks": [],
+      "range": "11"
+     },
+     {
+      "title": "Années de pèlerinage, Troisième année: No. 4 Les jeux d'eaux à la Villa d'Este",
+      "tracks": [],
+      "range": "12"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Hungarian Rhapsody No. 2 in C sharp minor",
+      "tracks": [],
+      "range": "1"
+     },
+     {
+      "title": "Fantasia on the Waltz from Gounod's «Faust»",
+      "tracks": [],
+      "range": "2"
+     },
+     {
+      "title": "Valse oubliée No. 1 in F sharp",
+      "tracks": [],
+      "range": "3"
+     },
+     {
+      "title": "Valse oubliée No. 2 in A flat",
+      "tracks": [],
+      "range": "4"
+     },
+     {
+      "title": "Hungarian Rhapsody No. 13 in A minor",
+      "tracks": [],
+      "range": "5"
+     },
+     {
+      "title": "Années de pèlerinage, Première année: No. 6 Vallée d'Obermann",
+      "tracks": [],
+      "range": "6"
+     },
+     {
+      "title": "Hungarian Rhapsody No. 14 in F minor",
+      "tracks": [],
+      "range": "7"
+     },
+     {
+      "title": "Années de pèlerinage, Première année: No. 7 Eglogue",
+      "tracks": [],
+      "range": "8"
+     },
+     {
+      "title": "Widmung (after Schumann)",
+      "tracks": [],
+      "range": "9"
+     },
+     {
+      "title": "Hungarian Rhapsody No. 6 in D flat",
+      "tracks": [],
+      "range": "10"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Misha Dichter"
+  ],
+  "tracktext": "Mephisto Waltz No. 1  Die Loreley  Hungarian Rhapsody No. 11 in A minor  Harmonies poétiques et religieuses: No. 7 Funérailles  Schwanengesang: No. 1 Liebesbotschaft  Années de pèlerinage, Première année: No. 4 Au bord d'une source  3 Études de concert: No. 3 Un sospiro  Liebestraum No. 3 in A flat  Études d'exécution transcendante: No. 3 in G sharp minor «La campanella»  Hungarian Rhapsody No. 12 in C sharp minor  3 Études de concert: No. 2 La leggierezza  Années de pèlerinage, Troisième année: No. 4 Les jeux d'eaux à la Villa d'Este  Hungarian Rhapsody No. 2 in C sharp minor  Fantasia on the Waltz from Gounod's «Faust»  Valse oubliée No. 1 in F sharp  Valse oubliée No. 2 in A flat  Hungarian Rhapsody No. 13 in A minor  Années de pèlerinage, Première année: No. 6 Vallée d'Obermann  Hungarian Rhapsody No. 14 in F minor  Années de pèlerinage, Première année: No. 7 Eglogue  Widmung (after Schumann)  Hungarian Rhapsody No. 6 in D flat  ",
+  "year": 1995,
+  "yearInferred": false,
+  "recorded": "1977, 1981",
+  "sound": "ADD",
+  "desc": "Misha Dichter's Liszt recital: Mephisto Waltz, La campanella, Liebestraum, Funérailles, six Hungarian Rhapsodies and the Faust Waltz paraphrase.",
+  "back": true,
+  "ocr": "[Front]\nThe Best of Liszt\nincluding\n\"Mephisto\" Waltz\nFunérailles · Liebestraum\nLa campanella · Hungarian\nRhapsodies Nos. 2, 6, 11-14\n145 min.+\nMisha Dichter\n\n[Back]\nDigitally Remastered\nFranz Liszt\n1811-1886\nThe Best of Liszt\n446 554-2 PM2 ADD\nMephisto Waltz No. 1\nDie Loreley\nHungarian Rhapsody No. 11 in A minor\nHarmonies poétiques et religieuses: No. 7 Funérailles\nSchwanengesang: No. 1 Liebesbotschaft\nAnnées de pèlerinage: Première année: No. 4 Au bord d'une source\n3 Etudes de concert: No. 3 Un sospiro\nLiebestraum No. 3 in A flat\nEtudes d'exécution transcendante: No. 3 in G sharp minor «La campanella»\nHungarian Rhapsody No. 12 in C sharp minor\n3 Etudes de concert: No. 2 La leggierezza\nAnnées de pèlerinage: Troisième année: No. 4 Les jeux d'eaux à la Villa d'Este\nHungarian Rhapsody No. 2 in C sharp minor\nFantasia on the Waltz from Gounod's «Faust»\nValse oubliée No. 1 in F sharp\nValse oubliée No. 2 in A flat\nHungarian Rhapsody No. 13 in A minor\nAnnées de pèlerinage: Première année: No. 6 Vallée d'Obermann\nHungarian Rhapsody No. 14 in F minor\nAnnées de pèlerinage: Première année: No. 7 Eglogue\nWidmung (after Schumann)\nHungarian Rhapsody No. 6 in D flat\nTotal playing-time: 2.30'27\"\n℗ 1977, 1981\nThis compilation ℗ 1995\nPhilips Classics Productions\nDigitalised by BITSTREAM\n© 1995 Philips Classics Productions\nMisha Dichter"
  },
  {
   "id": "446557-2",
@@ -11840,6 +14519,240 @@ window.ALBUMS = [
   "ocr": "[Front]\nBrahms\n150 min.+\nComplete Piano\nBeaux Arts Trio\nQuartets\nWalterTrampler\nPiano Trio in A, Op. posth.\n\n[Back]\nDigitallyRemastered\nBRAHMS·COMPLETE PIANO QUARTETS·BEAUX ARTSTRIO\n454017-2\n454017-2\nJohannes Brahms\n1833-1897\nComplete Piano Quartets\nPiano Quartet in G minor,Op.25\nPiano Quartet in A, Op.26\nKlavierquartett g-moll\nKlavierquartett A-dur\nQuatuor en sol mineur pour piano,violon,\nQuatuor en lamajeur pour piano,violon,\nalto et violoncelle\nalto et violoncelle\nTotal playing-time:2.32'52\"\nBRAHMS·COMPLETEPIANO QUARTETS·BEAUXARTSTRIO\n1.Allegro\n11.Allegro non troppo\n1967,1974\n22.Intermezzo.Allegro ma non troppo\n22.Poco adagio\nThis compilation1996\n33.Andante con moto\n33.Scherzo.Poco allegro\nPhilips Classics Productions\n44.Rondo alla Zingarese.Presto\n44.Finale.Allegro\nDigitalised by BITSTREAM\nPiano Quartet in C minor,Op.60\nPiano Trio in A, Op. Posth.\nKlavierquartett c-moll\nKlaviertrioA-dur\nQuatuoren utmineur pour piano,violon,\nTrio en la majeur pour piano,\nalto et violoncelle\nviolon et violoncelle\n5\n1.Allegro ma non troppo\n51.Moderato\n2. Scherzo.Allegro\n2.Vivace\n8\n3.Andante\n[3.Lento\n4.Finale.Allegro\n8\n4.Presto\n1996Philips ClassicsProductions\nPrinted in Germany\nImprime en Allemagne\nMade in Germany\nBEAUX ARTS TRIO:\nMenahem Pressler·Isidore Cohen (Op.25,26,60)\n454017-2\nDaniel Guilet (Op. posth.)·Bernard Greenhouse\nwith·mit·avec\nWalter Trampler"
  },
  {
+  "id": "454020-2",
+  "title": "The Best of the Ring",
+  "composers": [
+   "Richard Wagner"
+  ],
+  "performers": [
+   "Birgit Nilsson",
+   "Leonie Rysanek",
+   "Wolfgang Windgassen",
+   "James King",
+   "Theo Adam",
+   "Gustav Neidlinger",
+   "Josef Greindl",
+   "Gerd Nienstedt",
+   "Hermin Esser",
+   "Annelies Burmeister",
+   "Dorothea Siebert",
+   "Helga Dernesch",
+   "Ruth Hesse",
+   "Danica Mastilovic",
+   "Gertraud Hopf",
+   "Sieglinde Wagner",
+   "Liane Synek",
+   "Elisabeth Schärtel",
+   "Sona Cervena",
+   "Erwin Wohlfahrt",
+   "Orchester der Bayreuther Festspiele",
+   "Karl Böhm"
+  ],
+  "instruments": [
+   "Voice",
+   "Orchestra"
+  ],
+  "genre": "Opera",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Das Rheingold",
+      "tracks": [
+       [
+        1,
+        "Prelude"
+       ],
+       [
+        2,
+        "Weia! Waga! Woge, du Welle"
+       ],
+       [
+        3,
+        "Garstig glatter glitschriger Glimmer"
+       ],
+       [
+        4,
+        "Wallala! Leilaleia! Leialei!"
+       ],
+       [
+        5,
+        "Bin ich nun frei?"
+       ],
+       [
+        6,
+        "Schwüles Gedünst"
+       ],
+       [
+        7,
+        "Zur Burg führt die Brücke"
+       ],
+       [
+        8,
+        "Rheingold! Rheingold!"
+       ]
+      ],
+      "range": "1–8"
+     },
+     {
+      "title": "Die Walküre",
+      "tracks": [
+       [
+        9,
+        "Prelude"
+       ],
+       [
+        10,
+        "Winterstürme wichen dem Wonnemond"
+       ],
+       [
+        11,
+        "Wehwalt heißt du fürwahr? · Siegmund heiß ich"
+       ],
+       [
+        12,
+        "Vorspiel zum 2. Aufzug"
+       ],
+       [
+        13,
+        "Siegmund! Sieh auf mich"
+       ],
+       [
+        14,
+        "Du sahest der Walküre sehrenden Blick"
+       ],
+       [
+        15,
+        "Hojotoho! Heiaha!"
+       ]
+      ],
+      "range": "9–15"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Die Walküre (cont.)",
+      "tracks": [
+       [
+        1,
+        "Leb wohl, du kühnes, herrliches Kind"
+       ],
+       [
+        2,
+        "Loge, hör! Lausche hieher!"
+       ]
+      ],
+      "range": "1–2"
+     },
+     {
+      "title": "Siegfried",
+      "tracks": [
+       [
+        3,
+        "Hoho! Hoho! Hohei!"
+       ],
+       [
+        4,
+        "Den der Bruder schuf"
+       ],
+       [
+        5,
+        "Aber, wie sah meine Mutter wohl aus?"
+       ],
+       [
+        6,
+        "Du holdes Vöglein"
+       ],
+       [
+        7,
+        "Es schweigt und lauscht"
+       ],
+       [
+        8,
+        "Siegfrieds Hornruf"
+       ],
+       [
+        9,
+        "Ewig war ich, ewig bin ich"
+       ]
+      ],
+      "range": "3–9"
+     },
+     {
+      "title": "Götterdämmerung",
+      "tracks": [
+       [
+        10,
+        "Orchestral Interlude (Siegfried's Journey to the Rhine)"
+       ],
+       [
+        11,
+        "Brünnhilde, heilige Braut"
+       ],
+       [
+        12,
+        "Orchestral Interlude: Funeral March"
+       ],
+       [
+        13,
+        "Starke Scheite schichtet mir dort"
+       ],
+       [
+        14,
+        "Mein Erbe nun nehm' ich zu eigen"
+       ],
+       [
+        15,
+        "Grane, mein Roß, sei mir gegrüßt"
+       ],
+       [
+        16,
+        "Zurück vom Ring"
+       ]
+      ],
+      "range": "10–16"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Theo Adam",
+   "Gerd Nienstedt",
+   "Hermin Esser",
+   "Wolfgang Windgassen",
+   "Gustav Neidlinger",
+   "Annelies Burmeister",
+   "Dorothea Siebert",
+   "Helga Dernesch",
+   "Ruth Hesse",
+   "James King",
+   "Leonie Rysanek",
+   "Birgit Nilsson",
+   "Danica Mastilovic",
+   "Gertraud Hopf",
+   "Sieglinde Wagner",
+   "Liane Synek",
+   "Elisabeth Schärtel",
+   "Sona Cervena",
+   "Erwin Wohlfahrt",
+   "Josef Greindl",
+   "Orchester der Bayreuther Festspiele",
+   "Karl Böhm"
+  ],
+  "tracktext": "Das Rheingold  Prelude Weia! Waga! Woge, du Welle Garstig glatter glitschriger Glimmer Wallala! Leilaleia! Leialei! Bin ich nun frei? Schwüles Gedünst Zur Burg führt die Brücke Rheingold! Rheingold! Die Walküre  Prelude Winterstürme wichen dem Wonnemond Wehwalt heißt du fürwahr? · Siegmund heiß ich Vorspiel zum 2. Aufzug Siegmund! Sieh auf mich Du sahest der Walküre sehrenden Blick Hojotoho! Heiaha! Die Walküre (cont.)  Leb wohl, du kühnes, herrliches Kind Loge, hör! Lausche hieher! Siegfried  Hoho! Hoho! Hohei! Den der Bruder schuf Aber, wie sah meine Mutter wohl aus? Du holdes Vöglein Es schweigt und lauscht Siegfrieds Hornruf Ewig war ich, ewig bin ich Götterdämmerung  Orchestral Interlude (Siegfried's Journey to the Rhine) Brünnhilde, heilige Braut Orchestral Interlude: Funeral March Starke Scheite schichtet mir dort Mein Erbe nun nehm' ich zu eigen Grane, mein Roß, sei mir gegrüßt Zurück vom Ring ",
+  "year": 1996,
+  "yearInferred": false,
+  "recorded": "1973",
+  "sound": "ADD",
+  "desc": "Highlights from Karl Böhm's live 1966–67 Bayreuth Ring, with Nilsson's Brünnhilde, Windgassen's Siegfried and Theo Adam's Wotan.",
+  "back": true,
+  "ocr": "[Front]\nWagner\nThe Best of the Ring\n145 min.+\nBirgit Nilsson\nLeonie Rysanek\nWolfgang Windgassen\nJames King\nTheo Adam\nGustav Neidlinger\nJosef Greindl\nOrchester der Bayreuther Festspiele\nKarl Böhm\n\n[Back]\nDigitally Remastered\nRichard Wagner\n1813-1883\nThe Best of the Ring\nRecorded live at the Bayreuth Festival\n454 020-2 PM2 ADD\nDAS RHEINGOLD\nDIE WALKÜRE\nSIEGFRIED\nGÖTTERDÄMMERUNG\nTotal playing-time: 2.28'41\"\n℗ 1973\nThis compilation ℗ 1996\nPhilips Classics Productions\n© 1996 Philips Classics Productions\nTheo Adam/Gerd Nienstedt/Hermin Esser/Wolfgang Windgassen\nGustav Neidlinger/Annelies Burmeister/Dorothea Siebert\nHelga Dernesch/Ruth Hesse/James King/Leonie Rysanek/Birgit Nilsson\nTheo Adam/Danica Mastilovic/Helga Dernesch/Gertraud Hopf\nSieglinde Wagner/Liane Synek/Elisabeth Schärtel/Sona Cervena\nErwin Wohlfahrt/Josef Greindl\nOrchester der Bayreuther Festspiele · Karl Böhm"
+ },
+ {
   "id": "454023-2",
   "title": "Complete String Trios & Duos",
   "composers": [
@@ -12491,6 +15404,31 @@ window.ALBUMS = [
   "ocr": "[Front]\nThe Best\n155min.+\nSir Neville Marriner\nofHandel\nJaap Schroder\nJohn Eliot Gardiner\nSir Colin Davis\nRaymond Leppard\nLorin Maazel\nBernard Haitink\nIMusici\nJanetBaker\nAafje Heynis\nDaniel Chorzempa\nIdaPresti\nAlexandre Lagoya\nHeinz Holliger\nUrsula Holliger\nMaurice Gendron\nPeter Gallion\n\n[Back]\nemaslered\n454029.2\nTHEBEST OF HANDEL·MARRINER·LEPPARD·HAITINK\nGeorge FridericHandel\n454029-2\n1685-1759\nTheBest ofHandel\n2.Allegro\n[Affettuoo\nSolomon\n3.Sarabande.Largo\nCantabile\nArival of theQueen\n4.Allegro\nAndante algro\nAlla hornpipe\nof Sheba\nMessiah\nConcerto inBflat,\nDer MessiasLe Messie\n2Adagio e staccato\nHewas despised\nAllero-Andante-Allegro\nOp.4No.6\nAir.Andante\nTotal playing-time:2.36'35\"\nB-dur-en si bemolmajeur\nOthou that tellest\n Bourre.Allegro\n21.Andante allgro\ngood tidings toZion\nHornpipe.Allegro\n1961,1963,1965,1966,1971,\n5\n③2.Larghetto\nHallelujah\nMenuet.Pomposo\n1972,19719761985198\n3.Allegro moderato\nThis compilation1996\n②\nZadok thePriest\nPhilipsClassiesPrductions\n9\nConcerto grosso in C\nCoronation Anthem\n《Alexander'sFeast\nConcerto No.13in F\nC-dur·enutmajeur\n《TheCuckoo and the\nSerse\n寸\n[1.Allegro\nNightingales\n5\n2.Largo\nF-dur-en famajeur\n4\nKuckuck und Nachtigalls\nHercules\n9\n3.Allegro\nLarghetto-Allegro\nWhere shallI ly!\n8\n4.Andante non presto\n②Adagio\n③Allegro\nMusic for the\nChaconne in G\nLarghetto\nRoyal Fireworks\n1996Philips Classics Productions\nFugue inG\n2Ouverture.Grave\nPrintedin Germany\nAllegro inDminor\nAllegro\nImprime en Allemagne\nAndante allegro\nMade in Germany\nTHE BEST OFH\nConcerto No.3in\nWaterMusic\nBourree.Allegro\nGminor\nWassermusik\nLaPix.Largoalla Siciliana\n454029-2\ng-moll-en solmineur\nMenuet.Allegro\nLaRejouissance.Allegro\n1.Grave\nMenuet.Alegretto\nMenuet.Andante\nSirNevillMainerapSchrderJohnEliotGardiner/SirColinDavis/RaymondLeppard\nLorinMaazel/BernardHaitink/Musici/JanetBaker/AafeHeynis/DanielChrzempa\nIdaPresti/AlexndreLagoy/HeinzHollger/UrsulaHlliger/MauricGendron/PetrGallion"
  },
  {
+  "id": "454032-2",
+  "title": "The Complete Symphonies Vol. 1",
+  "composers": [
+   "Ludwig van Beethoven"
+  ],
+  "performers": [
+   "Kurt Masur",
+   "Gewandhausorchester Leipzig"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "tracks": [],
+  "credits": [],
+  "tracktext": "",
+  "year": 1997,
+  "yearInferred": true,
+  "recorded": "",
+  "sound": "",
+  "desc": "The first half of Kurt Masur's Leipzig Gewandhaus Beethoven cycle, including the 'Eroica'.",
+  "back": false,
+  "ocr": "[Front]\nBeethoven\nThe Complete\nSymphonies\nVol. 1\nincluding\n\"The Eroica\"\n145 min.+\nGewandhausorchester\nLeipzig\nKurt Masur"
+ },
+ {
   "id": "454035-2",
   "title": "The Complete Symphonies Vol. 2 incl. the Fifth & 'Pastoral'",
   "composers": [
@@ -12514,6 +15452,295 @@ window.ALBUMS = [
   "desc": "Kurt Masur and the Leipzig Gewandhaus, Vol. 2 of their 1970s Beethoven cycle, including the Fifth and 'Pastoral' symphonies.",
   "back": false,
   "ocr": "[Front]\nBeethoven\n140 min.+\nThe Complete\nGewandhausorchester\nLeipzig\nSymphonies\nVol.2\nKurt Masur\nincluding\nThe Fifth&\nthe“Pastoral'"
+ },
+ {
+  "id": "454038-2",
+  "title": "The Complete Symphonies Vol. 3 · Choral Symphony · Choral Fantasy · Overtures",
+  "composers": [
+   "Ludwig van Beethoven"
+  ],
+  "performers": [
+   "Gewandhausorchester Leipzig",
+   "Kurt Masur",
+   "Alfred Brendel",
+   "London Philharmonic Orchestra",
+   "Bernard Haitink",
+   "Anna Tomowa-Sintow",
+   "Annelies Burmeister",
+   "Peter Schreier",
+   "Theo Adam"
+  ],
+  "instruments": [
+   "Orchestra",
+   "Voice",
+   "Choir",
+   "Piano"
+  ],
+  "genre": "Symphony",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Symphony No. 9 in D minor, Op. 125 «Choral»",
+      "tracks": [
+       [
+        1,
+        "Allegro ma non troppo, un poco maestoso"
+       ],
+       [
+        2,
+        "Molto vivace"
+       ],
+       [
+        3,
+        "Adagio molto e cantabile"
+       ],
+       [
+        4,
+        "Presto"
+       ],
+       [
+        5,
+        "«O Freunde, nicht diese Töne!»"
+       ],
+       [
+        6,
+        "Allegro assai"
+       ],
+       [
+        7,
+        "Alla Marcia. Allegro vivace assai"
+       ],
+       [
+        8,
+        "Andante maestoso · Adagio non troppo ma divoto"
+       ],
+       [
+        9,
+        "Allegro energico, sempre ben marcato"
+       ],
+       [
+        10,
+        "Allegro ma non tanto"
+       ]
+      ],
+      "range": "1–10"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Fantasia in C minor, Op. 80, for piano, chorus and orchestra",
+      "tracks": [
+       [
+        1,
+        "Adagio"
+       ],
+       [
+        2,
+        "Finale: Allegro · Meno allegro · Allegro molto · Adagio ma non troppo · Marcia, assai vivace"
+       ],
+       [
+        3,
+        "Allegro · Allegretto ma non troppo (quasi Andante con moto) · Presto"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Overtures",
+      "tracks": [
+       [
+        4,
+        "Die Weihe des Hauses, Op. 124"
+       ],
+       [
+        5,
+        "«Leonore» No. 1, Op. 138"
+       ],
+       [
+        6,
+        "«Leonore» No. 2, Op. 72a"
+       ],
+       [
+        7,
+        "«Leonore» No. 3, Op. 72b"
+       ],
+       [
+        8,
+        "«Fidelio», Op. 72c"
+       ]
+      ],
+      "range": "4–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Anna Tomowa-Sintow",
+   "Annelies Burmeister",
+   "Peter Schreier",
+   "Theo Adam",
+   "Rundfunkchor Leipzig",
+   "Rundfunkchor Berlin",
+   "Kinderchor des Philharmonischen Chores Dresden",
+   "London Philharmonic Choir",
+   "Alfred Brendel",
+   "Gewandhausorchester Leipzig",
+   "Kurt Masur",
+   "London Philharmonic Orchestra",
+   "Bernard Haitink"
+  ],
+  "tracktext": "Symphony No. 9 in D minor, Op. 125 «Choral»  Allegro ma non troppo, un poco maestoso Molto vivace Adagio molto e cantabile Presto «O Freunde, nicht diese Töne!» Allegro assai Alla Marcia. Allegro vivace assai Andante maestoso · Adagio non troppo ma divoto Allegro energico, sempre ben marcato Allegro ma non tanto Fantasia in C minor, Op. 80, for piano, chorus and orchestra  Adagio Finale: Allegro · Meno allegro · Allegro molto · Adagio ma non troppo · Marcia, assai vivace Allegro · Allegretto ma non troppo (quasi Andante con moto) · Presto Overtures  Die Weihe des Hauses, Op. 124 «Leonore» No. 1, Op. 138 «Leonore» No. 2, Op. 72a «Leonore» No. 3, Op. 72b «Fidelio», Op. 72c ",
+  "year": 1996,
+  "yearInferred": false,
+  "recorded": "1975, 1977",
+  "sound": "ADD",
+  "desc": "Kurt Masur's Leipzig Ninth and Leonore overtures, paired with Brendel and Haitink in the Choral Fantasy.",
+  "back": true,
+  "ocr": "[Front]\nBeethoven\nThe Complete Symphonies Vol. 3\nincluding\nThe Choral Symphony\nThe Choral Fantasy\nOvertures\n140 min.+\nGewandhausorchester Leipzig\nKurt Masur\nAlfred Brendel\nLondon Philharmonic Orchestra\nBernard Haitink\n\n[Back]\nDigitally Remastered\nLudwig van Beethoven\n1770-1827\nThe Complete Symphonies, Vol. 3\n454 038-2 PM2 ADD\nSymphony No. 9 in D minor, Op. 125 «Choral»\nFantasia in C minor, Op. 80 for piano, chorus and orchestra (Text: Christoph Küffner)\nOvertures\nDie Weihe des Hauses, Op. 124\n«Leonore» No. 1, Op. 138\n«Leonore» No. 2, Op. 72a\n«Leonore» No. 3, Op. 72b\n«Fidelio», Op. 72c\nTotal playing-time: 2.23'18\"\n℗ 1975, 1977\nThis compilation ℗ 1996\nPhilips Classics Productions\n© 1996 Philips Classics Productions\nAnna Tomova Sintow/Annelies Burmeister/Peter Schreier/Theo Adam\nRundfunkchor Leipzig/Rundfunkchor Berlin/Kinderchor des Philharmonischen Chores Dresden/London Philharmonic Choir\nAlfred Brendel\nGewandhausorchester Leipzig · Kurt Masur\nLondon Philharmonic Orchestra · Bernard Haitink"
+ },
+ {
+  "id": "454244-2",
+  "title": "Favourite Works for Piano",
+  "composers": [
+   "W. A. Mozart"
+  ],
+  "performers": [
+   "Alfred Brendel"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Solo piano",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Sonata in A minor, KV 310",
+      "tracks": [
+       [
+        1,
+        "Allegro maestoso"
+       ],
+       [
+        2,
+        "Andante cantabile con espressione"
+       ],
+       [
+        3,
+        "Presto"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Fantasia in C minor, KV 475",
+      "tracks": [
+       [
+        4,
+        "Adagio – Allegro – Andantino – Più allegro – Tempo I"
+       ]
+      ],
+      "range": "4"
+     },
+     {
+      "title": "Sonata in C minor, KV 457",
+      "tracks": [
+       [
+        5,
+        "Molto allegro"
+       ],
+       [
+        6,
+        "Adagio"
+       ],
+       [
+        7,
+        "Allegro assai"
+       ]
+      ],
+      "range": "5–7"
+     },
+     {
+      "title": "Sonata in B flat, KV 333",
+      "tracks": [
+       [
+        8,
+        "Allegro"
+       ],
+       [
+        9,
+        "Andante cantabile"
+       ],
+       [
+        10,
+        "Allegretto grazioso"
+       ]
+      ],
+      "range": "8–10"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Sonata in A, KV 331",
+      "tracks": [
+       [
+        1,
+        "Tema con variazioni"
+       ],
+       [
+        2,
+        "Menuetto"
+       ],
+       [
+        3,
+        "Alla turca: Allegretto"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Adagio in B minor, KV 540",
+      "tracks": [],
+      "range": "4"
+     },
+     {
+      "title": "Nine Variations in D on a Minuet by Jean-Pierre Duport, KV 573",
+      "tracks": [],
+      "range": "5"
+     },
+     {
+      "title": "Rondo in A minor, KV 511",
+      "tracks": [
+       [
+        6,
+        "Andante"
+       ]
+      ],
+      "range": "6"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Alfred Brendel"
+  ],
+  "tracktext": "Sonata in A minor, KV 310  Allegro maestoso Andante cantabile con espressione Presto Fantasia in C minor, KV 475  Adagio – Allegro – Andantino – Più allegro – Tempo I Sonata in C minor, KV 457  Molto allegro Adagio Allegro assai Sonata in B flat, KV 333  Allegro Andante cantabile Allegretto grazioso Sonata in A, KV 331  Tema con variazioni Menuetto Alla turca: Allegretto Adagio in B minor, KV 540   Nine Variations in D on a Minuet by Jean-Pierre Duport, KV 573   Rondo in A minor, KV 511  Andante ",
+  "year": 1996,
+  "yearInferred": false,
+  "recorded": "1975–1992",
+  "sound": "ADD/DDD",
+  "desc": "Alfred Brendel in four Mozart sonatas — including the A major with the 'Rondo alla turca' and the dramatic C minor paired with its Fantasia K. 475 — plus the Adagio K. 540, Rondo K. 511 and Duport Variations.",
+  "back": true,
+  "ocr": "[Front]\nMozart\nFavourite Works\nfor Piano\nincluding\nRondo alla turca &\nDuport Variations\n130 min.+\nAlfred Brendel\n\n[Back]\nDigitally Remastered\nWolfgang Amadeus Mozart\n1756-1791\nFavourite Works for Piano\n454 244-2 ADD / DDD\nSonata in A minor, KV 310\nFantasia in C minor, KV 475\nSonata in C minor, KV 457\nSonata in B flat, KV 333\nSonata in A, KV 331\nAdagio in B minor, KV 540\nNine Variations in D on a Minuet by Jean-Pierre Duport, KV 573\nRondo in A minor, KV 511\nTotal playing-time: 2.12'56\"\n℗ 1975, 1985, 1990, 1992\nThis compilation ℗ 1996 Philips Classics Productions\nCD 1: Tracks 1-7 digital\nCD 2: Tracks 5,6 digital\nAlfred Brendel"
  },
  {
   "id": "454247-2",
@@ -13305,6 +16532,32 @@ window.ALBUMS = [
   "desc": "Severino Gazzelloni, the great Italian flautist, in Vivaldi's flute concertos — including Op. 10 'La tempesta di mare', 'La notte' and 'Il gardellino' — with I Musici.",
   "back": true,
   "ocr": "[Front]\nVivaldi\n150 min.+\nComplete Flute\nSeverino Gazzelloni\nConcertos\nIMusici\n\n[Back]\nDigitally Remastered\n454256-2\nVIVALDI·COMPLETEFLUTE CONCERTOS\nAntonio Vivaldi\n454256-2\n1678-1741\nComplete Flute Concertos\nOinF,\ninF,\nin C minor,\nOp.10 No.1,RV 433\nOp.10No.5,RV 434\nRV441\n《La tempesta di mare》\n1.Allegro ma non tanto\n1.Allegro non molto\n16\n7\n1.Allegro\n2.Largo cantabile\n8\n2.Largo\n2.Largo\n183.Allegro\n6\n3.(Allegro)\n3.Presto\ninG,\ninG,RV438\nin G minor,\n101.Allegro\nTotal playing-time: 2.32'47”\nOp.10 No.6,RV 437\n1.Allegro\n2.Andante\nOp.10No.2,RV 439\n19\n2.Largo\n123.Allegro\n1964,1968,1974\n《La notte》\n21\n3.Allegro\nThis compilation  1996\n1.Largo\nin A minor,RV 108\ninG,RV436\nPhilips Classics Productions\n2.Fantasmi.Presto\n131.Allegro\n3.Largo\n1.Allegro\n142.Largo\nCD2:Tracks19-21 digitalisedby\n4.Presto\n23\n2.Largo\n153.Allegro\nBITSTREAM\n8\n5.1l sonno. Largo\n24\n3.Allegro\nVIVALDI·COMPLETEFLUTECONCERTOS\ninC,RV533\n9\n6.Allegro\nin D,RV427\nfor 2 flutes\ninD,\n1.Allegro\n5\n25\n61.Allegro molto\n2.Largo\nOp.10 No.3,RV 428\n26\n172.Largo\n《ll gardellino》\n[273.(Allegro)\n183.Allegro\n8\n10\n1. Allegro\n②in A minor,RV 440\nin A minor,\n11\n2.Cantabile\n12\n3.Allegro\n1.Allegro non molto\nRV445\n1996Philips ClassicsProductions\n2.Larghetto\nfor flautino\nPrinted in Germany\ninG,\n33.Allegro\n19\n1.Allegro\nImprime en Allemagne\nOp.10 No.4,RV 435\nin D,RV429\n2.Larghetto\nMade in Germany\n13\n1. Allegro\n213.Allegro\n4\n1. Allegro\n14\n2.Largo\n153.Allegro\n5\n2.Andante\n454256-2\n6\n3.Allegro\nSeverino Gazzelloni\nI Musici"
+ },
+ {
+  "id": "454259-2",
+  "title": "Complete Piano Trios",
+  "composers": [
+   "Antonín Dvořák"
+  ],
+  "performers": [
+   "Beaux Arts Trio"
+  ],
+  "instruments": [
+   "Violin",
+   "Cello",
+   "Piano"
+  ],
+  "genre": "Chamber",
+  "tracks": [],
+  "credits": [],
+  "tracktext": "",
+  "year": 1997,
+  "yearInferred": true,
+  "recorded": "",
+  "sound": "",
+  "desc": "The Beaux Arts Trio in all four of Dvořák's piano trios, including the 'Dumky'.",
+  "back": false,
+  "ocr": "[Front]\nDvořák\nComplete Piano Trios\nincluding\nTrio \"Dumky\"\nBeaux Arts Trio"
  },
  {
   "id": "454262-2",
@@ -14378,6 +17631,45 @@ window.ALBUMS = [
   "desc": "Liszt's operatic paraphrases and transcriptions — Faust Waltz, Eugene Onegin Polonaise, Wagner from Holländer, Lohengrin and Parsifal, Schumann's Widmung, the Réminiscences de Norma and five Verdi paraphrases — from Arrau, Campanella, Dichter, Kocsis and Uninsky.",
   "back": true,
   "ocr": "[Front]\nLiszt\n120 min +\nThe Great\nTranscriptions\nClaudio Arrau\nMichele\nCampanella\nMisha Dichter\nZoltan Kocsis\nAlexander Uninsky\n\n[Back]\nDigitallyPoemastered\nLISZT·THE GREATTRANSCRIPTIONS\n456052-2\nFranz Liszt\n456052-2\n1811-1886\nADID\nThe Great Transcriptions\nWaltz from Gounod's 《Faust>\nPolonaise from Tchaikovsky's 《Eugene Onegin>\nIllustration No. 2 (Les patineurs) from Meyerbeer's 《Le prophete>\nSpinning Chorus from Wagner's 《Der fliegende Hollander》\nTotal playing-time: 2.04'41\"\n5\nElsa's Bridal Procession from Wagner's 《Lohengrin>\n1972,1973,1981,1982,1997\n6\nMarch from Wagner's Parsifal\nThis compilation  1997\nWidmung (after Schumann)\nPhilips Classics Productions\nCD1:Tracks5,6digital\n2894560522\nTracks1-4&7digitalised\nby BITSTREAM\nReminiscences de Norma (Bellini)\nLISZT·THEGREATTRANSCRIPTIONS\nRigoletto\nErnani\n3\nIlTrovatore:Miserere\nI Lombardi:Salve Maria de Jerusalem\n1997 PhilipsClassicsProductions\nAida:Danza sacra e duetto final\nPrinted in Germany\nDon Carlo: Coro di festa e marcia funebre\nImprime en Allemagne\nMade in Germany\n456052-2\nClaudio Arrau·Michele Campanella\nMisha Dichter· Zoltan Kocsis·Alexander Uninsky"
+ },
+ {
+  "id": "456055-2",
+  "title": "The Complete Quintets Vol. 1",
+  "composers": [
+   "W. A. Mozart"
+  ],
+  "performers": [
+   "Arthur Grumiaux",
+   "Arpad Gérecz",
+   "Georges Janzer",
+   "Max Lesueur",
+   "Eva Czako",
+   "Timothy Brown",
+   "Academy of St Martin in the Fields Chamber Ensemble",
+   "George Pieterson",
+   "Edo de Waart",
+   "Ingrid Haebler",
+   "Bamberg Wind Quintet"
+  ],
+  "instruments": [
+   "String quartet",
+   "Viola",
+   "Horn",
+   "Clarinet",
+   "Piano",
+   "Oboe"
+  ],
+  "genre": "Chamber",
+  "tracks": [],
+  "credits": [],
+  "tracktext": "",
+  "year": 1997,
+  "yearInferred": true,
+  "recorded": "",
+  "sound": "ADD",
+  "desc": "Mozart quintets for strings, horn, clarinet and piano & winds: Grumiaux's ensemble, the ASMF Chamber Ensemble, Ingrid Haebler with the Bamberg Wind Quintet.",
+  "back": false,
+  "ocr": "[Front]\nMozart\nThe Complete Quintets\nVol. 1\n125 min +\nArthur Grumiaux\nArpad Gérecz\nGeorges Janzer\nMax Lesueur\nEva Czako\nTimothy Brown\nAcademy of St Martin in the Fields Chamber Ensemble\nGeorge Pieterson\nEdo de Waart\nIngrid Haebler\nBamberg Wind Quintet"
  },
  {
   "id": "456061-2",
@@ -16339,6 +19631,69 @@ window.ALBUMS = [
   "ocr": "[Front]\nLiszt\n120min+\nThe Complete Etudes\nClaudioArrau\nincluding\nNikitaMagaloff\nLa campanella·Un sospiro\nGnomenreigen·Harmonies du soir\nFeux follets·Mazeppa\n\n[Back]\nRemastered\nLISZT·THE COMPLETEETUDES·ARRAU·MAGALOFF\nFranz Liszt\n456339-2\n1811-1886\nPHILPS\nThe Complete Etudes\n0\n②\n12Etudes d’execution transcendante,\n3Etudes deconcert,S.144\n1.Il lamento.A capriccio-Allegro cantabile\nS.139\nTotal playing-time:2.00'17\"\n口\n1.Prelude.Presto\n2.Laleggierezza.A capriccio-\n2.Molto vivace\nQuasi allegretto\n33.Un sospiro.Allegro affettuoso\nCD1&CD2tracks1-3&6-11\n3\n3.Paysage.Poco adagio\ndigitalised by BITSTREAM\nLISZT·THECOMPLETEETUDES·ARRAU·MAGALOFF\n口\n4.Mazeppa.Presto\n5.Feux follets.Allegretto\n2Etudes de concert,S.145\nThis compilation1997\n9\n回\n6.Vision.Lento\n1.Waldesrauschen\na division of the Philips Music Group\n3\n2.Gnomenreigen\n3\n7.Eroica.Allegro\naPolyGramcompany\n6\n口\n8.Wilde Jagd.Presto furioso\n口\n9.Ricordanza.Andantino\n6Etudesd'execution transcendante\nhttp://www.philelas.polygram.nl\n5\nd’apres Paganini,S.140\nE-mail: info@philclas.polygram.nl\n4\n10\n10.Allegro agitato molto\n9\n11.Harmonies du soir.Andantino\n1.Iltremolo\n8\n12.Chasse-neige.Andante con moto\n2.Andantino capriccioso\n3.La campanella\n4.Arpeggio\nPrinted in Germany\nImprime en Allemagne\n5.La chasse\nMade in Germany\n6.Theme et variations\n456339-2\nClaudioArrau·Nikita Magaloff (s.140)"
  },
  {
+  "id": "462158-2",
+  "title": "Rigoletto",
+  "composers": [
+   "Giuseppe Verdi"
+  ],
+  "performers": [
+   "Edita Gruberová",
+   "Brigitte Fassbaender",
+   "Neil Shicoff",
+   "Renato Bruson",
+   "Robert Lloyd",
+   "Coro e Orchestra dell'Accademia Nazionale di Santa Cecilia",
+   "Giuseppe Sinopoli"
+  ],
+  "instruments": [
+   "Voice",
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Opera",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "note": "Act 1"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "note": "Acts 2 & 3"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Neil Shicoff (Il Duca di Mantova)",
+   "Renato Bruson (Rigoletto)",
+   "Edita Gruberová (Gilda)",
+   "Robert Lloyd (Sparafucile)",
+   "Brigitte Fassbaender (Maddalena)",
+   "Jean Rigby (Giovanna)",
+   "Kurt Rydl (Monterone)",
+   "Armando Gabba (Marullo)",
+   "William Matteuzzi (Borsa)",
+   "Geoffrey Moses (Ceprano / Usciere)",
+   "Maria Grazia Pittavini (Contessa di Ceprano / Paggio)",
+   "Coro e Orchestra dell'Accademia Nazionale di Santa Cecilia",
+   "Giuseppe Sinopoli"
+  ],
+  "tracktext": " Act 1  Acts 2 & 3 ",
+  "year": 1998,
+  "yearInferred": false,
+  "recorded": "1985",
+  "sound": "DDD",
+  "desc": "Giuseppe Sinopoli's probing 1984 Santa Cecilia Rigoletto, with Bruson in the title role, Gruberová's Gilda and Shicoff's Duke.",
+  "back": true,
+  "ocr": "[Front]\nVerdi\nRigoletto\n125 min.+\nEdita Gruberova\nBrigitte Fassbaender\nNeil Shicoff\nRenato Bruson\nRobert Lloyd\nChorus & Orchestra of the Accademia Nazionale di Santa Cecilia\nGiuseppe Sinopoli\n\n[Back]\nDigital Recording\nGiuseppe Verdi\n1813-1901\nRigoletto\n462 158-2 PM2 DDD\nMelodramma in tre atti · Opera in three acts\nLibretto: Francesco Maria Piave after Victor Hugo\nAct 1\nActs 2 & 3\nIl Duca di Mantova: NEIL SHICOFF\nRigoletto: RENATO BRUSON\nGilda: EDITA GRUBEROVA\nSparafucile: ROBERT LLOYD\nMaddalena: BRIGITTE FASSBAENDER\nGiovanna: JEAN RIGBY\nMonterone: KURT RYDL\nMarullo: ARMANDO GABBA\nBorsa: WILLIAM MATTEUZZI\nCeprano: GEOFFREY MOSES\nContessa di Ceprano: MARIA GRAZIA PITTAVINI\nUsciere: GEOFFREY MOSES\nPaggio: MARIA GRAZIA PITTAVINI\nTotal playing-time: 2.07'48\"\n℗ 1985 Philips Classics\n© 1998 Philips Classics\nCoro e Orchestra dell'Accademia Nazionale di Santa Cecilia\nGiuseppe Sinopoli"
+ },
+ {
   "id": "462161-2",
   "title": "The Early Piano Works incl. the 3 Gymnopédies",
   "composers": [
@@ -16841,6 +20196,354 @@ window.ALBUMS = [
   "ocr": "[Front]\nBruch\n155 min.+\nThe Complete Violin\nSalvatore Accardo\nConcertos\nScottish Fantasy\nGewandhausorchester\nLeipzig\nKurt Masur\n\n[Back]\nDigitally Remastered\nBRUCH·THECOMPLETEVIOLINCONCERTOS·ACCARDO·MASUR\nMax Bruch\n462167-2\n462167-2\n1838-1920\nADID\nThe CompleteViolin Concertos\nViolin Concerto No. 1 in G minor,\nSerenade forViolin and Orchestra,\nOp.26\nOp.75 (concl.)\ng-moll ·en sol mineur\nBRUCH·THECOMPLETEVIOLINCONCERTOS·ACCARDO·MASUR\n14.Allegro energico e vivace\nTotal playing-time: 2.37'12\"\n11.Vorspiel. Allegro moderato\n[22.Adagio\nThis compilation\nViolin Concerto No.3 in D minor,\n33.Finale.Allegro energico\nOp.58\na division of thePhilips Music Group\nd-moll.en re mineur\naPolyGramcompany\n2894621672\nViolin Concerto No. 2 in D minor,\n[21.Allegro energico\nOp.44\n32.Adagio\nd-moll·en re mineur\n3.Finale.Allegro molto\n1.Adagio non troppo\n2.Recitativo.Allegromoderato-Allegro-\nScottish Fantasy, Op.46\n5\nAndante sostenuto\nSchottischeFantasie\n3.Finale.Allegro molto\nFantaisie ecossaise\n5\nEinleitung. Grave\nSerenadeforViolin and Orchestra,\nPrinted in Germany\n1.Adagio cantabile\n6\nImprime en Allemagne\nOp.75\n2a.Scherzo.Allegro\nMadein Germany\nfurVioline und Orchester\n2b.Adagio\n462167-2\npour violon et orchestre\n3.Andante sostenuto\n1.Andante con moto\n104.Finale.Allegro guerriero\n2.Allegro moderato,alle marcia\n3.Notturno\nSalvatoreAccardo\nGewandhausorchester Leipzig·Kurt Masur"
  },
  {
+  "id": "462170-2",
+  "title": "The Great Choral Masterpieces",
+  "composers": [
+   "Antonio Vivaldi"
+  ],
+  "performers": [
+   "Elly Ameling",
+   "Margaret Marshall",
+   "Felicity Lott",
+   "Ann Murray",
+   "Linda Finnie",
+   "Jochen Kowalski",
+   "Anthony Rolfe Johnson",
+   "Robert Holl",
+   "John Alldis Choir",
+   "Vittorio Negri",
+   "English Chamber Orchestra",
+   "Concertgebouw Chamber Orchestra"
+  ],
+  "instruments": [
+   "Voice",
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Sacred choral",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Introduzione al Gloria, RV 639",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Gloria, RV 588",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Nulla in mundo pax, RV 630",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Magnificat, RV 611",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Stabat Mater, RV 621",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Gloria, RV 589",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Beatus Vir (Psalm 111), RV 597",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Elly Ameling",
+   "Margaret Marshall",
+   "Felicity Lott",
+   "Linda Finnie",
+   "Jochen Kowalski",
+   "Anthony Rolfe Johnson",
+   "Robert Holl",
+   "John Alldis Choir",
+   "English Chamber Orchestra",
+   "Concertgebouw Chamber Orchestra",
+   "Vittorio Negri"
+  ],
+  "tracktext": "Introduzione al Gloria, RV 639   Gloria, RV 588   Nulla in mundo pax, RV 630   Magnificat, RV 611   Stabat Mater, RV 621   Gloria, RV 589   Beatus Vir (Psalm 111), RV 597   ",
+  "year": 1998,
+  "yearInferred": false,
+  "recorded": "",
+  "sound": "ADD",
+  "desc": "Vittorio Negri's Vivaldi sacred music: both Glorias (RV 588 with its Introduzione, and the famous RV 589), the Magnificat, Beatus vir, Stabat Mater with Jochen Kowalski, and Nulla in mundo pax with Elly Ameling.",
+  "back": true,
+  "ocr": "[Front]\nVivaldi\nThe Great Choral Masterpieces\nincluding\nGloria · Magnificat · Stabat Mater\nNulla in mundo pax · Beatus vir\n145 min.+\nElly Ameling\nMargaret Marshall\nFelicity Lott\nAnn Murray\nJochen Kowalski\nAnthony Rolfe Johnson\nRobert Holl\nJohn Alldis Choir\nEnglish Chamber\nOrchestra\nRoyal Concertgebouw\nChamber Orchestra\nVittorio Negri\n\n[Back]\nDigitally Remastered\nAntonio Vivaldi\n1678-1741\nThe Great Choral Masterpieces\n462 170-2 ADD\nIntroduzione al Gloria, RV 639\nGloria, RV 588\nNulla in mundo pax, RV 630\nMagnificat, RV 611\nStabat Mater, RV 621\nGloria, RV 589\nBeatus Vir (Psalm 111), RV 597\nTotal playing-time: 2.27'46\"\nThis compilation ℗ 1998 Philips Classics\na division of the Philips Music Group\nElly Ameling, Margaret Marshall, Felicity Lott, Linda Finnie,\nJochen Kowalski, Anthony Rolfe Johnson, Robert Holl and others\nJohn Alldis Choir\nEnglish Chamber Orchestra · Concertgebouw Chamber Orchestra\nVittorio Negri"
+ },
+ {
+  "id": "462173-2",
+  "title": "St John Passion · Wachet auf, ruft uns die Stimme",
+  "composers": [
+   "J. S. Bach"
+  ],
+  "performers": [
+   "Ernst Haefliger",
+   "Walter Berry",
+   "Agnes Giebel",
+   "Marga Höffgen",
+   "Alexander Young",
+   "Franz Crass",
+   "Elly Ameling",
+   "Aldo Baldin",
+   "Samuel Ramey",
+   "Netherlands Radio Chorus",
+   "Royal Concertgebouw Orchestra",
+   "Eugen Jochum",
+   "London Voices",
+   "English Chamber Orchestra",
+   "Raymond Leppard"
+  ],
+  "instruments": [
+   "Voice",
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Sacred choral",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "note": "Johannes-Passion, BWV 245 — Nos. 1–24"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "note": "Johannes-Passion (concl.) — Nos. 25a–40"
+     },
+     {
+      "note": "Wachet auf, ruft uns die Stimme — Cantata, BWV 140"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Ernst Haefliger, tenor (Evangelist)",
+   "Walter Berry, bass (Jesus)",
+   "Agnes Giebel, soprano (Arias)",
+   "Marga Höffgen, contralto (Arias)",
+   "Alexander Young, tenor (Arias)",
+   "Franz Crass, bass (Arias)",
+   "Netherlands Radio Chorus",
+   "Royal Concertgebouw Orchestra",
+   "Eugen Jochum",
+   "Elly Ameling, soprano (BWV 140)",
+   "Aldo Baldin, tenor (BWV 140)",
+   "Samuel Ramey, bass (BWV 140)",
+   "London Voices",
+   "English Chamber Orchestra",
+   "Raymond Leppard"
+  ],
+  "tracktext": " Johannes-Passion, BWV 245 — Nos. 1–24  Johannes-Passion (concl.) — Nos. 25a–40  Wachet auf, ruft uns die Stimme — Cantata, BWV 140 ",
+  "year": 1998,
+  "yearInferred": false,
+  "recorded": "",
+  "sound": "ADD",
+  "desc": "Eugen Jochum's 1967 Concertgebouw St John Passion with Ernst Haefliger's Evangelist, plus Leppard's Cantata 140 with Elly Ameling.",
+  "back": true,
+  "ocr": "[Front]\nBach\nSt John Passion\nWachet auf, ruft uns die Stimme\n155 min.+\nAgnes Giebel\nElly Ameling\nMarga Höffgen\nErnst Haefliger\nAlexander Young\nWalter Berry\nSamuel Ramey\nFranz Crass\nNetherlands Radio Chorus\nRoyal Concertgebouw Orchestra\nEugen Jochum\nEnglish Chamber Orchestra\nRaymond Leppard\n\n[Back]\nDigitally Remastered\nJohann Sebastian Bach\n1685-1750\n462 173-2 PM2 ADD\nJohannes-Passion\nSt John Passion · Passion selon saint Jean\nBWV 245\nNos. 1-24\nJohannes-Passion (concl.)\nNos. 25a-40\nErnst Haefliger - tenor (Evangelist)\nWalter Berry - bass (Jesus)\nAgnes Giebel - soprano (Arias)\nMarga Höffgen - contralto (Arias)\nAlexander Young - tenor (Arias)\nFranz Crass - bass (Arias)\nNetherlands Radio Chorus\nRoyal Concertgebouw Orchestra · Eugen Jochum\nWachet auf, ruft uns die Stimme\nCantata, BWV 140\nElly Ameling soprano · Aldo Baldin tenor · Samuel Ramey bass\nLondon Voices\nEnglish Chamber Orchestra · Raymond Leppard\nTotal playing-time: 2-38'03\"\nThis compilation ℗ 1998 Philips Classics\n© 1998 Philips Classics"
+ },
+ {
+  "id": "462176-2",
+  "title": "Favourite Piano Concertos Vol. 1",
+  "composers": [
+   "W. A. Mozart",
+   "Frédéric Chopin",
+   "Franz Liszt",
+   "Ludwig van Beethoven",
+   "Henry Litolff",
+   "Sergei Rachmaninoff"
+  ],
+  "performers": [
+   "Alfred Brendel",
+   "Sviatoslav Richter",
+   "Clara Haskil",
+   "Byron Janis",
+   "Misha Dichter",
+   "Sir Neville Marriner",
+   "Igor Markevitch",
+   "Kirill Kondrashin",
+   "Bernard Haitink",
+   "Antal Dorati",
+   "Academy of St Martin in the Fields",
+   "Orchestre des Concerts Lamoureux",
+   "London Symphony Orchestra",
+   "London Philharmonic Orchestra",
+   "Philharmonia Orchestra",
+   "Minneapolis Symphony Orchestra"
+  ],
+  "instruments": [
+   "Piano",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Mozart: Piano Concerto No. 21 in C, KV 467 \"Elvira Madigan\"",
+      "tracks": [
+       [
+        1,
+        "Allegro"
+       ],
+       [
+        2,
+        "Andante"
+       ],
+       [
+        3,
+        "Allegro vivace assai"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Chopin: Piano Concerto No. 2 in F minor, Op. 21",
+      "tracks": [
+       [
+        4,
+        "Maestoso"
+       ],
+       [
+        5,
+        "Larghetto"
+       ],
+       [
+        6,
+        "Allegro vivace"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Liszt: Piano Concerto No. 1 in E flat, S. 124",
+      "tracks": [
+       [
+        7,
+        "Allegro maestoso"
+       ],
+       [
+        8,
+        "Quasi adagio"
+       ],
+       [
+        9,
+        "Allegretto vivace – Allegro animato"
+       ],
+       [
+        10,
+        "Allegro marziale animato"
+       ]
+      ],
+      "range": "7–10"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Beethoven: Piano Concerto No. 5 in E flat, Op. 73 \"Emperor\"",
+      "tracks": [
+       [
+        1,
+        "Allegro"
+       ],
+       [
+        2,
+        "Adagio un poco mosso"
+       ],
+       [
+        3,
+        "Rondo. Allegro"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Litolff: Concerto symphonique No. 4, Op. 102",
+      "tracks": [
+       [
+        4,
+        "Scherzo"
+       ]
+      ],
+      "range": "4"
+     },
+     {
+      "title": "Rachmaninoff: Piano Concerto No. 2 in C minor, Op. 18",
+      "tracks": [
+       [
+        5,
+        "Moderato"
+       ],
+       [
+        6,
+        "Adagio sostenuto"
+       ],
+       [
+        7,
+        "Allegro scherzando"
+       ]
+      ],
+      "range": "5–7"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Alfred Brendel",
+   "Sviatoslav Richter",
+   "Clara Haskil",
+   "Byron Janis",
+   "Misha Dichter",
+   "Academy of St Martin in the Fields",
+   "Sir Neville Marriner",
+   "Orchestre des Concerts Lamoureux",
+   "Igor Markevitch",
+   "London Symphony Orchestra",
+   "Kyrill Kondrashin",
+   "London Philharmonic Orchestra",
+   "Bernard Haitink",
+   "Philharmonia Orchestra",
+   "Minneapolis Symphony Orchestra",
+   "Antal Dorati"
+  ],
+  "tracktext": "Mozart: Piano Concerto No. 21 in C, KV 467 \"Elvira Madigan\"  Allegro Andante Allegro vivace assai Chopin: Piano Concerto No. 2 in F minor, Op. 21  Maestoso Larghetto Allegro vivace Liszt: Piano Concerto No. 1 in E flat, S. 124  Allegro maestoso Quasi adagio Allegretto vivace – Allegro animato Allegro marziale animato Beethoven: Piano Concerto No. 5 in E flat, Op. 73 \"Emperor\"  Allegro Adagio un poco mosso Rondo. Allegro Litolff: Concerto symphonique No. 4, Op. 102  Scherzo Rachmaninoff: Piano Concerto No. 2 in C minor, Op. 18  Moderato Adagio sostenuto Allegro scherzando ",
+  "year": 1998,
+  "yearInferred": false,
+  "recorded": "",
+  "sound": "ADD",
+  "desc": "Six favourite concertos from the Philips vaults: Brendel's Mozart 'Elvira Madigan' and 'Emperor', Haskil's Chopin F minor, Richter's Liszt E flat, Byron Janis's Rachmaninoff Second and Misha Dichter in the Litolff Scherzo.",
+  "back": true,
+  "ocr": "[Front]\nFavourite Piano\nConcertos, Vol. 1\nMozart · Chopin · Liszt\nBeethoven · Rachmaninoff\n150 min.+\nAlfred Brendel\nSviatoslav Richter\nClara Haskil\nByron Janis\nAcademy of St Martin\nin the Fields\nOrchestre des Concerts\nLamoureux\nLondon Symphony\nOrchestra\nLondon Philharmonic\nOrchestra\nMinneapolis Symphony\nOrchestra\nSir Neville Marriner\nIgor Markevitch\nKyrill Kondrashin\nBernard Haitink\nAntal Dorati\n\n[Back]\nDigitally Remastered\nFavourite Piano Concertos, Vol. 1\n462 176-2 ADD\nWolfgang Amadeus Mozart\nConcerto No. 21 in C, KV 467 («Elvira Madigan»)\nFrédéric Chopin\nConcerto No. 2 in F minor, Op. 21\nFranz Liszt\nConcerto No. 1 in E flat, S. 124\nLudwig van Beethoven\nConcerto No. 5 in E flat, Op. 73 («Emperor»)\nHenry Litolff\nConcerto symphonique No. 4, Op. 102: Scherzo\nSerge Rachmaninoff\nConcerto No. 2 in C minor, Op. 18\nTotal playing-time: 2.34'23\"\nThis compilation ℗ 1998 Philips Classics\nAlfred Brendel · Sviatoslav Richter · Clara Haskil\nByron Janis · Misha Dichter\nAcademy of St Martin in the Fields · Sir Neville Marriner\nOrchestre des Concerts Lamoureux · Igor Markevitch\nLondon Symphony Orchestra · Kyrill Kondrashin\nLondon Philharmonic Orchestra · Bernard Haitink\nPhilharmonia Orchestra · Sir Neville Marriner\nMinneapolis Symphony Orchestra · Antal Dorati"
+ },
+ {
   "id": "462179-2",
   "title": "Favourite Harp Concertos",
   "composers": [
@@ -17042,6 +20745,173 @@ window.ALBUMS = [
   "ocr": "[Front]\nFavourite\n150min.+\nHarp Concertos\nUrsula Holliger\nOsian Ellis\nAnnie Challan\nHandel·Mozart·Eichner\nCatherine Michel\nBoieldieu·Villa-Lobos\nHubertBarwahser\nCastelnuovo-Tedesco·Rodrigo\nIMusici\nLondonSymphony\nOrchestra\nSirColinDavis\nAntiqua-Musica-\nOrchestra\nMarcel Couraud\nOrchestre National\ndel'Opera\ndeMonte-Carlo\nAntonio deAlmeida\n\n[Back]\nnaslerea\n462179.2\n462179-2\nFAVOURITE HARP CONCERTOS·HOLLIGER·ELLIS·CHALLAN·MICHEL\nADID\nFavourite Harp Concertos\nSdnIHd\nOGEORGE FRIDERIC HANDEL\nHEITORVILLA-LOBOS\nHarp Concerto\nHarp Concerto in B flat,HWV294\n11.Andante allegro\n1.Allegro\n22.Larghetto\n22.Andante moderato\n③3.Allegro moderato\n3.Scherzo\nMIICHEL\n4.Allegro-Piu mosso\nWOLFGANGAMADEUSMOZART\nConcerto for Flute,Harp and Orchestra\nMARIO CASTELNUOVO-TEDESCO\nTotal playing-time:2.31'06\"\nin C,KV299\nThis compilation\n1.Allegro\nConcertino for Harpand Chamber\nOrchestra,Op.93\na division of the Philips MusicGroup\n2.Andantino\n1.Moderato.Quasi passacaglia\n3.Rondo.Allegro\n2.Andante.Quasi recitativo\naPolyGram company\n9\nERNSTEICHNER\n3.Finale spagnolo.Ritmo dijota\nConcerto for Harp and Orchestra inC\nJOAQUIN RODRIGO\n1.Allegro\n6\n2.Andante\nSones en La Giralda\n4\n3.Tempo diminuetto\nLento-Allegro vivace.Tempo disevillana\n6\n8\nFRANCOIS-ADRIEN BOIELDIEU\nConcerto Serenata for Harp and\nConcerto for Harp and Orchestra in C\nOrchestra\n1.Allegro brillante\n1.Estudiantina.Allegro ma non troppo\nPrinted in Germany\n2.Andante lento\nImprime en Allemagne\nMade in Germany\n3.Rondo.Allegro agitato\nAndante\n2. Intermezzo con aria.Adagio\nAllegro moderato\n3.Sarao.Allegro deciso\n462179-2\nUrsulaHlligerOsianEllnieChallanCatrinMichlubertBawa\nIMusici,LondonSymphony Orchestra,Antiqua-Musica-Orchestra\nOrchestreNational deI'Opera deMonte-Carlo\nSir Colin Davis,Marcel Couraud,Antonio deAlmeida"
  },
  {
+  "id": "462182-2",
+  "title": "Berühmte Klavierkonzerte II · Favourite Piano Concertos, Vol. 2",
+  "composers": [
+   "Robert Schumann",
+   "Richard Addinsell",
+   "Pyotr Ilyich Tchaikovsky",
+   "Edvard Grieg",
+   "Johannes Brahms"
+  ],
+  "performers": [
+   "Martha Argerich",
+   "Stephen Kovacevich",
+   "Misha Dichter",
+   "BBC Symphony Orchestra",
+   "Philharmonia Orchestra",
+   "Symphonieorchester des Bayerischen Rundfunks",
+   "London Symphony Orchestra",
+   "Sir Colin Davis",
+   "Kyrill Kondrashin",
+   "Sir Neville Marriner"
+  ],
+  "instruments": [
+   "Piano",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Schumann: Concerto in A minor, Op. 54",
+      "tracks": [
+       [
+        1,
+        "Allegro affettuoso"
+       ],
+       [
+        2,
+        "Intermezzo. Andantino grazioso"
+       ],
+       [
+        3,
+        "Allegro vivace"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Addinsell: Warsaw Concerto",
+      "tracks": [],
+      "range": "4"
+     },
+     {
+      "title": "Tchaikovsky: Concerto No. 1 in B flat minor, Op. 23",
+      "tracks": [
+       [
+        5,
+        "Allegro non troppo e molto maestoso · Allegro con spirito"
+       ],
+       [
+        6,
+        "Andantino semplice · Prestissimo · Tempo I"
+       ],
+       [
+        7,
+        "Allegro con fuoco"
+       ]
+      ],
+      "range": "5–7"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Grieg: Concerto in A minor, Op. 16",
+      "tracks": [
+       [
+        1,
+        "Allegro moderato"
+       ],
+       [
+        2,
+        "Adagio"
+       ],
+       [
+        3,
+        "Allegro moderato molto e marcato · Quasi presto · Andante maestoso"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Brahms: Concerto No. 2 in B flat, Op. 83",
+      "tracks": [
+       [
+        4,
+        "Allegro non troppo"
+       ],
+       [
+        5,
+        "Allegro appassionato"
+       ],
+       [
+        6,
+        "Andante"
+       ],
+       [
+        7,
+        "Allegretto grazioso · Un poco più presto"
+       ]
+      ],
+      "range": "4–7"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Martha Argerich",
+   "Stephen Kovacevich",
+   "Misha Dichter",
+   "BBC Symphony Orchestra",
+   "Philharmonia Orchestra",
+   "Symphonieorchester des Bayerischen Rundfunks",
+   "London Symphony Orchestra",
+   "Sir Colin Davis",
+   "Kyrill Kondrashin",
+   "Sir Neville Marriner"
+  ],
+  "tracktext": "Schumann: Concerto in A minor, Op. 54  Allegro affettuoso Intermezzo. Andantino grazioso Allegro vivace Addinsell: Warsaw Concerto  Tchaikovsky: Concerto No. 1 in B flat minor, Op. 23  Allegro non troppo e molto maestoso · Allegro con spirito Andantino semplice · Prestissimo · Tempo I Allegro con fuoco Grieg: Concerto in A minor, Op. 16  Allegro moderato Adagio Allegro moderato molto e marcato · Quasi presto · Andante maestoso Brahms: Concerto No. 2 in B flat, Op. 83  Allegro non troppo Allegro appassionato Andante Allegretto grazioso · Un poco più presto ",
+  "year": 1998,
+  "yearInferred": false,
+  "recorded": "",
+  "sound": "ADD",
+  "desc": "Five favourite piano concertos: Kovacevich's Schumann and Grieg with Davis, Argerich's live Tchaikovsky with Kondrashin, Dichter's Warsaw Concerto, plus Brahms No. 2.",
+  "back": false,
+  "ocr": "[Front]\nBerühmte\nKlavierkonzerte II\nGrieg · Schumann · Brahms\nTschaikowsky · Addinsell\n150 min.+\nMartha Argerich\nStephen Kovacevich\nMisha Dichter\nBBC Symphony Orchestra\nPhilharmonia Orchestra\nSymphonieorchester des Bayerischen Rundfunks\nLondon Symphony Orchestra\nSir Colin Davis\nKyrill Kondrashin\nSir Neville Marriner\n\n[Back]\nDigitally Remastered\nFavourite Piano Concertos, Vol. 2\n462 182-2 PM2 ADD\nROBERT SCHUMANN Concerto in A minor, Op. 54\nRICHARD ADDINSELL Warsaw Concerto\nPETER I. TCHAIKOVSKY Concerto No. 1 in B flat minor, Op. 23\nEDVARD GRIEG Concerto in A minor, Op. 16\nJOHANNES BRAHMS Concerto No. 2 in B flat, Op. 83\nTotal playing-time: 2.31'38\"\nThis compilation ℗ 1998 Philips Classics\n© 1998 Philips Classics"
+ },
+ {
+  "id": "462185-2",
+  "title": "The Great Violin Sonatas Vol. 1",
+  "composers": [
+   "W. A. Mozart"
+  ],
+  "performers": [
+   "Henryk Szeryng",
+   "Ingrid Haebler"
+  ],
+  "instruments": [
+   "Violin",
+   "Piano"
+  ],
+  "genre": "Chamber",
+  "tracks": [],
+  "credits": [],
+  "tracktext": "",
+  "year": 1998,
+  "yearInferred": false,
+  "recorded": "",
+  "sound": "ADD",
+  "desc": "Henryk Szeryng and Ingrid Haebler's elegant partnership in Mozart's mature violin sonatas, Vol. 1.",
+  "back": false,
+  "ocr": "[Front]\nDigitally Remastered\n462 185-2 ADD\n© 1998 Philips Classics\nPrinted and made in Germany\nDesign concept: Helmut Ebnet, Milan\nIllustration: Estelle Kercher\nMozart\nThe Great Violin\nSonatas, Vol. 1\n150 min.+\nHenryk Szeryng\nIngrid Haebler"
+ },
+ {
   "id": "462284-2",
   "title": "The Complete String Quintets · Piano Quintet · String Sextet",
   "composers": [
@@ -17066,6 +20936,63 @@ window.ALBUMS = [
   "desc": "Dvořák's string quintets and the String Sextet from members of the Berlin Philharmonic Octet, with Stephen Kovacevich in the glorious A major Piano Quintet.",
   "back": false,
   "ocr": "[Front]\nDvorak\n155 min.+\nThe Complete\nMembers of\nString Quintets\nthe Berlin\nPhilharmonic\nThe Piano Quintet\nOctet\nThe String Sextet\nStephen Kovacevich"
+ },
+ {
+  "id": "462287-2",
+  "title": "The Pearl Fishers (Les Pêcheurs de perles)",
+  "composers": [
+   "Georges Bizet"
+  ],
+  "performers": [
+   "Pierrette Alarie",
+   "Léopold Simoneau",
+   "René Bianco",
+   "Xavier Depraz",
+   "Chœurs Elisabeth Brasseur",
+   "Orchestre des Concerts Lamoureux",
+   "Jean Fournet"
+  ],
+  "instruments": [
+   "Voice",
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Opera",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "note": "Act I"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "note": "Act II"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Pierrette Alarie (Léïla)",
+   "Léopold Simoneau (Nadir)",
+   "René Bianco (Zurga)",
+   "Xavier Depraz (Nourabad)",
+   "Chœurs Elisabeth Brasseur",
+   "Orchestre des Concerts Lamoureux",
+   "Jean Fournet"
+  ],
+  "tracktext": " Act I  Act II ",
+  "year": 1998,
+  "yearInferred": false,
+  "recorded": "1954",
+  "sound": "ADD",
+  "desc": "Jean Fournet's classic 1953 mono Pêcheurs de perles, prized for Léopold Simoneau's honeyed Nadir opposite Pierrette Alarie.",
+  "back": true,
+  "ocr": "[Front]\nBizet\nThe Pearl Fishers\n(Les Pêcheurs de perles)\n145 min.+\nPierrette Alarie\nLéopold Simoneau\nRené Bianco\nXavier Depraz\nOrchestre des Concerts Lamoureux\nJean Fournet\n\n[Back]\nDigitally Remastered\nGeorges Bizet\n1838-1875\nThe Pearl Fishers\n462 287-2 PM2 ADD\nOpéra en trois actes\nLibretto: Michel Carré & Eugène Cormon\nAct I\nAct II\nLéïla: PIERETTE ALARIE\nNadir: LÉOPOLD SIMONEAU\nZurga: RENÉ BIANCO\nNourabad: XAVIER DEPRAZ\nTotal playing-time: 1.46'05\"\n℗ 1954 Philips Classics\n© 1998 Philips Classics\nChœurs Elisabeth Brasseur\nOrchestre des Concerts Lamoureux\nJean Fournet"
  },
  {
   "id": "462290-2",
@@ -17259,6 +21186,186 @@ window.ALBUMS = [
   "ocr": "[Front]\nGrieg\n145 min.+\nPopular Orchestral Suites\nEnglish Chamber\nOrchestra\nincluding\nPhilharmonia\nOrchestra\nPeer Gynt ·Holberg\nRaymond Leppard\n\n[Back]\nDigitally Remastered\nGRIEG·POPULAR ORCHESTRAL SUITES·LEPPARD\nEdvard Grieg\n462290-2\n462290-2\n1843-1907\nPopular Orchestral Suites\nPeer Gynt Suite No.1, Op.46\nSigurd Jorsalfar,Op.56\n11.Morning Mood\nThree Pieces for Orchestra\n22.Aase's Death\n1.Prelude:In the Hall of the King\n33.Anitra’s Dance\n22. Intermezzo:Borghild's Dream\nTotal playing-time: 2.27`09\"\n44.In the Hall of the Mountain King\n[33. Ceremonial March\n1976,1980,1982\nPeer Gynt Suite No.2,Op.55\nThis compilation\nOld Norwegian Romance,Op.51\n1. The Abduction. Ingrid’s Lament\nPoco tranquillo\na division of thePhilips Music Group\n2.Arabian Dance\na PolyGram company\nGRIEG·POPULARORCHESTRALSUITES·LEPPARD\n2894622902\n5Variations\n3. Peer Gynt's Journey Home\nFinale\n84. Solvejg’s Song\nSymphonic Dances,Op.64\n4 Norwegian Dances,Op.35\nNo. 1 in G G-dur ·en sol majeur\nNo. 1 in D minor· d-moll ·en re mineur\n1No.2 inA·A-dur·en la majeur\nNo. 2 inA·A-dur·en la majeur\nNo. 3 inG·G-dur·en sol majeur\nNo.3 in D.D-dur·en re majeur\n2No.4 in DD-dur en re majeur\n10 No. 4 in A minor·a-moll en la mineur\nFrom Holberg's Time, Op.40\nPHILIPS462290-2\nPrinted in Germany\n131.Praludium.Allegro vivace\nImprime en Allemagne\n12.Sarabande.Andante\nMade in Germany\n153. Gavotte.Allegretto -Musette.\nPoco piu mosso- Gavotte\n164.Air.Andante religioso\n5.Rigaudon.Allegro con brio\nEnglish Chamber Orchestra·Philharmonia Orchestra\nRaymond Leppard"
  },
  {
+  "id": "462293-2",
+  "title": "St Mark Passion · Magnificat in C · Magnificat in G",
+  "composers": [
+   "G. P. Telemann"
+  ],
+  "performers": [
+   "Agnes Giebel",
+   "Ira Malaniuk",
+   "Theo Altmeyer",
+   "Horst Günter",
+   "Heinz Rehfuss",
+   "Chœur des Jeunes, Lausanne",
+   "Pro Arte Orchestra, Munich",
+   "Kurt Redel"
+  ],
+  "instruments": [
+   "Voice",
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Sacred choral",
+  "tracks": [],
+  "credits": [],
+  "tracktext": "",
+  "year": 1998,
+  "yearInferred": true,
+  "recorded": "",
+  "sound": "ADD",
+  "desc": "Kurt Redel's 1960s Telemann: the St Mark Passion and two Magnificats, with Agnes Giebel and Theo Altmeyer.",
+  "back": false,
+  "ocr": "[Front]\nTelemann\nSt Mark Passion\nMagnificat in C\nMagnificat in G\n145 min.+\nAgnes Giebel\nIra Malaniuk\nTheo Altmeyer\nHorst Günter\nHeinz Rehfuss\nChœur des Jeunes, Lausanne\nPro Arte Orchestra, Munich\nKurt Redel"
+ },
+ {
+  "id": "462296-2",
+  "title": "Complete Concertos for Guitar and Harp",
+  "composers": [
+   "Joaquín Rodrigo"
+  ],
+  "performers": [
+   "The Romeros",
+   "Catherine Michel",
+   "Sir Neville Marriner",
+   "Academy of St Martin in the Fields",
+   "Antonio de Almeida",
+   "Orchestre National de l'Opéra de Monte-Carlo"
+  ],
+  "instruments": [
+   "Guitar",
+   "Harp",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "tracks": [],
+  "credits": [],
+  "tracktext": "",
+  "year": 1998,
+  "yearInferred": false,
+  "recorded": "",
+  "sound": "ADD",
+  "desc": "The Romeros — Pepe, Celin, Celedonio and Angel — in all of Rodrigo's guitar concertos including the Concierto de Aranjuez, with Catherine Michel in the harp concerto; Marriner's Academy and Almeida's Monte-Carlo orchestra accompany.",
+  "back": true,
+  "ocr": "[Front]\nRodrigo\nComplete Concertos for\nGuitar and Harp\nincluding\nConcierto de Aranjuez\n155 min.+\nThe Romeros\nCatherine Michel\nAcademy of\nSt Martin in the Fields\nSir Neville Marriner\nOrchestre National\nde l'Opéra\nde Monte-Carlo\nAntonio de Almeida\n\n[Back]\nDigitally Remastered\n462 296-2 ADD\n© 1998 Philips Classics\nPrinted and made in Germany\nDesign concept: Helmut Ebnet, Milan\nIllustration: Estelle Kercher"
+ },
+ {
+  "id": "462299-2",
+  "title": "Symphony No. 9 · Das Lied von der Erde",
+  "composers": [
+   "Gustav Mahler"
+  ],
+  "performers": [
+   "Janet Baker",
+   "James King",
+   "Royal Concertgebouw Orchestra",
+   "Bernard Haitink"
+  ],
+  "instruments": [
+   "Orchestra",
+   "Voice"
+  ],
+  "genre": "Symphony",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Symphony No. 9 in D",
+      "tracks": [
+       [
+        1,
+        "Andante comodo –"
+       ],
+       [
+        2,
+        "Mit Wut. Allegro risoluto –"
+       ],
+       [
+        3,
+        "Tempo I"
+       ],
+       [
+        4,
+        "Im Tempo eines gemächlichen Ländlers. Etwas täppisch und sehr derb –"
+       ],
+       [
+        5,
+        "Poco più mosso subito –"
+       ],
+       [
+        6,
+        "Ländler, ganz langsam"
+       ],
+       [
+        7,
+        "Rondo-Burleske. Allegro assai. Sehr trotzig –"
+       ],
+       [
+        8,
+        "Presto"
+       ],
+       [
+        9,
+        "Adagio. Sehr langsam und noch zurückhaltend"
+       ]
+      ],
+      "range": "1–9"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Das Lied von der Erde",
+      "tracks": [
+       [
+        1,
+        "Das Trinklied vom Jammer der Erde"
+       ],
+       [
+        2,
+        "Der Einsame im Herbst"
+       ],
+       [
+        3,
+        "Von der Jugend"
+       ],
+       [
+        4,
+        "Von der Schönheit"
+       ],
+       [
+        5,
+        "Der Trunkene im Frühling"
+       ],
+       [
+        6,
+        "Der Abschied"
+       ]
+      ],
+      "range": "1–6"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Janet Baker",
+   "James King",
+   "Royal Concertgebouw Orchestra",
+   "Bernard Haitink"
+  ],
+  "tracktext": "Symphony No. 9 in D  Andante comodo – Mit Wut. Allegro risoluto – Tempo I Im Tempo eines gemächlichen Ländlers. Etwas täppisch und sehr derb – Poco più mosso subito – Ländler, ganz langsam Rondo-Burleske. Allegro assai. Sehr trotzig – Presto Adagio. Sehr langsam und noch zurückhaltend Das Lied von der Erde  Das Trinklied vom Jammer der Erde Der Einsame im Herbst Von der Jugend Von der Schönheit Der Trunkene im Frühling Der Abschied ",
+  "year": 1998,
+  "yearInferred": false,
+  "recorded": "1970, 1975",
+  "sound": "ADD",
+  "desc": "Bernard Haitink's Concertgebouw Mahler Ninth (1969) and Das Lied von der Erde with Janet Baker and James King (1975).",
+  "back": true,
+  "ocr": "[Front]\nMahler\nSymphony No. 9\nDas Lied von der Erde\n145 min.+\nJanet Baker\nJames King\nRoyal Concertgebouw Orchestra\nBernard Haitink\n\n[Back]\nDigitally Remastered\nGustav Mahler\n1860-1911\nSymphony No. 9 · Das Lied von der Erde\n462 299-2 PM2 ADD\nSymphony No. 9 in D\nDas Lied von der Erde\nThe Song of the Earth · Le chant de la terre\n1. Das Trinklied vom Jammer der Erde\n2. Der Einsame im Herbst\n3. Von der Jugend\n4. Von der Schönheit\n5. Der Trunkene im Frühling\n6. Der Abschied\nTotal playing-time: 2.26'15\"\n℗ 1970, 1975\nThis compilation ℗ 1998, Philips Classics\n© 1998 Philips Classics\nJanet Baker · James King\nRoyal Concertgebouw Orchestra\nBernard Haitink"
+ },
+ {
   "id": "462303-2",
   "title": "The Great Violin Sonatas Vol. 2",
   "composers": [
@@ -17277,12 +21384,341 @@ window.ALBUMS = [
   "credits": [],
   "tracktext": "",
   "year": 1998,
+  "yearInferred": false,
+  "recorded": "",
+  "sound": "ADD",
+  "desc": "Henryk Szeryng and Ingrid Haebler's elegant partnership in Mozart's mature violin sonatas, Vol. 2.",
+  "back": false,
+  "ocr": "[Front]\nDigitally Remastered\n462 303-2 ADD\n© 1998 Philips Classics\nPrinted and made in Germany\nDesign concept: Helmut Ebnet, Milan\nIllustration: Estelle Kercher\nMozart\nThe Great Violin Sonatas\nVol. 2\n150 min.+\nHenryk Szeryng\nIngrid Haebler"
+ },
+ {
+  "id": "462306-2",
+  "title": "12 Sonatas for Violin and Harpsichord, Op. 5",
+  "composers": [
+   "Arcangelo Corelli"
+  ],
+  "performers": [
+   "Arthur Grumiaux",
+   "Riccardo Castagnone"
+  ],
+  "instruments": [
+   "Violin",
+   "Harpsichord"
+  ],
+  "genre": "Chamber",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "No. 1 in D",
+      "tracks": [
+       [
+        1,
+        "Grave · Allegro"
+       ],
+       [
+        2,
+        "Allegro"
+       ],
+       [
+        3,
+        "Adagio"
+       ],
+       [
+        4,
+        "Allegro"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "No. 2 in B flat",
+      "tracks": [
+       [
+        5,
+        "Grave · Allegro"
+       ],
+       [
+        6,
+        "Vivace"
+       ],
+       [
+        7,
+        "Adagio"
+       ],
+       [
+        8,
+        "Vivace"
+       ]
+      ],
+      "range": "5–8"
+     },
+     {
+      "title": "No. 3 in C",
+      "tracks": [
+       [
+        9,
+        "Adagio"
+       ],
+       [
+        10,
+        "Allegro"
+       ],
+       [
+        11,
+        "Adagio"
+       ],
+       [
+        12,
+        "Allegro"
+       ],
+       [
+        13,
+        "Giga. Allegro"
+       ]
+      ],
+      "range": "9–13"
+     },
+     {
+      "title": "No. 4 in F",
+      "tracks": [
+       [
+        14,
+        "Adagio · Allegro"
+       ],
+       [
+        15,
+        "Vivace"
+       ],
+       [
+        16,
+        "Adagio"
+       ],
+       [
+        17,
+        "Allegro"
+       ]
+      ],
+      "range": "14–17"
+     },
+     {
+      "title": "No. 5 in G minor",
+      "tracks": [
+       [
+        18,
+        "Adagio"
+       ],
+       [
+        19,
+        "Vivace"
+       ],
+       [
+        20,
+        "Adagio · Vivace"
+       ],
+       [
+        21,
+        "Giga. Allegro"
+       ]
+      ],
+      "range": "18–21"
+     },
+     {
+      "title": "No. 6 in A",
+      "tracks": [
+       [
+        22,
+        "Grave"
+       ],
+       [
+        23,
+        "Allegro"
+       ],
+       [
+        24,
+        "Allegro"
+       ],
+       [
+        25,
+        "Adagio"
+       ],
+       [
+        26,
+        "Allegro"
+       ]
+      ],
+      "range": "22–26"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "No. 7 in D minor",
+      "tracks": [
+       [
+        1,
+        "Preludio. Vivace"
+       ],
+       [
+        2,
+        "Corrente. Allegro"
+       ],
+       [
+        3,
+        "Sarabande. Largo"
+       ],
+       [
+        4,
+        "Giga. Allegro"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "No. 8 in E minor",
+      "tracks": [
+       [
+        5,
+        "Preludio. Largo"
+       ],
+       [
+        6,
+        "Allemanda. Allegro"
+       ],
+       [
+        7,
+        "Sarabande. Largo"
+       ],
+       [
+        8,
+        "Giga. Allegro"
+       ]
+      ],
+      "range": "5–8"
+     },
+     {
+      "title": "No. 9 in A",
+      "tracks": [
+       [
+        9,
+        "Preludio. Largo"
+       ],
+       [
+        10,
+        "Giga. Allegro"
+       ],
+       [
+        11,
+        "Adagio · Tempo di Gavotte. Allegro"
+       ]
+      ],
+      "range": "9–11"
+     },
+     {
+      "title": "No. 10 in F",
+      "tracks": [
+       [
+        12,
+        "Preludio. Adagio"
+       ],
+       [
+        13,
+        "Allemande. Allegro"
+       ],
+       [
+        14,
+        "Sarabande. Largo"
+       ],
+       [
+        15,
+        "Gavotta. Allegro"
+       ],
+       [
+        16,
+        "Giga. Allegro"
+       ]
+      ],
+      "range": "12–16"
+     },
+     {
+      "title": "No. 11 in E",
+      "tracks": [
+       [
+        17,
+        "Preludio. Adagio"
+       ],
+       [
+        18,
+        "Allegro"
+       ],
+       [
+        19,
+        "Adagio · Vivace"
+       ],
+       [
+        20,
+        "Gavotta. Allegro"
+       ]
+      ],
+      "range": "17–20"
+     },
+     {
+      "title": "No. 12 in D minor «La Follia»",
+      "tracks": [
+       [
+        21,
+        "Adagio · Allegro"
+       ]
+      ],
+      "range": "21"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Arthur Grumiaux",
+   "Riccardo Castagnone"
+  ],
+  "tracktext": "No. 1 in D  Grave · Allegro Allegro Adagio Allegro No. 2 in B flat  Grave · Allegro Vivace Adagio Vivace No. 3 in C  Adagio Allegro Adagio Allegro Giga. Allegro No. 4 in F  Adagio · Allegro Vivace Adagio Allegro No. 5 in G minor  Adagio Vivace Adagio · Vivace Giga. Allegro No. 6 in A  Grave Allegro Allegro Adagio Allegro No. 7 in D minor  Preludio. Vivace Corrente. Allegro Sarabande. Largo Giga. Allegro No. 8 in E minor  Preludio. Largo Allemanda. Allegro Sarabande. Largo Giga. Allegro No. 9 in A  Preludio. Largo Giga. Allegro Adagio · Tempo di Gavotte. Allegro No. 10 in F  Preludio. Adagio Allemande. Allegro Sarabande. Largo Gavotta. Allegro Giga. Allegro No. 11 in E  Preludio. Adagio Allegro Adagio · Vivace Gavotta. Allegro No. 12 in D minor «La Follia»  Adagio · Allegro ",
+  "year": 1998,
+  "yearInferred": false,
+  "recorded": "1975",
+  "sound": "ADD",
+  "desc": "Arthur Grumiaux's noble, sweet-toned account of Corelli's Op. 5 sonatas, ending with the 'La Follia' variations.",
+  "back": true,
+  "ocr": "[Front]\nCorelli\n12 Sonatas for Violin\nand Harpsichord\n125 min.+\nArthur Grumiaux\nRiccardo Castagnone\n\n[Back]\nDigitally Remastered\nArcangelo Corelli\n1653-1713\n12 Sonatas for Violin and Harpsichord, Op. 5\n462 306-2 PM2 ADD\nNo. 1 in D\nNo. 2 in B flat\nNo. 3 in C\nNo. 4 in F\nNo. 5 in G minor\nNo. 6 in A\nNo. 7 in D minor\nNo. 8 in E minor\nNo. 9 in A\nNo. 10 in F\nNo. 11 in E\nNo. 12 in D minor\nTotal playing-time: 2.05'55\"\n℗ 1975 Philips Classics\n© 1998 Philips Classics\nArthur Grumiaux · Riccardo Castagnone"
+ },
+ {
+  "id": "462309-2",
+  "title": "Pelléas et Mélisande",
+  "composers": [
+   "Jean Sibelius",
+   "Arnold Schoenberg",
+   "Gabriel Fauré"
+  ],
+  "performers": [
+   "David Zinman",
+   "Rotterdam Philharmonic Orchestra",
+   "Sir Colin Davis",
+   "Boston Symphony Orchestra"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "tracks": [],
+  "credits": [],
+  "tracktext": "",
+  "year": 1999,
   "yearInferred": true,
   "recorded": "",
   "sound": "",
-  "desc": "Henryk Szeryng and Ingrid Haebler's elegant partnership in Mozart's mature violin sonatas, Vol. 2.",
+  "desc": "Maeterlinck's drama in three musical guises: Sibelius's and Fauré's incidental-music suites and Schoenberg's symphonic poem, from the Rotterdam Philharmonic under Zinman and the Boston Symphony under Sir Colin Davis.",
   "back": false,
-  "ocr": "[Front]\nMozart\n150min.+\nThe Great Violin Sonatas\nHenryk Szeryng\nVol.2\nIngrid Haebler"
+  "ocr": "[Front]\nPelléas et\nMélisande\nSibelius · Schoenberg · Fauré\n130 min.+\nRotterdam\nPhilharmonic\nOrchestra\nDavid Zinman\nBoston Symphony\nOrchestra\nSir Colin Davis"
  },
  {
   "id": "462312-2",
@@ -17542,6 +21978,103 @@ window.ALBUMS = [
   "desc": "Gilbert & Sullivan's most serious Savoy opera with an all-star operatic cast — Sylvia McNair, Thomas Allen, Bryn Terfel — and Marriner's Academy & Chorus (DDD).",
   "back": true,
   "ocr": "[Front]\nGilbert & Sullivan\n115 min.+\nThe Yeomen\nSylvia McNair\nJean Rigby\nof the Guard\nKurt Streit\nThomas Allen\nBryn Terfel\nAcademy&Chorus\nof St Martin\nin the Fields\nSir Neville Marriner\n\n[Back]\nDigitalRecording·Digital-Aufnahme·nregistvement numerigue\nGILBERT&SULLIVAN·THEYEOMEN OF THE GUARD·MARRINER\nArthur Sullivan\n462508-2\n462508-2\n1842-1900\nThe Yeomen of the Guard\nOperetta in two acts\nOperette in zwei Akten·Operette en deux actes\nLibretto:W.S. Gilbert\nTotal playing-time:1.50..\nActI\n2Act II\na division of the Philips Music Group\n2894625082\na PolyGram company\nBITSTREAMrecording\nSirRichard Cholmondley:ROBERT LLOYD\nColonel Fairfax:KURT STREIT\nSergeant Meryll:STAFFORD DEAN\nLeonard Meryll/First Yeoman/First Citizen:NEIL MACKIE\nJackPoint:THOMASALLEN\nWilfred Shadbolt:BRYN TERFEL\nSecondYeoman/Second Citizen:ANTHONYMICHAELS-MOORE\nPrinted in Germany\nPHILIPS462508-2\nImprime enAllemagne\nElsie Maynard:SYLVIA McNAIR\nMade in Germany\nPhoebeMeryll:JEAN RIGBY\nDame Carruthers:ANNE COLLINS\nKate:JUDITHHOWARTH\nAcademy & Chorus of St Martin in the Fields\nSir Neville Marriner"
+ },
+ {
+  "id": "462847-2",
+  "title": "Peter Grimes",
+  "composers": [
+   "Benjamin Britten"
+  ],
+  "performers": [
+   "Jon Vickers",
+   "Heather Harper",
+   "Jonathan Summers",
+   "Royal Opera House, Covent Garden",
+   "Sir Colin Davis"
+  ],
+  "instruments": [
+   "Voice",
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Opera",
+  "tracks": [],
+  "credits": [],
+  "tracktext": "",
+  "year": 1999,
+  "yearInferred": true,
+  "recorded": "",
+  "sound": "ADD",
+  "desc": "Sir Colin Davis's 1978 Covent Garden Peter Grimes, dominated by Jon Vickers's titanic, tormented Grimes.",
+  "back": false,
+  "ocr": "[Front]\nBritten\nPeter Grimes\n145 min.+\nJon Vickers\nHeather Harper\nJonathan Summers\nRoyal Opera House, Covent Garden\nSir Colin Davis\nDUO 20th Century Classics"
+ },
+ {
+  "id": "462850-2",
+  "title": "The Orchestral Masterpieces",
+  "composers": [
+   "Claude Debussy",
+   "Maurice Ravel"
+  ],
+  "performers": [
+   "Tanglewood Festival Chorus",
+   "Boston Symphony Orchestra",
+   "Sir Colin Davis",
+   "London Symphony Orchestra",
+   "Pierre Monteux",
+   "Royal Concertgebouw Orchestra",
+   "Jean Fournet",
+   "Bernard Haitink",
+   "Detroit Symphony Orchestra",
+   "Paul Paray"
+  ],
+  "instruments": [
+   "Orchestra",
+   "Choir"
+  ],
+  "genre": "Orchestral",
+  "tracks": [],
+  "credits": [],
+  "tracktext": "",
+  "year": 1999,
+  "yearInferred": false,
+  "recorded": "",
+  "sound": "ADD",
+  "desc": "Debussy and Ravel orchestral favourites from Davis in Boston, Monteux with the LSO, Haitink and Fournet in Amsterdam, and Paray in Detroit.",
+  "back": true,
+  "ocr": "[Front]\nDebussy\nRavel\nThe Orchestral Masterpieces\n155 min.+\nTanglewood Festival Chorus\nBoston Symphony Orchestra\nSir Colin Davis\nLondon Symphony Orchestra\nPierre Monteux\nRoyal Concertgebouw Orchestra\nJean Fournet\nBernard Haitink\nDetroit Symphony Orchestra\nPaul Paray\nDUO 20th Century Classics\n\n[Back]\nDigitally Remastered\n462 850-2 ADD\n© 1999 Philips Classics\nPrinted and made in Germany\nDesign concept: Helmut Ebnet, Milan\nIllustration: Estelle Kercher"
+ },
+ {
+  "id": "462856-2",
+  "title": "The 20th-century Violin Concerto, Vol. 1",
+  "composers": [
+   "Jean Sibelius",
+   "Sergei Prokofiev",
+   "Igor Stravinsky",
+   "Aram Khachaturian",
+   "Maurice Ravel",
+   "Alban Berg"
+  ],
+  "performers": [
+   "Henryk Szeryng",
+   "Arthur Grumiaux",
+   "David Oistrakh"
+  ],
+  "instruments": [
+   "Violin",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "tracks": [],
+  "credits": [],
+  "tracktext": "",
+  "year": 1999,
+  "yearInferred": false,
+  "recorded": "",
+  "sound": "ADD",
+  "desc": "Twentieth-century violin concertos by Sibelius, Prokofiev, Stravinsky, Khachaturian, Ravel (Tzigane) and Berg, played by Szeryng, Grumiaux and Oistrakh.",
+  "back": false,
+  "ocr": "[Front]\nThe 20th-century\nViolin Concerto, Vol. 1\nSibelius · Prokofiev · Stravinsky\nKhachaturian · Ravel · Berg\n145 min.+\nHenryk Szeryng\nArthur Grumiaux\nDavid Oistrakh\nDUO 20th Century Classics\n\n[Back flap]\nDigitally Remastered\n462 856-2 ADD\n© 1999 Philips Classics\nPrinted and made in Germany\nDesign concept: Helmut Ebnet, Milan\nIllustration: Estelle Kercher"
  },
  {
   "id": "462862-2",
@@ -18933,6 +23466,193 @@ window.ALBUMS = [
   "ocr": "[Front]\nHaydn\n135min.+\nThe Seasons\nHeather Harper\nJohn Shirley-Quirk\nBBCChorus\nBBCSymphony\nOrchestra\nSir Colin Davis\n\n[Back]\nDigilallyRemastered\nHAYDN·THESEASONS·DAVIS\nJoseph Haydn\n464034-2\n464034-2\n(1732-1809)\nTheSeasons\nOratoriofor three solovoices.chorusand orchestraHob.XXI:3\nOratorium fuir dreiSolostimmen,Chorund Orchester\nOratoriopour trois solistes,cheur et orchestre\nSpring·Summer\nTotal playing-time:2.18'51\"\n1999 Philips Classics,\na division of the Philips Music Group\nAutumn·Winter\nAUNIVERSALMUSIC\nCOMPANY\n3\nJane:Heather Harper\nLucas:Ryland Davies\nSimon:JohnShirley-Quirk\n6\nHAYDN·THESEASONS·DAVIS\n8\nBBC Chorus& Symphony Orchestra\nPrinted in Germany\nImprime en Allemagne\nPeter Gellhorn ChorusmasterChoreinstudierungChef descheurs\nMade in Germany\nMauritsSillemFortepiano-HammerklavierPiano-forte\n464034-2\nSir Colin Davis\nSunginEnglish·InenglischerSprache-Chanteenanglais"
  },
  {
+  "id": "464037-2",
+  "title": "Great Orchestral Showpieces Vol. 2",
+  "composers": [
+   "Gustav Holst",
+   "Frederick Delius",
+   "Benjamin Britten",
+   "Michael Tippett",
+   "Ralph Vaughan Williams",
+   "Edward Elgar"
+  ],
+  "performers": [
+   "Bernard Haitink",
+   "London Philharmonic Orchestra",
+   "Royal Concertgebouw Orchestra",
+   "Sir Colin Davis",
+   "London Symphony Orchestra",
+   "Sir Neville Marriner",
+   "Academy of St Martin in the Fields"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Holst: The Planets",
+      "tracks": [
+       [
+        1,
+        "Mars, the Bringer of War"
+       ],
+       [
+        2,
+        "Venus, the Bringer of Peace"
+       ],
+       [
+        3,
+        "Mercury, the Winged Messenger"
+       ],
+       [
+        4,
+        "Jupiter, the Bringer of Jollity"
+       ],
+       [
+        5,
+        "Saturn, the Bringer of Old Age"
+       ],
+       [
+        6,
+        "Uranus, the Magician"
+       ],
+       [
+        7,
+        "Neptune, the Mystic"
+       ]
+      ],
+      "range": "1–7"
+     },
+     {
+      "title": "Delius: On Hearing the First Cuckoo in Spring",
+      "tracks": [],
+      "range": "8"
+     },
+     {
+      "title": "Britten: The Young Person's Guide to the Orchestra, Op. 34",
+      "tracks": [],
+      "range": "9"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Tippett: Concerto for Orchestra",
+      "tracks": [
+       [
+        1,
+        "Allegro – Più mosso"
+       ],
+       [
+        2,
+        "Largo"
+       ],
+       [
+        3,
+        "Allegro molto – Subito pochissimo meno mosso"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Vaughan Williams: Fantasia on a Theme by Thomas Tallis",
+      "tracks": [],
+      "range": "4"
+     },
+     {
+      "title": "Elgar: Variations on an Original Theme, Op. 36 \"Enigma\"",
+      "tracks": [
+       [
+        5,
+        "Theme (Andante)"
+       ],
+       [
+        6,
+        "1. C.A.E. (L'istesso tempo)"
+       ],
+       [
+        7,
+        "2. H.D.S.-P. (Allegro)"
+       ],
+       [
+        8,
+        "3. R.B.T. (Allegretto)"
+       ],
+       [
+        9,
+        "4. W.M.B. (Allegro di molto)"
+       ],
+       [
+        10,
+        "5. R.P.A. (Moderato)"
+       ],
+       [
+        11,
+        "6. Ysobel (Andantino)"
+       ],
+       [
+        12,
+        "7. Troyte (Presto)"
+       ],
+       [
+        13,
+        "8. W.N. (Allegretto)"
+       ],
+       [
+        14,
+        "9. Nimrod (Adagio)"
+       ],
+       [
+        15,
+        "10. Intermezzo: Dorabella (Allegretto)"
+       ],
+       [
+        16,
+        "11. G.R.S. (Allegro di molto)"
+       ],
+       [
+        17,
+        "12. B.G.N. (Andante)"
+       ],
+       [
+        18,
+        "13. Romanza: *** (Moderato)"
+       ],
+       [
+        19,
+        "14. Finale: E.D.U. (Allegro – Presto)"
+       ]
+      ],
+      "range": "5–19"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "London Philharmonic Orchestra",
+   "Bernard Haitink",
+   "Academy of St Martin in the Fields",
+   "Sir Neville Marriner",
+   "Royal Concertgebouw Orchestra",
+   "London Symphony Orchestra",
+   "Sir Colin Davis"
+  ],
+  "tracktext": "Holst: The Planets  Mars, the Bringer of War Venus, the Bringer of Peace Mercury, the Winged Messenger Jupiter, the Bringer of Jollity Saturn, the Bringer of Old Age Uranus, the Magician Neptune, the Mystic Delius: On Hearing the First Cuckoo in Spring   Britten: The Young Person's Guide to the Orchestra, Op. 34   Tippett: Concerto for Orchestra  Allegro – Più mosso Largo Allegro molto – Subito pochissimo meno mosso Vaughan Williams: Fantasia on a Theme by Thomas Tallis   Elgar: Variations on an Original Theme, Op. 36 \"Enigma\"  Theme (Andante) 1. C.A.E. (L'istesso tempo) 2. H.D.S.-P. (Allegro) 3. R.B.T. (Allegretto) 4. W.M.B. (Allegro di molto) 5. R.P.A. (Moderato) 6. Ysobel (Andantino) 7. Troyte (Presto) 8. W.N. (Allegretto) 9. Nimrod (Adagio) 10. Intermezzo: Dorabella (Allegretto) 11. G.R.S. (Allegro di molto) 12. B.G.N. (Andante) 13. Romanza: *** (Moderato) 14. Finale: E.D.U. (Allegro – Presto) ",
+  "year": 1999,
+  "yearInferred": false,
+  "recorded": "1964–1997",
+  "sound": "ADD/DDD",
+  "desc": "English orchestral showpieces from the 'DUO 20th Century Classics' line: Haitink's Planets and Enigma Variations, Davis's Tippett Concerto for Orchestra, Marriner's Tallis Fantasia and Delius, and Britten's Young Person's Guide.",
+  "back": true,
+  "ocr": "[Front]\nGreat Orchestral\nShowpieces, Vol. 2\nBritten · Delius · Elgar · Holst\nTippett · Vaughan Williams\n150 min.+\nLondon Philharmonic\nOrchestra\nRoyal Concertgebouw\nOrchestra\nBernard Haitink\nLondon Symphony\nOrchestra\nSir Colin Davis\nAcademy of St Martin\nin the Fields\nSir Neville Marriner\nDUO 20th Century Classics\n\n[Back]\nDigitally Remastered\nGreat Orchestral Showpieces, Vol. 2\n464 037-2 ADD DDD\nGustav Holst\nThe Planets\nFrederick Delius\nOn Hearing the First Cuckoo in Spring\nBenjamin Britten\nThe Young Person's Guide to the Orchestra, Op. 34\nMichael Tippett\nConcerto for Orchestra\nRalph Vaughan Williams\nFantasia on a Theme by Thomas Tallis\nSir Edward Elgar\nVariations on an Original Theme, Op. 36 \"Enigma\"\nTotal playing-time: 2.30'21\"\n℗ 1964, 1965, 1969, 1970, 1971, 1997\nThis compilation ℗ 1999 Philips Classics\nLondon Philharmonic Orchestra · Bernard Haitink\nAcademy of St Martin in the Fields · Sir Neville Marriner\nRoyal Concertgebouw Orchestra · Bernard Haitink\nLondon Symphony Orchestra · Sir Colin Davis"
+ },
+ {
   "id": "464040-2",
   "title": "Gurre-Lieder · The Two Chamber Symphonies",
   "composers": [
@@ -19352,6 +24072,182 @@ window.ALBUMS = [
   "ocr": "[Front]\nAlbinoni\n160min.+\nCompleteConcertos\nIMasid\nOp.5&7\nPiaCammindi\nBerin Qhumber\nOchesma\nVoNegi"
  },
  {
+  "id": "464976-2",
+  "title": "The 20th-century Piano Concerto Vol. 2",
+  "composers": [
+   "Sergei Prokofiev",
+   "Sergei Rachmaninoff",
+   "Maurice Ravel",
+   "Béla Bartók",
+   "Arnold Schoenberg"
+  ],
+  "performers": [
+   "Alfred Brendel",
+   "Zoltán Kocsis",
+   "Stephen Kovacevich",
+   "Alexander Toradze"
+  ],
+  "instruments": [
+   "Piano",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Prokofiev: Piano Concerto No. 2 in G minor",
+      "tracks": [
+       [
+        1,
+        "Andantino"
+       ],
+       [
+        2,
+        "Scherzo. Vivace"
+       ],
+       [
+        3,
+        "Intermezzo. Allegro moderato"
+       ],
+       [
+        4,
+        "Finale. Allegro tempestoso"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Rachmaninoff: Piano Concerto No. 3 in D minor",
+      "tracks": [
+       [
+        5,
+        "Allegro ma non tanto"
+       ],
+       [
+        6,
+        "Intermezzo (Adagio) —"
+       ],
+       [
+        7,
+        "Finale (Alla breve)"
+       ]
+      ],
+      "range": "5–7"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Ravel: Piano Concerto in G major",
+      "tracks": [
+       [
+        1,
+        "Allegramente"
+       ],
+       [
+        2,
+        "Adagio assai"
+       ],
+       [
+        3,
+        "Presto"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Bartók: Piano Concerto No. 2",
+      "tracks": [
+       [
+        4,
+        "Allegro"
+       ],
+       [
+        5,
+        "Adagio — Presto — Adagio"
+       ],
+       [
+        6,
+        "Allegro molto"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Schoenberg: Piano Concerto",
+      "tracks": [
+       [
+        7,
+        "Andante —"
+       ],
+       [
+        8,
+        "Molto allegro (bar 176) —"
+       ],
+       [
+        9,
+        "Adagio (bar 264) —"
+       ],
+       [
+        10,
+        "Giocoso (Moderato) (bar 329)"
+       ]
+      ],
+      "range": "7–10"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Alfred Brendel",
+   "Zoltán Kocsis",
+   "Stephen Kovacevich",
+   "Alexander Toradze"
+  ],
+  "tracktext": "Prokofiev: Piano Concerto No. 2 in G minor  Andantino Scherzo. Vivace Intermezzo. Allegro moderato Finale. Allegro tempestoso Rachmaninoff: Piano Concerto No. 3 in D minor  Allegro ma non tanto Intermezzo (Adagio) — Finale (Alla breve) Ravel: Piano Concerto in G major  Allegramente Adagio assai Presto Bartók: Piano Concerto No. 2  Allegro Adagio — Presto — Adagio Allegro molto Schoenberg: Piano Concerto  Andante — Molto allegro (bar 176) — Adagio (bar 264) — Giocoso (Moderato) (bar 329) ",
+  "year": 2000,
+  "yearInferred": false,
+  "recorded": "1969–1997",
+  "sound": "DDD/ADD",
+  "desc": "Five 20th-century piano concertos: Toradze's Prokofiev Second, Kocsis's Rachmaninoff Third and Ravel G major, Kovacevich's Bartók Second with Sir Colin Davis, and Brendel's Schoenberg Concerto (licensed from DG).",
+  "back": true,
+  "ocr": "[Front]\nThe 20th-century\nPiano Concerto, Vol. 2\nBartók · Prokofiev · Ravel\nRachmaninoff · Schoenberg\n140 min. +\nAlfred Brendel\nZoltán Kocsis\nStephen Kovacevich\nAlexander Toradze\nDUO 20th Century Classics\n\n[Back]\nDigitally Remastered\nThe 20th-century Piano Concerto, Vol. 2\n464 976-2 DDD ADD\nSerge Prokofiev\nPiano Concerto No. 2 in G minor\nSerge Rachmaninoff\nPiano Concerto No. 3 in D minor\nMaurice Ravel\nPiano Concerto in G major\nBéla Bartók\nPiano Concerto No. 2\nArnold Schoenberg\nPiano Concerto\nTotal playing-time: 2.22'12\"\n℗ 1969, 1984, 1996, 1997 Philips Classics\n℗ 1972 Deutsche Grammophon (Schoenberg)\nThis compilation ℗ 2000 Philips Classics, a division of the Decca Music Group Limited\nAlfred Brendel · Zoltán Kocsis\nStephen Kovacevich · Alexander Toradze"
+ },
+ {
+  "id": "464979-2",
+  "title": "The 20th-century Violin Concerto, Vol. 2",
+  "composers": [
+   "Béla Bartók",
+   "Edward Elgar",
+   "Dmitri Shostakovich",
+   "Karol Szymanowski"
+  ],
+  "performers": [
+   "Kyung Wha Chung",
+   "Viktoria Mullova",
+   "Henryk Szeryng"
+  ],
+  "instruments": [
+   "Violin",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "tracks": [],
+  "credits": [],
+  "tracktext": "",
+  "year": 2000,
+  "yearInferred": true,
+  "recorded": "",
+  "sound": "",
+  "desc": "Twentieth-century violin concertos by Bartók, Elgar, Shostakovich and Szymanowski, with Kyung Wha Chung, Viktoria Mullova and Henryk Szeryng.",
+  "back": false,
+  "ocr": "[Front]\nThe 20th-century\nViolin Concerto, Vol. 2\nBartók · Elgar · Shostakovich\nSzymanowski\n140 min. +\nKyung Wha Chung\nViktoria Mullova\nHenryk Szeryng\nDUO 20th Century Classics"
+ },
+ {
   "id": "464982-2",
   "title": "La traviata",
   "composers": [
@@ -19587,6 +24483,214 @@ window.ALBUMS = [
   "desc": "Wolfgang Rübsam's survey of Bach's great organ works (1977): the Toccata and Fugue in D minor, the 'Dorian' Toccata, the Passacaglia and Fugue in C minor, the Toccata, Adagio and Fugue in C, the 'St Anne' Prelude and Fugue, a trio sonata and a generous selection of chorale preludes.",
   "back": true,
   "ocr": "[Front]\nDlassics\nBach\n155min.+\nThe Great\nWolfgang Rubsam\nOrgan Works\nincluding\nToccata and Fugue in D minor\n\n[Back]\nalal\nRemastered\nBACH:THE GREAT ORGAN WORKS·RUBSAM\n464988-2PM2\nJOHANNSEBASTIANBACH\n464988-2\n1685-1750\nThe Great Organ Works\nToccata andFugueinDminor,BWV565\n3\nConcertoNo.2inAminor,BWV593\nNunkomm’derHeidenHeiland,BWV599\nIn dulcijubilo,BWV608\nTotal playing-time:2.39'20\"\n8\nIndiristFreude,BWV615\n1977,1978Philips Classics,\n91\nOMensch,bewein’dein’SiindegroB,BWV622\n10\nChristlaginTodesbanden,BWV625\na division of theDecca Music\nGroupLimited\nBACH:THEGREATORGANWORKS·RUBSAM\nDies sinddieheil'genzehnGebot'，BWV635\n8\nVaterunserimHimmelreich,BWV636\nAUNIVERSALMUSICCOMPANY\n13\nDurchAdamsFallistganzverderbtWV637\nwww.universalclassies.com\n14\nIchruf’zudir,HerrJesuChrist,BWV639\nBookletenclosed·Brochure\n8\n15\n16\nPreludeFantasia)andFugueinGminor,BwV542\n8\nTrio SonataNo.1 in Efat major,BwV525\nincluseMit Beiheft\n9\n21\nToccata andFugue inD minor（Dorian”),BWV538\n6\nTrioinGmajor,BWV1027a\n9\n8\nPassacagliaandFugue in Cminor,BWV582\n1\nAnWasserflussenBabylon,BWV653b\n3\nSchmickedich,oliebeSeele,BWV654\nNunkomm’derHeidenHeiland,BWV659\n464988-2PM2\nFugue inBminor,BWV579\nWachetaufruftunsdieStmme645\nCD is made in Germany\n口\nPrintedinGermany/Imprime\nKommstdunun,JesuvomHimmelherunterw50\nen Allemagne.Made in Germany\n8\nToccataAdagioandFugueinCmajor,W64\nErbarm’dichmein,oHerreGott,BWV721\n12\nLiebsterJesu,wirsindhier,BWV730\n13\nLiebsteresuwirsindhier,731\nPrelude and Fugue inE flatmajor(StAnne）),BwV552\nWolfgang Ruibsam"
+ },
+ {
+  "id": "468537-2",
+  "title": "Orphée et Eurydice",
+  "composers": [
+   "Christoph Willibald Gluck"
+  ],
+  "performers": [
+   "Léopold Simoneau",
+   "Suzanne Danco",
+   "Pierrette Alarie",
+   "Hans Rosbaud",
+   "Ensemble Vocal Roger Blanchard",
+   "Orchestre des Concerts Lamoureux"
+  ],
+  "instruments": [
+   "Voice",
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Opera",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Act 1",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act 2 (beginning)",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Act 2 (conclusion)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act 3",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Orphée: Léopold Simoneau",
+   "Eurydice: Suzanne Danco",
+   "L'Amour: Pierrette Alarie",
+   "Une Ombre heureuse: Suzanne Danco",
+   "Ensemble Vocal Roger Blanchard",
+   "Orchestre des Concerts Lamoureux",
+   "Hans Rosbaud"
+  ],
+  "tracktext": "Act 1   Act 2 (beginning)   Act 2 (conclusion)   Act 3   ",
+  "year": 2001,
+  "yearInferred": false,
+  "recorded": "1956",
+  "sound": "ADD mono",
+  "desc": "Hans Rosbaud's classic 1956 mono recording of Gluck's 1774 Paris version for tenor, unabridged and in French, with Léopold Simoneau's elegant Orphée, Suzanne Danco and Pierrette Alarie.",
+  "back": true,
+  "ocr": "[Front]\nGluck\nOrphée et Eurydice\n115 min. +\nSuzanne Danco\nLéopold Simoneau\nPierrette Alarie\nOrchestre\ndes Concerts\nLamoureux\nHans Rosbaud\n\n[Back]\nDigitally Remastered\nChristoph Willibald Gluck\n1714-1787\nOrphée et Eurydice\n468 537-2 ADD MONO\nTragédie-opéra en trois actes\nUnabridged original French version for tenor, 1774\nLivret · Libretto: Ranieri de' Calzabigi/Pierre-Louis Moline\nAct 1\nAct 2 (beginning)\nAct 2 (conclusion)\nAct 3\nOrphée: LÉOPOLD SIMONEAU\nEurydice: SUZANNE DANCO\nL'Amour: PIERRETTE ALARIE\nUne Ombre heureuse: SUZANNE DANCO\nTotal playing-time: 1.55'38\"\n℗ 1956 Philips Classics, a division of the Decca Music Group Limited\n© 2001 Philips Classics\nEnsemble Vocal Roger Blanchard\nOrchestre des Concerts Lamoureux\nHans Rosbaud"
+ },
+ {
+  "id": "468540-2",
+  "title": "The Great Piano Concertos, Vol. 1 · Nos. 19–23",
+  "composers": [
+   "W. A. Mozart"
+  ],
+  "performers": [
+   "Mitsuko Uchida",
+   "English Chamber Orchestra",
+   "Jeffrey Tate"
+  ],
+  "instruments": [
+   "Piano",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Piano Concerto No. 20 in D minor, K466",
+      "tracks": [
+       [
+        1,
+        "Allegro"
+       ],
+       [
+        2,
+        "Romance"
+       ],
+       [
+        3,
+        "Allegro assai"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Piano Concerto No. 21 in C major, K467",
+      "tracks": [
+       [
+        4,
+        "Allegro maestoso"
+       ],
+       [
+        5,
+        "Andante"
+       ],
+       [
+        6,
+        "Allegro vivace assai"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Piano Concerto No. 19 in F major, K459",
+      "tracks": [
+       [
+        7,
+        "Allegro"
+       ]
+      ],
+      "range": "7"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Piano Concerto No. 19 in F major, K459 (concl.)",
+      "tracks": [
+       [
+        1,
+        "Allegretto"
+       ],
+       [
+        2,
+        "Allegro assai"
+       ]
+      ],
+      "range": "1–2"
+     },
+     {
+      "title": "Piano Concerto No. 22 in E flat major, K482",
+      "tracks": [
+       [
+        3,
+        "Allegro"
+       ],
+       [
+        4,
+        "Andante"
+       ],
+       [
+        5,
+        "Allegro"
+       ]
+      ],
+      "range": "3–5"
+     },
+     {
+      "title": "Piano Concerto No. 23 in A major, K488",
+      "tracks": [
+       [
+        6,
+        "Allegro"
+       ],
+       [
+        7,
+        "Adagio"
+       ],
+       [
+        8,
+        "Allegro assai"
+       ]
+      ],
+      "range": "6–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Mitsuko Uchida",
+   "English Chamber Orchestra",
+   "Jeffrey Tate"
+  ],
+  "tracktext": "Piano Concerto No. 20 in D minor, K466  Allegro Romance Allegro assai Piano Concerto No. 21 in C major, K467  Allegro maestoso Andante Allegro vivace assai Piano Concerto No. 19 in F major, K459  Allegro Piano Concerto No. 19 in F major, K459 (concl.)  Allegretto Allegro assai Piano Concerto No. 22 in E flat major, K482  Allegro Andante Allegro Piano Concerto No. 23 in A major, K488  Allegro Adagio Allegro assai ",
+  "year": 2001,
+  "yearInferred": false,
+  "recorded": "1986–1989",
+  "sound": "DDD",
+  "desc": "Mitsuko Uchida and Jeffrey Tate's poised, luminous ECO Mozart: Concertos Nos. 19–23.",
+  "back": true,
+  "ocr": "[Front]\nMozart\nThe Great\nPiano Concertos, Vol. 1\nNos. 19, 20, 21, 22 and 23\n150 min. +\nMitsuko Uchida\nEnglish Chamber Orchestra\nJeffrey Tate\n\n[Back]\nDigitally Remastered\nWOLFGANG AMADEUS MOZART\n1756-1791\nThe Great Piano Concertos, Vol. 1\n468 540-2 PM2 DDD\nPiano Concerto No. 20 in D minor, K466\nPiano Concerto No. 21 in C major, K467\nPiano Concerto No. 19 in F major, K459\nPiano Concerto No. 22 in E flat major, K482\nPiano Concerto No. 23 in A major, K488\nTotal playing-time: 2.30'12\"\n℗ 1986, 1987, 1989 Philips Classics, a division of the Decca Music Group Limited\nA UNIVERSAL MUSIC COMPANY\n© 2001 Philips Classics\nMitsuko Uchida\nEnglish Chamber Orchestra\nJeffrey Tate"
  },
  {
   "id": "468543-2",
@@ -19890,6 +24994,144 @@ window.ALBUMS = [
   "ocr": "[Front]\nBeethoven\n145min.+\nThe Late PianoSonatas\nClaudioArrau\nOp.101,106,109,110&111\n\n[Back]\n468912-2\n[P|M|2]\nLUDWIGVANBEETHOVEN\nADD]\n1770-1827\nTheLatePiano Sonatas\nSanIHd\nDie spliten Klaviersonaten\n0\nTotal playing-time: 2.30'58\nPiano Sonata No.28 in A major, op.101\nla majeur-A-Dur\nPiano Sonata No.29 in B flat major, op.106 “Hammerklavier\nsi bemol majeur-B-Dur\nGeoup Limited\nAUNIVERSALMUSIC COMPANY\nmi majeur·E-Dur\nPiano Sonata No.30 in E major, op.109\nBooklet clsedBrochure\nPiano Sonata No.31 in A fat major,op.110\nincluse - Mit Beibeft\nla bemol majeur-As-Dur\nPiano Sonata No.32 in Cminor,op.111\nut mineur-c-Moll\nCDismade in Gemuny\n2001 Pilips Clasies\nPrinted in Germany/Imprimd\ncn Allemagne. Made in Gematy\nClaudioArrau"
  },
  {
+  "id": "468918-2",
+  "title": "The Great Piano Concertos, Vol. 2 · Nos. 16, 24–27",
+  "composers": [
+   "W. A. Mozart"
+  ],
+  "performers": [
+   "Mitsuko Uchida",
+   "English Chamber Orchestra",
+   "Jeffrey Tate"
+  ],
+  "instruments": [
+   "Piano",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Piano Concerto No. 24 in C minor, K491",
+      "tracks": [
+       [
+        1,
+        "Allegro"
+       ],
+       [
+        2,
+        "Larghetto"
+       ],
+       [
+        3,
+        "Allegretto"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Piano Concerto No. 25 in C major, K503",
+      "tracks": [
+       [
+        4,
+        "Allegro maestoso"
+       ],
+       [
+        5,
+        "Andante"
+       ],
+       [
+        6,
+        "Allegretto"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Piano Concerto No. 16 in D major, K451",
+      "tracks": [
+       [
+        7,
+        "Allegro assai"
+       ]
+      ],
+      "range": "7"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Piano Concerto No. 16 in D major, K451 (concl.)",
+      "tracks": [
+       [
+        1,
+        "Andante"
+       ],
+       [
+        2,
+        "Rondeau: Allegro di molto"
+       ]
+      ],
+      "range": "1–2"
+     },
+     {
+      "title": "Piano Concerto No. 26 in D major, K537 \"Coronation\"",
+      "tracks": [
+       [
+        3,
+        "Allegro"
+       ],
+       [
+        4,
+        "Larghetto"
+       ],
+       [
+        5,
+        "Allegretto"
+       ]
+      ],
+      "range": "3–5"
+     },
+     {
+      "title": "Piano Concerto No. 27 in B flat major, K595",
+      "tracks": [
+       [
+        6,
+        "Allegro"
+       ],
+       [
+        7,
+        "Larghetto"
+       ],
+       [
+        8,
+        "Allegro"
+       ]
+      ],
+      "range": "6–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Mitsuko Uchida",
+   "English Chamber Orchestra",
+   "Jeffrey Tate"
+  ],
+  "tracktext": "Piano Concerto No. 24 in C minor, K491  Allegro Larghetto Allegretto Piano Concerto No. 25 in C major, K503  Allegro maestoso Andante Allegretto Piano Concerto No. 16 in D major, K451  Allegro assai Piano Concerto No. 16 in D major, K451 (concl.)  Andante Rondeau: Allegro di molto Piano Concerto No. 26 in D major, K537 \"Coronation\"  Allegro Larghetto Allegretto Piano Concerto No. 27 in B flat major, K595  Allegro Larghetto Allegro ",
+  "year": 2001,
+  "yearInferred": false,
+  "recorded": "1988–1991",
+  "sound": "DDD",
+  "desc": "Uchida and Tate continue with the C minor K491, K503, the 'Coronation' and Mozart's last concerto, K595.",
+  "back": true,
+  "ocr": "[Front]\nMozart\nThe Great\nPiano Concertos, Vol. 2\nNos. 16, 24, 25, 26 and 27\n150 min. +\nMitsuko Uchida\nEnglish Chamber Orchestra\nJeffrey Tate\n\n[Back]\nDigital Recording\nWOLFGANG AMADEUS MOZART\n1756–1791\nThe Great Piano Concertos, Vol. 2\n468 918-2 PM2 DDD\nPiano Concerto No. 24 in C minor, K491\nPiano Concerto No. 25 in C major, K503\nPiano Concerto No. 16 in D major, K451\nPiano Concerto No. 26 in D major, K537 \"Coronation\"\nPiano Concerto No. 27 in B flat major, K595\nTotal playing-time: 2.31'26\"\n℗ 1988, 1989, 1991 Philips Classics, a division of the Decca Music Group Limited\nA UNIVERSAL MUSIC COMPANY\n© 2001 Philips Classics\nMitsuko Uchida\nEnglish Chamber Orchestra\nJeffrey Tate"
+ },
+ {
   "id": "468921-2",
   "title": "Complete Works for Piano and Orchestra",
   "composers": [
@@ -20186,6 +25428,89 @@ window.ALBUMS = [
   "ocr": "[Front]\nDigitalBlassics\nBruckner\n145 min.+\nSymphonies\nWiener\nPhilharmoniker\n3&8\nBernard Haitink\n\n[Back]\n470534-2PM2\nWIENERPHILHARMONIKER/HAITINK\nBRUCKNER:SYMPHONIES3&8\n470534-2\nANTONBRUCKNER\n1824-1896\nSymphonies 3 & 8\nSymphony No.3 in D minor (1877 version,ed. Oeser)\nTotal playing-time: 2.25'09\nre mineur·d-Moll\n1.Gemabigt,mehr bewegt,misterioso\n1989,1995(No.8)Universal\nInternational Music B.V.\n2.Adagio.Bewegt,feierlich,quasi Andante\n3.Scherzo:Ziemlich schnell\nAUNIVERSALMUSICCOMPANY\n3\n4\n4.Finale:Allegro\nwww.universalclassics.com\nRMONIKER/HAITINK\n2894705342\nBooklet enclosed·Brochure\nSymphony No.8 in C minor (1890 version, ed.Haas)\nincluse·Mit Beiheft\nutmineur·c-Moll\nBRUCKNER:SYMPHONIES3&8\n1. Allegro moderato\n1\n2. Scherzo:Allegro moderato Trio: Langsam\n3.Adagio:Feierlich langsam,doch nicht schleppend\n3\n4.Finale: Feierlich,nicht schnell\n2002Decca Music Group Limited\n470534-2PM2\nWIENERPHII\nCD is made in Germany\nPrinted in Germany/Imprime\nen Allemagne.Made in Germany\nWiener Philharmoniker\nBERNARD HAITINK"
  },
  {
+  "id": "470537-2",
+  "title": "Symphonies 4 'Romantic' & 5",
+  "composers": [
+   "Anton Bruckner"
+  ],
+  "performers": [
+   "Bernard Haitink",
+   "Wiener Philharmoniker"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Symphony No. 4 in E flat major \"Romantic\" (Haas edition)",
+      "tracks": [
+       [
+        1,
+        "Bewegt, nicht zu schnell"
+       ],
+       [
+        2,
+        "Andante, quasi allegretto"
+       ],
+       [
+        3,
+        "Scherzo: Bewegt – Trio: Nicht zu schnell. Keinesfalls schleppend"
+       ],
+       [
+        4,
+        "Finale: Bewegt, doch nicht zu schnell"
+       ]
+      ],
+      "range": "1–4"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Symphony No. 5 in B flat major (Nowak edition)",
+      "tracks": [
+       [
+        1,
+        "Introduction: Adagio — Allegro"
+       ],
+       [
+        2,
+        "Sehr langsam"
+       ],
+       [
+        3,
+        "Scherzo: Molto vivace — Trio"
+       ],
+       [
+        4,
+        "Finale: Adagio — Allegro molto"
+       ]
+      ],
+      "range": "1–4"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Wiener Philharmoniker",
+   "Bernard Haitink"
+  ],
+  "tracktext": "Symphony No. 4 in E flat major \"Romantic\" (Haas edition)  Bewegt, nicht zu schnell Andante, quasi allegretto Scherzo: Bewegt – Trio: Nicht zu schnell. Keinesfalls schleppend Finale: Bewegt, doch nicht zu schnell Symphony No. 5 in B flat major (Nowak edition)  Introduction: Adagio — Allegro Sehr langsam Scherzo: Molto vivace — Trio Finale: Adagio — Allegro molto ",
+  "year": 2002,
+  "yearInferred": false,
+  "recorded": "1985–1989",
+  "sound": "DDD",
+  "desc": "Bernard Haitink's digital Vienna Philharmonic Bruckner: the 'Romantic' Fourth (Haas edition, 1985) and the Fifth (Nowak, 1989).",
+  "back": true,
+  "ocr": "[Front]\nBruckner\nSymphonies\n4 \"Romantic\" & 5\n145 min.+\nWiener\nPhilharmoniker\nBernard Haitink\n\n[Back]\nDigital Recording\nANTON BRUCKNER\n1824-1896\nSymphonies 4 & 5\n470 537-2 DDD\nSymphony No. 4 in E flat major \"Romantic\" (Haas edition)\nBewegt, nicht zu schnell\nAndante, quasi allegretto\nScherzo: Bewegt\nTrio: Nicht zu schnell. Keinesfalls schleppend\nFinale: Bewegt, doch nicht zu schnell\nSymphony No. 5 in B flat major (Nowak edition)\nIntroduction: Adagio — Allegro\nSehr langsam\nScherzo: Molto vivace — Trio\nFinale: Adagio — Allegro molto\nTotal playing-time: 2.25'56\"\n℗ 1985, 1989 (No. 5) Universal International Music B.V.\n© 2002 Decca Music Group Limited\nWiener Philharmoniker\nBERNARD HAITINK"
+ },
+ {
   "id": "470540-2",
   "title": "Late Symphonies Nos. 35, 38, 39, 40 & 41",
   "composers": [
@@ -20324,6 +25649,100 @@ window.ALBUMS = [
   "desc": "Bernard Haitink's first Concertgebouw Bruckner cycle: the radiant Sixth and the lyrical Seventh with its Wagner-elegy Adagio.",
   "back": true,
   "ocr": "[Front]\nBruckner\n114 min. +\nSymphonies\nRoyal Concertgebouw\nOrchestra\n6&7\nBernard Haitink\n\n[Back]\nDigitallyRoemastered\n473301-2PM2\nROYALCONCERTGEBOUW ORCHESTRA/HAITINK\nBRUCKNER:\n473301-2\nANTON BRUCKNER\n18241896\n：SYMPHONIES6&7\nSymphonies 6&7\nSymphony No.6 in A major\nTotal playing-time:1.5445\nla majeur·A-Dur\n1.Majestoso\n1967,1971UniversalInternational\nGEBOUWORCHESTRA/HAITINK\n2.Adagio:Sehr feierlich\nMusic BV\n3.Scherzo: Nicht schnell Trio:Langsam\nAUNIVERSALMUSICCOMPANY\n4.Finale: Bewegt, doch nicht zu schnell\nwww.universalclassics.com\nBooklet enclosed·Brochure\n2894733012\nSymphony No.7 in E major\nincluse·Mit Beiheft\nmi majeur·E-Dur\n1\n1.Allegro moderato\nMPHONIES6&7\n2.Adagio:Sehr feierlich und sehr langsam\n3\n3.Scherzo:Sehr schnell Trio:Etwas langsamer\nPHILIPS473301-2PM2\n4\n4.Finale: Bewegt, doch nicht zu schnell\nRoyal Concertgebouw Orchestra\nBERNARD HAITINK\n2003Decca Music Group Limited\nBRUCKNER:\nROYALCON\nCD is made in Germany\nPrintedin Germany/ImprimO en\nAllemagne. Made in Germany"
+ },
+ {
+  "id": "473304-2",
+  "title": "Israel in Egypt · Zadok the Priest · The King Shall Rejoice",
+  "composers": [
+   "G. F. Handel"
+  ],
+  "performers": [
+   "Monteverdi Choir",
+   "English Baroque Soloists",
+   "John Eliot Gardiner",
+   "Ruth Holton",
+   "Elisabeth Priday",
+   "Donna Deam",
+   "Ashley Stafford",
+   "Michael Chance",
+   "Patrick Collin",
+   "Jonathan Peter Kenny",
+   "Nicolas Robertson",
+   "Philip Salmon",
+   "Paul Tindall",
+   "Andrew Tusa",
+   "Julian Clarkson",
+   "Christopher Purves"
+  ],
+  "instruments": [
+   "Choir",
+   "Voice",
+   "Orchestra"
+  ],
+  "genre": "Oratorio",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Israel in Egypt, HWV 54 — Overture",
+      "tracks": [],
+      "range": "1"
+     },
+     {
+      "title": "Israel in Egypt — Part I: Exodus",
+      "tracks": [],
+      "range": "2–12"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Israel in Egypt — Part II: Moses' Song",
+      "tracks": [],
+      "range": "1–14"
+     },
+     {
+      "title": "Zadok the Priest, HWV 258",
+      "tracks": [],
+      "range": "15"
+     },
+     {
+      "title": "The King Shall Rejoice, HWV 260",
+      "tracks": [],
+      "range": "16"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Ruth Holton",
+   "Elisabeth Priday",
+   "Donna Deam",
+   "Ashley Stafford",
+   "Michael Chance",
+   "Patrick Collin",
+   "Jonathan Peter Kenny",
+   "Nicolas Robertson",
+   "Philip Salmon",
+   "Paul Tindall",
+   "Andrew Tusa",
+   "Julian Clarkson",
+   "Christopher Purves",
+   "Monteverdi Choir",
+   "English Baroque Soloists",
+   "John Eliot Gardiner"
+  ],
+  "tracktext": "Israel in Egypt, HWV 54 — Overture  Israel in Egypt — Part I: Exodus  Israel in Egypt — Part II: Moses' Song  Zadok the Priest, HWV 258  The King Shall Rejoice, HWV 260  ",
+  "year": 2003,
+  "yearInferred": false,
+  "recorded": "1995",
+  "sound": "DDD",
+  "desc": "John Eliot Gardiner's incisive period-instrument Israel in Egypt with the Monteverdi Choir, plus two Coronation Anthems.",
+  "back": true,
+  "ocr": "[Front]\nHandel\nIsrael in Egypt\nZadok the Priest\nThe King Shall Rejoice\n103 min. +\nMonteverdi Choir\nEnglish Baroque Soloists\nJohn Eliot Gardiner\n\n[Back]\nDigital Recording\nGEORGE FRIDERIC HANDEL\n1685-1759\nIsrael in Egypt\nOratorio in two parts\nZadok the Priest · The King Shall Rejoice\nCoronation Anthems\n473 304-2 PM2 DDD\nIsrael in Egypt, HWV 54\n1 Overture\n2-12 Part I: Exodus\n1-14 Part II: Moses' Song\n15 Zadok the Priest, HWV 258\n16 The King Shall Rejoice, HWV 260\nRuth Holton · Elisabeth Priday · Donna Deam · Ashley Stafford · Michael Chance\nPatrick Collin · Jonathan Peter Kenny · Nicolas Robertson · Philip Salmon\nPaul Tindall · Andrew Tusa · Julian Clarkson · Christopher Purves\nMonteverdi Choir · English Baroque Soloists\nJohn Eliot Gardiner\nTotal playing-time: 1.43'27\"\n℗ 1995 Universal International Music BV\n© 2003 Decca Music Group Limited"
  },
  {
   "id": "473307-2",
@@ -20652,6 +26071,125 @@ window.ALBUMS = [
   "desc": "Mitsuko Uchida's exquisite Mozart with Jeffrey Tate and the English Chamber Orchestra — the 'Jeunehomme' K. 271, Nos. 14, 15, 17 and 18 and the Concert Rondo in D, K. 382 (DDD, 1988–92).",
   "back": true,
   "ocr": "[Front]\nDigitalBlassics\nMozart\n147 min. +\nThe Great\nMitsuko Uchida\nPiano Concertos, Vol.3\nEnglish Chamber\nOrchestra\nNos. 9, 14, 15, 17 and 18\nJeffrey Tate\n\n[Back]\nOnregistrement numerigue\nrling\nnahn\n473313-2PM2\nUCHIDA/ECO/TATE\nMOZART:THE GREATPIANO CONCERTOS,VOL.3\n473313-2\nWOLFGANGAMADEUSMOZART\n1756-1791\nThe Great Piano Concertos,Vol.3\nPiano Concerto No.9 in\nPiano Concerto No.17 in\nTotal playing-time: 1.47'09”\nE flat major,K271 “Jeunehomme”\nGmajor,K453\n1.Allegro\n1\n1.Allegro\n1988（K449),1989（K456),1990\n2.Andantino\n2.Andante\nTHE GREATPIANO CONCERTOS,VOL.3\n（K450),1992（K271,382,453)\n3.Rondo: Presto\n3\n3.Allegretto\nUniversal International Music BV\nAUNIVERSALMUSICCOMPANY\nPiano Concerto No.14 in\nRondo in D major,K382\nE flat major,K449\n1.Allegretto grazioso\nwww.universalclassics.com\n4\n1.Allegro vivace\n2.Adagio\n4\n5\nBookletenclosedBrochure\n5\n2.Andantino\n6\n3. Allegro\nincluse·Mit Beiheft\n6\n3.Allegro ma non troppo\nPiano Concerto No.18 in\n28947\nPiano Concerto No.15 in\nB flat major,K456\nB flat major,K450\n1.Allegro vivace\n1.Allegro\n2.Andante un poco sostenuto\n8\n2.Andante\n3.Allegro vivace\nCHIDA/ECO/TATE\n9\n3.Allegro\n9\n2003Decca Music Group Limited\n473313-2PM2\nCD ismade in Germany\nMOZART:\nMitsuko Uchida\nPrinted in Germany/Imprime en\nEnglish Chamber Orchestra\nAllemagne.Made in Germany\nJeffrey Tate"
+ },
+ {
+  "id": "473886-2",
+  "title": "Symphonies 1 & 9 · Te Deum",
+  "composers": [
+   "Anton Bruckner"
+  ],
+  "performers": [
+   "Bernard Haitink",
+   "Royal Concertgebouw Orchestra",
+   "Wiener Philharmoniker",
+   "Karita Mattila",
+   "Susanne Mentzer",
+   "Vinson Cole",
+   "Robert Holl",
+   "Chor des Bayerischen Rundfunks"
+  ],
+  "instruments": [
+   "Orchestra",
+   "Voice",
+   "Choir"
+  ],
+  "genre": "Symphony",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Te Deum",
+      "tracks": [
+       [
+        1,
+        "Te Deum laudamus"
+       ],
+       [
+        2,
+        "Te ergo"
+       ],
+       [
+        3,
+        "Aeterna fac"
+       ],
+       [
+        4,
+        "Salvum fac"
+       ],
+       [
+        5,
+        "In te, Domine, speravi"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Symphony No. 1 in C minor (Linz version)",
+      "tracks": [
+       [
+        6,
+        "Allegro molto moderato"
+       ],
+       [
+        7,
+        "Adagio"
+       ],
+       [
+        8,
+        "Scherzo: Lebhaft"
+       ],
+       [
+        9,
+        "Finale: Bewegt, feurig"
+       ]
+      ],
+      "range": "6–9"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Symphony No. 9 in D minor",
+      "tracks": [
+       [
+        1,
+        "Feierlich, misterioso"
+       ],
+       [
+        2,
+        "Scherzo: Bewegt, lebhaft — Trio: Schnell"
+       ],
+       [
+        3,
+        "Adagio: Langsam, feierlich"
+       ]
+      ],
+      "range": "1–3"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Karita Mattila",
+   "Susanne Mentzer",
+   "Vinson Cole",
+   "Robert Holl",
+   "Chor des Bayerischen Rundfunks",
+   "Wiener Philharmoniker",
+   "Royal Concertgebouw Orchestra",
+   "Bernard Haitink"
+  ],
+  "tracktext": "Te Deum  Te Deum laudamus Te ergo Aeterna fac Salvum fac In te, Domine, speravi Symphony No. 1 in C minor (Linz version)  Allegro molto moderato Adagio Scherzo: Lebhaft Finale: Bewegt, feurig Symphony No. 9 in D minor  Feierlich, misterioso Scherzo: Bewegt, lebhaft — Trio: Schnell Adagio: Langsam, feierlich ",
+  "year": 2003,
+  "yearInferred": false,
+  "recorded": "1966–1989",
+  "sound": "ADD/DDD",
+  "desc": "Haitink's Concertgebouw recordings of Bruckner's First (Linz version, 1972) and Ninth (1966), with his 1989 Vienna Philharmonic Te Deum featuring Karita Mattila and the Bavarian Radio Chorus.",
+  "back": true,
+  "ocr": "[Front]\nBruckner\nSymphonies 1 & 9\n130 min. +\nTe Deum\nRoyal Concertgebouw\nOrchestra\nBernard Haitink\n\n[Back]\nDigitally Remastered\nANTON BRUCKNER\n1824-1896\nSymphonies 1 & 9 · Te Deum\n473 886-2 ADD/DDD*\nTe Deum*\nKarita Mattila soprano · Susanne Mentzer mezzo-soprano\nVinson Cole tenor · Robert Holl bass\nChor des Bayerischen Rundfunks\nSymphony No. 1 in C minor (Linz version)\nSymphony No. 9 in D minor\nTotal playing-time: 2.10'10\"\n℗ 1966 (No. 9), 1972 (No. 1), 1989 (Te Deum) Universal International Music BV\n© 2003 Decca Music Group Limited\nWiener Philharmoniker*\nRoyal Concertgebouw Orchestra\nBERNARD HAITINK"
  },
  {
   "id": "473889-2",
@@ -21041,6 +26579,31 @@ window.ALBUMS = [
   "desc": "Donizetti's Tudor drama with Edita Gruberová as Mary and Agnes Baltsa as Elizabeth, under Giuseppe Patanè in Munich (DDD).",
   "back": true,
   "ocr": "[Front]\nDonizetti\n133min.+\nMaria Stuarda\nEdita Gruberova\nAgnes Baltsa\nFrancisco Araiza\nChor des Bayerischen\nRundfunks\nMunchner\nRundfunkorchester\nGiuseppe Patane\n\n[Back]\nCnregistremenlnunerig\neahme\n475224-2\nGRUBEROVA·BALTSA·ARAIZA·PATANE\nDONIZETTI:MARIASTUARDA\nGAETANODONIZETTI\n1797-1848\nMaria Stuarda\n·日\nAtto primoAct OneActe un-Erster Akt\nAlto secondoActTwoActe deux-Zweiter Akt\nTotal playing-time:2.13'49\"\n1990Uaiveal leatonal\n②日\nMusie BV\nAtto terzoActThreeActe troisDritterAkt\nAUNIVERSALMUSICCOMPANY\nGRUBEROVA·BALTSA·ARAIZA·PATANE\nwww.universalclassies.com\nBooklel enclosedBrochure\n4\nincluse-Mit Beibef\nDONIZETTI:MARIASTUARDA\n5\n68\n4\n475224-2PM2\n2003DeccaMusieGroupLimited\nCDismade in Gerany\nAgnesBaltsa·Edita Gruberova·IrisVermillion\nPrintedin Germany/Imprime\nFranciscoAraiza·Simone Alaimo\nenAllemagneMadeinGemany\nFrancesco Ellero d'Artegna\nChor des Bayerischen Rundfunks\nMunchner Rundfunkorchester\nGiuseppePatane"
+ },
+ {
+  "id": "475227-2",
+  "title": "Vespers · Liturgy of St John Chrysostom",
+  "composers": [
+   "Sergei Rachmaninoff"
+  ],
+  "performers": [
+   "St Petersburg Chamber Choir",
+   "Nikolai Korniev"
+  ],
+  "instruments": [
+   "Choir"
+  ],
+  "genre": "Sacred choral",
+  "tracks": [],
+  "credits": [],
+  "tracktext": "",
+  "year": 2003,
+  "yearInferred": true,
+  "recorded": "",
+  "sound": "DDD",
+  "desc": "Nikolai Korniev and the St Petersburg Chamber Choir in Rachmaninoff's two great a cappella Orthodox works, the All-Night Vigil and the Liturgy.",
+  "back": false,
+  "ocr": "[Front]\nRachmaninoff\nVespers\nLiturgy of St John Chrysostom\n127 min. +\nNikolai Korniev\nSt Petersburg Chamber Choir"
  },
  {
   "id": "475230-2",
@@ -21452,5 +27015,109 @@ window.ALBUMS = [
   "desc": "Bach's six Cello Suites transcribed for viola and played by Nobuko Imai, one of the world's foremost violists (DDD, 1998–99).",
   "back": true,
   "ocr": "[Front]\nDigilalBlassics\nBach\n130min.+\n6 Solo Suites\nNobuko Imai\nBWV 1007-1012\n\n[Back]\naisteme\nnumneio\n4756219PM2\nJOHANNSEBASTIANBACH\n1685-1750\n6SoloSuites,BWV1007-1012\n0\nSuiteNo.1 in Gmajor,BWV1007\nsolmajeur-G-Dur\nTotal playing-time: 2.10'35\"\nSuiteNo.2inDminor,BWV1008\n1998(CD1),1999(CD2)\nremineur·d-Moll\nUniversal Intermational Music BV\n13-18\nSuiteNo.3inCmajor,BWV1009\nutmajeur·C-Dur\nAUNIVERSALMUSICCOMPANY\nwww.universalclassics.com\n②\nBooklet cnclosed·Brochure\nBACH:6SOLOSUITES,BWV1007-1012\n9\nSuiteNo.4inEflatmajor,BWV1010\nincluse-Mit Beheft\nmi bemol majeur-Es-Dur\n6\nSuiteNo.5inCminor,BWV1011\n5\nutmineur·c-Moll\n13-18\nSuiteNo.6inDmajor,BWV1012\n76\nremajeur·D-Dur\n8\nNobukoImaiviola\nNOBUKOIMAI\n2004Decca MusicGroup Limited\n4756219PM2\nCD ismade in Germany\nPrinted in Germany/Imprime\ncn Allemagne.Made in Germany"
+ },
+ {
+  "id": "475622-2",
+  "title": "Symphonies 1 & 2",
+  "composers": [
+   "Gustav Mahler"
+  ],
+  "performers": [
+   "Sylvia McNair",
+   "Jard van Nes",
+   "Ernst-Senff-Chor",
+   "Berliner Philharmoniker",
+   "Bernard Haitink"
+  ],
+  "instruments": [
+   "Orchestra",
+   "Voice",
+   "Choir"
+  ],
+  "genre": "Symphony",
+  "tracks": [],
+  "credits": [],
+  "tracktext": "",
+  "year": 2004,
+  "yearInferred": true,
+  "recorded": "",
+  "sound": "DDD",
+  "desc": "Bernard Haitink's Berlin Philharmonic Mahler: the 'Titan' and the 'Resurrection' with Sylvia McNair and Jard van Nes.",
+  "back": false,
+  "ocr": "[Front]\nMahler\nSymphonies 1 & 2\n143 min. +\nSylvia McNair\nJard van Nes\nErnst-Senff-Chor\nBerliner Philharmoniker\nBernard Haitink\n\n[Back flap]\nDigital Recording\n475 6222 PM2 DDD\nDesign concept: Helmut Ebnet, Milan"
+ },
+ {
+  "id": "475623-9",
+  "title": "Samson et Dalila",
+  "composers": [
+   "Camille Saint-Saëns"
+  ],
+  "performers": [
+   "José Carreras",
+   "Agnes Baltsa",
+   "Jonathan Summers",
+   "Simon Estes",
+   "Paata Burchuladze",
+   "Chor und Symphonieorchester des Bayerischen Rundfunks",
+   "Sir Colin Davis"
+  ],
+  "instruments": [
+   "Voice",
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Opera",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Premier Acte · Act One",
+      "tracks": [],
+      "range": "1–9"
+     },
+     {
+      "title": "Deuxième Acte · Act Two",
+      "tracks": [],
+      "range": "10–12"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Deuxième Acte · Act Two (conclusion)",
+      "tracks": [],
+      "range": "1–2"
+     },
+     {
+      "title": "Troisième Acte · Act Three",
+      "tracks": [],
+      "range": "3–7"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Agnes Baltsa (Dalila)",
+   "José Carreras (Samson)",
+   "Jonathan Summers (Le Grand-Prêtre de Dagon)",
+   "Simon Estes (Abimélech)",
+   "Paata Burchuladze (Un Vieillard hébreu)",
+   "Robert Swensen (Un Messager philistin)",
+   "Donald George Smith (Premier Philistin)",
+   "Urban Malmberg (Deuxième Philistin)",
+   "Chor und Symphonieorchester des Bayerischen Rundfunks",
+   "Sir Colin Davis"
+  ],
+  "tracktext": "Premier Acte · Act One  Deuxième Acte · Act Two  Deuxième Acte · Act Two (conclusion)  Troisième Acte · Act Three  ",
+  "year": 2004,
+  "yearInferred": false,
+  "recorded": "1990",
+  "sound": "DDD",
+  "desc": "Sir Colin Davis's 1989 Munich Samson et Dalila, with Carreras as Samson and Agnes Baltsa's seductive Dalila.",
+  "back": true,
+  "ocr": "[Front]\nSaint-Saëns\nSamson et Dalila\n122 min. +\nJosé Carreras\nAgnes Baltsa\nSymphonieorchester und Chor des Bayerischen Rundfunks\nSir Colin Davis\n\n[Back]\nDigital Recording\nCAMILLE SAINT-SAËNS\n1835–1921\nSamson et Dalila\n475 6239 PM2 DDD\n1-9 Premier Acte · Act One · Erster Akt\n10-12 Deuxième Acte · Act Two · Zweiter Akt\n1-2 Deuxième Acte · Act Two · Zweiter Akt — Suite et fin · Conclusion\n3-7 Troisième Acte · Act Three · Dritter Akt\nDalila Agnes Baltsa\nSamson José Carreras\nLe Grand-Prêtre de Dagon Jonathan Summers\nAbimélech Simon Estes\nUn Vieillard hébreu Paata Burchuladze\nUn Messager philistin Robert Swensen\nPremier Philistin Donald George Smith\nDeuxième Philistin Urban Malmberg\nTotal playing-time: 2.02'50\"\n℗ 1990 Universal International Music BV\n© 2004 Decca Music Group Limited\nChor und Symphonieorchester des Bayerischen Rundfunks\nSir Colin Davis"
  }
 ];

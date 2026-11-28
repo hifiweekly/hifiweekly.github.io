@@ -96,6 +96,7 @@ h5.sec small { text-transform: none; letter-spacing: 0; font-weight: 400; opacit
 .tl-note, .tl-none { font-size: 13.5px; margin: 0 0 6px; }
 .tl-none { color: var(--muted); font-style: italic; }
 p.credits { font-size: 13px; line-height: 1.55; color: var(--muted); margin: 0; }
+.pg { display: inline-block; font: 600 10.5px/1 ui-sans-serif, system-ui, sans-serif; letter-spacing: .04em; padding: 2px 5px; border: 1px solid currentColor; border-radius: 3px; color: var(--muted); vertical-align: 1px; }
 .hint { font-size: 11.5px; color: var(--muted); border-bottom: 1px dotted var(--muted); cursor: help; }
 details.ocr { font-size: 12.5px; color: var(--muted); border-top: 1px solid var(--line); padding-top: 10px; }
 details.ocr summary { cursor: pointer; }
@@ -172,7 +173,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 
   // Precompute a lowercase search blob per album.
   for (const a of A) {
-    a._s = [a.id, a.title, a.composers, a.performers, a.instruments, a.genre, a.year, a.desc, a.tracktext, a.credits, a.ocr]
+    a._s = [a.id, a.title, a.composers, a.performers, a.instruments, a.genre, a.year, a.desc, a.pg ? 'PG ' + a.pg + ' PG' + a.pg : '', a.tracktext, a.credits, a.ocr]
       .flat().join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
   }
 
@@ -208,7 +209,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
       <div class="k">${esc(who)}</div>
       <div class="t">${esc(a.title)}</div>
       <div class="c">${esc(perf)}</div>
-      <div class="n">${a.id}${a.year ? ' · ' + a.year : ''}</div></button>`;
+      <div class="n">${a.id}${a.year ? ' · ' + a.year : ''}${a.pg ? ` <span class="pg" title="Back cover carries a PG ${a.pg} mark">PG ${a.pg}</span>` : ''}</div></button>`;
   }
 
   let order = [];
@@ -278,7 +279,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
       <div class="cat">PHILIPS DUO · ${cur.id}${cur.year ? ' · ' + (cur.yearInferred ? 'c. ' : '℗ ') + cur.year : ''}${cur.sound ? ' · ' + esc(cur.sound) : ''}</div>
       <h3>${esc(cur.title)}</h3>
       <p class="comp">${esc(cur.composers.join(', ') || 'Various composers')}</p>
-      <p class="desc">${esc(cur.desc)}</p>
+      <p class="desc">${cur.pg ? `<span class="pg" title="Back cover carries a PG ${cur.pg} mark">PG ${cur.pg}</span> ` : ''}${esc(cur.desc)}</p>
       <h5 class="sec">Track list <small>from the back cover</small></h5>
       ${trackList(cur)}
       ${cur.credits && cur.credits.length ? `<h5 class="sec">Credits</h5><p class="credits">${cur.credits.map(esc).join(' · ')}</p>` : ''}
@@ -291,6 +292,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
         ${cur.genre ? `<dt>Genre</dt><dd>${esc(cur.genre)}</dd>` : ''}
         ${cur.recorded ? `<dt>Original ℗</dt><dd>${esc(cur.recorded)}</dd>` : ''}
         ${cur.sound ? `<dt>Sound</dt><dd>${esc(cur.sound)}</dd>` : ''}
+        ${cur.pg ? `<dt>PG mark</dt><dd>PG ${esc(cur.pg)} <span class="hint" title="Printed in a box beside the catalogue number on the back cover">on back cover</span></dd>` : ''}
       </dl>
       ${cur.ocr ? `<details class="ocr"><summary>Text read from the covers (OCR)</summary><pre>${esc(cur.ocr)}</pre></details>` : ''}`;
     if (!dlg.open) dlg.showModal();
