@@ -85,12 +85,13 @@ dialog { border: 0; padding: 0; background: var(--panel); color: var(--text); bo
   max-height: 92vh; box-shadow: 0 30px 80px -20px rgb(0 0 0 / .5); overflow: hidden; }
 dialog::backdrop { background: rgb(10 10 12 / .72); backdrop-filter: blur(3px); }
 .dlg { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); max-height: 92vh; }
+.dlg > * { box-sizing: border-box; max-height: 92vh; }
 .dlg .art { background: #0e0e10; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 18px; gap: 12px; min-height: 0; }
 .dlg .art img { max-width: 100%; max-height: calc(92vh - 90px); object-fit: contain; border-radius: 4px; cursor: zoom-in; }
 .dlg .art .seg { background: #1c1c20; border-color: #333; }
 .dlg .art .seg button { color: #aaa; }
 .dlg .art .seg button[aria-pressed="true"] { background: #fff; color: #111; }
-.dlg .info { padding: 22px 24px; overflow: auto; }
+.dlg .info { padding: 22px 24px; overflow-y: auto; overscroll-behavior: contain; }
 .dlg .info .cat { font-size: 12px; color: var(--muted); font-variant-numeric: tabular-nums; letter-spacing: .03em; }
 .dlg .info h3 { font-size: 20px; margin: 4px 0 4px; line-height: 1.25; letter-spacing: -0.01em; }
 .dlg .info .comp { color: var(--accent); font-weight: 600; margin: 0 0 12px; }
@@ -167,7 +168,8 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 .pl-launch button svg { width: 18px; height: 18px; fill: #fff; }
 .pl-frame iframe { display: block; width: 100%; border: 0; border-radius: 12px; background: var(--bg); }
 @media (max-width: 760px) {
-  .dlg { grid-template-columns: 1fr; overflow: auto; }
+  .dlg { grid-template-columns: 1fr; overflow-y: auto; }
+  .dlg > * { max-height: none; }
   .dlg .art img { max-height: 60vh; }
   .grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 14px 12px; }
   .count { margin-left: 0; }
@@ -365,6 +367,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
     cur = A.find(a => a.id === id);
     $('#side').hidden = !cur.back;
     showSide('front');
+    $('#info').scrollTop = 0; dlg.querySelector('.dlg').scrollTop = 0;
     $('#info').innerHTML = `
       <div class="cat">EMI DOUBLE FORTE · ${cur.id}${cur.year ? ' · ' + cur.year : ''}${cur.sound ? ' · ' + esc(cur.sound) : ''}</div>
       <h3>${esc(cur.title)}</h3>
