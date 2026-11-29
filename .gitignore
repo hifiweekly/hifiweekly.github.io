@@ -3,3 +3,5 @@ classical/**/*.py
 
 # per-series build tooling and cached source data (kept locally, not published)
 classical/*/build/
+classical/philips_duo_series/raw/
+__pycache__/
