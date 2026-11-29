@@ -212,31 +212,39 @@ window.STREAMING = {
 },
 "5 73350 2": {
 "apple": 691265123,
+"amazon": "B013SZQT94",
 "ytm": "OLAK5uy_nitxKA3VxRW2uaE3RzuxVPlFsjFtgv73g"
 },
 "5 73353 2": {
-"apple": 695987962
+"apple": 695987962,
+"amazon": "B000TGY0OW"
 },
 "5 73356 2": {
 "apple": 691497115,
+"amazon": "B013UC87EK",
 "ytm": "OLAK5uy_kuGGi-LMBSJtFRaKjqzSUAq3xiAUfxUck"
 },
 "5 73368 2": {
-"apple": 696631964
+"apple": 696631964,
+"amazon": "B000TGTYCU"
 },
 "5 73371 2": {
-"apple": 696662522
+"apple": 696662522,
+"amazon": "B013SZ9N7Y"
 },
 "5 73374 2": {
 "apple": 697074787,
+"amazon": "B001BY11D4",
 "ytm": "OLAK5uy_muparOXmRiocNhmiT1WVYzvAgBzNyYNx4"
 },
 "5 73380 2": {
 "apple": 691440646,
+"amazon": "B0711ZS3RK",
 "ytm": "OLAK5uy_mi5Ss5HZ_ZLvtwH3D1ud8gyu0he6Xu1y4"
 },
 "5 73644 2": {
 "apple": 695511400,
+"amazon": "B013SSHERM",
 "ytm": "OLAK5uy_mNZJd_Mkzfw-hkKuat_QQi_2uDB-weUr8"
 },
 "5 73647 2": {
@@ -245,25 +253,31 @@ window.STREAMING = {
 },
 "5 73650 2": {
 "apple": 696681902,
+"amazon": "B000TEPHWI",
 "ytm": "OLAK5uy_mWKsnWR-wRrQFdFR_6kZJQFYU_Ps0ctRk"
 },
 "5 73653 2": {
 "apple": 695983198,
+"amazon": "B073JP3TP7",
 "ytm": "OLAK5uy_nKlZJfVJFA44FU28MTVgUFmzpgICNH_TA"
 },
 "5 73824 2": {
 "apple": 696628801,
+"amazon": "B0BVRFBQG2",
 "ytm": "OLAK5uy_nthCrMKX4SyZOwswqO4XKorqQ3rGTcah4"
 },
 "5 73827 2": {
-"apple": 695899950
+"apple": 695899950,
+"amazon": "B015YZJHXQ"
 },
 "5 73833 2": {
 "apple": 696621927,
+"amazon": "B013THTETS",
 "ytm": "OLAK5uy_l8uZQYHrD2u3KitLRYtWO6NFpUJ1aBNi0"
 },
 "5 73839 2": {
 "apple": 696510149,
+"amazon": "B013SLHF96",
 "ytm": "OLAK5uy_lBm_u4yLBDUvxkHfZCqgSzALoDnu-CPc8"
 },
 "5 73845 2": {
@@ -278,34 +292,42 @@ window.STREAMING = {
 },
 "5 74191 2": {
 "apple": 695637633,
+"amazon": "B016898X9G",
 "ytm": "OLAK5uy_mRTbfEPB5mTHMkI7RnUCZfo51yTCzwTT4"
 },
 "5 74203 2": {
-"apple": 697650576
+"apple": 697650576,
+"amazon": "B00W2Z23E2"
 },
 "5 74284 2": {
-"apple": 696530330
+"apple": 696530330,
+"amazon": "B013SZB962"
 },
 "5 74287 2": {
 "apple": 695595036
 },
 "5 74290 2": {
 "apple": 695730288,
+"amazon": "B013SZFTQS",
 "ytm": "OLAK5uy_mRMcG-20zAtS3u0a3nXlvKylF2I02HNdo"
 },
 "5 74293 2": {
 "apple": 695873925,
+"amazon": "B01LKBFEQC",
 "ytm": "OLAK5uy_nO7iCZDwl0AJN1eIBP_VUw8n8oKftTltw"
 },
 "5 74296 2": {
 "apple": 696083859,
+"amazon": "B013SRZEE8",
 "ytm": "OLAK5uy_lC_1QgahnmQuPu2CkhTg-HUOPVQN0ZXCI"
 },
 "5 74302 2": {
-"apple": 691506346
+"apple": 691506346,
+"amazon": "B0DVDV1D2B"
 },
 "5 74305 2": {
 "apple": 695831218,
+"amazon": "B013THELTQ",
 "ytm": "OLAK5uy_lqOg5kn8dfYMGFcU8ZwmBktHEgwEwFrns"
 },
 "5 74308 2": {
@@ -314,22 +336,27 @@ window.STREAMING = {
 },
 "5 74837 2": {
 "apple": 695461199,
+"amazon": "B013SLVN1C",
 "ytm": "OLAK5uy_nP7XaDr-FMNYt1Joeg8JDfoqMJqsHawOY"
 },
 "5 74846 2": {
 "apple": 714755464,
+"amazon": "B000THEKIM",
 "ytm": "OLAK5uy_lNyl7L33M7EUwH7UTb1z1n3EiuhlUwHss"
 },
 "5 74852 2": {
 "apple": 696083032,
+"amazon": "B015YZBOYQ",
 "ytm": "OLAK5uy_lMAEkvo7L6OLKQ-5imHtdPO-E0koz03Iw"
 },
 "5 74855 2": {
 "apple": 692608349,
+"amazon": "B013THE1HI",
 "ytm": "OLAK5uy_lhrFHY5V44K-EG7KzehBZzEDbP_YlzVp0"
 },
 "5 75652 2": {
 "apple": 691898702,
+"amazon": "B00VU9A0TG",
 "ytm": "OLAK5uy_mHui3GExBFiMaBFtnNGeQqycpaUl41zeY"
 },
 "5 75655 2": {
@@ -337,14 +364,17 @@ window.STREAMING = {
 },
 "5 75661 2": {
 "apple": 696610615,
+"amazon": "B013SZH7D6",
 "ytm": "OLAK5uy_n8yLNVf0ol3OTblvnV-POIGSiMYFpN9XU"
 },
 "5 75673 2": {
 "apple": 696808461,
+"amazon": "B013THQEO6",
 "ytm": "OLAK5uy_nrg59lPlqELYFOauIx05eEd4Ak2gSgGtQ"
 },
 "5 75676 2": {
 "apple": 690462334,
+"amazon": "B073JQYH54",
 "ytm": "OLAK5uy_m-swuq8GjeuizW_rrkpwq4_mqNRlZ6u2I"
 }
 };
