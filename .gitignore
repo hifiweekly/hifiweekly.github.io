@@ -1,0 +1,5 @@
+# Python scripts under classical/ (build/fetch tooling, not part of the site)
+classical/**/*.py
+
+# per-series build tooling and cached source data (kept locally, not published)
+classical/*/build/
