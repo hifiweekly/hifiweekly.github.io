@@ -63,11 +63,12 @@
 
 /* main panel */
 main { max-width: none; margin: 0; padding: 0 32px 64px; min-width: 0; }
-.float { position: sticky; top: 0; z-index: 5; padding: 14px 0 12px; display: flex; justify-content: center;
-  background: linear-gradient(var(--bg) 55%, color-mix(in srgb, var(--bg) 0%, transparent)); }
-.float .search { width: min(560px, 100%); }
-.float .search input { border-radius: 999px; padding: 11px 16px 11px 40px; background: color-mix(in srgb, var(--panel) 92%, transparent);
-  backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); box-shadow: 0 6px 24px -10px rgb(0 0 0 / .3); }
+.float { position: sticky; top: 0; z-index: 5; padding: 14px 0 12px; display: flex; justify-content: center; pointer-events: none; }
+.float .search { width: min(560px, 100%); pointer-events: auto; }
+.float .search input { border-radius: 999px; padding: 11px 16px 11px 40px; background: color-mix(in srgb, var(--panel) 55%, transparent);
+  border-color: color-mix(in srgb, var(--line) 70%, transparent);
+  backdrop-filter: blur(14px) saturate(1.4); -webkit-backdrop-filter: blur(14px) saturate(1.4); box-shadow: 0 6px 24px -10px rgb(0 0 0 / .3); }
+.float .search input:focus { background: color-mix(in srgb, var(--panel) 80%, transparent); }
 .float .search svg { left: 15px; }
 .head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px 20px; flex-wrap: wrap; margin: 10px 0 18px; }
 .head h1 { font-size: 30px; letter-spacing: -0.02em; margin: 0 0 4px; }
@@ -210,6 +211,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
   .grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 14px 12px; }
 }
 </style>
+<link rel="stylesheet" href="../cross.css">
 </head>
 <body>
 <div class="app">
@@ -237,6 +239,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
     <h6 id="jumpH"></h6>
     <nav class="jump" id="jump"></nav>
   </div>
+  <div class="xsites" id="xsites" aria-label="Other series"></div>
 </aside>
 
 <main>
@@ -270,6 +273,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
         <button data-s="front" aria-pressed="true">Front</button>
         <button data-s="back">Back</button>
       </div>
+      <div id="rel"></div>
     </div>
     <div class="info" id="info"></div>
   </div>
@@ -291,6 +295,8 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 </svg>
 <script src="albums.js"></script>
 <script src="streaming.js"></script>
+<script src="../cross_data.js"></script>
+<script src="../cross.js"></script>
 <script>
 (() => {
   const A = window.ALBUMS.slice().sort((a, b) => a.id.localeCompare(b.id));
@@ -364,6 +370,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
     document.querySelectorAll('#group button').forEach(b => b.setAttribute('aria-pressed', b.dataset.g === state.g));
     $('#filter').innerHTML = state.f ? `<span class="chip-active">${esc(state.f.k)}: ${esc(state.f.v)}<button aria-label="Clear filter">×</button></span>` : '';
     $('#count').textContent = `${list.length} of ${A.length} albums`;
+    if (window.Cross) Cross.summary(state.q);
     let html = '', jump = '';
     order = [];
     if (state.g === 'none') {
@@ -445,6 +452,9 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
         ${cur.pg ? `<dt>PG mark</dt><dd>PG ${esc(cur.pg)} <span class="hint" title="Printed in a box beside the catalogue number on the back cover">on back cover</span></dd>` : ''}
       </dl>
       ${cur.ocr ? `<details class="ocr"><summary>Text read from the covers (OCR)</summary><pre>${esc(cur.ocr)}</pre></details>` : ''}`;
+    const rel = window.Cross ? Cross.related(cur.id) : '';
+    $('#rel').innerHTML = rel;
+    $('#rel').closest('.art').classList.toggle('has-rel', !!rel);
     if (!dlg.open) dlg.showModal();
     history.replaceState(null, '', '#a=' + cur.id);
   }
