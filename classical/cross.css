@@ -1,0 +1,48 @@
+/* cross-links between the classical mini-sites (used with cross.js) */
+
+/* sidebar: other series + search summary, pinned to the bottom of the sidebar */
+.xsites { margin-top: auto; position: sticky; bottom: 0; background: var(--panel); border-top: 1px solid var(--line);
+  padding: 12px 0 16px; margin-bottom: -28px; display: flex; flex-direction: column; gap: 2px; }
+.xsites h6 { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.xs-h { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 6px 10px; border-radius: 8px;
+  color: var(--text); text-decoration: none; font-size: 13.5px; }
+.xs-h b { font-weight: 500; }
+.xs-h span { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.xs-h:hover { background: var(--bg); }
+.xs-h:hover b { color: var(--accent); }
+.xs.none .xs-h b { color: var(--muted); }
+.xs-th { display: flex; gap: 5px; padding: 0 10px 6px; }
+.xs-th a { display: block; width: 34px; height: 34px; border-radius: 4px; overflow: hidden; background: var(--bar-bg); flex: none; }
+.xs-th img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.xs-th a:hover { outline: 2px solid var(--accent); outline-offset: 1px; }
+.xs-th a.more { display: grid; place-items: center; font-size: 11px; color: var(--muted); text-decoration: none; font-variant-numeric: tabular-nums; }
+
+/* album popup: related albums under the cover art */
+.dlg .art.has-rel #dimg { max-height: calc(92vh - 270px); }
+.dlg .art { min-width: 0; overflow: hidden; }
+#rel { width: 100%; min-width: 0; max-width: 100%; align-self: stretch; }
+.xrel { width: 100%; min-width: 0; max-width: 100%; border-top: 1px solid #2a2a2f; padding-top: 10px; }
+.xrel h6 { margin: 0 0 8px; font-size: 10.5px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #8a8a92; }
+.xrel h6 small { letter-spacing: 0; font-weight: 400; margin-left: 4px; opacity: .8; }
+.xrel-list { display: flex; gap: 10px; overflow-x: auto; overscroll-behavior-x: contain; max-width: 100%; padding-bottom: 6px;
+  scrollbar-width: thin; scrollbar-color: #444 transparent; }
+/* compact card: mini cover on top, label / serial / shared works below */
+.xrel-c { display: flex; flex-direction: column; gap: 5px; flex: 0 0 112px; width: 112px; padding: 5px; border-radius: 8px;
+  background: #1a1a1e; border: 1px solid #2a2a2f; color: #e6e6ea; text-decoration: none; transition: border-color .12s, background .12s; }
+.xrel-c:hover, .xrel-c:focus-visible { border-color: #7c9cff; background: #202027; outline: none; }
+.dlg .art .xrel-c img { width: 100px; height: 100px; max-width: none; max-height: none; object-fit: cover; border-radius: 4px; display: block; cursor: pointer; }
+.xrel-t { display: flex; flex-direction: column; min-width: 0; line-height: 1.3; }
+.xrel-t > span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.xrel-t .xl { font-size: 9.5px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; color: #9db1ff; }
+.xrel-t .xn { font-size: 11.5px; font-variant-numeric: tabular-nums; }
+.xrel-t .xw { font-size: 10.5px; color: #9a9aa2; }
+
+@media (max-width: 860px) {
+  .xsites { position: static; margin: 0; padding: 8px 0 0; flex-direction: row; flex-wrap: wrap; gap: 4px 6px; }
+  .xsites h6 { display: block; width: 100%; padding: 0; margin: 0; }
+  .xs-h { padding: 4px 10px; border: 1px solid var(--line); border-radius: 999px; font-size: 12.5px; }
+  .xs-th { display: none; }
+}
+@media (max-width: 760px) {
+  .dlg .art.has-rel #dimg { max-height: 60vh; }
+}
