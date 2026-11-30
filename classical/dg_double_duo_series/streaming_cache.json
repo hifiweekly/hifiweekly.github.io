@@ -1,0 +1,1835 @@
+{
+ "413 853-2": {
+  "upc": [
+   "028941385321"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "437 365-2": {
+  "upc": [
+   "028943736527"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "437 368-2": {
+  "upc": [
+   "028943736824"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "437 371-2": {
+  "upc": [
+   "028943737128"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "437 374-2": {
+  "upc": [
+   "028943737425"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "437 377-2": {
+  "upc": [
+   "028943737722"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "437 380-2": {
+  "upc": [
+   "028943738026"
+  ],
+  "apple": {
+   "id": 1452211223,
+   "name": "Haydn: The Creation",
+   "artist": "Irmgard Seefried, Berlin Philharmonic Orchestra & Igor Markevitch",
+   "tracks": 32,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B073J16ZDL"
+  },
+  "ytm": "OLAK5uy_k_6eNSNP3FmQ6r1BktRehKVIlnV5WF1Dw"
+ },
+ "437 383-2": {
+  "upc": [
+   "028943738323"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "437 386-2": {
+  "upc": [
+   "028943738620"
+  ],
+  "apple": {
+   "id": 1452166274,
+   "name": "Mozart: Symphonies Nos. 29, 39-41",
+   "artist": "Vienna Philharmonic & Ferenc Fricsay",
+   "tracks": 16,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_kNe2C2EjjhCcs-ATj6oYaQutblyYl1aB0"
+ },
+ "437 389-2": {
+  "upc": [
+   "028943738927"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "437 392-2": {
+  "upc": [
+   "028943739221"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "437 395-2": {
+  "upc": [
+   "028943739528"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "437 398-2": {
+  "upc": [
+   "028943739825"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "437 401-2": {
+  "upc": [
+   "028943740128"
+  ],
+  "apple": {
+   "id": 1452286989,
+   "name": "Tchaikovsky: Symphonies No. 4, 5 & 6",
+   "artist": "Vienna Philharmonic, London Symphony Orchestra & Claudio Abbado",
+   "tracks": 12,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01LX2LBAY"
+  },
+  "ytm": "OLAK5uy_nVsxRt86l5oXVrkHVlIeRmOGIfPsjp9Sc"
+ },
+ "437 404-2": {
+  "upc": [
+   "028943740425"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "437 461-2": {
+  "upc": [
+   "028943746120"
+  ],
+  "apple": {
+   "id": 1452160095,
+   "name": "Bach: The Brandenburg Concertos, Suites Nos. 2 & 3",
+   "artist": "Berlin Philharmonic Orchestra & Herbert von Karajan",
+   "tracks": 31,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_lydMRoXoqaA4uE1ra6Cg2NrbFrwg2vNX4"
+ },
+ "437 464-2": {
+  "upc": [
+   "028943746427"
+  ],
+  "apple": {
+   "id": 1452600676,
+   "name": "Chopin: Nocturnes",
+   "artist": "Daniel Barenboim",
+   "tracks": 21,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHKFIY"
+  },
+  "ytm": "OLAK5uy_kSrrtX84-Q3Dpjg6d4xH35hwcDWG4UMFc"
+ },
+ "437 467-2": {
+  "upc": [
+   "028943746724"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "437 470-2": {
+  "upc": [
+   "028943747028"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "437 473-2": {
+  "upc": [
+   "028943747325"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "437 925-2": {
+  "upc": [
+   "028943792523"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "437 928-2": {
+  "upc": [
+   "028943792820"
+  ],
+  "apple": {
+   "id": 1452559633,
+   "name": "Beethoven: Symphonies Nos. 6 \"Pastoral\", 7 & 8 - Overtures",
+   "artist": "Vienna Philharmonic, Staatskapelle Dresden & Karl Böhm",
+   "tracks": 15,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B003L6YNG2"
+  },
+  "ytm": null
+ },
+ "437 931-2": {
+  "upc": [
+   "028943793124"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "437 934-2": {
+  "upc": [
+   "028943793421"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "437 937-2": {
+  "upc": [
+   "028943793728"
+  ],
+  "apple": {
+   "id": 1452144021,
+   "name": "Dvořák: Stabat Mater, B. 71, Op. 58 - Janáček: Glagolitische Messe",
+   "artist": "Hilde Rössel-Majdan, Vera Soukupova, Czech Choir Prague, Czech Philharmonic, Kim Borg, Evelyn Lear, Ivo Zidek, Stefania Woytowicz, Václav Smetáček & Ernst Haefliger",
+   "tracks": 18,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B003Y3JCA4"
+  },
+  "ytm": "OLAK5uy_lXlgs7sm9VHUUFiCIiwYIPNJhBpsYokZM"
+ },
+ "437 940-2": {
+  "upc": [
+   "028943794022"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "437 943-2": {
+  "upc": [
+   "028943794329"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "437 946-2": {
+  "upc": [
+   "028943794626"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "437 949-2": {
+  "upc": [
+   "028943794923"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "437 952-2": {
+  "upc": [
+   "028943795227"
+  ],
+  "apple": {
+   "id": 1452369618,
+   "name": "Rostropovich - Chefs D'Oeuvres Pour Violoncelle",
+   "artist": "Mstislav Rostropovich, Paul Sacher, Herbert von Karajan, Leonard Bernstein & Seiji Ozawa",
+   "tracks": 29,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0015RZMKU"
+  },
+  "ytm": "OLAK5uy_le0uiiClja2FYqSAltMgaJxIs5RtGBrx4"
+ },
+ "439 663-2": {
+  "upc": [
+   "028943966320"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "439 666-2": {
+  "upc": [
+   "028943966627"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "439 672-2": {
+  "upc": [
+   "028943967228"
+  ],
+  "apple": {
+   "id": 1452591249,
+   "name": "Wilhelm Kempff Plays Bach: Transcriptions For Piano",
+   "artist": "Wilhelm Kempff",
+   "tracks": 60,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B003R8UF20"
+  },
+  "ytm": "OLAK5uy_nKDu0coQQb-fmViDg-svTxcLCfbFMR-fA"
+ },
+ "439 681-2": {
+  "upc": [
+   "028943968126"
+  ],
+  "apple": {
+   "id": 1452259598,
+   "name": "Beethoven: Symphonies No. 1, Op. 21 & No. 2, Op. 36 & No. 4, Op. 60 & No. 5, Op. 67",
+   "artist": "Vienna Philharmonic & Karl Böhm",
+   "tracks": 16,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "439 684-2": {
+  "upc": [
+   "028943968423"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "439 687-2": {
+  "upc": [
+   "028943968720"
+  ],
+  "apple": {
+   "id": 1452193756,
+   "name": "Wagner: Overtures and Preludes",
+   "artist": "Berlin Philharmonic Orchestra & Herbert von Karajan",
+   "tracks": 15,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0015S1QOU"
+  },
+  "ytm": null
+ },
+ "439 690-2": {
+  "upc": [
+   "028943969024"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "439 693-2": {
+  "upc": [
+   "028943969321"
+  ],
+  "apple": {
+   "id": 1452630647,
+   "name": "The Splendour of the Harp",
+   "artist": "Paul Kuentz Chamber Orchestra & Paul Kuentz",
+   "tracks": 21,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0015T0PXC"
+  },
+  "ytm": "OLAK5uy_m3nw3DyfBk4cvT2m1m7bDPwzlMy43KsHc"
+ },
+ "439 696-2": {
+  "upc": [
+   "028943969628"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "439 699-2": {
+  "upc": [
+   "028943969925"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "439 702-2": {
+  "upc": [
+   "028943970228"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "439 705-2": {
+  "upc": [
+   "028943970525"
+  ],
+  "apple": {
+   "id": 1452204815,
+   "name": "Berlioz: Requiem \"Messe Des Morts\", Harold En Italie",
+   "artist": "Peter Schreier, Bavarian Radio Symphony Orchestra, Berlin Philharmonic & Charles Munch",
+   "tracks": 14,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "439 711-2": {
+  "upc": [
+   "028943971126"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "439 714-2": {
+  "upc": [
+   "028943971423"
+  ],
+  "apple": {
+   "id": 1452200132,
+   "name": "Wagner: Der Fliegende Holländer",
+   "artist": "Sieglinde Wagner, Josef Metternich, Wolfgang Windgassen, Ernst Haefliger, Rundfunk-Sinfonieorchester Berlin, RIAS Kammerchor & Ferenc Fricsay",
+   "tracks": 29,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01LX2TRPA"
+  },
+  "ytm": "OLAK5uy_msSAKu0HCY9K0dcZsFf4c6kQaeTLwFctE"
+ },
+ "439 717-2": {
+  "upc": [
+   "028943971720"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "439 720-2": {
+  "upc": [
+   "028943972024"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "445 415-2": {
+  "upc": [
+   "028944541526"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "445 418-2": {
+  "upc": [
+   "028944541823"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "445 424-2": {
+  "upc": [
+   "028944542424"
+  ],
+  "apple": {
+   "id": 1452567995,
+   "name": "Schubert: Symphonies Nos. 5, 8 & 9",
+   "artist": "Berlin Philharmonic & Karl Böhm",
+   "tracks": 13,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "445 427-2": {
+  "upc": [
+   "028944542721"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "445 436-2": {
+  "upc": [
+   "028944543629"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "445 439-2": {
+  "upc": [
+   "028944543926"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "445 445-2": {
+  "upc": [
+   "028944544527"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "445 448-2": {
+  "upc": [
+   "028944544824"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "445 451-2": {
+  "upc": [
+   "028944545128"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "445 454-2": {
+  "upc": [
+   "028944545425"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "445 457-2": {
+  "upc": [
+   "028944545722"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "447 346-2": {
+  "upc": [
+   "028944734621"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "447 349-2": {
+  "upc": [
+   "028944734928"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "447 355-2": {
+  "upc": [
+   "028944735529"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "447 358-2": {
+  "upc": [
+   "028944735826"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "447 361-2": {
+  "upc": [
+   "028944736120"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "449 313-2": {
+  "upc": [
+   "028944931327"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "449 348-2": {
+  "upc": [
+   "028944934823"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "449 349-2": {
+  "upc": [
+   "028944934922"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "449 355-2": {
+  "upc": [
+   "028944935523"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "449 361-2": {
+  "upc": [
+   "028944936124"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "449 378-2": {
+  "upc": [
+   "028944937824"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "449 384-2": {
+  "upc": [
+   "028944938425"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "449 390-2": {
+  "upc": [
+   "028944939026"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "453 001-2": {
+  "upc": [
+   "028945300122"
+  ],
+  "apple": {
+   "id": 1452160095,
+   "name": "Bach: The Brandenburg Concertos, Suites Nos. 2 & 3",
+   "artist": "Berlin Philharmonic Orchestra & Herbert von Karajan",
+   "tracks": 31,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_lydMRoXoqaA4uE1ra6Cg2NrbFrwg2vNX4"
+ },
+ "453 004-2": {
+  "upc": [
+   "028945300429"
+  ],
+  "apple": {
+   "id": 1452631714,
+   "name": "J.S. Bach: Sonatas And Partitas",
+   "artist": "Henryk Szeryng",
+   "tracks": 32,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B07VSWGHYW"
+  },
+  "ytm": null
+ },
+ "453 007-2": {
+  "upc": [
+   "028945300726"
+  ],
+  "apple": {
+   "id": 6812038288,
+   "name": "Bach, J.S.: St. John Passion",
+   "artist": "Münchener Bach-Orchester & Karl Richter",
+   "tracks": 40,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHOHBK"
+  },
+  "ytm": "OLAK5uy_m1k1VNjk5j0LIzi_3BK3W29rfq8UDBMDE"
+ },
+ "453 010-2": {
+  "upc": [
+   "028945301020"
+  ],
+  "apple": {
+   "id": 1452508640,
+   "name": "Beethoven: The Late Piano Sonatas",
+   "artist": "Wilhelm Kempff",
+   "tracks": 18,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0015T2JT0"
+  },
+  "ytm": "OLAK5uy_mT1AHes8XjNkdxoMZyr9C3UmXMC1qix6Q"
+ },
+ "453 013-2": {
+  "upc": [
+   "028945301327"
+  ],
+  "apple": {
+   "id": 1452518436,
+   "name": "Beethoven: The Music for Cello and Piano",
+   "artist": "Pierre Fournier & Wilhelm Kempff",
+   "tracks": 46,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01LZCUVF9"
+  },
+  "ytm": "OLAK5uy_kFV6CrMjd1zcsBkX64_q-jEl04UNXHp3A"
+ },
+ "453 016-2": {
+  "upc": [
+   "028945301624"
+  ],
+  "apple": {
+   "id": 1467950194,
+   "name": "Beethoven: Missa Solemnis - Mozart: Coronation Mass",
+   "artist": "Berlin Philharmonic Orchestra & Herbert von Karajan",
+   "tracks": 28,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0013XLC7S"
+  },
+  "ytm": null
+ },
+ "453 019-2": {
+  "upc": [
+   "028945301921"
+  ],
+  "apple": {
+   "id": 1452191772,
+   "name": "Berlioz: La Damnation De Faust, Op. 24",
+   "artist": "Edith Mathis, Boston Symphony Orchestra & Seiji Ozawa",
+   "tracks": 30,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B073HY53W5"
+  },
+  "ytm": "OLAK5uy_lscce4pCzApp1JpxvLBSfuTYO6ncYbE4A"
+ },
+ "453 022-2": {
+  "upc": [
+   "028945302225"
+  ],
+  "apple": {
+   "id": 1452853272,
+   "name": "Chopin: The Complete Nocturnes",
+   "artist": "Daniel Barenboim",
+   "tracks": 21,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHKFIY"
+  },
+  "ytm": "OLAK5uy_kSrrtX84-Q3Dpjg6d4xH35hwcDWG4UMFc"
+ },
+ "453 025-2": {
+  "upc": [
+   "028945302522"
+  ],
+  "apple": {
+   "id": 1452551886,
+   "name": "Stabat Mater, Legends",
+   "artist": "English Chamber Orchestra, Rafael Kubelik & Bavarian Radio Symphony Orchestra",
+   "tracks": 20,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_lIH8YnbvN9AAcJWGGBx-ZrnBUl4LV9UyU"
+ },
+ "453 028-2": {
+  "upc": [
+   "028945302829"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "453 031-2": {
+  "upc": [
+   "028945303123"
+  ],
+  "apple": {
+   "id": 1452525452,
+   "name": "Haydn, J.: The Creation",
+   "artist": "Leonard Bernstein & Bavarian Radio Symphony Orchestra",
+   "tracks": 32,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "453 034-2": {
+  "upc": [
+   "028945303420"
+  ],
+  "apple": {
+   "id": 1452171951,
+   "name": "Liszt: Hungarian Rhapsodies",
+   "artist": "Roberto Szidon",
+   "tracks": 20,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHKI9A"
+  },
+  "ytm": "OLAK5uy_mO_345bhXAcbfky9Puy_gi6tZTjSwPnQo"
+ },
+ "453 037-2": {
+  "upc": [
+   "028945303727"
+  ],
+  "apple": {
+   "id": 1452171318,
+   "name": "Mahler: Symphonies Nos. 2 & 4",
+   "artist": "Vienna Philharmonic, Chicago Symphony Orchestra & Claudio Abbado",
+   "tracks": 21,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0015S733I"
+  },
+  "ytm": null
+ },
+ "453 040-2": {
+  "upc": [
+   "028945304021"
+  ],
+  "apple": {
+   "id": 1452220567,
+   "name": "Mahler: Symphony No. 9 - Kindertotenlieder - Rückert-Lieder",
+   "artist": "Berlin Philharmonic Orchestra, Christa Ludwig & Herbert von Karajan",
+   "tracks": 14,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHVWQ8"
+  },
+  "ytm": null
+ },
+ "453 043-2": {
+  "upc": [
+   "028945304328"
+  ],
+  "apple": {
+   "id": 1452558640,
+   "name": "Mozart: The 5 Violin Concertos, Sinfonia Concertante",
+   "artist": "Gidon Kremer, Kim Kashkashian, Vienna Philharmonic & Nikolaus Harnoncourt",
+   "tracks": 18,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHOCL0"
+  },
+  "ytm": "OLAK5uy_kOLJ8vsc0nlo9-cFCwqlgewvT6Elx2eoE"
+ },
+ "453 046-2": {
+  "upc": [
+   "028945304625"
+  ],
+  "apple": {
+   "id": 1452601871,
+   "name": "Mozart, W.A.: Symphonies Nos. 35 - 41",
+   "artist": "Berlin Philharmonic Orchestra & Herbert von Karajan",
+   "tracks": 23,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHODBE"
+  },
+  "ytm": "OLAK5uy_ljUmQIg-pttBZIZxUFYjWctLrgKdDEiIw"
+ },
+ "453 049-2": {
+  "upc": [
+   "028945304922"
+  ],
+  "apple": {
+   "id": 1452582215,
+   "name": "Schumann: The Symphonies",
+   "artist": "Vienna Philharmonic & Leonard Bernstein",
+   "tracks": 17,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B00160ZEEU"
+  },
+  "ytm": null
+ },
+ "453 052-2": {
+  "upc": [
+   "028945305226"
+  ],
+  "apple": {
+   "id": 1452514918,
+   "name": "Johann & Josef Strauss: Waltzes & Polkas",
+   "artist": "Vienna Philharmonic & Lorin Maazel",
+   "tracks": 23,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "453 055-2": {
+  "upc": [
+   "028945305523"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "453 058-2": {
+  "upc": [
+   "028945305820"
+  ],
+  "apple": {
+   "id": 1452556809,
+   "name": "Verdi: Overtures & Preludes",
+   "artist": "Berlin Philharmonic Orchestra & Herbert von Karajan",
+   "tracks": 19,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHMCB2"
+  },
+  "ytm": null
+ },
+ "453 061-2": {
+  "upc": [
+   "028945306124"
+  ],
+  "apple": {
+   "id": 1452607441,
+   "name": "Mendelssohn: Songs Without Words",
+   "artist": "Daniel Barenboim",
+   "tracks": 58,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHIRZC"
+  },
+  "ytm": "OLAK5uy_m2-f7JZZnKmSr-sQN3N6F5kCmGTJGnvfs"
+ },
+ "453 064-2": {
+  "upc": [
+   "028945306421"
+  ],
+  "apple": {
+   "id": 1452169009,
+   "name": "Bach: Great Organ Works",
+   "artist": "Helmut Walcha",
+   "tracks": 29,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHPWLE"
+  },
+  "ytm": "OLAK5uy_lB86PzKIfCjK2nL4SeN1cw3eW4SZI9GCA"
+ },
+ "453 067-2": {
+  "upc": [
+   "028945306728"
+  ],
+  "apple": {
+   "id": 1452525694,
+   "name": "Brahms: The Piano Concertos - Tragic Overture - Haydn Variations",
+   "artist": "Claudio Abbado, Maurizio Pollini, Vienna Philharmonic & Karl Böhm",
+   "tracks": 9,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHOBGQ"
+  },
+  "ytm": "OLAK5uy_m-6eYMbZvAO2CP8Pnc1wJzFlMAUxVcFL4"
+ },
+ "453 070-2": {
+  "upc": [
+   "028945307022"
+  ],
+  "apple": {
+   "id": 1452136384,
+   "name": "Debussy: Préludes, Suite bergamasque, Pour le piano",
+   "artist": "Dino Ciani & Tamás Vásáry",
+   "tracks": 37,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0015T5HXU"
+  },
+  "ytm": "OLAK5uy_nprXxvSmE7usNnjmHBIoSisr04xbm7w9M"
+ },
+ "453 073-2": {
+  "upc": [
+   "028945307329"
+  ],
+  "apple": {
+   "id": 1452235667,
+   "name": "Dvorák: Requiem, Biblical Songs, Op. 99",
+   "artist": "Czech Philharmonic & Karel Ančerl",
+   "tracks": 19,
+   "match": "upc"
+  },
+  "ytm": "OLAK5uy_mla_G_6jVj9b2G7EMdo_8mm2gwcvxSDpc"
+ },
+ "453 076-2": {
+  "upc": [
+   "028945307626"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "453 079-2": {
+  "upc": [
+   "028945307923"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "453 082-2": {
+  "upc": [
+   "028945308227"
+  ],
+  "apple": {
+   "id": 1452210274,
+   "name": "Schubert: Lieder",
+   "artist": "Gundula Janowitz & Irwin Gage",
+   "tracks": 26,
+   "match": "upc"
+  },
+  "ytm": "OLAK5uy_nakElp3YAdAR1jBeLhfaZM6E2bhAQqJ7k"
+ },
+ "453 085-2": {
+  "upc": [
+   "028945308524"
+  ],
+  "apple": {
+   "id": 1452538431,
+   "name": "Stravinsky: Le Sacre du Printemps - The Firebird - Pétrouchka - Pulcinella - Jeu de Cartes",
+   "artist": "London Symphony Orchestra & Claudio Abbado",
+   "tracks": 54,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0015RD1K8"
+  },
+  "ytm": "OLAK5uy_nEQYkmtLcaE3UkH23PEGSmQHmGIHc-TDI"
+ },
+ "453 088-2": {
+  "upc": [
+   "028945308821"
+  ],
+  "apple": {
+   "id": 1452532618,
+   "name": "Tchaikovsky: Symphonies Nos.4, 5 & 6 \"Pathétique\" (2 CD's)",
+   "artist": "Berlin Philharmonic Orchestra & Herbert von Karajan",
+   "tracks": 12,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHKG1A"
+  },
+  "ytm": null
+ },
+ "453 091-2": {
+  "upc": [
+   "028945309125"
+  ],
+  "apple": {
+   "id": 1452278483,
+   "name": "Verdi: Requiem - Bruckner: Te Deum",
+   "artist": "Wiener Singverein, Berlin Philharmonic Orchestra & Herbert von Karajan",
+   "tracks": 20,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "453 094-2": {
+  "upc": [
+   "028945309422"
+  ],
+  "apple": {
+   "id": 1452439681,
+   "name": "Bach: Famous Cantatas",
+   "artist": "Münchener Bach-Orchester & Karl Richter",
+   "tracks": 44,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01M0ZJZYZ"
+  },
+  "ytm": "OLAK5uy_kbVC23vTaZ2v68ci8UWlsGU35adxrVorU"
+ },
+ "453 097-2": {
+  "upc": [
+   "028945309729"
+  ],
+  "apple": {
+   "id": 1452541155,
+   "name": "Brahms: The Complete Symphonies (2 CD's)",
+   "artist": "Berlin Philharmonic Orchestra & Herbert von Karajan",
+   "tracks": 16,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHIWD4"
+  },
+  "ytm": null
+ },
+ "453 100-2": {
+  "upc": [
+   "028945310022"
+  ],
+  "apple": {
+   "id": 1452597647,
+   "name": "Bruckner: Symphonies Nos. 4 & 7",
+   "artist": "Chicago Symphony Orchestra & Daniel Barenboim",
+   "tracks": 8,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B003TYODOS"
+  },
+  "ytm": "OLAK5uy_nPYqfrd8yu2eJeJxVeN09fGfcfKCBtBsU"
+ },
+ "453 103-2": {
+  "upc": [
+   "028945310329"
+  ],
+  "apple": {
+   "id": 1452569186,
+   "name": "Elgar: Symphony No. 1, in the South & Pomp & Circumstance",
+   "artist": "Giuseppe Sinopoli & Philharmonia Orchestra",
+   "tracks": 11,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01LYDF93P"
+  },
+  "ytm": null
+ },
+ "453 106-2": {
+  "upc": [
+   "028945310626"
+  ],
+  "apple": {
+   "id": 1452136309,
+   "name": "Beethoven: Fidelio",
+   "artist": "Bavarian State Orchestra & Ferenc Fricsay",
+   "tracks": 33,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "453 109-2": {
+  "upc": [
+   "028945310923"
+  ],
+  "apple": {
+   "id": 1452528969,
+   "name": "Puccini: La Bohème",
+   "artist": "Coro Dell'Accademia Nazionale Di Santa Cecilia, Orchestra dell'Accademia Nazionale di Santa Cecilia & Leonard Bernstein",
+   "tracks": 36,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01LWR7P8Q"
+  },
+  "ytm": null
+ },
+ "453 112-2": {
+  "upc": [
+   "028945311227"
+  ],
+  "apple": {
+   "id": 1452545829,
+   "name": "Richard Strauss: Ariadne auf Naxos",
+   "artist": "Vienna Philharmonic & James Levine",
+   "tracks": 17,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01LYPDTPR"
+  },
+  "ytm": null
+ },
+ "453 115-2": {
+  "upc": [
+   "028945311524"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "453 118-2": {
+  "upc": [
+   "028945311821"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "453 121-2": {
+  "upc": [
+   "028945312125"
+  ],
+  "apple": {
+   "id": 1452645544,
+   "name": "Brahms: The Violin Sonatas & The Viola Sonatas",
+   "artist": "Pinchas Zukerman & Daniel Barenboim",
+   "tracks": 18,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHIV12"
+  },
+  "ytm": "OLAK5uy_nAoCsmEqvqTNF8qUt_comj3BGfeDk3b-Y"
+ },
+ "453 124-2": {
+  "upc": [
+   "028945312422"
+  ],
+  "apple": {
+   "id": 1452792380,
+   "name": "Dvořák: Symphonies Nos. 7, 8 & 9 \"New World\" - \"Carnival\" Overture",
+   "artist": "Vienna Philharmonic & Lorin Maazel",
+   "tracks": 13,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01LYPBR50"
+  },
+  "ytm": null
+ },
+ "453 127-2": {
+  "upc": [
+   "028945312729"
+  ],
+  "apple": {
+   "id": 1452185796,
+   "name": "Haydn: Cecilia-Mass, Mass in time of war, Little Organ Mass",
+   "artist": "Rafael Kubelik & Bavarian Radio Symphony Orchestra",
+   "tracks": 29,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_nhujsdv14xzB-7J2jS3tm_nC063NlT7kY"
+ },
+ "453 130-2": {
+  "upc": [
+   "028945313023"
+  ],
+  "apple": {
+   "id": 1452204082,
+   "name": "Liszt: Orchestral Works",
+   "artist": "Berlin Philharmonic Orchestra & Shura Cherkassky",
+   "tracks": 8,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_kNgx8Iga49-zft3t1Ze0b41oscT1fqZvc"
+ },
+ "453 133-2": {
+  "upc": [
+   "028945313320"
+  ],
+  "apple": {
+   "id": 1452239327,
+   "name": "Mahler: Symphony No. 7 - Kindertotenlieder",
+   "artist": "Giuseppe Sinopoli & Philharmonia Orchestra",
+   "tracks": 10,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_lQ_sdjb_a-7_M2wdD3ki5vZayLfnNf5pI"
+ },
+ "453 136-2": {
+  "upc": [
+   "028945313627"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "453 139-2": {
+  "upc": [
+   "028945313924"
+  ],
+  "apple": {
+   "id": 1452555686,
+   "name": "Schubert: Lieder",
+   "artist": "Gundula Janowitz & Irwin Gage",
+   "tracks": 26,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01LY21B8F"
+  },
+  "ytm": "OLAK5uy_nakElp3YAdAR1jBeLhfaZM6E2bhAQqJ7k"
+ },
+ "453 142-2": {
+  "upc": [
+   "028945314228"
+  ],
+  "apple": {
+   "id": 1452171547,
+   "name": "Brahms, Mendelssohn, Tchaikovsky & Beethoven: Great Violin Concertos",
+   "artist": "Various Artists",
+   "tracks": 12,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01LYP9GU5"
+  },
+  "ytm": null
+ },
+ "453 145-2": {
+  "upc": [
+   "028945314525"
+  ],
+  "apple": {
+   "id": 1452166799,
+   "name": "Gluck: Orfeo Ed Euridice",
+   "artist": "Münchener Bach-Chor, Dietrich Fischer-Dieskau, Münchener Bach-Orchester & Karl Richter",
+   "tracks": 45,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0015RUS54"
+  },
+  "ytm": "OLAK5uy_nMQNom8VyrnpfePuHyJ-Zf7db46DVZjdg"
+ },
+ "453 148-2": {
+  "upc": [
+   "028945314822"
+  ],
+  "apple": {
+   "id": 1452200703,
+   "name": "Verdi: Un Ballo in Maschera",
+   "artist": "Claudio Abbado, Plácido Domingo, Edita Gruberová, Elena Obraztsova, Katia Ricciarelli, Renato Bruson & Teatro Alla Scala Orchestra",
+   "tracks": 26,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B00160VEL2"
+  },
+  "ytm": "OLAK5uy_mE-EOXWdevO_f7gWBrsGgP9cEaX42YgCE"
+ },
+ "457 000-2": {
+  "upc": [
+   "028945700021"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "457 006-2": {
+  "upc": [
+   "028945700625"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "457 009-2": {
+  "upc": [
+   "028945700922"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "457 012-2": {
+  "upc": [
+   "028945701226"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "457 027-2": {
+  "upc": [
+   "028945702728"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "457 952-2": {
+  "upc": [
+   "028945795225"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "457 955-2": {
+  "upc": [
+   "028945795522"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "457 958-2": {
+  "upc": [
+   "028945795829"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "457 961-2": {
+  "upc": [
+   "028945796123"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "457 967-2": {
+  "upc": [
+   "028945796727"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "459 400-2": {
+  "upc": [
+   "028945940021"
+  ],
+  "apple": {
+   "id": 6812046177,
+   "name": "Beethoven: The Complete Concertos Vol. 1 - Piano Concertos Nos. 1-4",
+   "artist": "Wilhelm Kempff, Berlin Philharmonic Orchestra & Ferdinand Leitner",
+   "tracks": 12,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01M0BS6UZ"
+  },
+  "ytm": null
+ },
+ "459 403-2": {
+  "upc": [
+   "028945940328"
+  ],
+  "apple": {
+   "id": 6812764159,
+   "name": "Beethoven: The Complete Concertos, Vol. 2",
+   "artist": "Wilhelm Kempff, Wolfgang Schneiderhan, Géza Anda & Pierre Fournier",
+   "tracks": 11,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01M0BS6UZ"
+  },
+  "ytm": "OLAK5uy_k8MW7W7mKYKRotnofMil6DeXFhZkYmZHk"
+ },
+ "459 406-2": {
+  "upc": [
+   "028945940625"
+  ],
+  "apple": {
+   "id": 1452157614,
+   "name": "Mahler: Symphonies Nos. 10 & 8",
+   "artist": "Giuseppe Sinopoli & Philharmonia Orchestra",
+   "tracks": 25,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01LYDQ4GV"
+  },
+  "ytm": "OLAK5uy_nk3nlWvFmq3Tb7PYqdWEUz_4IpPNjQxP4"
+ },
+ "459 409-2": {
+  "upc": [
+   "028945940922"
+  ],
+  "apple": {
+   "id": 1452236423,
+   "name": "Mozart: Requiem, Great Mass in C Minor, Missa Brevis in C Major (2 CDs)",
+   "artist": "Berlin Philharmonic Orchestra, Herbert von Karajan, James Levine, Rafael Kubelik, Vienna Philharmonic & Bavarian Radio Symphony Orchestra",
+   "tracks": 34,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_lYQi-XdYTT012X-1zDk91IqwBtaxb8r_Q"
+ },
+ "459 412-2": {
+  "upc": [
+   "028945941226"
+  ],
+  "apple": {
+   "id": 1452800548,
+   "name": "Schubert: Impromptus D 899 & 935, Moments musicaux D. 780, Piano Sonatas",
+   "artist": "Wilhelm Kempff",
+   "tracks": 21,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01LY1Y1JF"
+  },
+  "ytm": "OLAK5uy_mLBNYmUKPpV7KtvLQBxImdskZREvzykms"
+ },
+ "459 415-2": {
+  "upc": [
+   "028945941523"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "459 418-2": {
+  "upc": [
+   "028945941820"
+  ],
+  "apple": {
+   "id": 6812006304,
+   "name": "Smetana: Má vlast; Richard III; Wallenstein's Camp; Hakon Jarl etc.",
+   "artist": "Rafael Kubelik & James Levine",
+   "tracks": 14,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01M1AZON7"
+  },
+  "ytm": "OLAK5uy_l1aCNQu3L-83VZ0PzS-8hDNRT6uKF8vdI"
+ },
+ "459 421-2": {
+  "upc": [
+   "028945942124"
+  ],
+  "apple": {
+   "id": 1452165762,
+   "name": "Gregorian Chant: Christmas",
+   "artist": "Benedictine Abbey Choir Of Munsterschwarzach, Benedictine Monks of Santo Domingo de Silos, Pater Gregori Estrada & Pater Godehard Joppich",
+   "tracks": 40,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01LY23Y49"
+  },
+  "ytm": "OLAK5uy_mGTNpAwZ9XHrdAx33Rv81Ss23cIjtOTIo"
+ },
+ "459 424-2": {
+  "upc": [
+   "028945942421"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "459 427-2": {
+  "upc": [
+   "028945942728"
+  ],
+  "apple": {
+   "id": 1452814350,
+   "name": "Penella: El Gato Montés",
+   "artist": "Orquesta Sinfónica de Madrid & Miguel Roa",
+   "tracks": 21,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "459 430-2": {
+  "upc": [
+   "028945943022"
+  ],
+  "apple": {
+   "id": 1452166091,
+   "name": "Albéniz: Suite Iberia - Granados: Piano Works",
+   "artist": "José Maria Pinzolas",
+   "tracks": 16,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "459 433-2": {
+  "upc": [
+   "028945943329"
+  ],
+  "apple": {
+   "id": 1452550714,
+   "name": "Beethoven: The Complete Violin Sonatas Vol. I",
+   "artist": "Yehudi Menuhin & Wilhelm Kempff",
+   "tracks": 18,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01M0ZFC9J"
+  },
+  "ytm": "OLAK5uy_mpA8AImJUekrC_VmrRKZTfpp7KSHzqxT8"
+ },
+ "459 436-2": {
+  "upc": [
+   "028945943626"
+  ],
+  "apple": {
+   "id": 1452796807,
+   "name": "Beethoven: The Complete Violin Sonatas Vol. II",
+   "artist": "Yehudi Menuhin & Wilhelm Kempff",
+   "tracks": 17,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01M00A6PX"
+  },
+  "ytm": "OLAK5uy_nipMZeLi7zaehzt-FpMq5-aHMA_BD7sUo"
+ },
+ "459 439-2": {
+  "upc": [
+   "028945943923"
+  ],
+  "apple": {
+   "id": 1452414397,
+   "name": "Ravel: Orchestral Works",
+   "artist": "Boston Pops Orchestra, London Symphony Orchestra & Claudio Abbado",
+   "tracks": 25,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0018ORULE"
+  },
+  "ytm": null
+ },
+ "459 442-2": {
+  "upc": [
+   "028945944227"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "459 445-2": {
+  "upc": [
+   "028945944524"
+  ],
+  "apple": {
+   "id": 1452450109,
+   "name": "Famous Ballet Music - Gaîté Parisienne, The Sleeping Beauty, Coppélia, Les Sylphides",
+   "artist": "Berlin Philharmonic Orchestra & Herbert von Karajan",
+   "tracks": 45,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "459 448-2": {
+  "upc": [
+   "028945944821"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "459 451-2": {
+  "upc": [
+   "028945945125"
+  ],
+  "apple": {
+   "id": 1452745067,
+   "name": "Corelli: 12 Concerti Grossi, Op. 6",
+   "artist": "The English Concert & Trevor Pinnock",
+   "tracks": 64,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VZQIBO"
+  },
+  "ytm": "OLAK5uy_nSj1x8ZCVFwHSuI-b23CpMV_WzKWC4ucc"
+ },
+ "459 454-2": {
+  "upc": [
+   "028945945422"
+  ],
+  "apple": {
+   "id": 1452801918,
+   "name": "Pergolesi: Stabat Mater - Scarlatti: Stabat Mater, 6 Concerti grossi",
+   "artist": "Scarlatti Napoli Orchestra, Ettore Gracis, Paul Kuentz Chamber Orchestra & Sir Charles Mackerras",
+   "tracks": 53,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01LWRA17A"
+  },
+  "ytm": "OLAK5uy_myl-o055XPoGEivyIx5agwJJCBqHlVje8"
+ },
+ "459 457-2": {
+  "upc": [
+   "028945945729"
+  ],
+  "apple": {
+   "id": 1452814272,
+   "name": "Venetian Vespers",
+   "artist": "Paul McCreesh & Gabrieli Consort & Players",
+   "tracks": 30,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01M0NRW68"
+  },
+  "ytm": "OLAK5uy_kCobxXC9iORiDZHckLvkrXuNVZyL23a2c"
+ },
+ "459 460-2": {
+  "upc": [
+   "028945946023"
+  ],
+  "apple": {
+   "id": 1452215425,
+   "name": "Bach: Mass in B Minor",
+   "artist": "Berlin Philharmonic Orchestra & Herbert von Karajan",
+   "tracks": 27,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "459 463-2": {
+  "upc": [
+   "028945946320"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "459 466-2": {
+  "upc": [
+   "028945946627"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "459 469-2": {
+  "upc": [
+   "028945946924"
+  ],
+  "apple": {
+   "id": 1452199297,
+   "name": "Brahms: Lieder",
+   "artist": "Jessye Norman & Daniel Barenboim",
+   "tracks": 52,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000VHMGKY"
+  },
+  "ytm": null
+ },
+ "459 472-2": {
+  "upc": [
+   "028945947228"
+  ],
+  "apple": {
+   "id": 1452145804,
+   "name": "Mahler:Symphonies Nos.1 & 5",
+   "artist": "Giuseppe Sinopoli & Philharmonia Orchestra",
+   "tracks": 9,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0018OT1K2"
+  },
+  "ytm": "OLAK5uy_khbu-Qe43KXb28766fvc0gpSlG9xPYUnU"
+ },
+ "459 475-2": {
+  "upc": [
+   "028945947525"
+  ],
+  "apple": {
+   "id": 1452528063,
+   "name": "Mozart: The Music for Piano Duet",
+   "artist": "Christoph Eschenbach & Justus Frantz",
+   "tracks": 21,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01M1MI9DP"
+  },
+  "ytm": "OLAK5uy_n3jXC2GmioZY79_5suRqHjCdbQySU2SXc"
+ },
+ "459 478-2": {
+  "upc": [
+   "028945947822"
+  ],
+  "apple": {
+   "id": 1467922220,
+   "name": "Tchaikovsky: The Nutcracker - The Sleeping Beauty - Romeo and Juliet",
+   "artist": "San Francisco Symphony, Boston Symphony Orchestra & Seiji Ozawa",
+   "tracks": 22,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01M0C2KM7"
+  },
+  "ytm": "OLAK5uy_n3_knr-e0dAOcrwfeBMkykQIeBcjRICi4"
+ },
+ "459 481-2": {
+  "upc": [
+   "028945948126"
+  ],
+  "apple": {
+   "id": 1452825336,
+   "name": "Verdi: Luisa Miller",
+   "artist": "Lorin Maazel & Orchestra of the Royal Opera House",
+   "tracks": 42,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_kPpDPMzTc-9u5mbKKQl-5-Xkba1edCmhQ"
+ },
+ "459 484-2": {
+  "upc": [
+   "028945948423"
+  ],
+  "apple": {
+   "id": 1452822861,
+   "name": "Couperin: Nouveaux Concerts",
+   "artist": "Thomas Brandis, Heinz Holliger, Aurèle Nicolet, Josef Ulsamer & Laurenzius Strehl",
+   "tracks": 59,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_mmqWiVFL5dxhllpnssVBUpYlSyqOeEglo"
+ },
+ "459 487-2": {
+  "upc": [
+   "028945948720"
+  ],
+  "apple": {
+   "id": 1452176716,
+   "name": "Purcell: Choral Works",
+   "artist": "The English Concert, Oxford Choir of Christ Church Cathedral & Simon Preston",
+   "tracks": 22,
+   "match": "upc"
+  },
+  "ytm": "OLAK5uy_nu7hNFrNledpNWI7uqV-fiWHs9Aooxy00"
+ },
+ "459 491-2": {
+  "upc": [
+   "028945949123"
+  ],
+  "apple": {
+   "id": 1452541244,
+   "name": "Donizetti: Lucia di Lammermoor",
+   "artist": "London Symphony Orchestra & Ion Marin",
+   "tracks": 29,
+   "match": "upc"
+  },
+  "ytm": "OLAK5uy_kDr6x4x8pd2hlM95g9H00W5d5a9rsP1AI"
+ },
+ "459 494-2": {
+  "upc": [
+   "028945949420"
+  ],
+  "apple": {
+   "id": 1452242723,
+   "name": "Humperdinck: Hänsel und Gretel",
+   "artist": "Munich Philharmonic & Fritz Lehmann",
+   "tracks": 28,
+   "match": "upc"
+  },
+  "ytm": null
+ }
+}

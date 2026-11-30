@@ -11,13 +11,18 @@
  */
 const fs = require('fs'), path = require('path');
 const HERE = __dirname;
-const SITES = [
+const ALL_SITES = [
   { k: 'philips', dir: 'philips_duo_series', name: 'Philips Duo' },
   { k: 'gemini', dir: 'emi_gemini_series', name: 'EMI Gemini' },
   { k: 'decca', dir: 'double_decca_series', name: 'Double Decca' },
   { k: 'forte', dir: 'double_forte_series', name: 'EMI Double Forte' },
   { k: 'dyad', dir: 'hyperion_dyad_series', name: 'Hyperion Dyad' },
+  { k: 'veritas', dir: 'virgin_veritas_x2_series', name: 'Virgin Veritas x2' },
+  { k: 'ultima', dir: 'erato_ultima_series', name: 'Erato Ultima' },
+  { k: 'dg', dir: 'dg_double_duo_series', name: 'DG Double & Duo' },
 ];
+// skip series whose albums.js is not built yet
+const SITES = ALL_SITES.filter(s => fs.existsSync(path.join(HERE, s.dir, 'albums.js')));
 
 const nf = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '');
 const load = dir => {

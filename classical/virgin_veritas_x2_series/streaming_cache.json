@@ -1,0 +1,1824 @@
+{
+ "0 96327 2": {
+  "upc": [
+   "5099909632721",
+   "724309632723",
+   "724309632754",
+   "094609632724",
+   "094609632755",
+   "5099909632752"
+  ],
+  "apple": {
+   "id": 694094271,
+   "name": "Bach: Chromatic Fantasia & Fugue",
+   "artist": "Pierre Hantaï",
+   "tracks": 35,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B004WH064M"
+  },
+  "ytm": "OLAK5uy_kLDontmjvnrUl1Q2_-GUzDRvNfP7KzYdE"
+ },
+ "0 96334 2": {
+  "upc": [
+   "5099909633421",
+   "724309633423",
+   "724309633454",
+   "094609633424",
+   "094609633455",
+   "5099909633452"
+  ],
+  "apple": {
+   "id": 691651758,
+   "name": "J.S. Bach: Christmas Oratorio",
+   "artist": "Collegium Vocale Choir And Orchestra",
+   "tracks": 65,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "0 96339 2": {
+  "upc": [
+   "5099909633926",
+   "724309633928",
+   "724309633959",
+   "094609633929",
+   "094609633950",
+   "5099909633957"
+  ],
+  "apple": {
+   "id": 694111524,
+   "name": "Boccherini: String & Guitar Quintets, Minuet in A",
+   "artist": "Fabio Biondi & Europa Galante",
+   "tracks": 24,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B004WGZ35A"
+  },
+  "ytm": "OLAK5uy_nY3bU3Lf9kxTvs8jE_OIFUTb5ycoEritE"
+ },
+ "0 96344 2": {
+  "upc": [
+   "5099909634428",
+   "724309634420",
+   "724309634451",
+   "094609634421",
+   "094609634452",
+   "5099909634459"
+  ],
+  "apple": {
+   "id": 693518730,
+   "name": "Francœur: Symphonies - Philidor: Marches",
+   "artist": "Hugo Reyne & La Simphonie Du Marais",
+   "tracks": 70,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B004WH0840"
+  },
+  "ytm": "OLAK5uy_moqhK316ar6qMslIgU3FnnXSO7T49QZAc"
+ },
+ "0 96349 2": {
+  "upc": [
+   "5099909634923",
+   "724309634925",
+   "724309634956",
+   "094609634926",
+   "094609634957",
+   "5099909634954"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "3 49977 2": {
+  "upc": [
+   "0946349977324",
+   "094634997720",
+   "094634997751"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "3 49983 2": {
+  "upc": [
+   "094634998321",
+   "094634998352"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "3 50003 2": {
+  "upc": [
+   "094635000320",
+   "094635000351"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "3 85789 2": {
+  "upc": [
+   "094638578925",
+   "094638578956"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "3 85801 2": {
+  "upc": [
+   "094638580126",
+   "094638580157"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "3 85811 2": {
+  "upc": [
+   "094638581123",
+   "094638581154"
+  ],
+  "apple": {
+   "id": 690476061,
+   "name": "Instruments of Middle Age and Renaissance",
+   "artist": "David Munrow & The Early Music Consort of London",
+   "tracks": 61,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B073LNSLDN"
+  },
+  "ytm": "OLAK5uy_mXac9yhA1IIlRD-S99Dh8YUK4yzqxqdZc"
+ },
+ "3 87002 2": {
+  "upc": [
+   "094638700227",
+   "094638700258"
+  ],
+  "apple": {
+   "id": 693099613,
+   "name": "Fontana, Cima & Turini: Sonatas",
+   "artist": "Ensemble Sonnerie & Monica Huggett",
+   "tracks": 30,
+   "match": "upc"
+  },
+  "ytm": null
+ },
+ "4 82070 2": {
+  "upc": [
+   "724348207029",
+   "724348207050"
+  ],
+  "apple": {
+   "id": 697093454,
+   "name": "Monteverdi: Orfeo",
+   "artist": "London Baroque & London Cornett & Sackbut Ensemble",
+   "tracks": 41,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "4 82073 2": {
+  "upc": [
+   "724348207326",
+   "724348207357"
+  ],
+  "apple": {
+   "id": 697509977,
+   "name": "Mozart: Die Zauberflote",
+   "artist": "Sir Roger Norrington & London Classical Players",
+   "tracks": 60,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0711YSXWT"
+  },
+  "ytm": "OLAK5uy_ldx_L8LPWcaQMPHlwvvkSyxaIMAW1KHA0"
+ },
+ "4 82076 2": {
+  "upc": [
+   "724348207623",
+   "724348207654"
+  ],
+  "apple": {
+   "id": 695586827,
+   "name": "Songs of the Renaissance: France/Spain",
+   "artist": "Ensemble Gilles Binchois",
+   "tracks": 40,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013K6KGTU"
+  },
+  "ytm": "OLAK5uy_kvaeKBYsTTgbduw0pgjDRY3OCFCdj2BGA"
+ },
+ "4 82082 2": {
+  "upc": [
+   "724348208224",
+   "724348208255"
+  ],
+  "apple": {
+   "id": 697006693,
+   "name": "Pieces for Bass Viol",
+   "artist": "Jerome Hantai",
+   "tracks": 37,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000T2MENU"
+  },
+  "ytm": "OLAK5uy_l-DEJl6-iU-_H9DUEJxFIm8fdu4snpTEQ"
+ },
+ "4 82088 2": {
+  "upc": [
+   "724348208828",
+   "724348208859"
+  ],
+  "apple": {
+   "id": 696633491,
+   "name": "Vivaldi: Four Seasons etc.",
+   "artist": "Andrew Parrott & Taverner Players",
+   "tracks": 40,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_liaFqmz0eGctl1WCb6wPCfXmhZqpLaI1o"
+ },
+ "4 82091 2": {
+  "upc": [
+   "724348209122",
+   "724348209153"
+  ],
+  "apple": {
+   "id": 697040650,
+   "name": "Wagner: Orchestral Extracts/Bruckner: Symphony No 3",
+   "artist": "London Classical Players & Sir Roger Norrington",
+   "tracks": 11,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B073JD8MSK"
+  },
+  "ytm": "OLAK5uy_mDb-S0WcwlPIVJAt6D04pi6i0LJc2K7Cg"
+ },
+ "4 82094 2": {
+  "upc": [
+   "724348209429",
+   "724348209450"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "4 82100 2": {
+  "upc": [
+   "724348210029",
+   "724348210050"
+  ],
+  "apple": {
+   "id": 696895819,
+   "name": "Bach & Schutz: Motets",
+   "artist": "Hilliard Ensemble & Heinz Henning",
+   "tracks": 39,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013KDZ4B8"
+  },
+  "ytm": null
+ },
+ "5 22001 2": {
+  "upc": [
+   "5099952200120",
+   "724352200122",
+   "724352200153",
+   "5099952200151"
+  ],
+  "apple": {
+   "id": 692106193,
+   "name": "Bach: Harpsichord Concertos, BWV 1052-1059",
+   "artist": "Bob van Asperen/Melante Amsterdam",
+   "tracks": 24,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0019KDJ8U"
+  },
+  "ytm": "OLAK5uy_mlVcSAMCoXK1hZClYOoCRGl9AonNjLHz0"
+ },
+ "5 22014 2": {
+  "upc": [
+   "5099952201424",
+   "724352201426",
+   "724352201457",
+   "5099952201455"
+  ],
+  "apple": {
+   "id": 692091395,
+   "name": "Beethoven: The 5 Piano Concertos",
+   "artist": "Sir Roger Norrington, Melvyn Tan & London Classical Players",
+   "tracks": 15,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0019KFDCK"
+  },
+  "ytm": "OLAK5uy_kehvrdWlGAjtWcWVROBzinFWQUqpMfW3o"
+ },
+ "5 22021 2": {
+  "upc": [
+   "5099952202124",
+   "724352202126",
+   "724352202157",
+   "5099952202155"
+  ],
+  "apple": {
+   "id": 691906566,
+   "name": "Charpentier Leçons De Ténèbres",
+   "artist": "Gérard Lesne",
+   "tracks": 20,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0019KDJAS"
+  },
+  "ytm": "OLAK5uy_kstI6lZQtyTa26L5KMdkE4FxY2s710_SY"
+ },
+ "5 22027 2": {
+  "upc": [
+   "724352202720",
+   "724352202751",
+   "5099952202728",
+   "5099952202759"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61154 2": {
+  "upc": [
+   "724356115422",
+   "724356115453",
+   "5099956115420",
+   "5099956115451"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61157 2": {
+  "upc": [
+   "724356115729",
+   "724356115750",
+   "5099956115727",
+   "5099956115758"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61168 2": {
+  "upc": [
+   "724356116825",
+   "724356116856",
+   "5099956116823",
+   "5099956116854"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61213 2": {
+  "upc": [
+   "724356121324",
+   "724356121355",
+   "5099956121322",
+   "5099956121353"
+  ],
+  "apple": {
+   "id": 692145564,
+   "name": "Lambert Leçons de Ténèbres",
+   "artist": "Noémi Rime, Ivete Piveteau, Philippe Foulon, Mauricio Buraglia, Nathalie Stutzmann, Howard Crook & Charles Brett",
+   "tracks": 47,
+   "match": "upc"
+  },
+  "ytm": null
+ },
+ "5 61216 2": {
+  "upc": [
+   "724356121621",
+   "724356121652",
+   "5099956121629",
+   "5099956121650"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61237 2": {
+  "upc": [
+   "724356123724",
+   "724356123755",
+   "5099956123722",
+   "5099956123753"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61246 2": {
+  "upc": [
+   "724356124622",
+   "724356124653",
+   "5099956124620",
+   "5099956124651"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61284 2": {
+  "upc": [
+   "724356128422",
+   "724356128453",
+   "5099956128420",
+   "5099956128451"
+  ],
+  "apple": {
+   "id": 692129838,
+   "name": "The Art of Courtly Love",
+   "artist": "David Munrow & The Early Music Consort of London",
+   "tracks": 51,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0714LC782"
+  },
+  "ytm": "OLAK5uy_lqe2gQAfZWLDValRBNXC7VGcKaqexep0A"
+ },
+ "5 61292 2": {
+  "upc": [
+   "724356129221",
+   "724356129252",
+   "5099956129229",
+   "5099956129250"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61306 2": {
+  "upc": [
+   "724356130623",
+   "724356130654",
+   "5099956130621",
+   "5099956130652"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61334 2": {
+  "upc": [
+   "724356133426",
+   "724356133457",
+   "5099956133424",
+   "5099956133455"
+  ],
+  "apple": {
+   "id": 692648628,
+   "name": "The Art of the Netherlands",
+   "artist": "David Munrow & The Early Music Consort of London",
+   "tracks": 37,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B003ITI8HM"
+  },
+  "ytm": null
+ },
+ "5 61337 2": {
+  "upc": [
+   "724356133723",
+   "724356133754",
+   "5099956133721",
+   "5099956133752"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61347 2": {
+  "upc": [
+   "724356134720",
+   "724356134751",
+   "5099956134728",
+   "5099956134759"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61350 2": {
+  "upc": [
+   "724356135024",
+   "724356135055",
+   "5099956135022",
+   "5099956135053"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61365 2": {
+  "upc": [
+   "724356136526",
+   "724356136557",
+   "5099956136524",
+   "5099956136555"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61384 2": {
+  "upc": [
+   "724356138421",
+   "724356138452",
+   "5099956138429",
+   "5099956138450"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61394 2": {
+  "upc": [
+   "724356139428",
+   "724356139459",
+   "5099956139426",
+   "5099956139457"
+  ],
+  "apple": {
+   "id": 696903164,
+   "name": "Spain and the New Wordl - Renaissance music from Aragon and Mexico",
+   "artist": "Hilliard Ensemble",
+   "tracks": 30,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013M3G078"
+  },
+  "ytm": "OLAK5uy_lltniRUiJs94jd1rmfL9uQo1YC1B7J1No"
+ },
+ "5 61552 2": {
+  "upc": [
+   "724356155220",
+   "724356155251",
+   "5099956155228",
+   "5099956155259"
+  ],
+  "apple": {
+   "id": 696673283,
+   "name": "Bach: Brandenburg Concertos",
+   "artist": "Orchestra of the Age of Enlightenment",
+   "tracks": 18,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_nlgwYC9qm_QcoriQ4jaT4ct0oeAihAVSM"
+ },
+ "5 61555 2": {
+  "upc": [
+   "724356155527",
+   "724356155558",
+   "5099956155525",
+   "5099956155556"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61558 2": {
+  "upc": [
+   "724356155824",
+   "724356155855",
+   "5099956155822",
+   "5099956155853"
+  ],
+  "apple": {
+   "id": 696076541,
+   "name": "Bach: Violin Concertos",
+   "artist": "Elizabeth Wallfisch & Orchestra of the Age of Enlightenment",
+   "tracks": 24,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013M3LMB2"
+  },
+  "ytm": null
+ },
+ "5 61561 2": {
+  "upc": [
+   "724356156128",
+   "724356156159",
+   "5099956156126",
+   "5099956156157"
+  ],
+  "apple": {
+   "id": 691482816,
+   "name": "Dances from John Dowland's Lachrimae and Consort music and songs by William Byrd",
+   "artist": "Fretwork",
+   "tracks": 43,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B072FQBWKQ"
+  },
+  "ytm": "OLAK5uy_kjbDI05Z27ULcYFSh-fq42TAKPqTK_rZw"
+ },
+ "5 61564 2": {
+  "upc": [
+   "724356156425",
+   "724356156456",
+   "5099956156423",
+   "5099956156454"
+  ],
+  "apple": {
+   "id": 692217948,
+   "name": "Haydn : Die Jahreszeiten",
+   "artist": "Helmut Wildhaber, Krisztina Laki, The Choir Of The Flanders Opera, Sigiswald Kuijken & La Petite Bande",
+   "tracks": 39,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013LYE1DS"
+  },
+  "ytm": null
+ },
+ "5 61567 2": {
+  "upc": [
+   "724356156722",
+   "724356156753",
+   "5099956156720",
+   "5099956156751"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61570 2": {
+  "upc": [
+   "724356157026",
+   "724356157057",
+   "5099956157024",
+   "5099956157055"
+  ],
+  "apple": {
+   "id": 696628286,
+   "name": "Monteverdi - L`ottavo libro de madrigali 1638",
+   "artist": "Consort of Musicke, Paul Agnew, Richard Edgar-Wilson, Alan Ewing, Andrew King, Dame Emma Kirkby, Mary Nichols, Allan Parkes, Anthony Rooley, Kristine Szulik & Evelyn Tubb",
+   "tracks": 31,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0714L5XQT"
+  },
+  "ytm": "OLAK5uy_mcHHb3ZLRobGWhpuyaWy0Twqwewbj8VVw"
+ },
+ "5 61573 2": {
+  "upc": [
+   "724356157323",
+   "724356157354",
+   "5099956157321",
+   "5099956157352"
+  ],
+  "apple": {
+   "id": 688878051,
+   "name": "Mozart: Horn Concertos & Concert Arias",
+   "artist": "Timothy Brown",
+   "tracks": 27,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_mmdbg1B5fPytO-uZdwhdCDsrl4MeJWed8"
+ },
+ "5 61576 2": {
+  "upc": [
+   "724356157620",
+   "724356157651",
+   "5099956157628",
+   "5099956157659"
+  ],
+  "apple": {
+   "id": 695595953,
+   "name": "Mozart: The Five Violin Concertos",
+   "artist": "Monica Huggett & Orchestra of the Age of Enlightenment",
+   "tracks": 17,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013LYMFIQ"
+  },
+  "ytm": "OLAK5uy_kY8biANB5LluXu90BxMpNHoHPGi_A8if4"
+ },
+ "5 61579 2": {
+  "upc": [
+   "724356157927",
+   "724356157958",
+   "5099956157925",
+   "5099956157956"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61582 2": {
+  "upc": [
+   "724356158221",
+   "724356158252",
+   "5099956158229",
+   "5099956158250"
+  ],
+  "apple": {
+   "id": 696199112,
+   "name": "Purcell: Odes for St Cecilia's Day & Music for Queen Mary",
+   "artist": "Taverner Choir, Andrew Parrott, Taverner Players & Taverner Consort",
+   "tracks": 35,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000TEPG06"
+  },
+  "ytm": "OLAK5uy_npaEFJnmffVXdPs_MGaryJWDRKVKv7Uwg"
+ },
+ "5 61585 2": {
+  "upc": [
+   "724356158528",
+   "724356158559",
+   "5099956158526",
+   "5099956158557"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61588 2": {
+  "upc": [
+   "724356158825",
+   "724356158856",
+   "5099956158823",
+   "5099956158854"
+  ],
+  "apple": {
+   "id": 691317536,
+   "name": "Caldara & Stradella: Cantatas & Motets",
+   "artist": "Gérard Lesne, Il Seminario Musicale & Sandrine Piau",
+   "tracks": 24,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013LYLDDE"
+  },
+  "ytm": "OLAK5uy_kQTZB3LviW0MhlAt-EYrhcwiurEmbonv4"
+ },
+ "5 61591 2": {
+  "upc": [
+   "724356159129",
+   "724356159150",
+   "5099956159127",
+   "5099956159158"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61594 2": {
+  "upc": [
+   "724356159426",
+   "724356159457",
+   "5099956159424",
+   "5099956159455"
+  ],
+  "apple": {
+   "id": 695513268,
+   "name": "Vivaldi - La Cetra Op. 9",
+   "artist": "Monica Huggett, Nicholas Kraemer & Raglan Baroque Players",
+   "tracks": 36,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013M3D8BE"
+  },
+  "ytm": "OLAK5uy_lFmiNXg93WurMrQzkIEn97QTDYLJCwcVw"
+ },
+ "5 61644 2": {
+  "upc": [
+   "724356164420",
+   "724356164451",
+   "5099956164428",
+   "5099956164459"
+  ],
+  "apple": {
+   "id": 1035442690,
+   "name": "Bach: Cantatas, BWV 51, 82, 84, 199, 202 \"Wedding Cantata\" & 209 \"Italian Cantata\"",
+   "artist": "Monica Huggett, Ensemble Sonnerie & Nancy Argenta",
+   "tracks": 36,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_ksxFahfAbDZOBezmO_5VBOyOhNxZFOHiA"
+ },
+ "5 61647 2": {
+  "upc": [
+   "724356164727",
+   "724356164758",
+   "5099956164725",
+   "5099956164756"
+  ],
+  "apple": {
+   "id": 696706212,
+   "name": "Bach: Magnificat / Cantatas 4, 11 & 50 / Easter Oratorio",
+   "artist": "Emily Van Evera, Dame Emma Kirkby, Margaret Cable & Taverner Consort",
+   "tracks": 41,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "5 61653 2": {
+  "upc": [
+   "724356165328",
+   "724356165359",
+   "5099956165326",
+   "5099956165357"
+  ],
+  "apple": {
+   "id": 695448675,
+   "name": "Bach - French Suites",
+   "artist": "Davitt Moroney",
+   "tracks": 52,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013Q14FS2"
+  },
+  "ytm": "OLAK5uy_n7Wjo9zGZHFGjT6KHdRFwZEfsUQcYptz0"
+ },
+ "5 61659 2": {
+  "upc": [
+   "724356165922",
+   "724356165953",
+   "5099956165920",
+   "5099956165951"
+  ],
+  "apple": {
+   "id": 695555791,
+   "name": "Haydn - The Paris Symphonies",
+   "artist": "Orchestra of the Age of Enlightenment & Sigiswald Kuijken",
+   "tracks": 24,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013QDB7EA"
+  },
+  "ytm": "OLAK5uy_lfx3fj6I4oIoluPIQJnpr6NJ4jI0PPwFQ"
+ },
+ "5 61668 2": {
+  "upc": [
+   "724356166820",
+   "724356166851",
+   "5099956166828",
+   "5099956166859"
+  ],
+  "apple": {
+   "id": 697058298,
+   "name": "Vivaldi: Il cimento dell'armonia e dell'inventione, Op. 8",
+   "artist": "Nicholas Kraemer, Raglan Baroque Players & Monica Huggett",
+   "tracks": 42,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013QCW4YS"
+  },
+  "ytm": "OLAK5uy_lMwUfZ5YEmeQCsU0nuix4-8b05fU-nEj8"
+ },
+ "5 61671 2": {
+  "upc": [
+   "724356167124",
+   "724356167155",
+   "5099956167122",
+   "5099956167153"
+  ],
+  "apple": {
+   "id": 697030834,
+   "name": "Madrigals",
+   "artist": "Hilliard Ensemble & Paul Hillier",
+   "tracks": 48,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013QCQOCG"
+  },
+  "ytm": "OLAK5uy_m7WlyWTuEauw2uybAdBHkUP0snFhQZ_2A"
+ },
+ "5 61794 2": {
+  "upc": [
+   "724356179424",
+   "724356179455",
+   "5099956179422",
+   "5099956179453"
+  ],
+  "apple": {
+   "id": 697059156,
+   "name": "Bach, CPE: Symphonies & Cello Concertos",
+   "artist": "Anner Bylsma, Gustav Leonhardt & Orchestra of the Age of Enlightenment",
+   "tracks": 24,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B071P8XFRQ"
+  },
+  "ytm": "OLAK5uy_mM-pSPd6gvi9ZLtKgyKFlGtzZEDNUjhfU"
+ },
+ "5 61797 2": {
+  "upc": [
+   "724356179721",
+   "724356179752",
+   "5099956179729",
+   "5099956179750"
+  ],
+  "apple": {
+   "id": 696299208,
+   "name": "Schubert - Moments Musicaux & Impromptus",
+   "artist": "Lambert Orkis",
+   "tracks": 19,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B071LP5CHC"
+  },
+  "ytm": "OLAK5uy_lz7HjNF-8RhWKuyjiMMFNp-2wkzSJ0y3M"
+ },
+ "5 61803 2": {
+  "upc": [
+   "724356180321",
+   "724356180352",
+   "5099956180329",
+   "5099956180350"
+  ],
+  "apple": {
+   "id": 726087800,
+   "name": "Handel & Alessandro Scarlatti: Italian Cantatas",
+   "artist": "Gérard Lesne, Il Seminario Musicale & Sandrine Piau",
+   "tracks": 41,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013Q18STY"
+  },
+  "ytm": "OLAK5uy_mQPOKlALAk1syN404sdpR8_K8NpPtZBgU"
+ },
+ "5 61806 2": {
+  "upc": [
+   "724356180628",
+   "724356180659",
+   "5099956180626",
+   "5099956180657"
+  ],
+  "apple": {
+   "id": 691311588,
+   "name": "Schubert - Symphonies No. 5, 8 & 9",
+   "artist": "Sir Charles Mackerras",
+   "tracks": 13,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B000THEF2S"
+  },
+  "ytm": "OLAK5uy_lPOo49WoIPzY964rlzzK5IiQg3bePILB4"
+ },
+ "5 61809 2": {
+  "upc": [
+   "724356180925",
+   "724356180956",
+   "5099956180923",
+   "5099956180954"
+  ],
+  "apple": {
+   "id": 697130114,
+   "name": "Mendelssohn: String Octet, Quintets Nos. 1 and 2 & Quartet No. 2",
+   "artist": "Hausmusik",
+   "tracks": 16,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013QCTCIO"
+  },
+  "ytm": "OLAK5uy_kAZoDwjiYgTKvM1XhmVQ6xHUCgY3cWHWg"
+ },
+ "5 61812 2": {
+  "upc": [
+   "724356181229",
+   "724356181250",
+   "5099956181227",
+   "5099956181258"
+  ],
+  "apple": {
+   "id": 697405471,
+   "name": "Telemann: Nouveaux quatuors \"Paris Quartets\"",
+   "artist": "Trio Sonnerie & Wilbert Hazelzet",
+   "tracks": 36,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B071W1Q5WR"
+  },
+  "ytm": "OLAK5uy_m6NywcgGI2jY27D0KfWhTIMj79cWXSoCw"
+ },
+ "5 61815 2": {
+  "upc": [
+   "724356181526",
+   "724356181557",
+   "5099956181524",
+   "5099956181555"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61818 2": {
+  "upc": [
+   "724356181823",
+   "724356181854",
+   "5099956181821",
+   "5099956181852"
+  ],
+  "apple": {
+   "id": 688197632,
+   "name": "Le Banquet du Voeu",
+   "artist": "Dominique Vellard & Ensemble Gilles Binchois",
+   "tracks": 34,
+   "match": "upc"
+  },
+  "ytm": "OLAK5uy_njfKUlZDgUDh3bO3PVqhhP53lzS1s-ZTw"
+ },
+ "5 61821 2": {
+  "upc": [
+   "724356182127",
+   "724356182158",
+   "5099956182125",
+   "5099956182156"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61866 2": {
+  "upc": [
+   "724356186620",
+   "724356186651",
+   "5099956186628",
+   "5099956186659"
+  ],
+  "apple": {
+   "id": 695520625,
+   "name": "Purcell: Songs and Airs",
+   "artist": "Nancy Argenta",
+   "tracks": 42,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013Q1975I"
+  },
+  "ytm": "OLAK5uy_n5HjRhL-EkUaMOzQu3S1Qbv4LLTZx9jJQ"
+ },
+ "5 61869 2": {
+  "upc": [
+   "724356186927",
+   "724356186958",
+   "5099956186925",
+   "5099956186956"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61872 2": {
+  "upc": [
+   "724356187221",
+   "724356187252",
+   "5099956187229",
+   "5099956187250"
+  ],
+  "apple": {
+   "id": 696412179,
+   "name": "Rameau - Pièces de clavecin en concerts (1741)",
+   "artist": "Trio Sonnerie",
+   "tracks": 30,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013QD84UU"
+  },
+  "ytm": "OLAK5uy_n9M2XWDu9L3aY4PT2WfUzMBSIaxrCOlkU"
+ },
+ "5 61875 2": {
+  "upc": [
+   "724356187528",
+   "724356187559",
+   "5099956187526",
+   "5099956187557"
+  ],
+  "apple": {
+   "id": 697304339,
+   "name": "Renaissance Music at the Court of the Kings of Spain",
+   "artist": "Jordi Savall, Hespèrion XXI & Montserrat Figueras",
+   "tracks": 37,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013QOGRP8"
+  },
+  "ytm": "OLAK5uy_m2BLEaKkNcvAO9s6L0VYsSMbb5YOq6Gs4"
+ },
+ "5 61878 2": {
+  "upc": [
+   "724356187825",
+   "724356187856",
+   "5099956187823",
+   "5099956187854"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61913 2": {
+  "upc": [
+   "724356191327",
+   "724356191358",
+   "5099956191325",
+   "5099956191356"
+  ],
+  "apple": {
+   "id": 697051670,
+   "name": "CPE Bach: Hamburg Concertos",
+   "artist": "Melante Amsterdam & Bob van Asperen",
+   "tracks": 19,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013QCUOCW"
+  },
+  "ytm": "OLAK5uy_kKQFnFniCkYW2N7Eg_yN1mMKPrmdI-UVo"
+ },
+ "5 61931 2": {
+  "upc": [
+   "724356193123",
+   "724356193154",
+   "5099956193121",
+   "5099956193152"
+  ],
+  "apple": {
+   "id": 697210551,
+   "name": "Beethoven: Piano Trios",
+   "artist": "The Castle Trio",
+   "tracks": 19,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_nj-ngI7W0A4Hd1tvo0YAHcxuUG3e284co"
+ },
+ "5 61934 2": {
+  "upc": [
+   "724356193420",
+   "724356193451",
+   "5099956193428",
+   "5099956193459"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61937 2": {
+  "upc": [
+   "724356193727",
+   "724356193758",
+   "5099956193725",
+   "5099956193756"
+  ],
+  "apple": {
+   "id": 695843426,
+   "name": "Dieupart & Purcell: Suites for Recorder",
+   "artist": "Hugo Reyne & La Simphonie Du Marais",
+   "tracks": 69,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013QDD900"
+  },
+  "ytm": "OLAK5uy_nR3JCV_Pw9jKrls19jO8tr9ThcoBvqRaw"
+ },
+ "5 61940 2": {
+  "upc": [
+   "724356194021",
+   "724356194052",
+   "5099956194029",
+   "5099956194050"
+  ],
+  "apple": {
+   "id": 696583063,
+   "name": "Early French Polyphony",
+   "artist": "Ensemble Gilles Binchois & Dominique Vellard",
+   "tracks": 46,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013Q17X0E"
+  },
+  "ytm": "OLAK5uy_naRQ4GDiUWn0Cm2maWTpFdLsfmNMaHnJw"
+ },
+ "5 61955 2": {
+  "upc": [
+   "724356195523",
+   "724356195622",
+   "724356195554",
+   "5099956195521",
+   "5099956195552"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61980 2": {
+  "upc": [
+   "724356198029",
+   "724356198050",
+   "5099956198027",
+   "5099956198058"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 61998 2": {
+  "upc": [
+   "724356199828",
+   "724356199859",
+   "5099956199826",
+   "5099956199857"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 62001 2": {
+  "upc": [
+   "724356200128",
+   "724356200159",
+   "5099956200126",
+   "5099956200157"
+  ],
+  "apple": {
+   "id": 690704942,
+   "name": "William Lawes - Consort Music",
+   "artist": "Fretwork",
+   "tracks": 42,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013QDBVWS"
+  },
+  "ytm": "OLAK5uy_no613Qm1UK-3Htd61-YLwvQHRbYF3ELVg"
+ },
+ "5 62004 2": {
+  "upc": [
+   "724356200425",
+   "724356200456",
+   "5099956200423",
+   "5099956200454"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 62010 2": {
+  "upc": [
+   "724356201026",
+   "724356201057",
+   "5099956201024",
+   "5099956201055"
+  ],
+  "apple": {
+   "id": 692044119,
+   "name": "Mozart: Symphonies No. 38 \"Prague\", No. 39, No. 40 & 41 \"Jupiter\"",
+   "artist": "Sir Roger Norrington & London Classical Players",
+   "tracks": 15,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B07175YKZY"
+  },
+  "ytm": "OLAK5uy_nk4VZ79eDTtiBdpPYes2s9RP3IxZ-3qJs"
+ },
+ "5 62013 2": {
+  "upc": [
+   "724356201323",
+   "724356201354",
+   "5099956201321",
+   "5099956201352"
+  ],
+  "apple": {
+   "id": 693850872,
+   "name": "Byrd - Motets & Masses",
+   "artist": "Harry Christophers & The Sixteen",
+   "tracks": 28,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013Q18NFI"
+  },
+  "ytm": "OLAK5uy_nkpvuvYyQpb67wNL5Kak0ZNLQ8rdzpGM4"
+ },
+ "5 62019 2": {
+  "upc": [
+   "724356201927",
+   "724356201958",
+   "5099956201925",
+   "5099956201956"
+  ],
+  "apple": {
+   "id": 691478499,
+   "name": "Bach: St John Passion, BWV 245",
+   "artist": "Andrew Parrott, Taverner Players & Taverner Consort",
+   "tracks": 40,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013QCPKX0"
+  },
+  "ytm": "OLAK5uy_kiJhHuEyWoC0wVfZ6qseJrKz8KV-IhEOg"
+ },
+ "5 62025 2": {
+  "upc": [
+   "724356202528",
+   "724356202559",
+   "5099956202526",
+   "5099956202557"
+  ],
+  "apple": {
+   "id": 691539372,
+   "name": "Bach: Cantatas, BWV 39, 73, 93, 105, 107 & 131",
+   "artist": "Philippe Herreweghe, Orchestra of Collegium Vocale, Gent & Collegium Vocale Gent",
+   "tracks": 37,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013QCW5QU"
+  },
+  "ytm": "OLAK5uy_nYvJlxn3QMQ9K4fTZggGhlJSaTY8iCRoA"
+ },
+ "5 62028 2": {
+  "upc": [
+   "724356202825",
+   "724356202856",
+   "5099956202823",
+   "5099956202854"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 62062 2": {
+  "upc": [
+   "724356206229",
+   "724356206250",
+   "5099956206227",
+   "5099956206258"
+  ],
+  "apple": {
+   "id": 692077499,
+   "name": "Biber: The Mystery Sonatas",
+   "artist": "John Holloway",
+   "tracks": 59,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013QCRLRI"
+  },
+  "ytm": "OLAK5uy_mS114OhnubhYQfeeJLjyI8ysmC-G7Lk0M"
+ },
+ "5 62155 2": {
+  "upc": [
+   "724356215528",
+   "724356215559",
+   "5099956215526",
+   "5099956215557"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 62158 2": {
+  "upc": [
+   "724356215825",
+   "724356215856",
+   "5099956215823",
+   "5099956215854"
+  ],
+  "apple": {
+   "id": 691907095,
+   "name": "Bach: English Suites",
+   "artist": "Gustav Leonhardt",
+   "tracks": 36,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0157IEIKM"
+  },
+  "ytm": "OLAK5uy_l4HYizqq9FJk7QFsLvVdauWo_M74QhbsM"
+ },
+ "5 62161 2": {
+  "upc": [
+   "724356216129",
+   "724356216150",
+   "5099956216127",
+   "5099956216158"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "5 62227 2": {
+  "upc": [
+   "724356222724",
+   "724356222755",
+   "5099956222722",
+   "5099956222753"
+  ],
+  "apple": {
+   "id": 692069178,
+   "name": "Schubert: Symphonies Nos. 4, 5, 6 & 8 \"Unfinished\"",
+   "artist": "Sir Roger Norrington & London Classical Players",
+   "tracks": 15,
+   "match": "upc"
+  },
+  "ytm": "OLAK5uy_mdVMSjOw3OoVAMhy9MZU6wkGoelPOFDHc"
+ },
+ "5 62230 2": {
+  "upc": [
+   "724356223028",
+   "724356223059",
+   "5099956223026",
+   "5099956223057"
+  ],
+  "apple": {
+   "id": 691315147,
+   "name": "Tallis: Latin Church Music",
+   "artist": "Andrew Parrott, Taverner Choir & Taverner Consort",
+   "tracks": 21,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013QD4MU6"
+  },
+  "ytm": "OLAK5uy_nDuAVSGow4IqOVaDA1qJTCzuvcDaV4EnQ"
+ },
+ "5 62236 2": {
+  "upc": [
+   "724356223622",
+   "724356223653",
+   "5099956223620",
+   "5099956223651"
+  ],
+  "apple": {
+   "id": 691914261,
+   "name": "Corelli: Violin Sonatas, Op. 5",
+   "artist": "Trio Sonnerie",
+   "tracks": 53,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013QDEV34"
+  },
+  "ytm": "OLAK5uy_lPQfEj3nT6rl9oJpGmPe-HBOG7HtlU37Y"
+ },
+ "5 62239 2": {
+  "upc": [
+   "724356223929",
+   "724356223950",
+   "5099956223927",
+   "5099956223958"
+  ],
+  "apple": {
+   "id": 693448210,
+   "name": "Palestrina: Canticum Canticorum",
+   "artist": "Hilliard Ensemble",
+   "tracks": 37,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013QD9BWA"
+  },
+  "ytm": "OLAK5uy_kc7q-8FrTuCO5xUApytlQ8ivDNklYL5kA"
+ },
+ "5 62337 2": {
+  "upc": [
+   "724356233720",
+   "724356233751",
+   "5099956233728",
+   "5099956233759"
+  ],
+  "apple": {
+   "id": 691910264,
+   "name": "Bach: 6 Partitas BWV 825-830",
+   "artist": "Gerd Berg & Gustav Leonhardt",
+   "tracks": 40,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "5 62340 2": {
+  "upc": [
+   "724356234024",
+   "724356234055",
+   "5099956234022",
+   "5099956234053"
+  ],
+  "apple": {
+   "id": 692071129,
+   "name": "Bach: Sonatas & Partitas for Solo Violin",
+   "artist": "Monica Huggett",
+   "tracks": 32,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B013QD3VSK"
+  },
+  "ytm": "OLAK5uy_l9Kff_B_ZbENLChZdHJhON9CuGe1Vgksg"
+ },
+ "5 62346 2": {
+  "upc": [
+   "724356234628",
+   "724356234659",
+   "5099956234626",
+   "5099956234657"
+  ],
+  "apple": {
+   "id": 691440941,
+   "name": "Desprez: Motets and Chansons",
+   "artist": "Paul Hillier & Hilliard Ensemble",
+   "tracks": 23,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "5 62349 2": {
+  "upc": [
+   "724356234925",
+   "724356234956",
+   "5099956234923",
+   "5099956234954"
+  ],
+  "apple": {
+   "id": 691884902,
+   "name": "El Misteri D'Elx",
+   "artist": "Dominique Vellard & Ensemble Gilles Binchois",
+   "tracks": 39,
+   "match": "upc"
+  },
+  "ytm": "OLAK5uy_n95UAgf7GdGnterDuyy1jVLYOiWF2OZZ4"
+ },
+ "5 62410 2": {
+  "upc": [
+   "724356241022",
+   "724356241053",
+   "5099956241020",
+   "5099956241051"
+  ],
+  "apple": {
+   "id": 693129255,
+   "name": "Dowland & Jones: The English Orpheus",
+   "artist": "Anthony Rooley",
+   "tracks": 37,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B073JL3JDP"
+  },
+  "ytm": "OLAK5uy_l1jn1NWL9lcTtUAJZsU6v3kcgdThfhEdo"
+ },
+ "5 62413 2": {
+  "upc": [
+   "724356241329",
+   "724356241350",
+   "5099956241327",
+   "5099956241358"
+  ],
+  "apple": {
+   "id": 688317124,
+   "name": "Vivaldi & Galuppi: Motets",
+   "artist": "Gérard Lesne & Il Seminario Musicale",
+   "tracks": 23,
+   "match": "upc"
+  },
+  "ytm": null
+ },
+ "5 62416 2": {
+  "upc": [
+   "724356241626",
+   "724356241657",
+   "5099956241624",
+   "5099956241655"
+  ],
+  "apple": {
+   "id": 692104460,
+   "name": "Monteverdi: Complete Duets",
+   "artist": "Alan Curtis & Il Complesso Barocco",
+   "tracks": 33,
+   "match": "upc"
+  },
+  "ytm": "OLAK5uy_nbfgqtejvA8yscf0IvUPst_ucsRGrP2wA"
+ },
+ "5 62422 2": {
+  "upc": [
+   "724356242227",
+   "724356242258",
+   "5099956242225",
+   "5099956242256"
+  ],
+  "apple": {
+   "id": 695807909,
+   "name": "Marais: Pièces en trio, 1692",
+   "artist": "Musica Pacifica",
+   "tracks": 70,
+   "match": "upc"
+  },
+  "ytm": "OLAK5uy_mv6g5_XSwbbdOZNj3QA5PdFP0UKSut4Wo"
+ },
+ "5 62473 2": {
+  "upc": [
+   "724356247321",
+   "724356247352",
+   "5099956247329",
+   "5099956247350"
+  ],
+  "apple": {
+   "id": 691327082,
+   "name": "Bach: Harpsichord Works",
+   "artist": "Pierre Hantaï",
+   "tracks": 35,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "5 62919 2": {
+  "upc": [
+   "724356291923",
+   "724356291928",
+   "724356291959",
+   "5099956291926",
+   "5099956291957"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "6 02493 2": {
+  "upc": [
+   "5099960249326",
+   "5099960249357"
+  ],
+  "apple": {
+   "id": 692626990,
+   "name": "Power / Dunstaple: Masses and Motets",
+   "artist": "Hilliard Ensemble",
+   "tracks": 22,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_nMPeGDcuMFWfNjRdwduAWLWSw9Asm1Nrs"
+ },
+ "6 02498 2": {
+  "upc": [
+   "5099960249821",
+   "5099960249852"
+  ],
+  "apple": {
+   "id": 691632981,
+   "name": "Froberger Works for Harpsichord",
+   "artist": "Siegbert Rampe",
+   "tracks": 53,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B007MSOVIA"
+  },
+  "ytm": "OLAK5uy_kDBbBzm_sjZt8Y23DvD0seaxvSAsYCmzA"
+ },
+ "6 28481 2": {
+  "upc": [
+   "5099962848121",
+   "5099962848152"
+  ],
+  "apple": {
+   "id": 694090182,
+   "name": "Bach: Masses, BWV 233-235 & Sanctus, BWV 238",
+   "artist": "Philippe Herreweghe & Collegium Vocale Gent",
+   "tracks": 25,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B003ITDFQ6"
+  },
+  "ytm": "OLAK5uy_l-tN167pDQMhMPEoA_KduuYX5PW_eLUY4"
+ },
+ "6 28487 2": {
+  "upc": [
+   "5099962848725",
+   "5099962848756"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "6 28492 2": {
+  "upc": [
+   "5099962849227",
+   "5099962849258"
+  ],
+  "apple": {
+   "id": 692649687,
+   "name": "Ockeghem: Requiem, Missa Mi-Mi, Missa Prolationum",
+   "artist": "Hilliard Ensemble & Paul Hillier",
+   "tracks": 30,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_n-bsZ3uEiJjfIgP8_dz0HilyKdE4-1Xdw"
+ },
+ "6 28497 2": {
+  "upc": [
+   "5099962849722",
+   "5099962849753"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "6 28503 2": {
+  "upc": [
+   "5099962850322",
+   "5099962850353"
+  ],
+  "apple": {
+   "id": 732036182,
+   "name": "Charpentier : Messe en la mémoire d'un prince - Tabart : Requiem, Magnificat, Te Deum",
+   "artist": "Various Artists",
+   "tracks": 44,
+   "match": "upc"
+  },
+  "ytm": null
+ },
+ "6 93197 2": {
+  "upc": [
+   "5099969319723",
+   "5099969319754"
+  ],
+  "apple": {
+   "id": 698744758,
+   "name": "Bach Mass in B minor",
+   "artist": "Philippe Herreweghe",
+   "tracks": 25,
+   "match": "upc"
+  },
+  "ytm": "OLAK5uy_lg2R5UovQEQ1Ir3NPzW2YUQLp7TwDc0c8"
+ },
+ "6 93198 2": {
+  "upc": [
+   "5099969319822",
+   "5099969319853"
+  ],
+  "apple": {
+   "id": 734530146,
+   "name": "Bach: Toccatas & Goldberg Variations",
+   "artist": "Bob van Asperen",
+   "tracks": 39,
+   "match": "upc"
+  },
+  "ytm": "OLAK5uy_lQdeISiUIK9iGth852Dbvs3BmM_WAVskg"
+ },
+ "6 93206 2": {
+  "upc": [
+   "5099969320620",
+   "5099969320651"
+  ],
+  "apple": {
+   "id": 698857294,
+   "name": "Campra & Couperin: Motets",
+   "artist": "William Christie & Les Arts Florissants",
+   "tracks": 36,
+   "match": "upc"
+  },
+  "ytm": "OLAK5uy_ls3ZzvKC7-IqiC76TJbdefMOBWhsncDUc"
+ },
+ "6 93213 2": {
+  "upc": [
+   "5099969321320",
+   "5099969321351"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "9 12556 2": {
+  "upc": [
+   "724391255626",
+   "724391255657",
+   "094691255627",
+   "094691255658",
+   "5099991255624",
+   "5099991255655"
+  ],
+  "apple": {
+   "id": 693769983,
+   "name": "Bach The Orchestral Suites, Triple Concerto",
+   "artist": "Andrew Parrott",
+   "tracks": 27,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B00BRPESRI"
+  },
+  "ytm": "OLAK5uy_mwhh43lccqUDyZI306mXD8zZlT2-_3KwY"
+ }
+}
