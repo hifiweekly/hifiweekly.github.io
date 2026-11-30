@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-/* Cross-links between the four classical 2-CD mini-sites.
+/* Cross-links between the classical 2-CD mini-sites.
  *
  * Reads each <site>/albums.js and writes:
  *   cross_data.js   — window.CROSS: site list + per album [id, thumb file, title, composers, year, works]
@@ -16,6 +16,7 @@ const SITES = [
   { k: 'gemini', dir: 'emi_gemini_series', name: 'EMI Gemini' },
   { k: 'decca', dir: 'double_decca_series', name: 'Double Decca' },
   { k: 'forte', dir: 'double_forte_series', name: 'EMI Double Forte' },
+  { k: 'dyad', dir: 'hyperion_dyad_series', name: 'Hyperion Dyad' },
 ];
 
 const nf = s => String(s).normalize('NFD').replace(/[̀-ͯ]/g, '');
