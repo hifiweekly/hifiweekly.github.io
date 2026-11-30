@@ -258,6 +258,27 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 .card.tinted:hover { background: color-mix(in srgb, var(--ac-bg) 88%, var(--ac-fg)); }
 #dlg.tinted { background: var(--ac-bg); }
 #dlg.tinted .dlg .art { background: color-mix(in srgb, var(--ac-bg) 55%, #000); }
+
+/* award badges as red ribbon bookmarks hanging from the top edge of the cover */
+.badges { top: 0; left: 8px; gap: 3px; filter: drop-shadow(0 1.5px 2px rgb(0 0 0 / .45)); }
+.badges .rose, .badges .gram, .badges .gmo { width: 22px; height: 36px; border-radius: 0;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%); box-shadow: none;
+  background-color: #c8102e; background-repeat: no-repeat; }
+.badges .rose { background-image: url(../penguin.gif), radial-gradient(circle at 50% 13px, #fff 0 8.5px, transparent 9px),
+  linear-gradient(90deg, rgb(0 0 0 / .18), transparent 30%, transparent 70%, rgb(0 0 0 / .18));
+  background-size: 12px auto, auto, auto; background-position: 50% 6px, 0 0, 0 0; }
+.badges .gram { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ffd65a' d='M3 3.5 13.2 9a4 4 0 0 1-1.4 5.6L10.6 15.3 9 12.2c1-.6 1.4-1.9.8-2.9zM11.3 15.6l1.2 2.4H9.6l.6-1.6zM6 19h12v2H6z'/%3E%3Ccircle cx='15' cy='16' r='4.2' fill='none' stroke='%23ffd65a' stroke-width='1.6'/%3E%3C/svg%3E"),
+  linear-gradient(90deg, rgb(0 0 0 / .18), transparent 30%, transparent 70%, rgb(0 0 0 / .18));
+  background-size: 17px auto, auto; background-position: 50% 4px, 0 0; }
+.badges .gmo { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%23111'/%3E%3Ccircle cx='12' cy='12' r='7.4' fill='none' stroke='%23555' stroke-width='.6'/%3E%3Ccircle cx='12' cy='12' r='5.6' fill='none' stroke='%23555' stroke-width='.6'/%3E%3Ccircle cx='12' cy='12' r='3.6' fill='%23ffd65a'/%3E%3Ccircle cx='12' cy='12' r='.9' fill='%23111'/%3E%3C/svg%3E"),
+  linear-gradient(90deg, rgb(0 0 0 / .18), transparent 30%, transparent 70%, rgb(0 0 0 / .18));
+  background-size: 17px auto, auto; background-position: 50% 4px, 0 0; }
+/* same ribbon for the award boxes in the popup: hangs from the top edge of the box */
+.rosette img, .grammy img, .gramo img { box-sizing: border-box; width: 34px; height: 52px; margin: -11px 0 0; padding: 6px 6px 24px;
+  object-fit: contain; border-radius: 0; clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
+  background: radial-gradient(circle at 50% 17px, #fff 0 13px, transparent 13.5px),
+    linear-gradient(90deg, rgb(0 0 0 / .2), transparent 30%, transparent 70%, rgb(0 0 0 / .2)), #c8102e; }
+.rosette, .grammy, .gramo { overflow: hidden; }
 </style>
 <link rel="stylesheet" href="../cross.css">
 </head>
