@@ -1,0 +1,615 @@
+{
+ "CDD22001": {
+  "upc": [
+   "034571120010"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22002": {
+  "upc": [
+   "034571120027"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22003": {
+  "upc": [
+   "034571120034"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22004": {
+  "upc": [
+   "034571120041"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22005": {
+  "upc": [
+   "034571120058"
+  ],
+  "apple": {
+   "id": 1736494745,
+   "name": "Mozart: String Quintets (On Period Instruments)",
+   "artist": "Salomon Quartet & Simon Whistler",
+   "tracks": 17,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0CYSC1GDH"
+  },
+  "ytm": null
+ },
+ "CDD22006": {
+  "upc": [
+   "034571120065"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22007": {
+  "upc": [
+   "034571120072"
+  ],
+  "apple": {
+   "id": 1727384701,
+   "name": "Rubinstein: Complete Piano Sonatas",
+   "artist": "Leslie Howard",
+   "tracks": 16,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0CV9G1YBM"
+  },
+  "ytm": null
+ },
+ "CDD22008": {
+  "upc": [
+   "034571120089"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22009": {
+  "upc": [
+   "034571120096"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22010": {
+  "upc": [
+   "034571120102"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22011": {
+  "upc": [
+   "034571120119"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22012": {
+  "upc": [
+   "034571120126"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22013": {
+  "upc": [
+   "034571120133"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22014": {
+  "upc": [
+   "034571120140"
+  ],
+  "apple": {
+   "id": 1736497311,
+   "name": "Spohr: Double Quartets",
+   "artist": "Academy of St Martin in the Fields Chamber Ensemble",
+   "tracks": 17,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0CYS726DX"
+  },
+  "ytm": null
+ },
+ "CDD22015": {
+  "upc": [
+   "034571120157"
+  ],
+  "apple": {
+   "id": 1742783650,
+   "name": "R. Strauss: Complete Music for Winds",
+   "artist": "London Winds & Michael Collins",
+   "tracks": 13,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0D37TCGMF"
+  },
+  "ytm": null
+ },
+ "CDD22017": {
+  "upc": [
+   "034571120171"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22018": {
+  "upc": [
+   "034571120188"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22019": {
+  "upc": [
+   "034571120195"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22020": {
+  "upc": [
+   "034571120201"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22021": {
+  "upc": [
+   "034571120218"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22022": {
+  "upc": [
+   "034571120225"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22023": {
+  "upc": [
+   "034571120232"
+  ],
+  "apple": {
+   "id": 1727382273,
+   "name": "Rubinstein: Solo Piano Music",
+   "artist": "Leslie Howard",
+   "tracks": 31,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0CVB32FH1"
+  },
+  "ytm": null
+ },
+ "CDD22024": {
+  "upc": [
+   "034571120249"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22025": {
+  "upc": [
+   "034571120256"
+  ],
+  "apple": {
+   "id": 1743201187,
+   "name": "J. S. Bach: Sonatas for Violin & Harpsichord, BWV 1014-1019",
+   "artist": "Elizabeth Wallfisch & Paul Nicholson",
+   "tracks": 39,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0D37H3QKH"
+  },
+  "ytm": null
+ },
+ "CDD22026": {
+  "upc": [
+   "034571120263"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22027": {
+  "upc": [
+   "034571120270"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22028": {
+  "upc": [
+   "034571120287"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22029": {
+  "upc": [
+   "034571120294"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22030": {
+  "upc": [
+   "034571120300"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22038": {
+  "upc": [
+   "034571120386"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22039": {
+  "upc": [
+   "034571120393"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22040": {
+  "upc": [
+   "034571120409"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22041": {
+  "upc": [
+   "034571120416"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22043": {
+  "upc": [
+   "034571120430"
+  ],
+  "apple": {
+   "id": 1727388954,
+   "name": "Berwald: Symphonies Nos. 1-4, Overtures",
+   "artist": "Swedish Radio Symphony Orchestra & Roy Goodman",
+   "tracks": 18,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0CV9R7VXR"
+  },
+  "ytm": null
+ },
+ "CDD22044": {
+  "upc": [
+   "034571120447"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22045": {
+  "upc": [
+   "034571120454"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22046": {
+  "upc": [
+   "034571120461"
+  ],
+  "apple": {
+   "id": 1710689283,
+   "name": "Scharwenka: The Complete Chamber Music",
+   "artist": "Seta Tanyel",
+   "tracks": 20,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0CLG83F16"
+  },
+  "ytm": null
+ },
+ "CDD22047": {
+  "upc": [
+   "034571120478"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22048": {
+  "upc": [
+   "034571120485"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22049": {
+  "upc": [
+   "034571120492"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22050": {
+  "upc": [
+   "034571120508"
+  ],
+  "apple": {
+   "id": 1742813571,
+   "name": "Handel: The Triumph of Time and Truth",
+   "artist": "London Handel Orchestra & Denys Darlow",
+   "tracks": 51,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0D37F1N5X"
+  },
+  "ytm": null
+ },
+ "CDD22051": {
+  "upc": [
+   "034571120515"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22052": {
+  "upc": [
+   "034571120522"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22053": {
+  "upc": [
+   "034571120539"
+  ],
+  "apple": {
+   "id": 1736495002,
+   "name": "Berwald: Chamber Music",
+   "artist": "The Gaudier Ensemble & Susan Tomes",
+   "tracks": 20,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0CYSQ9SNG"
+  },
+  "ytm": null
+ },
+ "CDD22054": {
+  "upc": [
+   "034571120546"
+  ],
+  "apple": {
+   "id": 1727385982,
+   "name": "Bortkiewicz: Piano Music",
+   "artist": "Stephen Coombs",
+   "tracks": 44,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "CDD22055": {
+  "upc": [
+   "034571120553"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22056": {
+  "upc": [
+   "034571120560"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22057": {
+  "upc": [
+   "034571120577"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22059": {
+  "upc": [
+   "034571120591"
+  ],
+  "apple": {
+   "id": 1727385517,
+   "name": "Dupré: Organ Music",
+   "artist": "John Scott",
+   "tracks": 20,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0CV8P98T7"
+  },
+  "ytm": null
+ },
+ "CDD22060": {
+  "upc": [
+   "034571120607"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22061": {
+  "upc": [
+   "034571120614"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22062": {
+  "upc": [
+   "034571120621"
+  ],
+  "apple": {
+   "id": 1697945459,
+   "name": "Bach: Great Fantasias, Preludes & Fugues",
+   "artist": "Christopher Herrick",
+   "tracks": 29,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0CCHNMXF2"
+  },
+  "ytm": null
+ },
+ "CDD22063": {
+  "upc": [
+   "034571120638"
+  ],
+  "apple": {
+   "id": 655440448,
+   "name": "Boyce: Trio Sonatas",
+   "artist": "The Parley of Instruments & Peter Holman",
+   "tracks": 59,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "CDD22064": {
+  "upc": [
+   "034571120645"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22065": {
+  "upc": [
+   "034571120652"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22066": {
+  "upc": [
+   "034571120669"
+  ],
+  "apple": {
+   "id": 1742951894,
+   "name": "Locatelli: Concerti grossi, Op. 1",
+   "artist": "Raglan Baroque Players, Nicholas Kraemer & Elizabeth Wallfisch",
+   "tracks": 55,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0D37JJF79"
+  },
+  "ytm": null
+ },
+ "CDD22067": {
+  "upc": [
+   "034571120676"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22068": {
+  "upc": [
+   "034571120683"
+  ],
+  "apple": {
+   "id": 1727376669,
+   "name": "Magnard: The Four Symphonies",
+   "artist": "BBC Scottish Symphony Orchestra & Jean-Yves Ossonce",
+   "tracks": 17,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0CV9H3VT8"
+  },
+  "ytm": null
+ },
+ "CDD22069": {
+  "upc": [
+   "034571120690"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22070": {
+  "upc": [
+   "034571120706"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22072": {
+  "upc": [
+   "034571120720"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22073": {
+  "upc": [
+   "034571120737"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "CDD22076": {
+  "upc": [
+   "034571120768"
+  ],
+  "apple": {
+   "id": 1727380127,
+   "name": "Weber: Complete Piano Sonatas",
+   "artist": "Garrick Ohlsson",
+   "tracks": 19,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0CV9VXTN5"
+  },
+  "ytm": null
+ },
+ "CDD22077": {
+  "upc": [
+   "034571120775"
+  ],
+  "apple": {
+   "id": 1736516019,
+   "name": "Bach: The Complete Flute Sonatas",
+   "artist": "Lisa Beznosiuk, Paul Nicholson & Richard Tunnicliffe",
+   "tracks": 33,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0CYSF43NQ"
+  },
+  "ytm": null
+ },
+ "CDD22082": {
+  "upc": [
+   "034571120829"
+  ],
+  "apple": null,
+  "ytm": null
+ }
+}
