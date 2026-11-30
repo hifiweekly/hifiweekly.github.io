@@ -233,6 +233,17 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 .grammy p { margin: 5px 0 0; }
 .grammy .r-cat { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
 .grammy .r-src { font-size: 11.5px; color: var(--muted); }
+/* Gramophone Award */
+.gmo { display: block; width: 24px; height: 31px; border-radius: 5px; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%23222'/%3E%3Ccircle cx='12' cy='12' r='7.4' fill='none' stroke='%23555' stroke-width='.6'/%3E%3Ccircle cx='12' cy='12' r='5.6' fill='none' stroke='%23555' stroke-width='.6'/%3E%3Ccircle cx='12' cy='12' r='3.6' fill='%23c8102e'/%3E%3Ccircle cx='12' cy='12' r='.9' fill='%23fff'/%3E%3C/svg%3E") center / 19px auto no-repeat;
+  box-shadow: 0 1px 4px rgb(0 0 0 / .35); }
+.gramo { display: flex; gap: 12px; align-items: flex-start; background: var(--bg); border: 1px solid var(--line); border-radius: 10px;
+  padding: 10px 12px; margin: 0 0 16px; font-size: 13px; line-height: 1.45; }
+.gramo img { flex: none; width: 30px; height: 30px; background: #fff; border-radius: 4px; padding: 3px; }
+.gramo b { font-size: 13.5px; }
+.gramo p { margin: 5px 0 0; }
+.gramo .r-cat { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+.gramo .r-src { font-size: 11.5px; color: var(--muted); }
+.gramo a { color: var(--accent); }
 </style>
 <link rel="stylesheet" href="../cross.css">
 </head>
@@ -320,6 +331,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 <script src="streaming.js"></script>
 <script src="rosettes.js"></script>
 <script src="grammys.js"></script>
+<script src="gramophones.js"></script>
 <script src="../cross_data.js"></script>
 <script src="../cross.js"></script>
 <script>
@@ -332,7 +344,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 
   // Precompute a lowercase search blob per album.
   for (const a of A) {
-    a._s = [a.id, (window.ROSETTES || {})[a.id] ? 'rosette penguin guide' : '', (window.GRAMMYS || {})[a.id] ? 'grammy award' : '', a.title, a.composers, a.performers, a.instruments, a.genre, a.year, a.desc, a.catalog, a.tracktext, a.credits, a.ocr]
+    a._s = [a.id, (window.ROSETTES || {})[a.id] ? 'rosette penguin guide' : '', (window.GRAMMYS || {})[a.id] ? 'grammy award' : '', (window.GRAMOPHONES || {})[a.id] ? 'gramophone award' : '', a.title, a.composers, a.performers, a.instruments, a.genre, a.year, a.desc, a.catalog, a.tracktext, a.credits, a.ocr]
       .flat().join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
   }
 
@@ -367,10 +379,20 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
   // Penguin Guide Rosettes
   const RO = window.ROSETTES || {};
   const rose = a => RO[a.id] ? '<span class="rose" title="Contains a Penguin Guide Rosette recording"></span>' : '';
+  // Gramophone Awards
+  const GM = window.GRAMOPHONES || {};
+  const gmo = a => GM[a.id] ? '<span class="gmo" title="Contains a Gramophone Award-winning recording"></span>' : '';
+  function gmoBlock(a) {
+    const L = GM[a.id];
+    if (!L) return '';
+    return `<div class="gramo"><img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='10' fill='%23222'/%3E%3Ccircle cx='12' cy='12' r='7.4' fill='none' stroke='%23555' stroke-width='.6'/%3E%3Ccircle cx='12' cy='12' r='5.6' fill='none' stroke='%23555' stroke-width='.6'/%3E%3Ccircle cx='12' cy='12' r='3.6' fill='%23c8102e'/%3E%3Ccircle cx='12' cy='12' r='.9' fill='%23fff'/%3E%3C/svg%3E" alt="Gramophone Award" width="30" height="30"><div><b>Gramophone Award</b>${L.map(g => `
+      <p><span class="r-cat">${g.year} · ${esc(g.cat)}</span><br>${esc(g.text)}</p>`).join('')}
+      <p class="r-src">This set contains the award-winning recording${L.length > 1 ? 's' : ''}. <a href="https://en.wikipedia.org/wiki/Gramophone_Classical_Music_Awards" target="_blank" rel="noopener">Award list ↗</a></p></div></div>`;
+  }
   // Grammy Awards
   const GR = window.GRAMMYS || {};
   const gram = a => GR[a.id] ? '<span class="gram" title="Contains a Grammy Award-winning recording"></span>' : '';
-  const badges = a => (RO[a.id] || GR[a.id]) ? `<span class="badges">${rose(a)}${gram(a)}</span>` : '';
+  const badges = a => (RO[a.id] || GR[a.id] || GM[a.id]) ? `<span class="badges">${rose(a)}${gram(a)}${gmo(a)}</span>` : '';
   function gramBlock(a) {
     const L = GR[a.id];
     if (!L) return '';
@@ -484,6 +506,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
       ${svcRow(cur)}
       ${roseBlock(cur)}
       ${gramBlock(cur)}
+      ${gmoBlock(cur)}
       <p class="desc">${cur.pg ? `<span class="pg" title="Back cover carries a PG ${cur.pg} mark">PG ${cur.pg}</span> ` : ''}${esc(cur.desc)}</p>
       <h5 class="sec">Track list <small>from ${cur.discogs && cur.discogs.length ? 'Discogs' : 'MusicBrainz'}</small></h5>
       ${trackList(cur)}
