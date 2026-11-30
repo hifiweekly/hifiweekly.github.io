@@ -41,6 +41,13 @@ function nameParts(name) {
   return { last: last.toLowerCase() + sfx, initials };
 }
 const albumsBySite = SITES.map(s => load(s.dir));
+// Penguin Guide Rosette ids per site (rosettes.js), so the shared search text matches each page's own
+const rosettesBySite = SITES.map(s => {
+  const f = path.join(HERE, s.dir, 'rosettes.js');
+  if (!fs.existsSync(f)) return {};
+  const t = fs.readFileSync(f, 'utf8');
+  return JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1));
+});
 const initialsBySurname = new Map();
 for (const A of albumsBySite) for (const a of A) for (const c of a.composers) {
   const { last, initials } = nameParts(c);
@@ -142,7 +149,7 @@ function works(a) {
 }
 
 // the exact search text each page builds (see the "_s" line in each index.html)
-const blob = (site, a) => [a.id, a.title, a.composers, a.performers, a.instruments, a.genre, a.year, a.desc,
+const blob = (site, a, ro = {}) => [a.id, ro[a.id] ? 'rosette penguin guide' : '', a.title, a.composers, a.performers, a.instruments, a.genre, a.year, a.desc,
   site === 'philips' ? (a.pg ? 'PG ' + a.pg + ' PG' + a.pg : '') : a.catalog, a.tracktext, a.credits, a.ocr]
   .flat().map(x => x == null ? '' : x).join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
@@ -155,7 +162,7 @@ SITES.forEach((s, i) => {
     const w = works(a); nWorks += w.length;
     return [a.id, a.file || a.id, a.title, a.composers, a.year || null, w];
   });
-  search[s.k] = A.map(a => blob(s.k, a));
+  search[s.k] = A.map(a => blob(s.k, a, rosettesBySite[i]));
 });
 
 // keep only works that occur on at least two sites (the rest can never produce a cross-link)
