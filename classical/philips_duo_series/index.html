@@ -279,6 +279,10 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
   background: radial-gradient(circle at 50% 17px, #fff 0 13px, transparent 13.5px),
     linear-gradient(90deg, rgb(0 0 0 / .2), transparent 30%, transparent 70%, rgb(0 0 0 / .2)), #c8102e; }
 .rosette, .grammy, .gramo { overflow: hidden; }
+
+/* streaming buttons: bottom centre of the card */
+.card .svc { order: 10; margin: auto 0 0; padding-top: 10px; justify-content: center; }
+.card .cover + .svc + .k { margin-top: 9px; }
 </style>
 <link rel="stylesheet" href="../cross.css">
 </head>
@@ -379,8 +383,12 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
   const lastName = n => { const p = n.replace(/\s*\(.*\)$/, '').split(' '); return p[p.length - 1]; };
 
   // Precompute a lowercase search blob per album.
+  // Streaming availability is searchable: "youtube", "apple", "amazon" (or "spotify") match only albums
+  // playable there, via tokens that ordinary text can't contain. Keep in sync with ../cross.js and ../build_cross.js.
+  const SVC_TERM = { youtube: '⟨ytm⟩', ytm: '⟨ytm⟩', apple: '⟨apple⟩', amazon: '⟨amazon⟩', spotify: '⟨spotify⟩' };
+  const svcTokens = a => Object.keys((window.STREAMING || {})[a.id] || {}).filter(k => ['spotify', 'apple', 'ytm', 'amazon'].includes(k)).map(k => '⟨' + k + '⟩');
   for (const a of A) {
-    a._s = [a.id, (window.ROSETTES || {})[a.id] ? 'rosette penguin guide' : '', (window.GRAMMYS || {})[a.id] ? 'grammy award' : '', (window.GRAMOPHONES || {})[a.id] ? 'gramophone award' : '', a.title, a.composers, a.performers, a.instruments, a.genre, a.year, a.desc, a.pg ? 'PG ' + a.pg + ' PG' + a.pg : '', a.tracktext, a.credits, a.ocr]
+    a._s = [a.id, (window.ROSETTES || {})[a.id] ? 'rosette penguin guide' : '', (window.GRAMMYS || {})[a.id] ? 'grammy award' : '', (window.GRAMOPHONES || {})[a.id] ? 'gramophone award' : '', a.title, a.composers, a.performers, a.instruments, a.genre, a.year, a.desc, a.pg ? 'PG ' + a.pg + ' PG' + a.pg : '', a.tracktext, a.credits, a.ocr, svcTokens(a)]
       .flat().join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
   }
 
@@ -404,7 +412,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 
   function filtered() {
     const q = state.q.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim();
-    const terms = q ? q.split(/\s+/) : [];
+    const terms = q ? q.split(/\s+/).map(t => SVC_TERM[t] || t) : [];
     return A.filter(a => terms.every(t => a._s.includes(t)) &&
       (!state.f || keyFor[state.f.k](a).includes(state.f.v)));
   }

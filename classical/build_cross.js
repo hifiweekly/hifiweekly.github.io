@@ -62,6 +62,14 @@ const grammysBySite = SITES.map(s => {
   const t = fs.readFileSync(f, 'utf8');
   return JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1));
 });
+// streaming ids per site (streaming.js): albums playable on a service get a token like "⟨apple⟩" in their search text
+const streamingBySite = SITES.map(s => {
+  const f = path.join(HERE, s.dir, 'streaming.js');
+  if (!fs.existsSync(f)) return {};
+  const t = fs.readFileSync(f, 'utf8');
+  return JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1));
+});
+const svcTokens = (st, a) => Object.keys(st[a.id] || {}).filter(k => ['spotify', 'apple', 'ytm', 'amazon'].includes(k)).map(k => '⟨' + k + '⟩');
 const initialsBySurname = new Map();
 for (const A of albumsBySite) for (const a of A) for (const c of a.composers) {
   const { last, initials } = nameParts(c);
@@ -163,8 +171,8 @@ function works(a) {
 }
 
 // the exact search text each page builds (see the "_s" line in each index.html)
-const blob = (site, a, ro = {}, gr = {}, gm = {}) => [a.id, ro[a.id] ? 'rosette penguin guide' : '', gr[a.id] ? 'grammy award' : '', gm[a.id] ? 'gramophone award' : '', a.title, a.composers, a.performers, a.instruments, a.genre, a.year, a.desc,
-  site === 'philips' ? (a.pg ? 'PG ' + a.pg + ' PG' + a.pg : '') : a.catalog, a.tracktext, a.credits, a.ocr]
+const blob = (site, a, ro = {}, gr = {}, gm = {}, st = {}) => [a.id, ro[a.id] ? 'rosette penguin guide' : '', gr[a.id] ? 'grammy award' : '', gm[a.id] ? 'gramophone award' : '', a.title, a.composers, a.performers, a.instruments, a.genre, a.year, a.desc,
+  site === 'philips' ? (a.pg ? 'PG ' + a.pg + ' PG' + a.pg : '') : a.catalog, a.tracktext, a.credits, a.ocr, svcTokens(st, a)]
   .flat().map(x => x == null ? '' : x).join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
 const data = { sites: [], albums: {} }, search = {};
@@ -176,7 +184,7 @@ SITES.forEach((s, i) => {
     const w = works(a); nWorks += w.length;
     return [a.id, a.file || a.id, a.title, a.composers, a.year || null, w];
   });
-  search[s.k] = A.map(a => blob(s.k, a, rosettesBySite[i], grammysBySite[i], gramophonesBySite[i]));
+  search[s.k] = A.map(a => blob(s.k, a, rosettesBySite[i], grammysBySite[i], gramophonesBySite[i], streamingBySite[i]));
 });
 
 // keep only works that occur on at least two sites (the rest can never produce a cross-link)

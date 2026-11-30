@@ -10,6 +10,8 @@
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const norm = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim();
   const lastName = n => { const p = n.replace(/\s*\(.*\)$/, '').split(' '); return p[p.length - 1]; };
+  // "youtube" / "apple" / "amazon" / "spotify" mean "playable there" (tokens added by build_cross.js)
+  const SVC_TERM = { youtube: '⟨ytm⟩', ytm: '⟨ytm⟩', apple: '⟨apple⟩', amazon: '⟨amazon⟩', spotify: '⟨spotify⟩' };
   const link = (s, hash) => `../${s.dir}/index.html${hash ? '#' + hash : ''}`;
   const thumb = (s, a) => `../${s.dir}/thumbs/${a[1]}_front.jpg`;
 
@@ -60,7 +62,7 @@
     lastQ = q || '';
     const el = document.getElementById('xsites');
     if (!el) return;
-    const terms = norm(lastQ) ? norm(lastQ).split(/\s+/) : [];
+    const terms = norm(lastQ) ? norm(lastQ).split(/\s+/).map(t => SVC_TERM[t] || t) : [];
     if (terms.length) loadSearch();
     const ready = !!window.CROSS_S;
     const rows = others.map(s => {
