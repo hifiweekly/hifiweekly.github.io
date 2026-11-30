@@ -189,13 +189,13 @@ input[type=checkbox] { width: 18px; height: 18px; accent-color: var(--accent); c
 
 .controls { display: flex; flex-wrap: wrap; gap: 16px 22px; align-items: flex-end; }
 .field { display: flex; flex-direction: column; gap: 6px; font-family: var(--cond); font-size: 13px; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
-.field select, .field input[type=number] {
+.field select, .field input[type=number], .field input[type=text] {
   font: 16px var(--mono); letter-spacing: .04em; color: var(--accent); background: var(--lcd);
   border: 2px solid #0c0903; border-radius: 6px; padding: 9px 10px; min-height: 44px; min-width: 140px;
   box-shadow: inset 0 0 10px rgba(0,0,0,.7);
 }
 .field select:focus-visible, .field input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-.field input[type=number] { width: 100px; min-width: 0; }
+.field input[type=number], .field input[type=text] { width: 100px; min-width: 0; text-transform: uppercase; }
 .field :disabled { opacity: .5; }
 .spacer { flex: 1; }
 button { font-family: var(--cond); font-size: 17px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
@@ -318,8 +318,12 @@ button:disabled { opacity: .4; cursor: default; }
           <option value="32">32-bit float</option>
         </select>
       </label>
-      <label class="field" title="SACD full scale is 50% modulation, so +6 dB brings it to 0 dBFS">Gain (dB)
-        <input type="number" id="gain" value="6" step="0.5" min="-20" max="20">
+      <label class="field" title="SACD full scale is 50% modulation, so +6 dB brings it to 0 dBFS.&#10;AUTO starts each track at +6 dB and, if it clips, converts it again 0.2 dB lower until it does not.">Gain (dB)
+        <input type="text" id="gain" value="AUTO" list="gain-presets" inputmode="decimal" autocomplete="off" spellcheck="false">
+        <datalist id="gain-presets">
+          <option value="AUTO"></option><option value="6"></option><option value="5"></option>
+          <option value="3"></option><option value="0"></option>
+        </datalist>
       </label>
       <label class="field" id="save-field">Save to
         <select id="save">
@@ -1341,17 +1345,36 @@ const area = () => state.areas[state.areaKind];
 const canPickFolder = typeof window.showDirectoryPicker === 'function';
 if (!canPickFolder) $('save').querySelector('[value=folder]').remove();
 
+// Gain box: "AUTO" or a number of dB.
+const AUTO_START_DB = 6, AUTO_STEP_DB = 0.2, AUTO_MIN_DB = -20;
+// The highest peak (after gain) that cannot clip: full scale for float,
+// two LSBs below it for integers (room for the ±1 LSB TPDF dither).
+const autoCeiling = bits => bits === 32 ? 1 : 1 - 2 / 2 ** (bits - 1);
+const autoClips = (r, bits) => r.clipped > 0 || r.peak > autoCeiling(bits);
+// The gain, on the 0.2 dB grid below gainDb, that brings `peak` (measured at gainDb) under the ceiling.
+function autoLower(gainDb, peak, bits) {
+  const over = 20 * Math.log10(peak / autoCeiling(bits));
+  const steps = Math.max(1, Math.ceil(over / AUTO_STEP_DB - 1e-9));
+  return Math.max(AUTO_MIN_DB, Math.round((gainDb - steps * AUTO_STEP_DB) * 10) / 10);
+}
+function normGain(v) {
+  const t = String(v).trim();
+  if (!t || /^a/i.test(t)) return 'AUTO';
+  const g = parseFloat(t.replace('+', '').replace('−', '-'));
+  return Number.isFinite(g) ? String(Math.max(-20, Math.min(20, g))) : 'AUTO';
+}
+
 // remembered settings (per browser; optional)
 const SETTINGS_KEY = 'sacd2wav.settings';
 try {
   const s = JSON.parse(localStorage.getItem(SETTINGS_KEY) || '{}');
   for (const id of ['rate', 'bits', 'save'])
     if ([...$(id).options].some(o => o.value === s[id])) $(id).value = s[id];
-  if (Number.isFinite(parseFloat(s.gain))) $('gain').value = s.gain;
+  if (typeof s.gainSetting === 'string') $('gain').value = normGain(s.gainSetting);
 } catch { /* storage unavailable */ }
 function saveSettings() {
   try {
-    localStorage.setItem(SETTINGS_KEY, JSON.stringify({ rate: $('rate').value, bits: $('bits').value, gain: $('gain').value, save: $('save').value }));
+    localStorage.setItem(SETTINGS_KEY, JSON.stringify({ rate: $('rate').value, bits: $('bits').value, gainSetting: normGain($('gain').value), save: $('save').value }));
   } catch { /* storage unavailable */ }
 }
 
@@ -1366,9 +1389,11 @@ const fmtSize = bytes => bytes >= 1e9 ? `${(bytes / 1e9).toFixed(2)} GB` : `${Ma
 const fmtDb = peak => (20 * Math.log10(Math.max(peak, 1e-9))).toFixed(1).replace('-', '−');
 const stem = name => { const d = name.lastIndexOf('.'); return d > 0 ? name.slice(0, d) : name; };
 
+const fmtGain = db => `${db >= 0 ? '+' : '−'}${Math.abs(db).toFixed(1)} dB`;
+
 function settings() {
-  const gain = parseFloat($('gain').value);
-  return { rate: +$('rate').value, bits: +$('bits').value, gainDb: Number.isFinite(gain) ? gain : 6 };
+  const v = normGain($('gain').value), auto = v === 'AUTO';
+  return { rate: +$('rate').value, bits: +$('bits').value, auto, gainDb: auto ? AUTO_START_DB : +v };
 }
 
 function log(message, isError) {
@@ -1609,7 +1634,8 @@ function downloadWriter(name) {
 
 // ------------------------------------------------------------------ conversion
 
-function convertOne(i, opts, writer) {
+// keep(result) false: the output is discarded and the result returned with rejected: true.
+function convertOne(i, opts, writer, keep = () => true) {
   const a = area();
   return new Promise((resolve, reject) => {
     const worker = new Worker(workerUrl);
@@ -1621,12 +1647,13 @@ function convertOne(i, opts, writer) {
         chain = chain.then(() => writer.write(m.bytes)).then(() => worker.postMessage({ type: 'ack' }))
           .catch(e => { failed = failed || e; worker.postMessage({ type: 'ack' }); });
       } else if (m.type === 'progress') {
-        setStatus(i, '', `${Math.floor(m.p * 100)}%`);
+        setStatus(i, '', `${Math.floor(m.p * 100)}%` + (opts.auto ? ` · ${fmtGain(opts.gainDb)}` : ''));
         updateWave(i, m.p, m.wave);
       } else if (m.type === 'done') {
         chain.then(async () => {
           finish();
           if (failed) throw failed;
+          if (!keep(m.result)) { writer.abort(); resolve({ ...m.result, rejected: true }); return; }
           await writer.finish(m.result.header);
           resolve(m.result);
         }).catch(e => { writer.abort(); reject(e); });
@@ -1665,6 +1692,7 @@ async function convert() {
   const started = performance.now();
   const parallel = Math.max(1, Math.min(indices.length, (navigator.hardwareConcurrency || 4) - 1, 8));
   let next = 0, done = 0, failed = 0, peak = 0, audioFrames = 0;
+  const trackGains = new Map();
   const showProgress = () => {
     $('summary').textContent = `Converted ${done} of ${indices.length}` + (failed ? ` · ${failed} failed` : '') +
       ` · ${parallel} at a time · ${((performance.now() - started) / 1000).toFixed(0)} s`;
@@ -1678,12 +1706,28 @@ async function convert() {
       const frames = lib.trackSpan(a, i, opts.rate).frames;
       setStatus(i, '', 'Starting');
       try {
-        const writer = dir ? await folderWriter(dir, name, lib.wavHeader(a.channels, opts.rate, opts.bits, frames))
-                           : downloadWriter(name);
-        const r = await convertOne(i, opts, writer);
+        // AUTO: convert at +6 dB.  If that clips, the pass has measured the
+        // track's true (unclipped) peak, so convert once more at the gain on
+        // the 0.2 dB grid that brings it under full scale.
+        let gainDb = opts.gainDb, r;
+        for (;;) {
+          const writer = dir ? await folderWriter(dir, name, lib.wavHeader(a.channels, opts.rate, opts.bits, frames))
+                             : downloadWriter(name);
+          const canLower = opts.auto && gainDb > AUTO_MIN_DB;
+          r = await convertOne(i, { ...opts, gainDb }, writer, res => !(canLower && autoClips(res, opts.bits)));
+          if (!r.rejected) break;
+          if (state.cancelled) throw new Error('cancelled');
+          const was = gainDb;
+          gainDb = autoLower(gainDb, r.peak, opts.bits);
+          setStatus(i, 'warn', `Peak ${fmtDb(r.peak)} dBFS at ${fmtGain(was)} · redo at ${fmtGain(gainDb)}`);
+          resetWave(i);
+        }
+        trackGains.set(i, gainDb);
         peak = Math.max(peak, r.peak);
         audioFrames += r.frames;
-        setStatus(i, r.warnings.length ? 'warn' : 'ok', `Done · peak ${fmtDb(r.peak)} dBFS`);
+        setStatus(i, r.warnings.length ? 'warn' : 'ok',
+          opts.auto ? `Done · ${fmtGain(gainDb)} · peak ${fmtDb(r.peak)} dBFS` : `Done · peak ${fmtDb(r.peak)} dBFS`);
+        if (opts.auto && gainDb !== opts.gainDb) log(`${name}: auto gain lowered to ${fmtGain(gainDb)} to avoid clipping`);
         updateWave(i, 1, null, true);
         r.warnings.forEach(w => log(`${name}: ${w}`));
       } catch (e) {
@@ -1710,7 +1754,12 @@ async function convert() {
   $('summary').textContent = state.cancelled
     ? `Cancelled after ${secs.toFixed(0)} s`
     : `${done - failed} of ${indices.length} tracks converted${where} in ${secs.toFixed(0)} s` +
-      (audioFrames ? ` (${(audioFrames / opts.rate / secs).toFixed(0)}× real time) · peak ${fmtDb(peak)} dBFS at ${opts.gainDb >= 0 ? '+' : ''}${opts.gainDb} dB gain` : '');
+      (audioFrames ? ` (${(audioFrames / opts.rate / secs).toFixed(0)}× real time) · peak ${fmtDb(peak)} dBFS at ` + gainSummary() : '');
+  function gainSummary() {
+    if (!opts.auto) return `${fmtGain(opts.gainDb)} gain`;
+    const g = [...trackGains.values()], lo = Math.min(...g), hi = Math.max(...g);
+    return lo === hi ? `auto gain ${fmtGain(lo)}` : `auto gain ${fmtGain(lo)} to ${fmtGain(hi)}`;
+  }
 }
 
 function cancel() {
@@ -1743,6 +1792,7 @@ $('check-all').onchange = e => {
   for (const [i, box] of [...$('track-rows').querySelectorAll('input')].entries()) box.checked = state.selected.has(i);
   updateSummary();
 };
+$('gain').addEventListener('change', () => { $('gain').value = normGain($('gain').value); });
 for (const id of ['rate', 'bits', 'gain', 'save']) $(id).addEventListener('change', () => { saveSettings(); updateSummary(); });
 $('convert').onclick = convert;
 $('cancel').onclick = cancel;
