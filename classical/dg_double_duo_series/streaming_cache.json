@@ -120,7 +120,10 @@
   "albumlink": {
    "amazonMusic": "https://music.amazon.com/albums/B01LX2LBAY"
   },
-  "ytm": "OLAK5uy_nVsxRt86l5oXVrkHVlIeRmOGIfPsjp9Sc"
+  "ytm": null,
+  "ytm_rejected": [
+   "OLAK5uy_nVsxRt86l5oXVrkHVlIeRmOGIfPsjp9Sc"
+  ]
  },
  "437 404-2": {
   "upc": [
@@ -1831,5 +1834,682 @@
    "match": "upc"
   },
   "ytm": null
+ },
+ "459 497-2": {
+  "upc": [
+   "028945949727"
+  ],
+  "apple": {
+   "id": 1472613496,
+   "name": "Mozart: Die Zauberflöte",
+   "artist": "Rundfunk-Sinfonieorchester Berlin & Ferenc Fricsay",
+   "tracks": 48,
+   "match": "upc"
+  },
+  "ytm": null
+ },
+ "459 500-2": {
+  "upc": [
+   "028945950020"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "459 503-2": {
+  "upc": [
+   "028945950327"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "459 506-2": {
+  "upc": [
+   "028945950624"
+  ],
+  "apple": {
+   "id": 1467914058,
+   "name": "Barber - The Complete Songs",
+   "artist": "Cheryl Studer, Emerson String Quartet, John Browning & Thomas Hampson",
+   "tracks": 47,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B0018NX460"
+  },
+  "ytm": "OLAK5uy_lgovVus4Xp9hpjtipTUoVhLEj5V6z7USg"
+ },
+ "459 509-2": {
+  "upc": [
+   "028945950921"
+  ],
+  "apple": {
+   "id": 1452946813,
+   "name": "Britten: War Requiem, Spring Symphony, 5 Flower Songs, Hymn to St. Cecilia",
+   "artist": "Philharmonia Orchestra, John Eliot Gardiner & NDR Elbphilharmonie Orchester",
+   "tracks": 39,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01LXENKKP"
+  },
+  "ytm": "OLAK5uy_ks6QEVXXWE4qfiIH30HMHgSYoP-qahbes"
+ },
+ "459 512-2": {
+  "upc": [
+   "028945951225"
+  ],
+  "apple": {
+   "id": 1452574968,
+   "name": "Rimsky-Korsakov: The Complete Symphonies",
+   "artist": "Gothenburg Symphony Orchestra & Neeme Järvi",
+   "tracks": 18,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_mwGJdr_lCeC6pr9g4PfbmmW59RKkWqyYU"
+ },
+ "459 515-2": {
+  "upc": [
+   "028945951522"
+  ],
+  "apple": {
+   "id": 1452681011,
+   "name": "Strauss: Also Sprach Zarathustra, Till Eulenspiegel, Don Juan, Ein Heldenleben, Tod & Verklärung",
+   "artist": "Berlin Philharmonic Orchestra & Herbert von Karajan",
+   "tracks": 18,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "459 518-2": {
+  "upc": [
+   "028945951829"
+  ],
+  "apple": {
+   "id": 1452519356,
+   "name": "Tchaikovsky: Symphonies Nos. 1-3, Marche Slave, Capriccio italien",
+   "artist": "Berlin Philharmonic Orchestra & Herbert von Karajan",
+   "tracks": 15,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01LZ133OY"
+  },
+  "ytm": null
+ },
+ "463 526-2": {
+  "upc": [
+   "028946352625"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "463 544-2": {
+  "upc": [
+   "028946354421"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "463 553-2": {
+  "upc": [
+   "028946355329"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "474 460-2": {
+  "upc": [
+   "028947446026"
+  ],
+  "apple": {
+   "id": 379773187,
+   "name": "Setar by Saba",
+   "artist": "Abolhasan Saba",
+   "tracks": 5,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B003U24P3I"
+  },
+  "ytm": "OLAK5uy_l_SSlFkpJHQ780EDhD1J1pBAp6ZM54zhk"
+ },
+ "474 463-2": {
+  "upc": [
+   "028947446323"
+  ],
+  "apple": {
+   "id": 1452791198,
+   "name": "Beethoven: Symphonies Nos.4, 5 & 6",
+   "artist": "Israel Philharmonic Orchestra, Boston Symphony Orchestra, Orchestre De Paris & Rafael Kubelik",
+   "tracks": 13,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01LZ10SFC"
+  },
+  "ytm": "OLAK5uy_ka1e0z5_oaSKb316wQodA36ISgLkDSYmE"
+ },
+ "474 466-2": {
+  "upc": [
+   "028947446620"
+  ],
+  "apple": {
+   "id": 1452234121,
+   "name": "Robert Schumann: Lieder",
+   "artist": "Christoph Eschenbach, Dietrich Fischer-Dieskau & Jörg Demus",
+   "tracks": 70,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B073LRFL9B"
+  },
+  "ytm": null
+ },
+ "474 469-2": {
+  "upc": [
+   "028947446927"
+  ],
+  "apple": {
+   "id": 1452178788,
+   "name": "Shostakovich: Symphonies Nos. 13 \"Babi Yar,\" 14 & 15",
+   "artist": "Gothenburg Symphony Orchestra & Neeme Järvi",
+   "tracks": 20,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01LYDMTZ9"
+  },
+  "ytm": "OLAK5uy_lTcnUj5sxfv0OG6qgHRkXGD2kkJV8tDlw"
+ },
+ "474 472-2": {
+  "upc": [
+   "028947447221"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "477 5421": {
+  "upc": [
+   "028947754213"
+  ],
+  "apple": {
+   "id": 1452250980,
+   "name": "Vivaldi: L'estro armonico & 6 Flute Concertos",
+   "artist": "Lisa Beznosiuk, The English Concert & Trevor Pinnock",
+   "tracks": 59,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_l9Eq8locrlTONbGrShinzg6648WmfXowM"
+ },
+ "477 5424": {
+  "upc": [
+   "028947754244"
+  ],
+  "apple": {
+   "id": 6810205941,
+   "name": "Brahms: Serenades; Hungarian Dances",
+   "artist": "Claudio Abbado",
+   "tracks": 34,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01LX2TRZ0"
+  },
+  "ytm": "OLAK5uy_nPJGEqRXC0RSBhxbMrswUU0_2pk5NIZm4"
+ },
+ "477 5427": {
+  "upc": [
+   "028947754275"
+  ],
+  "apple": {
+   "id": 1452188664,
+   "name": "Favourite Cello Concertos",
+   "artist": "Mischa Maisky",
+   "tracks": 23,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01M1AZNRG"
+  },
+  "ytm": "OLAK5uy_l2n72QsXLWt4LLqO30qOSWGGSd-2AEhoY"
+ },
+ "477 5430": {
+  "upc": [
+   "028947754305"
+  ],
+  "apple": {
+   "id": 6832706404,
+   "name": "Chopin: The Complete Polonaises",
+   "artist": "Maurizio Pollini, Martha Argerich & Anatol Ugorski",
+   "tracks": 25,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01LZCTXKW"
+  },
+  "ytm": null
+ },
+ "477 5433": {
+  "upc": [
+   "028947754336"
+  ],
+  "apple": {
+   "id": 1452522646,
+   "name": "Grieg: Peer Gynt - Sigurd Jorsalfar",
+   "artist": "Gothenburg Symphony Orchestra & Neeme Järvi",
+   "tracks": 36,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B07664RNS3"
+  },
+  "ytm": "OLAK5uy_kN2_50KkFZa_LRoCVzZCtKx5gR1h-0BpA"
+ },
+ "477 5436": {
+  "upc": [
+   "028947754367"
+  ],
+  "apple": {
+   "id": 1452526926,
+   "name": "Mozart: Divertimenti",
+   "artist": "Berlin Philharmonic Orchestra & Herbert von Karajan",
+   "tracks": 32,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "477 5439": {
+  "upc": [
+   "028947754398"
+  ],
+  "apple": {
+   "id": 1452172478,
+   "name": "Piano Music of the Americas",
+   "artist": "Roberto Szidon",
+   "tracks": 25,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01LYDNQ09"
+  },
+  "ytm": "OLAK5uy_kjV21SWXtMe8p9PnKlplXKDFrD7x4VoaQ"
+ },
+ "477 5442": {
+  "upc": [
+   "028947754428"
+  ],
+  "apple": {
+   "id": 1452575757,
+   "name": "Shostakovich: Chamber Symphonies",
+   "artist": "Gidon Kremer, Chamber Orchestra of Europe, Clemens Hagen & Rudolf Barshai",
+   "tracks": 23,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01LYPFJZY"
+  },
+  "ytm": "OLAK5uy_nouIeTJGxZbDHTp8tn192sPiXSnykVy2g"
+ },
+ "477 5445": {
+  "upc": [
+   "028947754459"
+  ],
+  "apple": {
+   "id": 1452617381,
+   "name": "Wagner: Overtures & Preludes",
+   "artist": "Various Artists",
+   "tracks": 13,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_nav_lhKw8oJLbE33mhIOq3kTL_qQ9BAhg"
+ },
+ "477 5448": {
+  "upc": [
+   "028947754480"
+  ],
+  "apple": {
+   "id": 1452141785,
+   "name": "French Violin Sonatas",
+   "artist": "Shlomo Mintz & Yefim Bronfman",
+   "tracks": 27,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B01LXQ98ER"
+  },
+  "ytm": null
+ },
+ "477 9559": {
+  "upc": [
+   "028947795599"
+  ],
+  "apple": {
+   "id": 1452507909,
+   "name": "Bach: 6 Brandenburg Concertos; Oboe Concertos",
+   "artist": "Chamber Orchestra of Europe & Douglas Boyd",
+   "tracks": 28,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B076GW6299"
+  },
+  "ytm": "OLAK5uy_mGYqCJ7kA3Y_Yt7SSciXbQkRvSPAZyVu0"
+ },
+ "477 9562": {
+  "upc": [
+   "028947795629"
+  ],
+  "apple": {
+   "id": 1452233652,
+   "name": "Beethoven: Symphonies Nos.5, 6 \"Pastoral\" & 9",
+   "artist": "Berlin Philharmonic & Claudio Abbado",
+   "tracks": 14,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "477 9565": {
+  "upc": [
+   "028947795650"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "477 9568": {
+  "upc": [
+   "028947795681"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "477 9571": {
+  "upc": [
+   "028947795711"
+  ],
+  "apple": {
+   "id": 1452956045,
+   "name": "Grieg: Orchestral Works - Piano Concerto; Peer Gynt Suites Nos. 1 & 2; From Holberg's Time; Two Elegiac Melodies; Lyric Suite",
+   "artist": "Gothenburg Symphony Orchestra & Neeme Järvi",
+   "tracks": 33,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "477 9574": {
+  "upc": [
+   "028947795742"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "477 9577": {
+  "upc": [
+   "028947795773"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "477 9580": {
+  "upc": [
+   "028947795803"
+  ],
+  "apple": {
+   "id": 6835499191,
+   "name": "Ravel: Orchestral Works - Boléro; Ma Mére l'Oye; Daphnis et Chloé; Rapsodie espagnole; La Valse; Une barque sur l'océan; Alborada del gracioso",
+   "artist": "Berlin Philharmonic & Pierre Boulez",
+   "tracks": 29,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "477 9583": {
+  "upc": [
+   "028947795834"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "477 9586": {
+  "upc": [
+   "028947795865"
+  ],
+  "apple": {
+   "id": 1452188288,
+   "name": "Vivaldi: Gloria; Stabat Mater; Nisi Dominus; Salve Regina",
+   "artist": "The English Concert & Trevor Pinnock",
+   "tracks": 51,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "477 9761": {
+  "upc": [
+   "028947797616"
+  ],
+  "apple": {
+   "id": 1452512202,
+   "name": "Brahms: Symphonies Nos. 1 - 4",
+   "artist": "Berlin Philharmonic & Herbert von Karajan",
+   "tracks": 16,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "477 9764": {
+  "upc": [
+   "028947797647"
+  ],
+  "apple": {
+   "id": 1452289348,
+   "name": "Dvorák: Symphonies Nos. 6 - 9 \"From the New World\"",
+   "artist": "Berlin Philharmonic & Rafael Kubelik",
+   "tracks": 16,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "477 9767": {
+  "upc": [
+   "028947797678"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "477 9770": {
+  "upc": [
+   "028947797708"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "477 9773": {
+  "upc": [
+   "028947797739"
+  ],
+  "apple": {
+   "id": 1452743897,
+   "name": "Monteverdi: Vespers of 1610",
+   "artist": "Gabrieli Consort & Players & Paul McCreesh",
+   "tracks": 40,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "477 9776": {
+  "upc": [
+   "028947797760"
+  ],
+  "apple": {
+   "id": 1472211528,
+   "name": "Respighi: Orchestral Works - Pini di Roma; Fontane di Roma; Feste romane; Gli uccelli; Antiche danz ed arie; Suites 1 & 3; Trittico botticelliano",
+   "artist": "New York Philharmonic, Giuseppe Sinopoli & Orpheus Chamber Orchestra",
+   "tracks": 28,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B076GVPK6M"
+  },
+  "ytm": "OLAK5uy_kNwue0zPBY8PeaWKkc-blIdeeT6_QGZ_M"
+ },
+ "477 9779": {
+  "upc": [
+   "028947797791"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "477 9782": {
+  "upc": [
+   "028947797821"
+  ],
+  "apple": {
+   "id": 1452225001,
+   "name": "Schumann: Symphonies Nos. 1 - 4",
+   "artist": "Staatskapelle Dresden & Giuseppe Sinopoli",
+   "tracks": 20,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B076637FF6"
+  },
+  "ytm": "OLAK5uy_nujTsDgEy80i8N3JJ1-z8gWdVrWCbL0S8"
+ },
+ "477 9785": {
+  "upc": [
+   "028947797852"
+  ],
+  "apple": {
+   "id": 1452140785,
+   "name": "Sibelius: Symphonies Nos. 1, 2, 5 & 7",
+   "artist": "Vienna Philharmonic & Leonard Bernstein",
+   "tracks": 17,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "477 9788": {
+  "upc": [
+   "028947797883"
+  ],
+  "apple": {
+   "id": 1452195288,
+   "name": "Tchaikovsky: The Sleeping Beauty",
+   "artist": "Russian National Orchestra & Mikhail Pletnev",
+   "tracks": 63,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_l4KkwbjBCKMCcbqBOi-2sKBwXvs_hTk08"
+ },
+ "477 9984": {
+  "upc": [
+   "028947799849"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "477 9987": {
+  "upc": [
+   "028947799870"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "477 9993": {
+  "upc": [
+   "028947799931"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "477 9996": {
+  "upc": [
+   "028947799962"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "477 9999": {
+  "upc": [
+   "028947799993"
+  ],
+  "apple": {
+   "id": 1452233512,
+   "name": "Rodrigo: 6 Concertos",
+   "artist": "Narciso Yepes, The Romeros, Patrick Gallois & Nicanor Zabaleta",
+   "tracks": 27,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "479 0002": {
+  "upc": [
+   "028947900023"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "479 0005": {
+  "upc": [
+   "028947900054"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "479 1423": {
+  "upc": [
+   "028947914235"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "479 1426": {
+  "upc": [
+   "028947914266"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "479 1429": {
+  "upc": [
+   "028947914297"
+  ],
+  "apple": {
+   "id": 1452324254,
+   "name": "Tchaikovsky: Symphony Nos. 4-6",
+   "artist": "Russian National Orchestra & Mikhail Pletnev",
+   "tracks": 12,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "479 1432": {
+  "upc": [
+   "028947914327"
+  ],
+  "apple": {
+   "id": 1452589497,
+   "name": "Beethoven: The \"Razumovsky\" Quartets, Op. 59; String Quartets, Op. 74 &, Op. 95",
+   "artist": "Emerson String Quartet",
+   "tracks": 20,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_kDUEtuH4BcgDkuMuaESN_DNgRWrALKEbc"
  }
 }

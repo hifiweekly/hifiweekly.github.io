@@ -210,6 +210,17 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
   .dlg .art img { max-height: 60vh; }
   .grid { grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 14px 12px; }
 }
+/* Penguin Guide Rosette */
+.rose { position: absolute; top: 6px; left: 6px; z-index: 1; width: 24px; height: 31px; border-radius: 5px;
+  background: #fff url(../penguin.gif) center / 19px auto no-repeat; box-shadow: 0 1px 4px rgb(0 0 0 / .35); }
+.rosette { display: flex; gap: 12px; align-items: flex-start; background: var(--bg); border: 1px solid var(--line); border-radius: 10px;
+  padding: 10px 12px; margin: 0 0 16px; font-size: 13px; line-height: 1.45; }
+.rosette img { flex: none; width: 30px; height: auto; background: #fff; border-radius: 4px; padding: 2px; }
+.rosette b { font-size: 13.5px; }
+.rosette p { margin: 5px 0 0; }
+.rosette .r-cat { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+.rosette .r-src { font-size: 11.5px; color: var(--muted); }
+.rosette a { color: var(--accent); }
 </style>
 <link rel="stylesheet" href="../cross.css">
 </head>
@@ -295,6 +306,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 </svg>
 <script src="albums.js"></script>
 <script src="streaming.js"></script>
+<script src="rosettes.js"></script>
 <script src="../cross_data.js"></script>
 <script src="../cross.js"></script>
 <script>
@@ -307,7 +319,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 
   // Precompute a lowercase search blob per album.
   for (const a of A) {
-    a._s = [a.id, a.title, a.composers, a.performers, a.instruments, a.genre, a.year, a.desc, a.pg ? 'PG ' + a.pg + ' PG' + a.pg : '', a.tracktext, a.credits, a.ocr]
+    a._s = [a.id, (window.ROSETTES || {})[a.id] ? 'rosette penguin guide' : '', a.title, a.composers, a.performers, a.instruments, a.genre, a.year, a.desc, a.pg ? 'PG ' + a.pg + ' PG' + a.pg : '', a.tracktext, a.credits, a.ocr]
       .flat().join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
   }
 
@@ -339,6 +351,16 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 
   // streaming services
   const S = window.STREAMING || {};
+  // Penguin Guide Rosettes
+  const RO = window.ROSETTES || {};
+  const rose = a => RO[a.id] ? '<span class="rose" title="Contains a Penguin Guide Rosette recording"></span>' : '';
+  function roseBlock(a) {
+    const L = RO[a.id];
+    if (!L) return '';
+    return `<div class="rosette"><img src="../penguin.gif" alt="Penguin Guide Rosette" width="30" height="40"><div><b>Penguin Guide Rosette</b>${L.map(r => `
+      <p><span class="r-cat">${esc(r.label)} ${esc(r.cat)}${r.ed ? ' · ' + esc(r.ed) : ''}</span><br>${esc(r.works.join(' '))}${r.perf ? ' — ' + esc(r.perf) : ''}${r.note ? `<br><i>“${esc(r.note)}”</i>` : ''}</p>`).join('')}
+      <p class="r-src">This set contains the Rosette-winning recording${L.length > 1 ? 's' : ''}. <a href="https://users.ece.utexas.edu/~perry/fun/music/pgr-label.html" target="_blank" rel="noopener">Rosette list ↗</a></p></div></div>`;
+  }
   const SVC = {
     spotify: { name: 'Spotify', h: 552, embed: id => `https://open.spotify.com/embed/album/${id}`, open: id => `https://open.spotify.com/album/${id}` },
     apple:   { name: 'Apple Music', h: 450, embed: id => `https://embed.music.apple.com/us/album/${id}`, open: id => `https://music.apple.com/us/album/${id}` },
@@ -356,7 +378,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
     const who = a.composers.length ? a.composers.map(lastName).join(', ') : 'Various composers';
     const perf = a.performers.slice(0, 2).join(', ');
     return `<div class="card" role="button" tabindex="0" data-id="${a.id}">
-      <div class="cover"><img loading="lazy" src="thumbs/${a.id}_front.jpg" alt="${esc(a.title)} — front cover">${a.back ? `<img class="back" loading="lazy" src="thumbs/${a.id}_back.jpg" alt="">` : ''}</div>
+      <div class="cover">${rose(a)}<img loading="lazy" src="thumbs/${a.id}_front.jpg" alt="${esc(a.title)} — front cover">${a.back ? `<img class="back" loading="lazy" src="thumbs/${a.id}_back.jpg" alt="">` : ''}</div>
       ${svcRow(a)}
       <div class="k">${esc(who)}</div>
       <div class="t">${esc(a.title)}</div>
@@ -436,6 +458,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
       <h3>${esc(cur.title)}</h3>
       <p class="comp">${esc(cur.composers.join(', ') || 'Various composers')}</p>
       ${svcRow(cur)}
+      ${roseBlock(cur)}
       <p class="desc">${cur.pg ? `<span class="pg" title="Back cover carries a PG ${cur.pg} mark">PG ${cur.pg}</span> ` : ''}${esc(cur.desc)}</p>
       <h5 class="sec">Track list <small>from the back cover</small></h5>
       ${trackList(cur)}

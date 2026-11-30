@@ -611,8 +611,11 @@
    "tracks": 12,
    "match": "upc"
   },
-  "ytm": "OLAK5uy_kq-rWoZzZRnsc3nwIrAdwNqDNi6eAUcFQ",
-  "albumlink": {}
+  "ytm": null,
+  "albumlink": {},
+  "ytm_rejected": [
+   "OLAK5uy_kq-rWoZzZRnsc3nwIrAdwNqDNi6eAUcFQ"
+  ]
  },
  "443 847-2": {
   "upc": [
@@ -660,7 +663,10 @@
   "albumlink": {
    "amazonMusic": "https://music.amazon.com/albums/B0051U7K7U"
   },
-  "ytm": "OLAK5uy_mIIIlHI8HCtC1iwTo9Z8SP19arU74wyXc"
+  "ytm": null,
+  "ytm_rejected": [
+   "OLAK5uy_mIIIlHI8HCtC1iwTo9Z8SP19arU74wyXc"
+  ]
  },
  "443 856-2": {
   "upc": [
@@ -927,7 +933,10 @@
   "albumlink": {
    "amazonMusic": "https://music.amazon.com/albums/B000VHMFUK"
   },
-  "ytm": "OLAK5uy_nc_6_sALrC45KRffYmPmi-ZqIrs9QtJL8"
+  "ytm": "OLAK5uy_nsYwyNppQeIyM0xkkBS2BZkRhZPYOusCE",
+  "ytm_rejected": [
+   "OLAK5uy_nc_6_sALrC45KRffYmPmi-ZqIrs9QtJL8"
+  ]
  },
  "444 842-2": {
   "upc": [
@@ -1101,8 +1110,11 @@
    "tracks": 25,
    "match": "upc"
   },
-  "ytm": "OLAK5uy_k4E44SOcg0JCElku6EuBDPTmhZRSU-E98",
-  "albumlink": {}
+  "ytm": null,
+  "albumlink": {},
+  "ytm_rejected": [
+   "OLAK5uy_k4E44SOcg0JCElku6EuBDPTmhZRSU-E98"
+  ]
  },
  "448 107-2": {
   "upc": [
@@ -1777,10 +1789,13 @@
    "tracks": 43,
    "match": "upc"
   },
-  "ytm": "OLAK5uy_l8lqAeQVESAQfCAkhWrjWxYdmb2nCzZuI",
+  "ytm": null,
   "albumlink": {
    "amazonMusic": "https://music.amazon.com/albums/B002074ZWK"
-  }
+  },
+  "ytm_rejected": [
+   "OLAK5uy_l8lqAeQVESAQfCAkhWrjWxYdmb2nCzZuI"
+  ]
  },
  "452 611-2": {
   "upc": [
@@ -2803,8 +2818,11 @@
    "tracks": 19,
    "match": "upc"
   },
-  "ytm": "OLAK5uy_lk7lVG5BSNupi74CGxUgHtIvvUFkGCCgs",
-  "albumlink": {}
+  "ytm": null,
+  "albumlink": {},
+  "ytm_rejected": [
+   "OLAK5uy_lk7lVG5BSNupi74CGxUgHtIvvUFkGCCgs"
+  ]
  },
  "460 299-2": {
   "upc": [
@@ -2912,10 +2930,13 @@
    "tracks": 36,
    "match": "upc"
   },
-  "ytm": "OLAK5uy_lIeAmBzLDDU1Ut3zcCMdWTuAxbZCKT7ZM",
+  "ytm": null,
   "albumlink": {
    "amazonMusic": "https://music.amazon.com/albums/B0053OQU6Q"
-  }
+  },
+  "ytm_rejected": [
+   "OLAK5uy_lIeAmBzLDDU1Ut3zcCMdWTuAxbZCKT7ZM"
+  ]
  },
  "460 750-2": {
   "upc": [

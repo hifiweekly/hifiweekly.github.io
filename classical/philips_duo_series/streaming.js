@@ -280,8 +280,7 @@ window.STREAMING = {
 "ytm": "OLAK5uy_koTmRinoSfb9TnK-TdyW4mwYD5lhwClE8"
 },
 "442580-2": {
-"apple": 1452517505,
-"ytm": "OLAK5uy_m3REHpvaqzsPaaGAb9iigH938HENhnOqA"
+"apple": 1452517505
 },
 "442583-2": {
 "apple": 1452789304,

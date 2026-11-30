@@ -917,8 +917,11 @@
    "tracks": 12,
    "match": "upc"
   },
-  "ytm": "OLAK5uy_m3REHpvaqzsPaaGAb9iigH938HENhnOqA",
-  "albumlink": {}
+  "ytm": null,
+  "albumlink": {},
+  "ytm_rejected": [
+   "OLAK5uy_m3REHpvaqzsPaaGAb9iigH938HENhnOqA"
+  ]
  },
  "442583-2": {
   "upc": "028944258325",
