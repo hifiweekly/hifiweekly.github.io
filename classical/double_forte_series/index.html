@@ -221,6 +221,18 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 .rosette .r-cat { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
 .rosette .r-src { font-size: 11.5px; color: var(--muted); }
 .rosette a { color: var(--accent); }
+/* Grammy Award */
+.badges { position: absolute; top: 6px; left: 6px; z-index: 1; display: flex; gap: 4px; }
+.badges .rose { position: static; }
+.gram { display: block; width: 24px; height: 31px; border-radius: 5px; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23b8860b' d='M3 3.5 13.2 9a4 4 0 0 1-1.4 5.6L10.6 15.3 9 12.2c1-.6 1.4-1.9.8-2.9zM11.3 15.6l1.2 2.4H9.6l.6-1.6zM6 19h12v2H6z'/%3E%3Ccircle cx='15' cy='16' r='4.2' fill='none' stroke='%23b8860b' stroke-width='1.6'/%3E%3C/svg%3E") center / 19px auto no-repeat;
+  box-shadow: 0 1px 4px rgb(0 0 0 / .35); }
+.grammy { display: flex; gap: 12px; align-items: flex-start; background: var(--bg); border: 1px solid var(--line); border-radius: 10px;
+  padding: 10px 12px; margin: 0 0 16px; font-size: 13px; line-height: 1.45; }
+.grammy img { flex: none; width: 30px; height: 30px; background: #fff; border-radius: 4px; padding: 3px; }
+.grammy b { font-size: 13.5px; }
+.grammy p { margin: 5px 0 0; }
+.grammy .r-cat { color: var(--muted); font-size: 12px; font-variant-numeric: tabular-nums; }
+.grammy .r-src { font-size: 11.5px; color: var(--muted); }
 </style>
 <link rel="stylesheet" href="../cross.css">
 </head>
@@ -307,6 +319,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 <script src="albums.js"></script>
 <script src="streaming.js"></script>
 <script src="rosettes.js"></script>
+<script src="grammys.js"></script>
 <script src="../cross_data.js"></script>
 <script src="../cross.js"></script>
 <script>
@@ -319,7 +332,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 
   // Precompute a lowercase search blob per album.
   for (const a of A) {
-    a._s = [a.id, (window.ROSETTES || {})[a.id] ? 'rosette penguin guide' : '', a.title, a.composers, a.performers, a.instruments, a.genre, a.year, a.desc, a.catalog, a.tracktext, a.credits, a.ocr]
+    a._s = [a.id, (window.ROSETTES || {})[a.id] ? 'rosette penguin guide' : '', (window.GRAMMYS || {})[a.id] ? 'grammy award' : '', a.title, a.composers, a.performers, a.instruments, a.genre, a.year, a.desc, a.catalog, a.tracktext, a.credits, a.ocr]
       .flat().join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
   }
 
@@ -354,6 +367,17 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
   // Penguin Guide Rosettes
   const RO = window.ROSETTES || {};
   const rose = a => RO[a.id] ? '<span class="rose" title="Contains a Penguin Guide Rosette recording"></span>' : '';
+  // Grammy Awards
+  const GR = window.GRAMMYS || {};
+  const gram = a => GR[a.id] ? '<span class="gram" title="Contains a Grammy Award-winning recording"></span>' : '';
+  const badges = a => (RO[a.id] || GR[a.id]) ? `<span class="badges">${rose(a)}${gram(a)}</span>` : '';
+  function gramBlock(a) {
+    const L = GR[a.id];
+    if (!L) return '';
+    return `<div class="grammy"><img src="data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 24 24\'%3E%3Cpath fill=\'%23b8860b\' d=\'M3 3.5 13.2 9a4 4 0 0 1-1.4 5.6L10.6 15.3 9 12.2c1-.6 1.4-1.9.8-2.9zM11.3 15.6l1.2 2.4H9.6l.6-1.6zM6 19h12v2H6z\'/%3E%3Ccircle cx=\'15\' cy=\'16\' r=\'4.2\' fill=\'none\' stroke=\'%23b8860b\' stroke-width=\'1.6\'/%3E%3C/svg%3E" alt="Grammy Award" width="30" height="30"><div><b>Grammy Award</b>${L.map(g => `
+      <p><span class="r-cat">${g.year} · ${esc(g.cat)}</span><br>${esc(g.work)} — ${esc(g.rec)}</p>`).join('')}
+      <p class="r-src">This set contains the Grammy-winning recording${L.length > 1 ? 's' : ''}.</p></div></div>`;
+  }
   function roseBlock(a) {
     const L = RO[a.id];
     if (!L) return '';
@@ -378,7 +402,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
     const who = a.composers.length ? a.composers.map(lastName).join(', ') : 'Various composers';
     const perf = a.performers.slice(0, 2).join(', ');
     return `<div class="card" role="button" tabindex="0" data-id="${a.id}">
-      <div class="cover">${rose(a)}<img loading="lazy" src="thumbs/${a.file}_front.jpg" alt="${esc(a.title)} — front cover">${a.back ? `<img class="back" loading="lazy" src="thumbs/${a.file}_back.jpg" alt="">` : ''}</div>
+      <div class="cover">${badges(a)}<img loading="lazy" src="thumbs/${a.file}_front.jpg" alt="${esc(a.title)} — front cover">${a.back ? `<img class="back" loading="lazy" src="thumbs/${a.file}_back.jpg" alt="">` : ''}</div>
       ${svcRow(a)}
       <div class="k">${esc(who)}</div>
       <div class="t">${esc(a.title)}</div>
@@ -459,6 +483,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
       <p class="comp">${esc(cur.composers.join(', ') || 'Various composers')}</p>
       ${svcRow(cur)}
       ${roseBlock(cur)}
+      ${gramBlock(cur)}
       <p class="desc">${cur.pg ? `<span class="pg" title="Back cover carries a PG ${cur.pg} mark">PG ${cur.pg}</span> ` : ''}${esc(cur.desc)}</p>
       <h5 class="sec">Track list <small>from Discogs</small></h5>
       ${trackList(cur)}
