@@ -107,7 +107,9 @@ section.group > h2 small { color: var(--muted); font-weight: 400; font-size: 12.
 .cover img { width: 100%; height: 100%; object-fit: cover; display: block; transition: opacity .25s ease; }
 .cover img.back { position: absolute; inset: 0; opacity: 0; }
 .card:hover .cover, .card:focus-visible .cover { transform: translateY(-3px); box-shadow: 0 2px 4px rgb(0 0 0 / .1), 0 14px 28px -10px rgb(0 0 0 / .35); }
-.card:hover .cover img.back { opacity: 1; }
+/* hover: front for 2s, then the back for 2s, then the front again; leaving the card returns to the front at once */
+.card:hover .cover img.back { animation: peek-back 4.5s linear forwards; }
+@keyframes peek-back { 0%, 44.4% { opacity: 0; } 50%, 94.4% { opacity: 1; } 100% { opacity: 0; } }
 .card:focus-visible { outline: none; }
 .card:focus-visible .cover { outline: 2px solid var(--accent); outline-offset: 2px; }
 .card .k { font-size: 11px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin: 9px 0 1px;
@@ -283,6 +285,18 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 /* streaming buttons: bottom centre of the card */
 .card .svc { order: 10; margin: auto 0 0; padding-top: 10px; justify-content: center; }
 .card .cover + .svc + .k { margin-top: 9px; }
+
+/* cover-art watermark: the top-left quarter of the cover, recoloured in the card colour, fills the card;
+   on hover it slowly slides left to the top-right quarter */
+.card.tinted::before { content: ''; position: absolute; top: 0; left: 0; z-index: 0; height: 100%; aspect-ratio: 1;
+  background: var(--art) 0 0 / 200% 200% no-repeat, var(--ac-bg); background-blend-mode: luminosity;
+  opacity: .16; filter: contrast(.85); pointer-events: none; transition: background-position 6s ease-in-out; }
+.card.tinted:hover::before { background-position: 100% 0, 0 0; }
+.card.tinted > .yr { z-index: 0; }
+
+/* hover: the cover lifts and casts a soft gaussian shadow onto the card */
+.card.tinted:hover .cover, .card.tinted:focus-visible .cover { transform: translateY(-4px);
+  box-shadow: 0 4px 8px rgb(0 0 0 / .35), 0 16px 32px -4px rgb(0 0 0 / .6); }
 </style>
 <link rel="stylesheet" href="../cross.css">
 </head>
@@ -465,7 +479,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
   }
 
   const COL = window.ALBUM_COLORS || {};
-  const tint = a => { const c = COL[a.id]; return c ? ` style="--ac-bg:${c.bg};--ac-fg:${c.fg}"` : ''; };
+  const tint = a => { const c = COL[a.id]; return c ? ` style="--ac-bg:${c.bg};--ac-fg:${c.fg};--art:url('thumbs/${encodeURIComponent(a.file || a.id)}_front.jpg')"` : ''; };
   function card(a) {
     const who = a.composers.length ? a.composers.map(lastName).join(', ') : 'Various composers';
     const perf = a.performers.slice(0, 2).join(', ');
