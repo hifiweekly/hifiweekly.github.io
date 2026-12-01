@@ -1,0 +1,36 @@
+Composer portraits used as card overlays. All public domain, from Wikimedia Commons; cropped to head and shoulders, greyscale.
+beethoven.jpg     Joseph Karl Stieler, 1820            https://commons.wikimedia.org/wiki/File:Beethoven.jpg
+bach.jpg          Elias Gottlob Haussmann, 1748        https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg
+brahms.jpg        C. Brasch, Berlin, 1889              https://commons.wikimedia.org/wiki/File:JohannesBrahms.jpg
+chopin.jpg        Louis-Auguste Bisson, 1849           https://commons.wikimedia.org/wiki/File:Frederic_Chopin_photo.jpeg
+debussy.jpg       Atelier Nadar, c. 1908               https://commons.wikimedia.org/wiki/File:Claude_Debussy_ca_1908,_foto_av_F%C3%A9lix_Nadar.jpg
+bartok.jpg        Unknown photographer, 1927           https://commons.wikimedia.org/wiki/File:Bart%C3%B3k_B%C3%A9la-1.jpg
+rachmaninoff.jpg  Kubey-Rembrandt Studios, 1921        https://commons.wikimedia.org/wiki/File:Sergei_Rachmaninoff_cph.3a40575.jpg
+mahler.jpg        Aimé Dupont, 1909                    https://commons.wikimedia.org/wiki/File:Gustav_Mahler_1909.jpg
+dvorak.jpg        Unknown photographer, 1882           https://commons.wikimedia.org/wiki/File:Dvorak_1882.jpg
+schubert.jpg      Wilhelm August Rieder, 1875          https://commons.wikimedia.org/wiki/File:Franz_Schubert_by_Wilhelm_August_Rieder_1875.jpg
+schumann.jpg      Daguerreotype, 1850                  https://commons.wikimedia.org/wiki/File:Schumann-photo1850.jpg
+wagner.jpg        Franz Hanfstaengl, Munich, 1871      https://commons.wikimedia.org/wiki/File:Richard_Wagner._Franz_Hanfstaengl,_M%C3%BCnchen,_1871.jpg
+verdi.jpg         Giovanni Boldini, 1886               https://commons.wikimedia.org/wiki/File:Giuseppe_Verdi_by_Giovanni_Boldini.jpg
+puccini.jpg       Photograph, Library of Congress      https://commons.wikimedia.org/wiki/File:Giacomo_Puccini_LCCN2005685154.jpg
+mozart.jpg        Barbara Krafft, 1819                 https://commons.wikimedia.org/wiki/File:Barbara_Krafft_-_Port%C3%A4t_Wolfgang_Amadeus_Mozart_(1819).jpg
+liszt.jpg         Atelier Nadar, March 1886            https://commons.wikimedia.org/wiki/File:Franz_Liszt_by_Nadar,_March_1886.png
+mendelssohn.jpg   Oil portrait (Eduard Magnus, 1846)   https://commons.wikimedia.org/wiki/File:Felix_Mendelssohn_Bartholdy.jpg
+scriabin.jpg      Photograph, 1909                     https://commons.wikimedia.org/wiki/File:Scriabin_1909_Cropped.jpg
+berlioz.jpg       Pierre Petit, 1863                   https://commons.wikimedia.org/wiki/File:Pierre_Petit_Hector_Berlioz_1863.jpg
+sibelius.jpg      Photograph, 1913                     https://commons.wikimedia.org/wiki/File:Jean_Sibelius,_1913.jpg
+vivaldi.jpg       Engraving after the 1723 portrait    https://commons.wikimedia.org/wiki/File:Antonio_Vivaldi.jpg
+tchaikovsky.jpg   Nikolai Kuznetsov, 1893              https://commons.wikimedia.org/wiki/File:Portr%C3%A4t_des_Komponisten_Pjotr_I._Tschaikowski_(1840-1893).jpg
+ravel.jpg         Photograph, 1925                     https://commons.wikimedia.org/wiki/File:Maurice_Ravel_1925.jpg
+haydn.jpg           Thomas Hardy, 1791                   https://commons.wikimedia.org/wiki/File:Joseph_Haydn.jpg
+grieg.jpg           Elliott & Fry, London, 1888          https://commons.wikimedia.org/wiki/File:Edvard_Grieg_(1888)_by_Elliot_and_Fry.jpg
+saintsaens.jpg      Pierre Petit, 1900                   https://commons.wikimedia.org/wiki/File:Camille_Saint-Sa%C3%ABns_in_1900_by_Pierre_Petit.jpg
+bruckner.jpg        Photograph, 1890                     https://commons.wikimedia.org/wiki/File:Anton_Bruckner_1890_%C2%A9_Anton_Huber.jpg
+telemann.jpg        Portrait (after Lichtensteger)       https://commons.wikimedia.org/wiki/File:Georg_Philipp_Telemann.png
+stravinsky.jpg      Bain News Service (Library of Congress) https://commons.wikimedia.org/wiki/File:Stravinsky_LCCN2014712545.jpg
+rimsky-korsakov.jpg Photograph, 1897                     https://commons.wikimedia.org/wiki/File:Nikolay_A_Rimsky_Korsakov_1897.jpg
+handel.jpg          Balthasar Denner, c. 1726–28         https://commons.wikimedia.org/wiki/File:George_Frideric_Handel_by_Balthasar_Denner.jpg
+prokofiev.jpg       Bain News Service, c. 1918           https://commons.wikimedia.org/wiki/File:Sergei_Prokofiev_circa_1918_over_Chair_Bain.jpg
+rossini.jpg         Nadar, 1856                          https://commons.wikimedia.org/wiki/File:Gioachino_Rossini_by_Nadar,_MMA,_DT7047.jpg
+donizetti.jpg       Giuseppe Rillosi                     https://commons.wikimedia.org/wiki/File:Gaetano_Donizetti_(portrait_by_Giuseppe_Rillosi).jpg
+mascagni.jpg        Photograph                           https://commons.wikimedia.org/wiki/File:Pietro_Mascagni_2.jpg
