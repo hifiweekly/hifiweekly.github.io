@@ -42,7 +42,7 @@
     const list = [...hits.values()].sort((x, y) => y.w.length - x.w.length || C.sites.indexOf(x.s) - C.sites.indexOf(y.s) || x.a[0].localeCompare(y.a[0]));
     return `<div class="xrel"><h6>Same works in other series <small>${list.length}</small></h6><div class="xrel-list">${list.map(({ s, a, w }) =>
       `<a class="xrel-c" href="${link(s, 'a=' + encodeURIComponent(a[0]))}" title="${esc(s.name)} ${esc(a[0])}${a[4] ? ' (' + a[4] + ')' : ''}&#10;${esc(a[2])}${a[3].length ? ' — ' + esc(a[3].map(lastName).join(', ')) : ''}&#10;Shared: ${esc(w.join(', '))}">
-        <img loading="lazy" src="${thumb(s, a)}" alt="">
+        <img loading="lazy" src="${thumb(s, a)}" onerror="this.style.visibility='hidden'" alt="">
         <span class="xrel-t"><span class="xl">${esc(s.name)}</span><span class="xn">${esc(a[0])}</span><span class="xw">${esc(w.slice(0, 3).join(' · '))}${w.length > 3 ? ` +${w.length - 3}` : ''}</span></span></a>`).join('')}</div></div>`;
   }
 
@@ -74,7 +74,7 @@
           B.forEach((b, i) => { if (terms.every(t => b.includes(t))) m.push(i); });
           n = m.length;
           count = `${n} match${n === 1 ? '' : 'es'}`;
-          thumbs = m.slice(0, 5).map(i => { const a = C.albums[s.k][i]; return `<a href="${link(s, 'a=' + encodeURIComponent(a[0]))}" title="${esc(a[2])} · ${esc(a[0])}"><img loading="lazy" src="${thumb(s, a)}" alt=""></a>`; }).join('')
+          thumbs = m.slice(0, 5).map(i => { const a = C.albums[s.k][i]; return `<a href="${link(s, 'a=' + encodeURIComponent(a[0]))}" title="${esc(a[2])} · ${esc(a[0])}"><img loading="lazy" src="${thumb(s, a)}" onerror="this.style.visibility='hidden'" alt=""></a>`; }).join('')
             + (n > 5 ? `<a class="more" href="${link(s, 'q=' + encodeURIComponent(lastQ))}">+${n - 5}</a>` : '');
         }
       }
