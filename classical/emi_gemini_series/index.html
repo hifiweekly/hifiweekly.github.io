@@ -253,7 +253,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
   --accent-soft: color-mix(in srgb, var(--ac-fg) 18%, var(--ac-bg)); color: var(--text); }
 .card.tinted { align-self: stretch; background: var(--ac-bg); padding: 8px 8px 10px; border-radius: 10px; transition: background .2s ease; }
 .card.tinted { position: relative; overflow: hidden; container-type: inline-size; }
-.card.tinted > :not(.yr) { position: relative; z-index: 1; }
+.card.tinted > :not(.yr):not(.por) { position: relative; z-index: 1; }
 .card .yr { position: absolute; right: 4px; bottom: 0; z-index: 0;
   font-size: 66.67cqw; font-weight: 900; line-height: .74; letter-spacing: -.04em; font-variant-numeric: tabular-nums;
   color: color-mix(in srgb, var(--ac-bg) 90%, var(--ac-fg)); pointer-events: none; user-select: none; }
@@ -297,6 +297,16 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 /* hover: the cover lifts and casts a soft gaussian shadow onto the card */
 .card.tinted:hover .cover, .card.tinted:focus-visible .cover { transform: translateY(-4px);
   box-shadow: 0 4px 8px rgb(0 0 0 / .35), 0 16px 32px -4px rgb(0 0 0 / .6); }
+
+/* composer portrait: a third layer above the cover watermark, tinted with the card colour;
+   slides in from the left on hover and back out when the pointer leaves */
+.card.tinted > .por { position: absolute; left: 0; bottom: 0; z-index: 0; width: 78%; height: 54%; pointer-events: none;
+  background: var(--por) 30% 12% / cover no-repeat, var(--ac-fg); background-blend-mode: luminosity; opacity: 0;
+  -webkit-mask-image: linear-gradient(to right, #000 45%, transparent 98%), linear-gradient(to bottom, transparent, #000 22%);
+  -webkit-mask-composite: source-in; mask-image: linear-gradient(to right, #000 45%, transparent 98%), linear-gradient(to bottom, transparent, #000 22%);
+  mask-composite: intersect;
+  transform: translateX(-100%); transition: transform .9s cubic-bezier(.2, .7, .2, 1), opacity .9s ease; }
+.card.tinted:hover > .por, .card.tinted:focus-visible > .por { transform: translateX(0); opacity: .45; }
 </style>
 <link rel="stylesheet" href="../cross.css">
 </head>
@@ -479,12 +489,28 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
   }
 
   const COL = window.ALBUM_COLORS || {};
+  // composer portraits (../portraits, public domain) shown on the card when that composer leads the album
+  const PORTRAIT = { 'Ludwig van Beethoven': 'beethoven', 'J. S. Bach': 'bach', 'Johannes Brahms': 'brahms', 'Frédéric Chopin': 'chopin',
+    'Claude Debussy': 'debussy', 'Béla Bartók': 'bartok', 'Sergei Rachmaninoff': 'rachmaninoff', 'Gustav Mahler': 'mahler',
+    'Antonín Dvořák': 'dvorak', 'Franz Schubert': 'schubert', 'Robert Schumann': 'schumann', 'Richard Wagner': 'wagner',
+    'Giuseppe Verdi': 'verdi', 'Giacomo Puccini': 'puccini', 'W. A. Mozart': 'mozart',
+    'Franz Liszt': 'liszt', 'Felix Mendelssohn': 'mendelssohn', 'Alexander Scriabin': 'scriabin', 'Hector Berlioz': 'berlioz',
+    'Jean Sibelius': 'sibelius', 'Antonio Vivaldi': 'vivaldi', 'Pyotr Ilyich Tchaikovsky': 'tchaikovsky', 'Maurice Ravel': 'ravel',
+    'Joseph Haydn': 'haydn', 'Edvard Grieg': 'grieg', 'Camille Saint-Saëns': 'saintsaens', 'Anton Bruckner': 'bruckner',
+    'Georg Philipp Telemann': 'telemann', 'G. P. Telemann': 'telemann', 'Igor Stravinsky': 'stravinsky', 'Nikolai Rimsky-Korsakov': 'rimsky-korsakov',
+    'George Frideric Handel': 'handel', 'G. F. Handel': 'handel', 'Sergei Prokofiev': 'prokofiev', 'Gioachino Rossini': 'rossini',
+    'Gaetano Donizetti': 'donizetti', 'Pietro Mascagni': 'mascagni',
+    'Erik Satie': 'satie', 'Georges Bizet': 'bizet', 'Niccolò Paganini': 'paganini', 'Carl Maria von Weber': 'weber',
+    'Bedřich Smetana': 'smetana', 'Alexander Borodin': 'borodin', 'Ottorino Respighi': 'respighi', 'Charles Ives': 'ives',
+    'Henry Purcell': 'purcell' };
+  const portrait = a => { const f = PORTRAIT[a.composers[0]]; return f ? `<span class="por" aria-hidden="true" style="--por:url('../portraits/${f}.jpg')"></span>` : ''; };
   const tint = a => { const c = COL[a.id]; return c ? ` style="--ac-bg:${c.bg};--ac-fg:${c.fg};--art:url('thumbs/${encodeURIComponent(a.file || a.id)}_front.jpg')"` : ''; };
   function card(a) {
     const who = a.composers.length ? a.composers.map(lastName).join(', ') : 'Various composers';
     const perf = a.performers.slice(0, 2).join(', ');
     return `<div class="card${tint(a) ? ' tinted' : ''}" role="button" tabindex="0" data-id="${a.id}"${tint(a)}>
       ${tint(a) && a.year ? `<span class="yr" aria-hidden="true">${String(a.year).slice(-2)}</span>` : ''}
+      ${tint(a) ? portrait(a) : ''}
       <div class="cover">${badges(a)}<img loading="lazy" src="thumbs/${a.file}_front.jpg" alt="${esc(a.title)} — front cover">${a.back ? `<img class="back" loading="lazy" src="thumbs/${a.file}_back.jpg" alt="">` : ''}</div>
       ${svcRow(a)}
       <div class="k">${esc(who)}</div>

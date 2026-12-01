@@ -34,3 +34,12 @@ prokofiev.jpg       Bain News Service, c. 1918           https://commons.wikimed
 rossini.jpg         Nadar, 1856                          https://commons.wikimedia.org/wiki/File:Gioachino_Rossini_by_Nadar,_MMA,_DT7047.jpg
 donizetti.jpg       Giuseppe Rillosi                     https://commons.wikimedia.org/wiki/File:Gaetano_Donizetti_(portrait_by_Giuseppe_Rillosi).jpg
 mascagni.jpg        Photograph                           https://commons.wikimedia.org/wiki/File:Pietro_Mascagni_2.jpg
+satie.jpg           Photograph, 1909                     https://commons.wikimedia.org/wiki/File:Erik_Satie_en_1909.PNG
+bizet.jpg           Étienne Carjat, 1875                 https://commons.wikimedia.org/wiki/File:Georges_Bizet_-_Etienne_Carjat_-_btv1b84158405.jpg
+paganini.jpg        Lithograph (BnF)                     https://commons.wikimedia.org/wiki/File:Niccolo_Paganini_-_btv1b84233381.jpg
+weber.jpg           Caroline Bardua, 1821                https://commons.wikimedia.org/wiki/File:Caroline_Bardua_-_Bildnis_des_Komponisten_Carl_Maria_von_Weber.jpg
+smetana.jpg         Photograph, before 1880              https://commons.wikimedia.org/wiki/File:FriedrichSmetana.jpg
+borodin.jpg         Ilya Repin, 1888 (detail)            https://commons.wikimedia.org/wiki/File:Borodin_by_Repin.jpg
+respighi.jpg        Photograph, 1927                     https://commons.wikimedia.org/wiki/File:Ottorino_Respighi,_1927_(cropped).jpg
+ives.jpg            National Portrait Gallery, Smithsonian https://commons.wikimedia.org/wiki/File:Charles_Edward_Ives_-_National_Portrait_Gallery,_Smithsonian_Institution_(NPG.82.185).jpg
+purcell.jpg         John Closterman, c. 1695             https://commons.wikimedia.org/wiki/File:Henry_Purcell_by_John_Closterman.jpg
