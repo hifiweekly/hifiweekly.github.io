@@ -251,13 +251,19 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 .card.tinted, #dlg.tinted { --text: #ececee; --muted: color-mix(in srgb, var(--ac-fg) 45%, #9a9aa2); --accent: var(--ac-fg);
   --line: rgb(255 255 255 / .14); --bg: color-mix(in srgb, var(--ac-bg) 70%, #000); --panel: var(--ac-bg);
   --accent-soft: color-mix(in srgb, var(--ac-fg) 18%, var(--ac-bg)); color: var(--text); }
-.card.tinted { align-self: stretch; background: var(--ac-bg); padding: 8px 8px 10px; border-radius: 10px; transition: background .2s ease; }
+/* resting cards: same darkness, a tenth of the colour; full colour returns on hover / keyboard focus */
+@property --cb { syntax: '<color>'; inherits: true; initial-value: #222; }
+@property --cf { syntax: '<color>'; inherits: true; initial-value: #888; }
+.card.tinted { --cb: oklch(from var(--ac-bg) l calc(c * .10) h); --cf: oklch(from var(--ac-fg) l calc(c * .10) h);
+  transition: --cb .45s ease, --cf .45s ease, background .2s ease; }
+.card.tinted:hover, .card.tinted:focus-visible { --cb: var(--ac-bg); --cf: var(--ac-fg); }
+.card.tinted { align-self: stretch; background: var(--cb); padding: 8px 8px 10px; border-radius: 10px; }
 .card.tinted { position: relative; overflow: hidden; container-type: inline-size; }
 .card.tinted > :not(.yr):not(.por) { position: relative; z-index: 1; }
 .card .yr { position: absolute; right: 4px; bottom: 0; z-index: 0;
   font-size: 66.67cqw; font-weight: 900; line-height: .74; letter-spacing: -.04em; font-variant-numeric: tabular-nums;
-  color: color-mix(in srgb, var(--ac-bg) 90%, var(--ac-fg)); pointer-events: none; user-select: none; }
-.card.tinted:hover { background: color-mix(in srgb, var(--ac-bg) 88%, var(--ac-fg)); }
+  color: color-mix(in srgb, var(--cb, var(--ac-bg)) 90%, var(--cf, var(--ac-fg))); pointer-events: none; user-select: none; }
+.card.tinted:hover { background: color-mix(in srgb, var(--cb) 88%, var(--cf)); }
 #dlg.tinted { background: var(--ac-bg); }
 #dlg.tinted .dlg .art { background: color-mix(in srgb, var(--ac-bg) 55%, #000); }
 
@@ -289,7 +295,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 /* cover-art watermark: the top-left quarter of the cover, recoloured in the card colour, fills the card;
    on hover it slowly slides left to the top-right quarter */
 .card.tinted::before { content: ''; position: absolute; top: 0; left: 0; z-index: 0; height: 100%; aspect-ratio: 1;
-  background: var(--art) 0 0 / 200% 200% no-repeat, var(--ac-bg); background-blend-mode: luminosity;
+  background: var(--art) 0 0 / 200% 200% no-repeat, var(--cb); background-blend-mode: luminosity;
   opacity: .16; filter: contrast(.85); pointer-events: none; transition: background-position 6s ease-in-out; }
 .card.tinted:hover::before { background-position: 100% 0, 0 0; }
 .card.tinted > .yr { z-index: 0; }
@@ -564,7 +570,25 @@ ol.box li { display: flex; gap: 10px; padding: 3px 0; border-bottom: 1px solid v
     'Gaetano Donizetti': 'donizetti', 'Pietro Mascagni': 'mascagni',
     'Erik Satie': 'satie', 'Georges Bizet': 'bizet', 'Niccolò Paganini': 'paganini', 'Carl Maria von Weber': 'weber',
     'Bedřich Smetana': 'smetana', 'Alexander Borodin': 'borodin', 'Ottorino Respighi': 'respighi', 'Charles Ives': 'ives',
-    'Henry Purcell': 'purcell' };
+    'Henry Purcell': 'purcell',
+    'Adolphe C. Adam': 'adam', 'Isaac Albéniz': 'albeniz', 'Tomaso Albinoni': 'albinoni', 'Charles-Valentin Alkan': 'alkan',
+    'Charles Avison': 'avison', 'Samuel Barber': 'barber', 'Luciano Berio': 'berio', 'Franz Berwald': 'berwald',
+    'Heinrich Ignaz Franz Biber': 'biber', 'Luigi Boccherini': 'boccherini', 'Benjamin Britten': 'britten', 'Max Bruch': 'bruch',
+    'Ferruccio Busoni': 'busoni', 'William Byrd': 'byrd', 'Marc-Antoine Charpentier': 'charpentier', 'Aaron Copland': 'copland',
+    'Arcangelo Corelli': 'corelli', 'François Couperin': 'couperin', 'C. P. E. Bach': 'cpe-bach', 'Léo Delibes': 'delibes',
+    'Frederick Delius': 'delius', 'Edward Elgar': 'elgar', 'Manuel de Falla': 'falla', 'Gabriel Fauré': 'faure',
+    'César Franck': 'franck', 'Frank Martin': 'frank-martin', 'George Gershwin': 'gershwin', 'Christoph Willibald Gluck': 'gluck',
+    'Enrique Granados': 'granados', 'Paul Hindemith': 'hindemith', 'Gustav Holst': 'holst', 'Arthur Honegger': 'honegger',
+    'Engelbert Humperdinck': 'humperdinck', 'J. C. Bach': 'jc-bach', 'Johann Strauss II': 'johann-strauss', 'Zoltán Kodály': 'kodaly',
+    'Roland de Lassus': 'lassus', 'Pietro Antonio Locatelli': 'locatelli', 'Witold Lutosławski': 'lutoslawski', 'Marin Marais': 'marais',
+    'Bohuslav Martinů': 'martinu', 'Jules Massenet': 'massenet', 'Olivier Messiaen': 'messiaen', 'Claudio Monteverdi': 'monteverdi',
+    'Modest Mussorgsky': 'mussorgsky', 'Carl Nielsen': 'nielsen', 'Giovanni Pierluigi da Palestrina': 'palestrina', 'Krzysztof Penderecki': 'penderecki',
+    'Giovanni Battista Pergolesi': 'pergolesi', 'Amilcare Ponchielli': 'ponchielli', 'Francis Poulenc': 'poulenc', 'Jean-Philippe Rameau': 'rameau',
+    'Ravi Shankar': 'ravi-shankar', 'Max Reger': 'reger', 'Richard Strauss': 'richard-strauss', 'Albert Roussel': 'roussel',
+    'Anton Rubinstein': 'rubinstein', 'Arnold Schoenberg': 'schoenberg', 'Heinrich Schütz': 'schutz', 'Dmitri Shostakovich': 'shostakovich',
+    'John Philip Sousa': 'sousa', 'Arthur Sullivan': 'sullivan', 'Karol Szymanowski': 'szymanowski', 'Thomas Tallis': 'tallis',
+    'Giuseppe Tartini': 'tartini', 'Ralph Vaughan Williams': 'vaughan-williams', 'Heitor Villa-Lobos': 'villa-lobos', 'William Walton': 'walton',
+    'Kurt Weill': 'weill', 'Adrian Willaert': 'willaert' };
   const portrait = a => { const f = PORTRAIT[a.composers[0]]; return f ? `<span class="por" aria-hidden="true" style="--por:url('../portraits/${f}.jpg')"></span>` : ''; };
   const tint = a => { const c = COL[a.id]; return c ? ` style="--ac-bg:${c.bg};--ac-fg:${c.fg};--art:${coverSrc(a) ? `url('${coverSrc(a)}')` : 'none'}"` : ''; };
   function card(a) {

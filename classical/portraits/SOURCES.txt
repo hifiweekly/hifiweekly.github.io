@@ -1,13 +1,13 @@
-Composer portraits used as card overlays. All public domain, from Wikimedia Commons; cropped to head and shoulders, greyscale.
+Composer portraits used as card overlays. Public domain unless a licence is given (CC licences: attribution as listed), from Wikimedia Commons / English Wikipedia; cropped to head and shoulders, greyscale.
 beethoven.jpg     Joseph Karl Stieler, 1820            https://commons.wikimedia.org/wiki/File:Beethoven.jpg
 bach.jpg          Elias Gottlob Haussmann, 1748        https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg
 brahms.jpg        C. Brasch, Berlin, 1889              https://commons.wikimedia.org/wiki/File:JohannesBrahms.jpg
 chopin.jpg        Louis-Auguste Bisson, 1849           https://commons.wikimedia.org/wiki/File:Frederic_Chopin_photo.jpeg
 debussy.jpg       Atelier Nadar, c. 1908               https://commons.wikimedia.org/wiki/File:Claude_Debussy_ca_1908,_foto_av_F%C3%A9lix_Nadar.jpg
-bartok.jpg        Unknown photographer, 1927           https://commons.wikimedia.org/wiki/File:Bart%C3%B3k_B%C3%A9la-1.jpg
+bartok.jpg          Unknown photographer, 1927                     https://commons.wikimedia.org/wiki/File:Bart%C3%B3k_B%C3%A9la-1.jpg
 rachmaninoff.jpg  Kubey-Rembrandt Studios, 1921        https://commons.wikimedia.org/wiki/File:Sergei_Rachmaninoff_cph.3a40575.jpg
 mahler.jpg        Aimé Dupont, 1909                    https://commons.wikimedia.org/wiki/File:Gustav_Mahler_1909.jpg
-dvorak.jpg        Unknown photographer, 1882           https://commons.wikimedia.org/wiki/File:Dvorak_1882.jpg
+dvorak.jpg          Unknown photographer, 1882                     https://commons.wikimedia.org/wiki/File:Dvorak_1882.jpg
 schubert.jpg      Wilhelm August Rieder, 1875          https://commons.wikimedia.org/wiki/File:Franz_Schubert_by_Wilhelm_August_Rieder_1875.jpg
 schumann.jpg      Daguerreotype, 1850                  https://commons.wikimedia.org/wiki/File:Schumann-photo1850.jpg
 wagner.jpg        Franz Hanfstaengl, Munich, 1871      https://commons.wikimedia.org/wiki/File:Richard_Wagner._Franz_Hanfstaengl,_M%C3%BCnchen,_1871.jpg
@@ -43,3 +43,73 @@ borodin.jpg         Ilya Repin, 1888 (detail)            https://commons.wikimed
 respighi.jpg        Photograph, 1927                     https://commons.wikimedia.org/wiki/File:Ottorino_Respighi,_1927_(cropped).jpg
 ives.jpg            National Portrait Gallery, Smithsonian https://commons.wikimedia.org/wiki/File:Charles_Edward_Ives_-_National_Portrait_Gallery,_Smithsonian_Institution_(NPG.82.185).jpg
 purcell.jpg         John Closterman, c. 1695             https://commons.wikimedia.org/wiki/File:Henry_Purcell_by_John_Closterman.jpg
+adam.jpg            Nicolas Eustache Maurin, 1840                  https://commons.wikimedia.org/wiki/File:Adolphe_Adam_by_Maurin.jpg
+albeniz.jpg         Napoleón, 1909                                 https://commons.wikimedia.org/wiki/File:Isaac_Alb%C3%A9niz,_de_Napoleon.jpg
+albinoni.jpg        anonymous                                      https://commons.wikimedia.org/wiki/File:Tomaso_Albinoni.jpg
+alkan.jpg           Unknown, 1860                                  https://commons.wikimedia.org/wiki/File:Charles-Henri-Valentin_Morhange_dit_Alkan_-_btv1b8415331g.jpg
+avison.jpg          attributed to Francis Lindo (1714-, ca. 1760   https://commons.wikimedia.org/wiki/File:Avison.jpg
+barber.jpg          Carl Van Vechten, 1944-12-11                   https://commons.wikimedia.org/wiki/File:Samuel_Barber.jpg
+berio.jpg           Unknown - original uploader was If, 1970s       https://commons.wikimedia.org/wiki/File:Luciano_Berio.jpg
+berwald.jpg         Unknown                                        https://commons.wikimedia.org/wiki/File:Franz_Berwald_Photo.jpg
+biber.jpg           Paul Seel, 1680                                https://commons.wikimedia.org/wiki/File:H.I.F.Biber.jpg
+boccherini.jpg      Bourgeois de la Richardière, Antoi, 2018-01-27 https://commons.wikimedia.org/wiki/File:Portrait_de_Luigi_Boccherini,_1814_(cropped).jpg  [CC BY-SA 4.0]
+britten.jpg         Szalay Zoltán, 1965                            https://commons.wikimedia.org/wiki/File:Fortepan_137711_(cropped).jpg  [CC BY-SA 3.0]
+bruch.jpg           Unknown                                        https://commons.wikimedia.org/wiki/File:Max_bruch.jpg
+busoni.jpg          Varischi & Artico, 1913                        https://commons.wikimedia.org/wiki/File:FerruccioBusoni1913.jpg
+byrd.jpg            Gerard Vandergucht, between circa 1730 and cir https://commons.wikimedia.org/wiki/File:William_Byrd_(1543-1623).jpg
+charpentier.jpg     Pierre Landry, 1682                            https://commons.wikimedia.org/wiki/File:MA_Charpentier_I.gif
+copland.jpg         CBS Television, circa 1960                     https://commons.wikimedia.org/wiki/File:Aaron_Copland_1970.JPG
+corelli.jpg         Hugh Howard, between 1697 and 1698             https://commons.wikimedia.org/wiki/File:Arcangelo_Corelli,_portrait_by_Hugh_Howard_(1697).jpg
+couperin.jpg        Unidentified painter, first half of 18th centu https://commons.wikimedia.org/wiki/File:Francois_Couperin_2.jpg
+cpe-bach.jpg        Franz Conrad Löhr / After Johann P, between 17 https://commons.wikimedia.org/wiki/File:CPEB_by_L%C3%B6hr.jpg
+delibes.jpg         Bequet (publisher), 1875                       https://en.wikipedia.org/wiki/File:L%C3%A9o-Delibes-1875.png  [PD-US]
+delius.jpg          Unidentified, ca. 1907                         https://en.wikipedia.org/wiki/File:Fritz_Delius_(1907).jpg  [PD-US]
+elgar.jpg           Unknown, by 1905                               https://commons.wikimedia.org/wiki/File:Edward_Elgar.jpg
+falla.jpg           Unknown, 2008-04                               https://commons.wikimedia.org/wiki/File:ManuelDeFalla.JPG
+faure.jpg           Unknown                                        https://en.wikipedia.org/wiki/File:Faure1907.jpg  [PD-US]
+franck.jpg          Pierre Petit, 19th century                     https://commons.wikimedia.org/wiki/File:C%C3%A9sar_Franck_by_Pierre_Petit.jpg
+frank-martin.jpg    Herbert Bäckström, Taken on 24 January 1960    https://commons.wikimedia.org/wiki/File:Frank_Martin_1960.jpg
+gershwin.jpg        Carl Van Vechten, 1937                         https://commons.wikimedia.org/wiki/File:Portrait_of_George_Gershwin_LCCN2004662906.jpg
+gluck.jpg           Joseph-Siffred Duplessis, 1775                 https://commons.wikimedia.org/wiki/File:Joseph_Siffred_Duplessis_-_Christoph_Willibald_Gluck_-_Google_Art_Project.jpg
+granados.jpg        Unknown, 27 July 1867 March 24, 1916 (2        https://commons.wikimedia.org/wiki/File:Granados.jpg
+hindemith.jpg       Unknown                                        https://commons.wikimedia.org/wiki/File:Paul_Hindemith_1923.jpg  [CC BY-SA 3.0]
+holst.jpg           Herbert Lambert, circa 1921, published 1923 in https://en.wikipedia.org/wiki/File:Gustav-Holst-1921.jpg  [PD-US]
+honegger.jpg        Agence de presse Meurisse, 1928                https://commons.wikimedia.org/wiki/File:Arthur_Honegger_b_Meurisse_1928.jpg
+humperdinck.jpg     Unknown photographer, Postcard 1900-1910       https://commons.wikimedia.org/wiki/File:Humperdinck_Postcard-1910.jpg
+jc-bach.jpg         Thomas Gainsborough, 1776                      https://commons.wikimedia.org/wiki/File:Johann_Christian_Bach_by_Thomas_Gainsborough.jpg
+johann-strauss.jpg  Fritz Luckhardt / Adam Cuerden, Date d'édition https://commons.wikimedia.org/wiki/File:Johann_Strauss_II_by_Fritz_Luckhardt_3-4_crop.jpg
+kodaly.jpg          Unknown, circa 1930-1940                       https://commons.wikimedia.org/wiki/File:Kod%C3%A1ly_Zolt%C3%A1n_1930s.jpg
+lassus.jpg          Rijksmuseum, 1599                              https://commons.wikimedia.org/wiki/File:Portret_van_Orlando_di_Lasso,_RP-P-OB-68.175_(cropped).jpg  [CC0]
+locatelli.jpg       Rijksmuseum, between 1729 and 1750             https://commons.wikimedia.org/wiki/File:Portret_van_Pietro_Antonio_Locatelli,_RP-P-1910-1512.jpg  [CC0]
+lutoslawski.jpg     The original uploader was Karol La, 8 July 200 https://commons.wikimedia.org/wiki/File:Lutoslawski3cr.jpg  [Attribution]
+marais.jpg          Renetroost, 2026-08-28 15:20:26                https://commons.wikimedia.org/wiki/File:Portrait_of_the_composer_Marin_Marais_(Andr%C3%A9_Bouys_-_Mus%C3%A9e_de_la_Musique).jpg  [CC BY-SA 4.0]
+martinu.jpg         Unknown, 1945                                  https://commons.wikimedia.org/wiki/File:Martinu_1945.jpg  [CC BY-SA 3.0 cz]
+massenet.jpg        Eugène Pirou (1841-1909). Photogra, 1895       https://commons.wikimedia.org/wiki/File:Jules_Massenet_by_Eug%C3%A8ne_Pirou.jpg
+messiaen.jpg        Studio Harcourt, 1938                          https://commons.wikimedia.org/wiki/File:Messiaen_Harcourt_1937_2.jpg
+monteverdi.jpg      Bernardo Strozzi, circa 1630                   https://commons.wikimedia.org/wiki/File:Bernardo_Strozzi_-_Claudio_Monteverdi_(c.1630).jpg
+mussorgsky.jpg      Unknown, 1870                                  https://commons.wikimedia.org/wiki/File:Modest_Musorgskiy,_1870.jpg
+nielsen.jpg         Georg Lindstrøm 1866-1923 Restored, circa 1908 https://commons.wikimedia.org/wiki/File:Carl_Nielsen_c._1908_-_Restoration.jpg
+palestrina.jpg      Unknown                                        https://commons.wikimedia.org/wiki/File:Giovanni_Pierluigi_da_Palestrina.jpg
+penderecki.jpg      Adam Kumiszcza, 2008-07-06                     https://commons.wikimedia.org/wiki/File:Krzysztof_Penderecki_20080706.jpg  [CC BY 3.0]
+pergolesi.jpg       Domenico Antonio Vaccaro, end of XVIII century https://commons.wikimedia.org/wiki/File:Giovanni_Battista_Pergolesi.jpg
+ponchielli.jpg      Icilio Calzolari / Adam Cuerden, between 1866  https://commons.wikimedia.org/wiki/File:Amilcare_Ponchielli_(before_1886)_-_Archivio_Storico_Ricordi_FOTO000794_-_Restoration.jpg  [CC BY-SA 4.0]
+poulenc.jpg         Joseph Rosmand, photographer (Life, 1922       https://en.wikipedia.org/wiki/File:Poulenc_1922_(ultra_HQ).jpg  [PD-US]
+rameau.jpg          Attributed to Joseph Aved / Former, circa 1728 https://commons.wikimedia.org/wiki/File:Attribu%C3%A9_%C3%A0_Joseph_Aved,_Portrait_de_Jean-Philippe_Rameau_(vers_1728)_-_001.jpg
+ravi-shankar.jpg    Markgoff2972, Taken in August 1969             https://commons.wikimedia.org/wiki/File:Ravi_Shankar.jpg  [CC BY-SA 4.0]
+reger.jpg           Rudolf Dührkoop, circa 1910                    https://commons.wikimedia.org/wiki/File:Max_Reger_playing_piano.jpg
+richard-strauss.jpg Unknown, 1904-03-17                            https://commons.wikimedia.org/wiki/File:Italian_Photographer_-_Portrait_of_Richard_Strauss_(1864-1949).jpg
+roussel.jpg         Agence de presse Meurisse, 1923                https://commons.wikimedia.org/wiki/File:Albert_Roussel_1923.jpg
+rubinstein.jpg      Ilya Repin, 1887                               https://commons.wikimedia.org/wiki/File:Rubinstein_repin.jpg
+schoenberg.jpg      Man Ray, 1927                                  https://commons.wikimedia.org/wiki/File:%E9%98%BF%E8%AF%BA%E5%BE%B7%C2%B7%E5%8B%8B%E4%BC%AF%E6%A0%BC%E8%82%96%E5%83%8F.jpg  [CC BY-SA 2.0]
+schutz.jpg          Christoph Spätner, circa 1660                  https://commons.wikimedia.org/wiki/File:Schutz.jpg
+shostakovich.jpg    Unknown, 1942                                  https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B5%D0%B2%D0%B8%D1%87_%D0%A8%D0%BE%D1%81%D1%82%D0%B0%D0%BA%D0%BE%D0%B2%D0%B8%D1%87.jpg
+sousa.jpg           Collection: The March King: John P, 1922       https://commons.wikimedia.org/wiki/File:John_Philip_Sousa_in_1922.jpg
+sullivan.jpg        Ellis & Walery                                 https://commons.wikimedia.org/wiki/File:Sir_Arthur_Seymour_Sullivan.jpg
+szymanowski.jpg     George Grantham Bain Collection (L, Taken on 1 https://commons.wikimedia.org/wiki/File:Karol_Szymanowski.jpg
+tallis.jpg          Engraving by Niccolò Haym after a , 18th-centu https://commons.wikimedia.org/wiki/File:Tallis_crop.png
+tartini.jpg         Unknown, late 19th century                     https://commons.wikimedia.org/wiki/File:Giuseppe_Tartini_(Tartini_House).jpg
+vaughan-williams.jpgE. O. Hoppé, October 1921 (date of publicat    https://en.wikipedia.org/wiki/File:Ralph-Vaughan-Williams-by-Hopp%C3%A9-1921.jpg  [PD-US]
+villa-lobos.jpg     Unknown, circa 1922                            https://commons.wikimedia.org/wiki/File:Heitor_Vila-Lobos_(c._1922)part.jpg
+walton.jpg          AP Wirephoto, 1976-03-09                       https://commons.wikimedia.org/wiki/File:William_Walton_(1976).jpg
+weill.jpg           Unknown, 1932                                  https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-2005-0119,_Kurt_Weill.jpg  [CC BY-SA 3.0 de]
+willaert.jpg        Unidentified painter                           https://commons.wikimedia.org/wiki/File:Adrian_Willaert.jpg
