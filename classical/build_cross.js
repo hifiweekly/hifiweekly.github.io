@@ -20,6 +20,7 @@ const ALL_SITES = [
   { k: 'veritas', dir: 'virgin_veritas_x2_series', name: 'Virgin Veritas x2' },
   { k: 'ultima', dir: 'erato_ultima_series', name: 'Erato Ultima' },
   { k: 'dg', dir: 'dg_double_duo_series', name: 'DG Double & Duo' },
+  { k: 'trio', dir: 'universal_trio_series', name: 'Universal Trio' },
 ];
 // skip series whose albums.js is not built yet
 const SITES = ALL_SITES.filter(s => fs.existsSync(path.join(HERE, s.dir, 'albums.js')));
