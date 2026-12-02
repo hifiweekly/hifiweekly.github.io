@@ -330,6 +330,14 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 .pstats span { font: 500 11px ui-monospace, Menlo, monospace; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
 .flac { font: 700 9.5px ui-monospace, monospace; letter-spacing: .06em; padding: 1px 5px; border-radius: 4px; background: var(--accent); color: var(--bg, #fff); vertical-align: 1px; }
 a.play-own { display: inline-flex; align-items: center; gap: 6px; min-height: 40px; padding: 0 16px; border-radius: 999px; background: var(--accent); color: var(--bg, #111); font-weight: 600; text-decoration: none; }
+.pager { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin: 4px 0 22px; }
+.pager button { font: inherit; font-size: 13px; min-width: 34px; padding: 5px 10px; border-radius: 8px; border: 1px solid var(--line); background: transparent; color: inherit; cursor: pointer; }
+.pager button:hover:not([disabled]) { border-color: currentColor; }
+.pager button[aria-current] { background: var(--accent); color: var(--bg); border-color: transparent; font-weight: 600; }
+.pager button[disabled] { opacity: .35; cursor: default; }
+.pager span { opacity: .5; padding: 0 2px; }
+.pager small { margin-left: auto; opacity: .6; font-size: 12px; }
+#out > .pager:last-child { margin: 26px 0 0; }
 ol.box { margin: 0 0 16px; padding: 0; list-style: none; font-size: 13px; line-height: 1.45; }
 ol.box li { display: flex; gap: 10px; padding: 3px 0; border-bottom: 1px solid var(--line); }
 </style>
@@ -605,17 +613,28 @@ ol.box li { display: flex; gap: 10px; padding: 3px 0; border-bottom: 1px solid v
       <div class="n">${a.id}${a.label ? ' · ' + esc(a.label) : ''}${a.discs > 1 ? ` · ${a.discs} CDs` : ''}${a.box ? ' · box' : ''}${a.rip && a.rip !== 'none' ? ` <span class="flac" title="${RIP[a.rip]}">FLAC</span>` : ''}</div></div>`;
   }
 
-  let order = [];
+  let order = [], page = +(new URLSearchParams(location.hash.slice(1)).get('p') || 1) - 1, sig = null;
+  const PER = 50;
+  function pager(n) {
+    const pages = Math.ceil(n / PER); if (pages < 2) return '';
+    const b = (i, t = i + 1) => `<button data-p="${i}"${i === page ? ' aria-current="page"' : ''}${i < 0 || i >= pages ? ' disabled' : ''}>${t}</button>`;
+    let nums = [], last = -1;
+    for (let i = 0; i < pages; i++) if (i < 2 || i >= pages - 2 || Math.abs(i - page) <= 2) { if (i - last > 1) nums.push('<span>…</span>'); nums.push(b(i)); last = i; }
+    return `<nav class="pager" aria-label="Pages">${b(page - 1, '‹ Prev')}${nums.join('')}${b(page + 1, 'Next ›')}<small>${page * PER + 1}–${Math.min(n, (page + 1) * PER)} of ${n}</small></nav>`;
+  }
   function render() {
     const list = filtered();
+    const sg = JSON.stringify([state.g, state.q, state.f]);
+    if (sig !== null && sg !== sig) page = 0;
+    sig = sg;
     document.querySelectorAll('#group button').forEach(b => b.setAttribute('aria-pressed', b.dataset.g === state.g));
     $('#filter').innerHTML = state.f ? `<span class="chip-active">${esc(state.f.k)}: ${esc(state.f.v)}<button aria-label="Clear filter">×</button></span>` : '';
     $('#count').textContent = `${list.length} of ${A.length} albums`; $('#brandN').textContent = `${A.length.toLocaleString()} classical CDs`;
     if (window.Cross) Cross.summary(state.q);
     let html = '', jump = '';
     order = [];
+    let full = list;
     if (state.g === 'none') {
-      html = list.length ? `<div class="grid">${list.map(card).join('')}</div>` : '';
       order = list;
     } else {
       const groups = new Map();
@@ -624,13 +643,26 @@ ol.box li { display: flex; gap: 10px; padding: 3px 0; border-bottom: 1px solid v
         groups.get(k).push(a);
       }
       const keys = [...groups.keys()].sort(sortKeys[state.g]);
+      const runs = [];
       for (const k of keys) {
         const items = groups.get(k);
-        jump += `<a href="#${slug(k)}">${esc(k)}<span>${items.length}</span></a>`;
-        html += `<section class="group" id="${slug(k)}"><h2>${esc(k)} <small>${items.length} album${items.length > 1 ? 's' : ''}</small></h2><div class="grid">${items.map(card).join('')}</div></section>`;
+        jump += `<a href="#${slug(k)}" data-p="${Math.floor(order.length / PER)}">${esc(k)}<span>${items.length}</span></a>`;
+        for (const a of items) runs.push([k, a, items.length]);
         order.push(...items);
       }
+      full = runs;
     }
+    page = Math.max(0, Math.min(page, Math.ceil(full.length / PER) - 1));
+    const slice = full.slice(page * PER, (page + 1) * PER);
+    if (state.g === 'none') html = slice.length ? `<div class="grid">${slice.map(card).join('')}</div>` : '';
+    else {
+      let k0 = null, buf = [];
+      const flush = () => { if (k0 === null) return; const [k, , n] = k0;
+        html += `<section class="group" id="${slug(k)}"><h2>${esc(k)} <small>${n} album${n > 1 ? 's' : ''}</small></h2><div class="grid">${buf.map(card).join('')}</div></section>`; };
+      for (const r of slice) { if (!k0 || k0[0] !== r[0]) { flush(); k0 = r; buf = []; } buf.push(r[1]); }
+      flush();
+    }
+    if (html) html = pager(full.length) + html + pager(full.length);
     $('#jump').innerHTML = jump;
     $('#jumpWrap').hidden = !jump;
     $('#jumpH').textContent = { year: 'Years', composer: 'Composers', performer: 'Performers', instrument: 'Instruments', shelf: 'Shelf', label: 'Labels', genre: 'Genres', format: 'Formats', rip: 'Rip status' }[state.g] || '';
@@ -640,6 +672,7 @@ ol.box li { display: flex; gap: 10px; padding: 3px 0; border-bottom: 1px solid v
     if (state.g !== 'none') h.set('g', state.g);
     if (state.q) h.set('q', state.q);
     if (state.f) h.set('f', JSON.stringify(state.f));
+    if (page) h.set('p', page + 1);
     history.replaceState(null, '', h.toString() ? '#' + h : location.pathname);
   }
 
@@ -768,7 +801,15 @@ ol.box li { display: flex; gap: 10px; padding: 3px 0; border-bottom: 1px solid v
     e.stopPropagation();
     if (SVC[b.dataset.svc].popup) popup(b.dataset.id, b.dataset.svc); else play(b.dataset.id, b.dataset.svc);
   }, true);
-  $('#out').addEventListener('click', e => { const c = e.target.closest('.card'); if (c) open(c.dataset.id); });
+  $('#out').addEventListener('click', e => {
+    const pb = e.target.closest('.pager button');
+    if (pb) { page = +pb.dataset.p; render(); $('#out').scrollIntoView(); scrollBy(0, -80); return; }
+    const c = e.target.closest('.card'); if (c) open(c.dataset.id); });
+  $('#jump').addEventListener('click', e => {
+    const a = e.target.closest('a[data-p]'); if (!a || +a.dataset.p === page) return;
+    e.preventDefault(); page = +a.dataset.p; render();
+    const t = document.getElementById(a.getAttribute('href').slice(1)); if (t) t.scrollIntoView();
+  });
   $('#out').addEventListener('keydown', e => { const c = e.target.closest('.card'); if (c && e.target === c && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); open(c.dataset.id); } });
   $('#group').addEventListener('click', e => { const b = e.target.closest('button'); if (b) { state.g = b.dataset.g; render(); scrollTo({ top: 0 }); } });
   $('#filter').addEventListener('click', e => { if (e.target.closest('button')) { state.f = null; render(); } });
