@@ -45813,7 +45813,7 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Concerto",
-  "label": "Detusche Grammophon",
+  "label": "Deutsche Grammophon",
   "catalog": [
    "447 399-2"
   ],
@@ -45896,8 +45896,8 @@ window.ALBUMS = [
   "tracktext": "Konzert Für Klavier Und Orchester Nr. 1 1. Allegro Moderato – Allegro 2. Andante 3. Allegro Molto Konzert Für Klavier Und Orchester Nr. 2 1. Allegro 2. Adagio – Presto – Adagio 3. Allegro Molto Konzert Für Klavier Und Orchester Nr. 3 1. Allegretto 2. Allegro Religioso 3. Allegro Vivace",
   "back": true,
   "cover": true,
-  "ocr": "Klavierkonzerte 1 - 3, Anda, Radio-Symphonie-Orchester Berlin, Fricsay, Detusche Grammophon 447 399-2 [G|OR], ADD, 1960/61 {R} 1995 {M, P}",
-  "raw": "Klavierkonzerte 1 - 3, Anda, Radio-Symphonie-Orchester Berlin, Fricsay, Detusche Grammophon 447 399-2 [G|OR], ADD, 1960/61 {R} 1995 {M, P}",
+  "ocr": "Klavierkonzerte 1 - 3, Anda, Radio-Symphonie-Orchester Berlin, Fricsay, Deutsche Grammophon 447 399-2 [G|OR], ADD, 1960/61 {R} 1995 {M, P}",
+  "raw": "Klavierkonzerte 1 - 3, Anda, Radio-Symphonie-Orchester Berlin, Fricsay, Deutsche Grammophon 447 399-2 [G|OR], ADD, 1960/61 {R} 1995 {M, P}",
   "lines": [
    334
   ],
@@ -55939,7 +55939,7 @@ window.ALBUMS = [
    "String quartet"
   ],
   "genre": "Chamber",
-  "label": "Deustsche Grammophon",
+  "label": "Deutsche Grammophon",
   "catalog": [
    "477 8649"
   ],
@@ -56378,8 +56378,8 @@ window.ALBUMS = [
   "tracktext": "No. 3 In D Major / D-dur / En Ré Majeur Allegro Andante Con Moto Allegro Presto No. 1 In F Major / F-dur / En Fa Majeur Allegro Con Brio Adagio Affettuoso Ed Appassionato Scherzo. Allegro Molto Allegro No. 2 In G Major / G-dur / En Sol Majeur Allegro Adagio Cantabile - Allegro - Tempo I Scherzo. Allegro Allegro Molto, Quasi Presto No. 4 In C Minor / C-moll / En Ut Mineur Allegro Ma Non Tanto Andante Scherzoso Quasi Allegretto Menuetto. Allegretto Allegro - Prestissimo No. 5 In A Major / A-dur / En La Majeur Allegro Menuetto Andante Cantabile Allegro No. 6 In B Flat Major / B-dur / En Si Bémol Majeur Allegro Con Brio Adagio Ma Non Troppo Scherzo. Allegro La Malinconia. Adagio - Allegretto Quasi Allegro No. 1 In F Major / F-dur / En Fa Majeur Allegro Allegro Vivace E Sempre Scherzando Adagio Molto E Mesto - Attacca: Thème Russe. Allegro No. 2 In E Minor / E-moll / En Mi Mineur Allegro Molto Adagio. Si Tratta Questo Pezzo Con Molto Di Sentimento Allegretto - Maggiore (Thème Russe) Finale. Presto No. 3 In C Major / C-dur / En Ut Majeur Introduzione. Andante Con Moto - Allegro Vivace Andante Con Moto Quasi Allegretto Menuetto Grazioso - Attacca Allegro Molto Quartet In E Flat Major, Op. 74 (\"Harp\") / Es-dur (»Harfen-Quartett«) / En Mi Bémol Majeur («Les Harpes») Poco Adagio - Allegro Adagio Ma Non Troppo Presto - Più Presto Quasi Prestissimo - Attacca: Allegretto Con Variazioni Quartet In F Minor, Op. 95 (\"Quartetto Serioso\") / F-moll / En Fa Mineur Allegro Con Brio Allegretto Ma Non Troppo - Attacca: Allegro Assai Vivace Ma Serioso Larghetto Espressivo - Allegretto Agitato - Allegro Quartet In E Flat Major, Op. 127 / Es-dur / En Mi Bémol Majeur Maestoso - Allegro Adagio, Ma Non Troppo E Molto Cantabile - Andante Con Moto - Adagio Molto Espressivo - Tempo I Scherzo. Vivace Allegro - Allegro Comodo Quartet In C Sharp Minor, Op. 131 / Cis-moll / En Ut Dièse Mineur Adagio, Ma Non Troppo E Molto Espressivo - Attacca: Allegro Molto Vivace - Attacca: Andante, Ma Non Troppo E Molto Cantabile - Più Mosso - Andante Moderato E Lusinghiero - Adagio - Allegretto - Adagio, Ma Non Troppo E Semplice - Allegretto - Attacca: Presto - Attacca: Adagio Quasi Un Poco Andante - Attacca: Allegro Quartet In A Minor, Op. 132 / A-moll / En La Mineur Assai Sostenuto - Allegro Allegro Ma Non Tanto Heiliger Dankgesang Eines Genesenen An Die Gottheit, In Der Lydischen Tonart - Molto Adagio - Neue Kraft Fühlend - Andante - Molto Adagio - Andante - Molto Adagio. Mit Innigster Empfindung Alla Marcia, Assai Vivace - Più Allegro - Attacca: Allegro Appasionato - Presto Quartet In F Major, Op. 135 / F-dur / En Fa Majeur Allegretto Vivace Lento Assai, Cantante E Tranquillo Der Schwer Gefasste Enschluss Grave, Ma Non Troppo Tanto (Muss Es Sein?) - Allegro (Es Muss Sein!) Grave, Ma Non Troppo Tratto - Allegro Quartet In B Flat Major, Op. 130 / B-dur / En Si Bémol Majeur Adagio Ma Non Troppo - Allegro Presto Andante Con Moto, Ma Non Troppo Alla Danza Tedesca. Allegro Assai Cavatina. Adagio Molto Espressivo Grosse Fuge (Op. 133) Overtura. Allegro - Meno Mosso E Moderato - Allegro - Fuga. [Allegro] - Meno Mosso E Moderato - Allegro Molto E Con Brio - Allegro Finale. Allegro (Alternative Finale)",
   "back": false,
   "cover": true,
-  "ocr": "The String Quartets, Emerson String Quartet, Deustsche Grammophon 477 8649",
-  "raw": "The String Quartets, Emerson String Quartet, Deustsche Grammophon 477 8649",
+  "ocr": "The String Quartets, Emerson String Quartet, Deutsche Grammophon 477 8649",
+  "raw": "The String Quartets, Emerson String Quartet, Deutsche Grammophon 477 8649",
   "lines": [
    396
   ],
@@ -190094,7 +190094,7 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Symphony",
-  "label": "Deutsche Grammophone",
+  "label": "Deutsche Grammophon",
   "catalog": [
    "429 042-2"
   ],
@@ -190401,8 +190401,8 @@ window.ALBUMS = [
   "tracktext": "Symphonie Nr. 1 D-dur \"Der Titan\" 1. Langsam. Schleppend. Wie Ein Naturlaut - Im Anfang Sehr Gemächlich. 2. Kräftig Bewegt, Doch Nicht Zu Schnell - Trio. Recht Gemächlich 3. Feierlich Und Gemessen, Ohne Zu Schleppen 4. Stürmisch Bewegt Symphonie Nr. 2 C-moll \"Auferstehungssymphonie\" 1. Allegro Maestoso 2. Andante Moderato 3. In Ruhig Fließender Bewegung 4. »Urlicht« (Altsolo Aus »Des Knaben Wunderhorn«) Sehr Feierlich, Aber Schlicht Attacca: 5. Im Tempo Des Scherzos. Wild Herausfahrend - Allegro Energico 5. Langsam. Misterioso (Sopran- Und Altsoli, Chor Nach Klopstocks Hymne »Die Auferstehung«) Symphonie Nr. 3 D-moll \"Ein Sommermorgentraum\" Erste Abteilung: 1 - Kräftig. Entscheiden Zweite Abteilung: 2 - Tempo Di Minuetto. Sehr Mäßig Zweite Abteilung: 3 - Comodo. Scherzando. Ohne Hast Zweite Abteilung: 4 - Sehr Langsam. Misterioso Zweite Abteilung: 5 - Lustig Im Tempo Und Keck Im Ausdruck Symphonie Nr. 3 D-moll \"Ein Sommermorgentraum\" Zweite Abteilung: 6 - Langsam. Ruhevoll. Empfunden Adagio Aus Der Symphonie Nr. 10 Andante - Adagio Symphonie Nr. 4 G-dur 1. Bedächtig. Nicht Eilen 2. In Gemächlicher Bewegung. Ohne Hast 3. Ruhevoll 4. Sehr Behaglich: \"Wir Genießen Die Himmlischen Freuden\" (Sopransolo, Aus \"Des Knaben Wunderhorn\") Symphonie Nr.5 Cis-moll Erste Abteilung: 1. Trauermarsch. In Gemessenem Schritt. Streng. Wie Ein Kondukt Erste Abteilung: 2. Stürmisch Bewegt. Mit Größter Vehemenz Zweite Abteilung: 3. Scherzo. Kräftig, Nicht Zu Schnell Dritte Abteilung: 4. Adagietto. Sehr Langsam Attacca: Dritte Abteilung: 5. Rondo-Finale. Allegro Symphonie Nr. 6 A-moll \"Tragische\" 1. Allegro Energico, Ma Non Troppo. Heftig, Aber Markig 2. Scherzo. Wuchtig 3. Andante Moderato 4. Finale (Allegro Moderato) Symphonie Nr. 7 E-moll \"Lied Der Nacht\" Erste Abteilung: 1. Langsam - Allegro Con Fuoco Zweite Abteilung: 2. Nachtmusik. Allegro Moderato Zweite Abteilung: 3. Scherzo: Schattenhaft. Fließend, Aber Nicht Schnell Zweite Abteilung: 4. Nachtmusik. Andante Amoroso Dritte Abteilung: 5. Rondo Finale. Allegro Ordinario Symphonie Nr. 8 Es-dur \"Symphonie Der Tausend\" 1. Teil: Hymnus \"Veni Creator Spiritus\" 2. Teil (I): Schlußszene Aus \"Faust II\" 2. Teil (II): Schlußszene Aus \"Faust II\" Symphonie Nr. 9 D-dur 1. Andante Comodo 2. Im Tempo Eines Gemächlichen Ländlers.Etwas Täppisch Und Sehr Derb 3. Rondo-Burleske. Allegro Assai. Sehr Trotzig 4. Adagio. Sehr Langsam Und Noch Zurückhaltend",
   "back": true,
   "cover": true,
-  "ocr": "10 Symphonien, Symphonie-Orchester Des Bayerischen Rundfunks, Kubelik, Deutsche Grammophone 429 042-2",
-  "raw": "10 Symphonien, Symphonie-Orchester Des Bayerischen Rundfunks, Kubelik, Deutsche Grammophone 429 042-2",
+  "ocr": "10 Symphonien, Symphonie-Orchester Des Bayerischen Rundfunks, Kubelik, Deutsche Grammophon 429 042-2",
+  "raw": "10 Symphonien, Symphonie-Orchester Des Bayerischen Rundfunks, Kubelik, Deutsche Grammophon 429 042-2",
   "lines": [
    1174
   ],
@@ -226810,7 +226810,7 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Concerto",
-  "label": "Detusche Grammophon",
+  "label": "Deutsche Grammophon",
   "catalog": [
    "00289 477 5755"
   ],
@@ -226876,8 +226876,8 @@ window.ALBUMS = [
   "tracktext": "Sinfonia Concertante, K.364 For Violin, Viola And Orchestra In E Flat Major 1. Allegro Maestoso 2. Andante 3. Presto Concertone, K.190 For 2 Violins And Orchestra In C Major 1. Allegro Spiritoso 2. Andantino Grazioso 3. Tempo di menuetto: Vivace",
   "back": false,
   "cover": true,
-  "ocr": "Sinfonia concertante, Concertone for Two Violins, Perlman, Zukerman, Israel Philharmonic Orchestra, Mehta, Detusche Grammophon 00289 477 5755 [G|M|O]",
-  "raw": "Sinfonia concertante, Concertone for Two Violins, Perlman, Zukerman, Israel Philharmonic Orchestra, Mehta, Detusche Grammophon 00289 477 5755 [G|M|O]",
+  "ocr": "Sinfonia concertante, Concertone for Two Violins, Perlman, Zukerman, Israel Philharmonic Orchestra, Mehta, Deutsche Grammophon 00289 477 5755 [G|M|O]",
+  "raw": "Sinfonia concertante, Concertone for Two Violins, Perlman, Zukerman, Israel Philharmonic Orchestra, Mehta, Deutsche Grammophon 00289 477 5755 [G|M|O]",
   "lines": [
    1369
   ],
@@ -244784,7 +244784,7 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Orchestral",
-  "label": "Detusche Grammophone",
+  "label": "Deutsche Grammophon",
   "catalog": [
    "423 855-2"
   ],
@@ -245079,8 +245079,8 @@ window.ALBUMS = [
   "tracktext": "Atto I / Akt I / Act I / Acte I Popolo Di Pechino! Indietro, Cani! Padre! Mio Padre! Gira La Cote! Perché Tarda La Luna? Là, Sui Monti Dell'Est? O Giovinetto! Grazia! La Grazia, Principessa! O Divina Bellezza Figlio, Che Fai? Fermo! Che Fai? Silenzio, Olà! Notte Senza Lumicino Signore, Ascolta! Non Piangere, Liù! Ah! Per L'ultima Volta! Atto II / Akt II / Act II / Acte II - Quadro Primo / Erste Szene / Scene One / Premier Tableau Olà, Pang! O China, Che Or Sussulti Ho Una Casa Nell'Honan O Mondo Pieno Di Pazzi Innamorati! Addio, Amore, Adio,Razza! Non V'é In China Per Nostra Fortuna Udite Trombe! Altro Che Pace Quadro Secondo / Zweite Szene / Scene Two / Deuxième Tableau Gravi, Enormi Ed Imponenti Un Giuramento Atroce Mi Costringe Diecimila Anni Al Nostro Imperatore! Popolo di Pechino! Quadro Secondo / Zweite Szene / Scene Two / Deuxième Tableau In Questa Reggia O, Principi, Che A Lunghe Carovane Il Primo Enigma: Straniero, Ascolta La Prima Risposta: Sì! Rinasce! Il Secondo Enigma: Guizza Al Pari Di Fiamma La Seconda Risposta: Sì, Principessa! Il Terzo Enigma: Gelo Che Ti Dà Foco La Terza Risposta: La Mia Vittoria Figlio Del Cielo! No, No, Principessa Altera Ai Tuoi Piedi Ci Prostriam Atto III / Akt III / Act III / Acte III Così Comanda Turandot Nessun Dorma! Tu Che Guardi Le Stelle Straniero, Tu Non Sai Principessa Divina! Signor, Non Parlerò! Chi Pose Tanta Forza Nel Tuo Cuore? Strappatele Il Segreto! Tu Che di Gel Sei Cinta Liu! Sorgi! Liù, Bontà! Liù, Dolcezza! Principessa Di Morte Che È Mai Di Me! La Tua Gloria Risplende Nell'incanto Più Grande Vittoria Non Voler! So Il Tuo Nome! Quadro Secondo / Zweite Szene / Scene Two / Deuxième Tableau Diecimala Anni Al Nostro Imperatore! Più Grande Vittoria Non Voler!",
   "back": false,
   "cover": true,
-  "ocr": "Torandot, Ricciarelli, Domingo, Hendricks, Raimondi, Wiener Staatsopernchor, Wiener Sangerknaben, Wiener Philharmoniker, Karajan, Detusche Grammophone 423 855-2 [G|H2], DDD, 1982 {R, M, P}",
-  "raw": "Torandot, Ricciarelli, Domingo, Hendricks, Raimondi, Wiener Staatsopernchor, Wiener Sangerknaben, Wiener Philharmoniker, Karajan, Detusche Grammophone 423 855-2 [G|H2], DDD, 1982 {R, M, P}",
+  "ocr": "Torandot, Ricciarelli, Domingo, Hendricks, Raimondi, Wiener Staatsopernchor, Wiener Sangerknaben, Wiener Philharmoniker, Karajan, Deutsche Grammophon 423 855-2 [G|H2], DDD, 1982 {R, M, P}",
+  "raw": "Torandot, Ricciarelli, Domingo, Hendricks, Raimondi, Wiener Staatsopernchor, Wiener Sangerknaben, Wiener Philharmoniker, Karajan, Deutsche Grammophon 423 855-2 [G|H2], DDD, 1982 {R, M, P}",
   "lines": [
    1488
   ],
@@ -302051,7 +302051,7 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Orchestral",
-  "label": "Deutsche Gramophon",
+  "label": "Deutsche Grammophon",
   "catalog": [
    "463 679-2"
   ],
@@ -302338,8 +302338,8 @@ window.ALBUMS = [
   "tracktext": "Pique Dame (The Queen Of Spades), Opera, Op. 68 Overture Act One \"Gori, Gori Yasno\" \"Chem Konchilas Vchera Igra?\" \"Ya Imeni Yeyo Ne Znayu\" \"Nakonets-to Bog\" - \"A Ty Uveren\" - \"Schastlivy Den\" - \"Skazhi, Na Kom Ty Zhenishsya?\" \"Mne Strashno!\" - \"Grafinya!\" \"Kakaya Vedma\" \"Odnazhdy V Versalye\" \"Se Non è Vero\" - \"Kak Bystro Groza Nastupila\" - \"Po- Luchish Smertelny Udar Ty\" \"Uzh Vecher\" \"Obvorozhitelno!\" \"Da, Vspomnilna... Podrugi Milie\" \"Nu-ka, svetik Mashenka\" \"Mesdemoiselles\" \"Pora Uzh Raskhoditsya\" \"Ne nado zatvorit\" \"Otkuda Eti Slyozy\" \"Ostanovites\" \"Prosti, Prelestnoe Sozdanye\" \"Liza, Otvori!\" \"O Poshchadi Menya!\" Act Two \"Radostno, Veselo V Den Sei\" \"Khozyain Prosit Dorogikh\" \"Vy Tak Pechalny\" \"Ya Vas Lyublyu\" \"Posle Predstavleniya\" - \"Ne Ty Li Etot Trety\" \"Pod Tenyu Gustoyu\" Dance Of The Shepherds And Shepherdesses \"Moi milenki druzhok\" \"Kak Ty Mila\" \"Kto Pylko I Strastno Lyubya!\" - \"Tsaritsa! Yega Veli- Chestvo!\" \"Vsyo Tak, Kakmne Ona Skazala\" \"Shagi! Syuda Idut\" - \"Blagodetelnitsa Nasha\" \"Akh, Postyl Mne Etot Svet!\" \"Je Crains De Lui Parler La Nuit\" \"Ne Pugaites!\" \"Yesli Kogda Nibud\" \"Chto Zdes Za Shum?\" Act Three Entr'acte \"Ya Neveryu Chtoby\" - \"Gospodu Molyusya Ya\" - \"Vsyo Tezhe Dumy\" - \"Strashno! Strashno!\" \"Ya Prishla K Tebe\" \"Uzh Polnoch Blizitsya\" \"Akh! Istomilas Ya Gorem\" \"A Yesli Mne Otvet\" \"O Da, Minovali Stradanya\" \"Budem Pit I Veselitsya\" - \"Dana!\" \"Yeslib Miliya Devitsy\" \"Tak V Nenastnye Dni\" \"Za Dela, Gospoda\" \"Chto Nasha Zhizn?\" \"Idyot Yeshcho?\" \"Knyaz! Knyaz, Prosti Menya!\" \"Gospod! Prosti Yemu!\"",
   "back": true,
   "cover": true,
-  "ocr": "Pique Dame, Gougaloff, Vishnevskaya, Resnik, Weikl, Lordachescu, Schwarz, Popp, Dobrowska, Petkov, Tenzi, Kruse, Mitlehner, Sutey, Orchestre National de France, Rostropovich, Deutsche Gramophon 463 679-2",
-  "raw": "Pique Dame, Gougaloff, Vishnevskaya, Resnik, Weikl, Lordachescu, Schwarz, Popp, Dobrowska, Petkov, Tenzi, Kruse, Mitlehner, Sutey, Orchestre National de France, Rostropovich, Deutsche Gramophon 463 679-2",
+  "ocr": "Pique Dame, Gougaloff, Vishnevskaya, Resnik, Weikl, Lordachescu, Schwarz, Popp, Dobrowska, Petkov, Tenzi, Kruse, Mitlehner, Sutey, Orchestre National de France, Rostropovich, Deutsche Grammophon 463 679-2",
+  "raw": "Pique Dame, Gougaloff, Vishnevskaya, Resnik, Weikl, Lordachescu, Schwarz, Popp, Dobrowska, Petkov, Tenzi, Kruse, Mitlehner, Sutey, Orchestre National de France, Rostropovich, Deutsche Grammophon 463 679-2",
   "lines": [
    1873
   ],
