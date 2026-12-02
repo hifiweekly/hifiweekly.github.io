@@ -101062,7 +101062,7 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Symphony",
-  "label": "Deeca",
+  "label": "Decca",
   "catalog": [
    "289 458 010-2"
   ],
@@ -101133,8 +101133,8 @@ window.ALBUMS = [
   "tracktext": "Symphony In B Flat Major, Op. 20 I Lent — Allegro Vivo II Très Lent III Animé Poème, Op. 25  Poème De L'Amour Et De La Mer, Op. 19 I La Fleur Des Eaux Interlude: Lent Et Triste II La Mort De L'Amour",
   "back": true,
   "cover": true,
-  "ocr": "Symphony in B flat major, Poeme for violin and orchestra, Poeme de l’amoure de la mer, Juillet, Le Roux, Orchestre symphonique de Montreal, Dutoit, Deeca 289 458 010-2",
-  "raw": "Symphony in B flat major, Poeme for violin and orchestra, Poeme de l’amoure de la mer, Juillet, Le Roux, Orchestre symphonique de Montreal, Dutoit, Deeca 289 458 010-2",
+  "ocr": "Symphony in B flat major, Poeme for violin and orchestra, Poeme de l’amoure de la mer, Juillet, Le Roux, Orchestre symphonique de Montreal, Dutoit, Decca 289 458 010-2",
+  "raw": "Symphony in B flat major, Poeme for violin and orchestra, Poeme de l’amoure de la mer, Juillet, Le Roux, Orchestre symphonique de Montreal, Dutoit, Decca 289 458 010-2",
   "lines": [
    676
   ],
