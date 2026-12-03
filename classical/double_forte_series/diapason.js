@@ -4,6 +4,7 @@ window.DIAPASON = {
  "5 69331 2": [
   {
    "award": "Diapason d'Or",
+   "ed": "Les Indispensables de Diapason, 2025",
    "rec": "Oistrakh, Fournier, Galliera – Brahms: Double Concerto",
    "part": true
   }

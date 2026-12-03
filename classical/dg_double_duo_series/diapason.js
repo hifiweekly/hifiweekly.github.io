@@ -4,6 +4,7 @@ window.DIAPASON = {
  "459 412-2": [
   {
    "award": "Diapason d'Or",
+   "ed": "Deutsche Grammophon, 1988",
    "rec": "Kempff – Schubert: The Piano Sonatas",
    "part": true
   }
@@ -11,6 +12,7 @@ window.DIAPASON = {
  "459 400-2": [
   {
    "award": "Diapason d'Or",
+   "ed": "Deutsche Grammophon, 1992",
    "rec": "Kempff, Leitner – Beethoven: Piano Concertos",
    "part": true
   }
@@ -18,6 +20,7 @@ window.DIAPASON = {
  "459 403-2": [
   {
    "award": "Diapason d'Or",
+   "ed": "Deutsche Grammophon, 1992",
    "rec": "Kempff, Leitner – Beethoven: Piano Concertos",
    "part": true
   }
@@ -25,6 +28,7 @@ window.DIAPASON = {
  "453 010-2": [
   {
    "award": "Diapason d'Or",
+   "ed": "Deutsche Grammophon, 1995",
    "rec": "Kempff – Beethoven: The Piano Sonatas",
    "part": true
   }
@@ -32,6 +36,7 @@ window.DIAPASON = {
  "459 448-2": [
   {
    "award": "Diapason d'Or",
+   "ed": "Deutsche Grammophon, 2012",
    "rec": "Abbado – Rossini: Barbiere, Cenerentola, Italiana, Viaggio a Reims",
    "part": true
   }
@@ -39,12 +44,14 @@ window.DIAPASON = {
  "459 406-2": [
   {
    "award": "Diapason d'Or",
+   "ed": "Deutsche Grammophon, 1998",
    "rec": "Sinopoli – Mahler: Symphonies 8 & 10"
   }
  ],
  "437 389-2": [
   {
    "award": "Diapason d'Or",
+   "ed": "Les Indispensables de Diapason no. 608",
    "rec": "Fricsay – Mozart: Great Mass in C minor (Stader)",
    "part": true
   }
@@ -52,12 +59,14 @@ window.DIAPASON = {
  "459 497-2": [
   {
    "award": "Diapason d'Or",
+   "ed": "Les Indispensables de Diapason, 2009",
    "rec": "Fricsay – Mozart: Die Zauberflöte"
   }
  ],
  "447 349-2": [
   {
    "award": "Diapason d'Or",
+   "ed": "Les Indispensables de Diapason, 2020",
    "rec": "Fournier, Szell – Dvořák: Cello Concerto",
    "part": true
   }

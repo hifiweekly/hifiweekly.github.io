@@ -4,6 +4,7 @@ window.DIAPASON = {
  "0630-18953-2": [
   {
    "award": "Diapason d'Or",
+   "ed": "Warner Classics, 2006",
    "rec": "Harnoncourt, Concertgebouw – Haydn: Symphonies 68 & 93–104",
    "part": true
   }
@@ -11,6 +12,7 @@ window.DIAPASON = {
  "3984-21337-2": [
   {
    "award": "Diapason d'Or",
+   "ed": "Warner Classics, 2006",
    "rec": "Harnoncourt, Concertgebouw – Haydn: Symphonies 68 & 93–104",
    "part": true
   }

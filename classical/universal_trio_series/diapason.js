@@ -4,6 +4,7 @@ window.DIAPASON = {
  "475 268-2": [
   {
    "award": "Diapason d'Or",
+   "ed": "Decca, 1985",
    "rec": "Schreier, Schiff – Schubert: Winterreise",
    "part": true
   }

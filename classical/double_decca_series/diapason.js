@@ -4,12 +4,14 @@ window.DIAPASON = {
  "460 765-2": [
   {
    "award": "Diapason d'Or",
+   "ed": "Decca, 1962",
    "rec": "Solti – Verdi: Aida (1962; Price, Vickers)"
   }
  ],
  "466 739-2": [
   {
    "award": "Diapason d'Or",
+   "ed": "Decca, 2016",
    "rec": "Kertész, LSO – Dvořák: Symphonies, Tone Poems, Requiem (2016 reissue)",
    "part": true
   }
@@ -17,6 +19,7 @@ window.DIAPASON = {
  "473 798-2": [
   {
    "award": "Diapason d'Or",
+   "ed": "Decca, 2016",
    "rec": "Kertész, LSO – Dvořák: Symphonies, Tone Poems, Requiem (2016 reissue)",
    "part": true
   }
@@ -24,6 +27,7 @@ window.DIAPASON = {
  "452 946-2": [
   {
    "award": "Diapason d'Or",
+   "ed": "Decca, 2016",
    "rec": "Kertész, LSO – Dvořák: Symphonies, Tone Poems, Requiem (2016 reissue)",
    "part": true
   }
@@ -31,6 +35,7 @@ window.DIAPASON = {
  "448 089-2": [
   {
    "award": "Diapason d'Or",
+   "ed": "Decca, 2016",
    "rec": "Kertész, LSO – Dvořák: Symphonies, Tone Poems, Requiem (2016 reissue)",
    "part": true
   }

@@ -4,6 +4,7 @@ window.DIAPASON = {
  "464 694-2": [
   {
    "award": "Diapason d'Or",
+   "ed": "Decca, 1978",
    "rec": "Arrau – Chopin: The 21 Nocturnes"
   }
  ]

@@ -585,7 +585,7 @@ ol.box li { display: flex; gap: 10px; padding: 3px 0; border-bottom: 1px solid v
     const L = DI[a.id];
     if (!L) return '';
     return `<div class="diapason"><img src="../diapason.svg" alt="Diapason d'Or" width="30" height="40"><div><b>Diapason d'Or · Golden Tuning Fork</b>${L.map(r => `
-      <p><span class="r-cat">${esc(r.award)}${r.part ? ' · partly on this set' : ''}</span><br>${esc(r.rec)}</p>`).join('')}
+      <p><span class="r-cat">${esc(r.award)}${r.date ? ', ' + esc(r.date) : ''}${r.part ? ' · partly on this set' : ''}</span><br>${esc(r.rec)}${!r.date && r.ed ? `<br><span class="r-cat">Awarded edition: ${esc(r.ed)}</span>` : ''}</p>`).join('')}
       <p class="r-src">${L.every(r => r.part) ? 'This set includes part of the award-winning release.' : `This set contains the award-winning recording${L.length > 1 ? 's' : ''}.`} Awarded by the French magazine <i>Diapason</i>.</p></div></div>`;
   }
   // Grammy Awards

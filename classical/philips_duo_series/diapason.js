@@ -4,12 +4,14 @@ window.DIAPASON = {
  "456336-2": [
   {
    "award": "Diapason d'Or",
+   "ed": "Decca, 1978",
    "rec": "Arrau – Chopin: The 21 Nocturnes"
   }
  ],
  "442577-2": [
   {
    "award": "Diapason d'Or",
+   "ed": "Decca, 2005",
    "rec": "Kovacevich – Beethoven: Piano Concertos, Diabelli, Sonatas",
    "part": true
   }
@@ -17,6 +19,7 @@ window.DIAPASON = {
  "442580-2": [
   {
    "award": "Diapason d'Or",
+   "ed": "Decca, 2005",
    "rec": "Kovacevich – Beethoven: Piano Concertos, Diabelli, Sonatas",
    "part": true
   }

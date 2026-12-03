@@ -4,12 +4,14 @@ window.DIAPASON = {
  "SBLS-005": [
   {
    "award": "Diapason d'Or",
+   "ed": "Decca, 2015",
    "rec": "Maazel, Wiener Philharmoniker – Sibelius: The Seven Symphonies"
   }
  ],
  "DVRK-004": [
   {
    "award": "Diapason d'Or",
+   "ed": "Decca, 2016",
    "rec": "Kertész, LSO – Dvořák: Symphonies, Tone Poems, Requiem (2016 reissue)",
    "part": true
   }
@@ -17,6 +19,7 @@ window.DIAPASON = {
  "BTVN-015": [
   {
    "award": "Diapason d'Or",
+   "ed": "Nonesuch, 1991",
    "rec": "Richard Goode – Beethoven: The Complete Sonatas",
    "part": true
   }
@@ -24,6 +27,7 @@ window.DIAPASON = {
  "MZRT-086": [
   {
    "award": "Diapason d'Or",
+   "ed": "Decca, 1999",
    "rec": "Erich Kleiber – Mozart: Le nozze di Figaro (1955)",
    "part": true
   }
@@ -31,36 +35,42 @@ window.DIAPASON = {
  "VRDI-004": [
   {
    "award": "Diapason d'Or",
+   "ed": "Deutsche Grammophon, 2007",
    "rec": "Carlos Kleiber – Verdi: La traviata"
   }
  ],
  "MISC-030": [
   {
    "award": "Diapason d'Or",
+   "ed": "Deutsche Grammophon, 2010",
    "rec": "Carlos Kleiber – Complete Recordings on Deutsche Grammophon"
   }
  ],
  "SCHB-015": [
   {
    "award": "Diapason d'Or",
+   "ed": "Deutsche Grammophon, 1988",
    "rec": "Kempff – Schubert: The Piano Sonatas"
   }
  ],
  "BTVN-069": [
   {
    "award": "Diapason d'Or",
+   "ed": "Deutsche Grammophon, 1992",
    "rec": "Kempff, Leitner – Beethoven: Piano Concertos"
   }
  ],
  "BTVN-122": [
   {
    "award": "Diapason d'Or",
+   "ed": "Deutsche Grammophon, 1995",
    "rec": "Kempff – Beethoven: The Piano Sonatas"
   }
  ],
  "WGNR-011": [
   {
    "award": "Diapason d'Or",
+   "ed": "Warner Classics, 1988",
    "rec": "Haitink – Wagner: Die Walküre",
    "part": true
   }
@@ -68,6 +78,7 @@ window.DIAPASON = {
  "MHLR-059": [
   {
    "award": "Diapason d'Or",
+   "ed": "Deutsche Grammophon, 1998",
    "rec": "Sinopoli – Mahler: Symphonies 8 & 10",
    "part": true
   }
@@ -75,24 +86,28 @@ window.DIAPASON = {
  "BTVN-028": [
   {
    "award": "Diapason d'Or",
+   "ed": "Warner Classics, 2005",
    "rec": "Klemperer – Beethoven: Missa solemnis"
   }
  ],
  "WLMS-001": [
   {
    "award": "Diapason d'Or",
+   "ed": "Warner Classics, 2013",
    "rec": "Haitink – Vaughan Williams: The Complete Symphonies"
   }
  ],
  "SBLS-010": [
   {
    "award": "Diapason d'Or",
+   "ed": "Warner Classics, 2013",
    "rec": "Barbirolli – Sibelius: Symphonies & Tone Poems"
   }
  ],
  "BTVN-137": [
   {
    "award": "Diapason d'Or",
+   "ed": "Decca, 2005",
    "rec": "Kovacevich – Beethoven: Piano Concertos, Diabelli, Sonatas",
    "part": true
   }
@@ -100,6 +115,7 @@ window.DIAPASON = {
  "BRLZ-009": [
   {
    "award": "Diapason d'Or",
+   "ed": "Deutsche Grammophon, 1982",
    "rec": "Abbado – Berlioz: Te Deum",
    "part": true
   }
@@ -107,18 +123,21 @@ window.DIAPASON = {
  "BACH-116": [
   {
    "award": "Diapason d'Or",
+   "ed": "Deutsche Grammophon, 1975",
    "rec": "Milstein – Bach: Sonatas & Partitas"
   }
  ],
  "SCHM-016": [
   {
    "award": "Diapason d'Or",
+   "ed": "Warner Classics, 1993",
    "rec": "Sawallisch, Dresden – Schumann: The Four Symphonies"
   }
  ],
  "BRTK-014": [
   {
    "award": "Diapason d'Or",
+   "ed": "Les Indispensables de Diapason, 2024",
    "rec": "Kubelik, RPO – Bartók: Concerto for Orchestra",
    "part": true
   }
@@ -126,6 +145,7 @@ window.DIAPASON = {
  "BACH-097": [
   {
    "award": "Diapason d'Or",
+   "ed": "Les Indispensables de Diapason no. 580, 2009",
    "rec": "Gould – Bach: Goldberg Variations (1955), Concerto BWV 1052",
    "part": true
   }
@@ -133,6 +153,7 @@ window.DIAPASON = {
  "BTVN-088": [
   {
    "award": "Diapason d'Or",
+   "ed": "Les Indispensables de Diapason no. 609, 2011",
    "rec": "Fleisher, Szell – Brahms: Piano Concerto 1; Beethoven: Piano Concerto 2",
    "part": true
   }

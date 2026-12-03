@@ -4,12 +4,14 @@ window.DIAPASON = {
  "6 28481 2": [
   {
    "award": "Diapason d'Or",
+   "ed": "Warner Classics, 2010",
    "rec": "Herreweghe – Bach: Masses BWV 233–235"
   }
  ],
  "6 28492 2": [
   {
    "award": "Diapason d'Or",
+   "ed": "Warner Classics, 2010",
    "rec": "Hilliard Ensemble – Ockeghem: Requiem, Missa Mi-Mi, Missa Prolationum"
   }
  ]
