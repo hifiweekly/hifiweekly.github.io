@@ -299,6 +299,19 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 .p1000 .r-cat { color: var(--muted); font-size: 12px; }
 .p1000 .r-src { font-size: 11.5px; color: var(--muted); }
 .p1000 q { font-style: italic; }
+/* Diapason d'Or: navy ribbon with the golden tuning fork */
+.badges .dia { width: 22px; height: 36px; display: block; clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%);
+  background: url(../diapason.svg) 50% 4px / 9px auto no-repeat,
+  linear-gradient(90deg, rgb(0 0 0 / .25), transparent 30%, transparent 70%, rgb(0 0 0 / .25)), #1d2f55; }
+.diapason { display: flex; gap: 12px; align-items: flex-start; background: var(--bg); border: 1px solid var(--line); border-radius: 10px;
+  padding: 10px 12px; margin: 0 0 16px; font-size: 13px; line-height: 1.45; overflow: hidden; }
+.diapason img { flex: none; box-sizing: border-box; width: 34px; height: 52px; margin: -11px 0 0; padding: 5px 9px 14px; object-fit: contain;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
+  background: linear-gradient(90deg, rgb(0 0 0 / .25), transparent 30%, transparent 70%, rgb(0 0 0 / .25)), #1d2f55; }
+.diapason b { font-size: 13.5px; }
+.diapason p { margin: 5px 0 0; }
+.diapason .r-cat { color: var(--muted); font-size: 12px; }
+.diapason .r-src { font-size: 11.5px; color: var(--muted); }
 /* same ribbon for the award boxes in the popup: hangs from the top edge of the box */
 .rosette img, .grammy img, .gramo img { box-sizing: border-box; width: 34px; height: 52px; margin: -11px 0 0; padding: 6px 6px 24px;
   object-fit: contain; border-radius: 0; clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
@@ -421,6 +434,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 <script src="grammys.js"></script>
 <script src="gramophones.js"></script>
 <script src="penguin1000.js"></script>
+<script src="diapason.js"></script>
 <script src="../cross_data.js"></script>
 <script src="../cross.js"></script>
 <script>
@@ -437,7 +451,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
   const SVC_TERM = { youtube: '⟨ytm⟩', ytm: '⟨ytm⟩', apple: '⟨apple⟩', amazon: '⟨amazon⟩', spotify: '⟨spotify⟩' };
   const svcTokens = a => Object.keys((window.STREAMING || {})[a.id] || {}).filter(k => ['spotify', 'apple', 'ytm', 'amazon'].includes(k)).map(k => '⟨' + k + '⟩');
   for (const a of A) {
-    a._s = [a.id, (window.ROSETTES || {})[a.id] ? 'rosette penguin guide' : '', (window.GRAMMYS || {})[a.id] ? 'grammy award' : '', (window.GRAMOPHONES || {})[a.id] ? 'gramophone award' : '', (window.PENGUIN1000 || {})[a.id] ? 'penguin 1000 finest' : '', a.title, a.composers, a.performers, a.instruments, a.genre, a.year, a.desc, a.pg ? 'PG ' + a.pg + ' PG' + a.pg : '', a.tracktext, a.credits, a.ocr, svcTokens(a)]
+    a._s = [a.id, (window.ROSETTES || {})[a.id] ? 'rosette penguin guide' : '', (window.GRAMMYS || {})[a.id] ? 'grammy award' : '', (window.GRAMOPHONES || {})[a.id] ? 'gramophone award' : '', (window.PENGUIN1000 || {})[a.id] ? 'penguin 1000 finest' : '', (window.DIAPASON || {})[a.id] ? 'diapason d\'or d\u2019or golden tuning fork' : '', a.title, a.composers, a.performers, a.instruments, a.genre, a.year, a.desc, a.pg ? 'PG ' + a.pg + ' PG' + a.pg : '', a.tracktext, a.credits, a.ocr, svcTokens(a)]
       .flat().join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
   }
 
@@ -493,10 +507,21 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
       <p><span class="r-cat">${esc(r.disc)}${r.part ? ' · partly on this set' : ''}</span><br>${esc(r.comp)}${r.works ? ': ' + esc(r.works) : ''}${r.perf ? ' — ' + esc(r.perf) : ''}${r.quote ? `<br><q>${esc(r.quote)}</q>` : ''}</p>`).join('')}
       <p class="r-src">${L.some(r => r.part) && L.every(r => r.part) ? 'This set includes part of the recommended recording.' : `This set contains the recommended recording${L.length > 1 ? 's' : ''}.`} Quoted from <i>The Penguin Guide to the 1000 Finest Classical Recordings</i> (2011).</p></div></div>`;
   }
+
+  // Diapason d'Or (Golden Tuning Fork)
+  const DI = window.DIAPASON || {};
+  const dia = a => DI[a.id] ? `<span class="dia" title="Contains a Diapason d'Or award-winning recording"></span>` : '';
+  function diaBlock(a) {
+    const L = DI[a.id];
+    if (!L) return '';
+    return `<div class="diapason"><img src="../diapason.svg" alt="Diapason d'Or" width="30" height="40"><div><b>Diapason d'Or · Golden Tuning Fork</b>${L.map(r => `
+      <p><span class="r-cat">${esc(r.award)}${r.part ? ' · partly on this set' : ''}</span><br>${esc(r.rec)}</p>`).join('')}
+      <p class="r-src">${L.every(r => r.part) ? 'This set includes part of the award-winning release.' : `This set contains the award-winning recording${L.length > 1 ? 's' : ''}.`} Awarded by the French magazine <i>Diapason</i>.</p></div></div>`;
+  }
   // Grammy Awards
   const GR = window.GRAMMYS || {};
   const gram = a => GR[a.id] ? '<span class="gram" title="Contains a Grammy Award-winning recording"></span>' : '';
-  const badges = a => (RO[a.id] || GR[a.id] || GM[a.id] || P1[a.id]) ? `<span class="badges">${rose(a)}${p1k(a)}${gram(a)}${gmo(a)}</span>` : '';
+  const badges = a => (RO[a.id] || GR[a.id] || GM[a.id] || P1[a.id] || DI[a.id]) ? `<span class="badges">${rose(a)}${p1k(a)}${dia(a)}${gram(a)}${gmo(a)}</span>` : '';
   function gramBlock(a) {
     const L = GR[a.id];
     if (!L) return '';
@@ -652,6 +677,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
       ${gramBlock(cur)}
       ${gmoBlock(cur)}
       ${p1kBlock(cur)}
+      ${diaBlock(cur)}
       <p class="desc">${cur.pg ? `<span class="pg" title="Back cover carries a PG ${cur.pg} mark">PG ${cur.pg}</span> ` : ''}${esc(cur.desc)}</p>
       <h5 class="sec">Track list <small>from the back cover</small></h5>
       ${trackList(cur)}
