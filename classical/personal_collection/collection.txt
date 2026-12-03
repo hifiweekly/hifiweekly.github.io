@@ -1485,7 +1485,7 @@ Puccini, Giacomo (1858 - 1924)
       * [PUCN-010] Tosca, Freni, Pavarotti, Milnes, Van Allan, Tajo, Senechal, Hudson, Tomlinson, Baratti, London Opera Chorus, Wandsworth Boys’ Choir, National Philharmonic Orchestra, Rescigno, London 414 036-2, ADD, 1978 {R}, 1988 {M, P}
       * [PUCN-011] Tosca, Pirce, Domingo, Milnes, New Philharmonia Orchestra, The John Alldis Choir, Alldis, Mehta, RCA RCD2-0105, ADD, 1973 {R, M, P}
       * [PUCN-012] Madama Butterfly, Freni, Carreras, Berganza, Pons, Ambrosian Opera Chorus, Philharmonia Orchestra, Sinopoli, Deutsche Grammophon 423 567-2 [G|H3], DDD, 1988 {R, M, P}
-      * [PUCN-013] Torandot, Ricciarelli, Domingo, Hendricks, Raimondi, Wiener Staatsopernchor, Wiener Sangerknaben, Wiener Philharmoniker, Karajan, Deutsche Grammophon 423 855-2 [G|H2], DDD, 1982 {R, M, P}
+      * [PUCN-013] Turandot, Ricciarelli, Domingo, Hendricks, Raimondi, Wiener Staatsopernchor, Wiener Sangerknaben, Wiener Philharmoniker, Karajan, Deutsche Grammophon 423 855-2 [G|H2], DDD, 1982 {R, M, P}
 Purcell, Henry (1659 - 1695)
       * [PRCL-001] The echoing air, The Music of Henry Purcell, McNair, The Academy of Ancient Music, Hogwood, Philips D 108361
       * [PRCL-002] Glory of Purcell, Kirkby, Bott, Deller, Bowman, The Academy of Ancient Music, Hogwood, L’Oiseau-Lyre D 108786
@@ -1494,8 +1494,8 @@ Rachmaninov, Sergei (1873 - 1943)
       * [RMNN-001] Piano Concertos Nos 1-4, Rhapsody on a Theme of Paganini, Wild, Royal Philharmonic Orchestra, Horenstein, Chandos X10078(2)
       * [RMNN-002] Piano Concertos 1-4, Paganini Rhapsody, Chopin Variations, Corelli Variations, Lugansky, City of Birmingham Symphony Orchestra, Oramo, WarnerClassics 2564 63675-2
       * [RMNN-003] Piano Concertos 1-4, Rhapsody on a Theme of Paganini, Preludes, Anievas, Rafael Fruhbeck de Burgos, Atzmon, Ceccato, EMI 50999 5 00871 2 9
-      * [RMNN-004] Piano Concertos 1&2, Kocsis, San Francisco Symphony, de Waart 412 881-2
-      * [RMNN-005] Piano Concertos 3&4, Kocsis, San Francisco Symphony, de Waart 412 475-2
+      * [RMNN-004] Piano Concertos 1&2, Kocsis, San Francisco Symphony, de Waart, Philips 412 881-2
+      * [RMNN-005] Piano Concertos 3&4, Kocsis, San Francisco Symphony, de Waart, Philips 411 475-2
       * [RMNN-006] Etude-tableaux, Preludes (complete) - Lugansky, Petkova, Brilliant Classics 6368
       * [RMNN-007] Morceaux de Salon, Moments Musicaux - Shelley, Hyperion CDA66184
       * [RMNN-008] The Early Piano Works, Shelley, Hyperion CDA66198

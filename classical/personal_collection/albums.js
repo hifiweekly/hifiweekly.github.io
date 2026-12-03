@@ -244765,7 +244765,7 @@ window.ALBUMS = [
   "file": "PUCN-013",
   "shelf": "PUCN",
   "section": "COMPOSER",
-  "title": "Torandot",
+  "title": "Turandot",
   "composers": [
    "Giacomo Puccini"
   ],
@@ -245079,8 +245079,8 @@ window.ALBUMS = [
   "tracktext": "Atto I / Akt I / Act I / Acte I Popolo Di Pechino! Indietro, Cani! Padre! Mio Padre! Gira La Cote! Perché Tarda La Luna? Là, Sui Monti Dell'Est? O Giovinetto! Grazia! La Grazia, Principessa! O Divina Bellezza Figlio, Che Fai? Fermo! Che Fai? Silenzio, Olà! Notte Senza Lumicino Signore, Ascolta! Non Piangere, Liù! Ah! Per L'ultima Volta! Atto II / Akt II / Act II / Acte II - Quadro Primo / Erste Szene / Scene One / Premier Tableau Olà, Pang! O China, Che Or Sussulti Ho Una Casa Nell'Honan O Mondo Pieno Di Pazzi Innamorati! Addio, Amore, Adio,Razza! Non V'é In China Per Nostra Fortuna Udite Trombe! Altro Che Pace Quadro Secondo / Zweite Szene / Scene Two / Deuxième Tableau Gravi, Enormi Ed Imponenti Un Giuramento Atroce Mi Costringe Diecimila Anni Al Nostro Imperatore! Popolo di Pechino! Quadro Secondo / Zweite Szene / Scene Two / Deuxième Tableau In Questa Reggia O, Principi, Che A Lunghe Carovane Il Primo Enigma: Straniero, Ascolta La Prima Risposta: Sì! Rinasce! Il Secondo Enigma: Guizza Al Pari Di Fiamma La Seconda Risposta: Sì, Principessa! Il Terzo Enigma: Gelo Che Ti Dà Foco La Terza Risposta: La Mia Vittoria Figlio Del Cielo! No, No, Principessa Altera Ai Tuoi Piedi Ci Prostriam Atto III / Akt III / Act III / Acte III Così Comanda Turandot Nessun Dorma! Tu Che Guardi Le Stelle Straniero, Tu Non Sai Principessa Divina! Signor, Non Parlerò! Chi Pose Tanta Forza Nel Tuo Cuore? Strappatele Il Segreto! Tu Che di Gel Sei Cinta Liu! Sorgi! Liù, Bontà! Liù, Dolcezza! Principessa Di Morte Che È Mai Di Me! La Tua Gloria Risplende Nell'incanto Più Grande Vittoria Non Voler! So Il Tuo Nome! Quadro Secondo / Zweite Szene / Scene Two / Deuxième Tableau Diecimala Anni Al Nostro Imperatore! Più Grande Vittoria Non Voler!",
   "back": false,
   "cover": true,
-  "ocr": "Torandot, Ricciarelli, Domingo, Hendricks, Raimondi, Wiener Staatsopernchor, Wiener Sangerknaben, Wiener Philharmoniker, Karajan, Deutsche Grammophon 423 855-2 [G|H2], DDD, 1982 {R, M, P}",
-  "raw": "Torandot, Ricciarelli, Domingo, Hendricks, Raimondi, Wiener Staatsopernchor, Wiener Sangerknaben, Wiener Philharmoniker, Karajan, Deutsche Grammophon 423 855-2 [G|H2], DDD, 1982 {R, M, P}",
+  "ocr": "Turandot, Ricciarelli, Domingo, Hendricks, Raimondi, Wiener Staatsopernchor, Wiener Sangerknaben, Wiener Philharmoniker, Karajan, Deutsche Grammophon 423 855-2 [G|H2], DDD, 1982 {R, M, P}",
+  "raw": "Turandot, Ricciarelli, Domingo, Hendricks, Raimondi, Wiener Staatsopernchor, Wiener Sangerknaben, Wiener Philharmoniker, Karajan, Deutsche Grammophon 423 855-2 [G|H2], DDD, 1982 {R, M, P}",
   "lines": [
    1488
   ],
@@ -245088,7 +245088,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/37992027"
   ],
   "country": "",
-  "desc": "Puccini: Torandot, Ricciarelli, Domingo, Hendricks.",
+  "desc": "Puccini: Turandot, Ricciarelli, Domingo, Hendricks.",
   "rip": "none",
   "shelfName": "PUCN · Puccini",
   "match": "catno",
@@ -247541,21 +247541,20 @@ window.ALBUMS = [
   "file": "RMNN-004",
   "shelf": "RMNN",
   "section": "COMPOSER",
-  "title": "Piano Concertos 1&2, Kocsis, San Francisco Symphony",
+  "title": "Piano Concertos 1 & 2",
   "composers": [
    "Sergei Rachmaninoff"
   ],
   "performers": [
-   "Sergei Rachmaninoff",
    "Zoltán Kocsis",
    "San Francisco Symphony",
-   "Edo De Waart"
+   "Edo de Waart"
   ],
   "instruments": [
    "Piano"
   ],
   "genre": "Concerto",
-  "label": "de Waart",
+  "label": "Philips",
   "catalog": [
    "412 881-2"
   ],
@@ -247616,8 +247615,8 @@ window.ALBUMS = [
   "tracktext": "Piano Concerto No. 1 In F Sharp Minor, Op. 1 = Klavierkonzert Nr. 1 Fis-moll = Concerto Pour Piano Et Orchestre Nᵒ 1 En Fa Dièse 1. Vivace 2. Andante 3. Allegro Vivace Piano Concerto No. 2 In C Minor, Op. 18 = Klavierkonzert Nr. 2 C-moll = Concerto Pour Piano Et Orchestre Nᵒ 2 En Ut 1. Moderato 2. Adagio Sostenuto 3. Allegro Scherzando",
   "back": false,
   "cover": true,
-  "ocr": "Piano Concertos 1&2, Kocsis, San Francisco Symphony, de Waart 412 881-2",
-  "raw": "Piano Concertos 1&2, Kocsis, San Francisco Symphony, de Waart 412 881-2",
+  "ocr": "Piano Concertos 1&2, Kocsis, San Francisco Symphony, de Waart, Philips 412 881-2",
+  "raw": "Piano Concertos 1&2, Kocsis, San Francisco Symphony, de Waart, Philips 412 881-2",
   "lines": [
    1497
   ],
@@ -247625,7 +247624,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/33828504"
   ],
   "country": "",
-  "desc": "Rachmaninoff: Piano Concertos 1&2, Kocsis, San Francisco Symphony.",
+  "desc": "Rachmaninoff: Piano Concertos 1 & 2. Zoltán Kocsis, San Francisco Symphony, Edo de Waart.",
   "rip": "none",
   "shelfName": "RMNN · Rachmaninoff",
   "match": "catno",
@@ -247636,23 +247635,22 @@ window.ALBUMS = [
   "file": "RMNN-005",
   "shelf": "RMNN",
   "section": "COMPOSER",
-  "title": "Piano Concertos 3&4, Kocsis, San Francisco Symphony",
+  "title": "Piano Concertos 3 & 4",
   "composers": [
    "Sergei Rachmaninoff"
   ],
   "performers": [
-   "Sergei Rachmaninoff",
    "Zoltán Kocsis",
    "San Francisco Symphony",
-   "Edo De Waart"
+   "Edo de Waart"
   ],
   "instruments": [
    "Piano"
   ],
   "genre": "Concerto",
-  "label": "de Waart",
+  "label": "Philips",
   "catalog": [
-   "412 475-2"
+   "411 475-2"
   ],
   "discs": null,
   "sound": "",
@@ -247716,8 +247714,8 @@ window.ALBUMS = [
   "tracktext": "Piano Concerto No. 3 In D Minor, Op. 30 1. Allegro Ma Non Tanto 2. Intermezzo (Adagio) 3. Finale (Alla Breve) Piano Concerto No. 4 In G Minor, Op. 40 1. Allegro Vivace (Alla Breve) 2. Largo 3. Allegro Vivace",
   "back": true,
   "cover": true,
-  "ocr": "Piano Concertos 3&4, Kocsis, San Francisco Symphony, de Waart 412 475-2",
-  "raw": "Piano Concertos 3&4, Kocsis, San Francisco Symphony, de Waart 412 475-2",
+  "ocr": "Piano Concertos 3&4, Kocsis, San Francisco Symphony, de Waart, Philips 411 475-2",
+  "raw": "Piano Concertos 3&4, Kocsis, San Francisco Symphony, de Waart, Philips 411 475-2",
   "lines": [
    1498
   ],
@@ -247725,7 +247723,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/5781511"
   ],
   "country": "",
-  "desc": "Rachmaninoff: Piano Concertos 3&4, Kocsis, San Francisco Symphony.",
+  "desc": "Rachmaninoff: Piano Concertos 3 & 4. Zoltán Kocsis, San Francisco Symphony, Edo de Waart.",
   "rip": "none",
   "shelfName": "RMNN · Rachmaninoff",
   "match": "text",
