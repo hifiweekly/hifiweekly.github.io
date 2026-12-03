@@ -302,12 +302,14 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 /* Diapason d'Or: navy ribbon with the golden tuning fork */
 .badges .dia { width: 22px; height: 36px; display: block; clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%);
   background: url(../diapason.svg) 50% 4px / 9px auto no-repeat,
+  linear-gradient(90deg, #d9b24a 0 2px, transparent 2px calc(100% - 2px), #d9b24a calc(100% - 2px)),
   linear-gradient(90deg, rgb(0 0 0 / .25), transparent 30%, transparent 70%, rgb(0 0 0 / .25)), #1d2f55; }
 .diapason { display: flex; gap: 12px; align-items: flex-start; background: var(--bg); border: 1px solid var(--line); border-radius: 10px;
   padding: 10px 12px; margin: 0 0 16px; font-size: 13px; line-height: 1.45; overflow: hidden; }
 .diapason img { flex: none; box-sizing: border-box; width: 34px; height: 52px; margin: -11px 0 0; padding: 5px 9px 14px; object-fit: contain;
   clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
-  background: linear-gradient(90deg, rgb(0 0 0 / .25), transparent 30%, transparent 70%, rgb(0 0 0 / .25)), #1d2f55; }
+  background: linear-gradient(90deg, #d9b24a 0 2.5px, transparent 2.5px calc(100% - 2.5px), #d9b24a calc(100% - 2.5px)),
+  linear-gradient(90deg, rgb(0 0 0 / .25), transparent 30%, transparent 70%, rgb(0 0 0 / .25)), #1d2f55; }
 .diapason b { font-size: 13.5px; }
 .diapason p { margin: 5px 0 0; }
 .diapason .r-cat { color: var(--muted); font-size: 12px; }
