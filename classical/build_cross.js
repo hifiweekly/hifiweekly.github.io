@@ -20,6 +20,7 @@ const ALL_SITES = [
   { k: 'veritas', dir: 'virgin_veritas_x2_series', name: 'Virgin Veritas x2' },
   { k: 'ultima', dir: 'erato_ultima_series', name: 'Erato Ultima' },
   { k: 'dg', dir: 'dg_double_duo_series', name: 'DG Double & Duo' },
+  { k: 'sony', dir: 'sony_sb2k_series', name: 'Sony SB2K & SB3K' },
   { k: 'trio', dir: 'universal_trio_series', name: 'Universal Trio' },
   { k: 'p50', dir: 'philips_greatest_50', name: 'Philips 50 Great Recordings' },
   { k: 'mine', dir: 'personal_collection', name: 'My CD Collection' },
