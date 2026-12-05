@@ -72,7 +72,9 @@ main { max-width: none; margin: 0; padding: 0 32px 64px; min-width: 0; }
 .float .search svg { left: 15px; }
 .head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px 20px; flex-wrap: wrap; margin: 10px 0 18px; }
 .head h1 { font-size: 30px; letter-spacing: -0.02em; margin: 0 0 4px; }
-.head .sub { margin: 0; max-width: 640px; }
+.head .sub { margin: 0; max-width: 720px; }
+.head .sub p { margin: 0 0 10px; }
+.head .sub p:last-child { margin-bottom: 0; }
 .head .meta-r { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .count { font-size: 13px; color: var(--muted); white-space: nowrap; }
 .chip-active { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; background: var(--accent-soft); color: var(--accent);
@@ -388,7 +390,11 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
   <header class="head">
     <div>
       <h1>EMI Gemini Series</h1>
-      <p class="sub" id="sub">Front and back art of the <em>Gemini – The EMI Treasures</em> 2-CD reissues (EMI Classics 2003–2010, continued by Warner Classics). Hover a cover to see its back; click for details. Album data from <a href="https://www.discogs.com/label/278358-Gemini-The-EMI-Treasures" target="_blank" rel="noopener">Discogs</a> (<a href="https://www.discogs.com/label/317984-Gemini-9" target="_blank" rel="noopener">Warner era</a>) and <a href="https://musicbrainz.org/series/ea267c64-d0ac-4cd9-937c-a7f2d12ea649" target="_blank" rel="noopener">MusicBrainz</a>.</p>
+      <div class="sub" id="sub">
+        <p>Gemini, subtitled “The EMI Treasures”, took over from Double Forte in 2003 as EMI Classics’ 2-CD budget line. The series continued under Warner Classics after Warner acquired EMI’s classical catalogue in 2013.</p>
+        <p>The 163 albums here cover much of the same EMI heritage as Double Forte, often with different couplings: the New Philharmonia, London Symphony and London Philharmonic orchestras, Daniel Barenboim, Neville Marriner and the Academy of St Martin in the Fields, Janet Baker, Yehudi Menuhin, Riccardo Muti and Nicolai Gedda, along with occasional Berlin Philharmonic recordings. Beethoven heads the list, followed by Bach, Schubert and Tchaikovsky, with Sibelius and Berlioz again well represented.</p>
+        <p>Hover a cover to see its back; click for details. Album data from <a href="https://www.discogs.com/label/278358-Gemini-The-EMI-Treasures" target="_blank" rel="noopener">Discogs</a> (<a href="https://www.discogs.com/label/317984-Gemini-9" target="_blank" rel="noopener">Warner era</a>) and <a href="https://musicbrainz.org/series/ea267c64-d0ac-4cd9-937c-a7f2d12ea649" target="_blank" rel="noopener">MusicBrainz</a>.</p>
+      </div>
     </div>
     <div class="meta-r"><span id="filter"></span><span class="count" id="count"></span></div>
   </header>

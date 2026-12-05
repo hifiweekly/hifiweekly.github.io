@@ -72,7 +72,9 @@ main { max-width: none; margin: 0; padding: 0 32px 64px; min-width: 0; }
 .float .search svg { left: 15px; }
 .head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px 20px; flex-wrap: wrap; margin: 10px 0 18px; }
 .head h1 { font-size: 30px; letter-spacing: -0.02em; margin: 0 0 4px; }
-.head .sub { margin: 0; max-width: 640px; }
+.head .sub { margin: 0; max-width: 720px; }
+.head .sub p { margin: 0 0 10px; }
+.head .sub p:last-child { margin-bottom: 0; }
 .head .meta-r { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .count { font-size: 13px; color: var(--muted); white-space: nowrap; }
 .chip-active { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; background: var(--accent-soft); color: var(--accent);
@@ -388,7 +390,11 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
   <header class="head">
     <div>
       <h1>EMI Double Forte Series</h1>
-      <p class="sub" id="sub">Front and back art of the EMI Classics <em>Double ƒƒorte</em> 2-CD reissues (1995–2003). Hover a cover to see its back; click for details. Album data from <a href="https://www.discogs.com/label/510073-Double-%C6%92%C6%92orte" target="_blank" rel="noopener">Discogs</a>.</p>
+      <div class="sub" id="sub">
+        <p>EMI Classics’ answer to Double Decca, Double ƒƒorte (written with the two-f fortissimo sign) ran from 1995 to the early 2000s. It reissued EMI’s analogue and early-digital catalogue, largely British-made recordings from Abbey Road and the London halls, two discs for the price of one.</p>
+        <p>The 153 albums here lean towards the classic EMI roster of the 1960s and 1970s: André Previn and the London Symphony Orchestra, Janet Baker, Yehudi Menuhin, Daniel Barenboim in his years as pianist and conductor, Eugen Jochum, Paavo Berglund’s Sibelius, Klaus Tennstedt and Riccardo Muti, plus the Philharmonia and New Philharmonia orchestras. Beethoven, Brahms, Bach and Schubert lead, but the series is also strong in Berlioz, Prokofiev, Sibelius and English music. The series was succeeded by EMI Gemini in 2003.</p>
+        <p>Hover a cover to see its back; click for details. Album data from <a href="https://www.discogs.com/label/510073-Double-%C6%92%C6%92orte" target="_blank" rel="noopener">Discogs</a>.</p>
+      </div>
     </div>
     <div class="meta-r"><span id="filter"></span><span class="count" id="count"></span></div>
   </header>

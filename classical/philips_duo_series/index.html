@@ -72,7 +72,9 @@ main { max-width: none; margin: 0; padding: 0 32px 64px; min-width: 0; }
 .float .search svg { left: 15px; }
 .head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px 20px; flex-wrap: wrap; margin: 10px 0 18px; }
 .head h1 { font-size: 30px; letter-spacing: -0.02em; margin: 0 0 4px; }
-.head .sub { margin: 0; max-width: 640px; }
+.head .sub { margin: 0; max-width: 720px; }
+.head .sub p { margin: 0 0 10px; }
+.head .sub p:last-child { margin-bottom: 0; }
 .head .meta-r { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .count { font-size: 13px; color: var(--muted); white-space: nowrap; }
 .chip-active { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; background: var(--accent-soft); color: var(--accent);
@@ -388,7 +390,11 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
   <header class="head">
     <div>
       <h1>Philips Duo Series</h1>
-      <p class="sub" id="sub">Front and back art of the Philips Classics <em>DUO</em> 2-CD reissues (1993–2005). Hover a cover to see its back; click for details.</p>
+      <div class="sub" id="sub">
+        <p>Philips Classics launched Duo in 1993 and kept it going until about 2005. The series is built on the label’s distinctive analogue and early-digital sound, warm, natural and spacious, much of it recorded in the Concertgebouw in Amsterdam and in London.</p>
+        <p>The 230 albums here are dominated by the Philips house artists: Sir Colin Davis and the London Symphony and Concertgebouw orchestras, Bernard Haitink, Neville Marriner and the Academy of St Martin in the Fields, I Musici, Raymond Leppard, Edo de Waart, and the violinists Arthur Grumiaux and Henryk Szeryng. Mozart, Beethoven and Bach are the most represented, with Tchaikovsky, Haydn, Brahms, Chopin, Dvořák and Liszt following. Many entries include recording dates, so you can see how far back each performance goes.</p>
+        <p>Hover a cover to see its back; click for details.</p>
+      </div>
     </div>
     <div class="meta-r"><span id="filter"></span><span class="count" id="count"></span></div>
   </header>

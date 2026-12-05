@@ -75,7 +75,9 @@ main { max-width: none; margin: 0; padding: 0 32px 64px; min-width: 0; }
 .float .search svg { left: 15px; }
 .head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px 20px; flex-wrap: wrap; margin: 10px 0 18px; }
 .head h1 { font-size: 30px; letter-spacing: -0.02em; margin: 0 0 4px; }
-.head .sub { margin: 0; max-width: 640px; }
+.head .sub { margin: 0; max-width: 720px; }
+.head .sub p { margin: 0 0 10px; }
+.head .sub p:last-child { margin-bottom: 0; }
 .head .meta-r { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .count { font-size: 13px; color: var(--muted); white-space: nowrap; }
 .chip-active { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; background: var(--accent-soft); color: var(--accent);
@@ -356,6 +358,7 @@ body, button, input, .card, dialog { font-family: Inter, system-ui, -apple-syste
 section.group > h2 { font-family: Cormorant, Georgia, serif; font-size: 32px; font-weight: 500; letter-spacing: 0; }
 section.group > h2 small { font-family: Inter, system-ui, sans-serif; font-size: 10px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
 .card .k, .dlg .info .comp { font-family: Cormorant, Georgia, serif; font-size: 25px; font-weight: 500; letter-spacing: 0; text-transform: none; line-height: 1.15; }
+.card .k { font-size: 20px; }
 .card .t, .dlg .info h3 { font-size: 15px; font-weight: 600; }
 .card .c { font-size: 13px; font-weight: 400; }
 .card .n, .count, dl.meta, .dlg .cat { font-size: 12px; font-weight: 400; }
@@ -365,6 +368,7 @@ section.group > h2 small { font-family: Inter, system-ui, sans-serif; font-size:
   .head h1 { font-size: 38px; }
   section.group > h2 { font-size: 26px; }
   .card .k, .dlg .info .comp { font-size: 21px; }
+  .card .k { font-size: 18px; }
 }
 </style>
 <link rel="stylesheet" href="../cross.css">
@@ -408,7 +412,11 @@ section.group > h2 small { font-family: Inter, system-ui, sans-serif; font-size:
   <header class="head">
     <div>
       <h1>Erato Ultima Series</h1>
-      <p class="sub" id="sub">Front and back art of the <em>Ultima</em> budget 2-CD reissues from the Warner Classics labels — Erato, Teldec, Finlandia, Nonesuch and Apex (1997–2001). Hover a cover to see its back; click for details. Album data from <a href="https://www.discogs.com/label/493631-Ultima" target="_blank" rel="noopener">Discogs</a> and MusicBrainz.</p>
+      <div class="sub" id="sub">
+        <p>Ultima was the Warner Classics group’s budget 2-CD series, issued from 1997 to 2001. Unlike the single-label series on this site, it drew on several labels Warner owned at the time: the French label Erato, Germany’s Teldec, Finland’s Finlandia, the American label Nonesuch, and the budget imprint Apex.</p>
+        <p>That mix gives the 145 albums here a more European, less familiar character than the DG, Decca and EMI series. Claudio Scimone and I Solisti Veneti, Jean-François Paillard’s chamber orchestra, Nikolaus Harnoncourt, Eliahu Inbal, Kurt Masur, Armin Jordan and Alain Lombard are among the most-represented conductors. Cellist Arto Noras, pianists Jean Hubeau and Elisabeth Leonskaja, and baritone Philippe Huttenlocher also appear repeatedly. The repertoire is broad and evenly spread, from Baroque concertos and French chamber music to Bruckner and Shostakovich symphonies.</p>
+        <p>Hover a cover to see its back; click for details. Album data from <a href="https://www.discogs.com/label/493631-Ultima" target="_blank" rel="noopener">Discogs</a> and MusicBrainz.</p>
+      </div>
     </div>
     <div class="meta-r"><span id="filter"></span><span class="count" id="count"></span></div>
   </header>

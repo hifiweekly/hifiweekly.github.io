@@ -72,7 +72,9 @@ main { max-width: none; margin: 0; padding: 0 32px 64px; min-width: 0; }
 .float .search svg { left: 15px; }
 .head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px 20px; flex-wrap: wrap; margin: 10px 0 18px; }
 .head h1 { font-size: 30px; letter-spacing: -0.02em; margin: 0 0 4px; }
-.head .sub { margin: 0; max-width: 640px; }
+.head .sub { margin: 0; max-width: 720px; }
+.head .sub p { margin: 0 0 10px; }
+.head .sub p:last-child { margin-bottom: 0; }
 .head .meta-r { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .count { font-size: 13px; color: var(--muted); white-space: nowrap; }
 .chip-active { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; background: var(--accent-soft); color: var(--accent);
@@ -389,7 +391,11 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
   <header class="head">
     <div>
       <h1>Universal Trio Series</h1>
-      <p class="sub" id="sub">Covers of the <em>Trio</em> 3-CD sets Universal issued on Deutsche Grammophon, Archiv, Decca and Philips (mostly 2002–2005). Click a cover for details. Album data from <a href="https://www.deutschegrammophon.com/en/catalogue/series/trio-77" target="_blank" rel="noopener">Deutsche Grammophon’s catalogue</a>.</p>
+      <div class="sub" id="sub">
+        <p>Trio was Universal Music’s 3-CD mid-price series, issued across all its classical labels: Deutsche Grammophon, Archiv Produktion, Decca and Philips. Most titles appeared between 2002 and 2005, with a few later additions. Each set gathers three discs of related recordings, such as a complete cycle or a composer survey, in a slim case.</p>
+        <p>The 42 sets here range widely. Vladimir Ashkenazy, Trevor Pinnock and The English Concert, André Previn, Neeme Järvi and the Gothenburg Symphony, Tamás Vásáry, and the Orpheus Chamber Orchestra are among the artists who appear more than once. Mozart, Handel and Bach lead, alongside less expected choices such as Scriabin and Hindemith.</p>
+        <p>Click a cover for details. Album data from <a href="https://www.deutschegrammophon.com/en/catalogue/series/trio-77" target="_blank" rel="noopener">Deutsche Grammophon’s catalogue</a>.</p>
+      </div>
     </div>
     <div class="meta-r"><span id="filter"></span><span class="count" id="count"></span></div>
   </header>

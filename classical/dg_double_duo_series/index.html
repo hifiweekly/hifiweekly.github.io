@@ -75,7 +75,9 @@ main { max-width: none; margin: 0; padding: 0 32px 64px; min-width: 0; }
 .float .search svg { left: 15px; }
 .head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px 20px; flex-wrap: wrap; margin: 10px 0 18px; }
 .head h1 { font-size: 30px; letter-spacing: -0.02em; margin: 0 0 4px; }
-.head .sub { margin: 0; max-width: 640px; }
+.head .sub { margin: 0; max-width: 720px; }
+.head .sub p { margin: 0 0 10px; }
+.head .sub p:last-child { margin-bottom: 0; }
 .head .meta-r { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .count { font-size: 13px; color: var(--muted); white-space: nowrap; }
 .chip-active { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; background: var(--accent-soft); color: var(--accent);
@@ -428,7 +430,11 @@ section.group > h2 small { font-family: Inter, system-ui, sans-serif; font-size:
   <header class="head">
     <div>
       <h1>DG Double & Duo Series</h1>
-      <p class="sub" id="sub">Front and back art of Deutsche Grammophon’s 2-CD reissue series: <em>Double</em> (1992–99, French market), <em>DG 2CD</em> (1996–2005) and <em>Duo</em> (2006–13). Hover a cover to see its back; click for details. Album data from Discogs (<a href="https://www.discogs.com/label/895600" target="_blank" rel="noopener">Double</a>, <a href="https://www.discogs.com/label/1663141" target="_blank" rel="noopener">2CD</a>, <a href="https://www.discogs.com/label/333146" target="_blank" rel="noopener">Duo</a>) and MusicBrainz.</p>
+      <div class="sub" id="sub">
+        <p>Deutsche Grammophon’s mid-price 2-CD reissue line ran under three names over two decades: Double (1992–99, first aimed at the French market), DG 2CD (1996–2005), and Duo (2006–13). The idea stayed the same throughout: two full discs for about the price of one, drawn from the yellow-label back catalogue and often coupling a complete symphony cycle, a set of concertos or a whole opera highlights programme into one slim jewel case.</p>
+        <p>This page gathers 219 of these albums. The core of the series is DG’s golden age of the 1950s to the 1980s: Karajan and the Berliner Philharmoniker, Karl Böhm and the Wiener Philharmoniker, Rafael Kubelík in Munich, Ferenc Fricsay’s Berlin recordings, Claudio Abbado, and the Boston Symphony under Seiji Ozawa. Among soloists and singers, Wilhelm Kempff and Dietrich Fischer-Dieskau appear most often. Beethoven, Mozart, Bach, Tchaikovsky and Brahms lead the repertoire, with Verdi, Chopin and Schubert close behind.</p>
+        <p>Hover a cover to see its back; click for details. Album data from Discogs (<a href="https://www.discogs.com/label/895600" target="_blank" rel="noopener">Double</a>, <a href="https://www.discogs.com/label/1663141" target="_blank" rel="noopener">2CD</a>, <a href="https://www.discogs.com/label/333146" target="_blank" rel="noopener">Duo</a>) and MusicBrainz.</p>
+      </div>
     </div>
     <div class="meta-r"><span id="filter"></span><span class="count" id="count"></span></div>
   </header>

@@ -72,7 +72,9 @@ main { max-width: none; margin: 0; padding: 0 32px 64px; min-width: 0; }
 .float .search svg { left: 15px; }
 .head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px 20px; flex-wrap: wrap; margin: 10px 0 18px; }
 .head h1 { font-size: 30px; letter-spacing: -0.02em; margin: 0 0 4px; }
-.head .sub { margin: 0; max-width: 640px; }
+.head .sub { margin: 0; max-width: 720px; }
+.head .sub p { margin: 0 0 10px; }
+.head .sub p:last-child { margin-bottom: 0; }
 .head .meta-r { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
 .count { font-size: 13px; color: var(--muted); white-space: nowrap; }
 .chip-active { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; background: var(--accent-soft); color: var(--accent);
@@ -388,7 +390,11 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
   <header class="head">
     <div>
       <h1>Double Decca Series</h1>
-      <p class="sub" id="sub">Front and back art of Decca’s <em>Double Decca</em> 2-CD reissues (1990s–2000s). Hover a cover to see its back; click for details. Album data from <a href="https://www.discogs.com/label/319462-Double-Decca" target="_blank" rel="noopener">Discogs</a>.</p>
+      <div class="sub" id="sub">
+        <p>Launched in the early 1990s, Double Decca became the largest and longest-lived of the 2-CD bargain series, running until about 2012. It drew on everything the Decca group owned: Decca itself and its sister labels Argo and L’Oiseau-Lyre. That breadth shows in the mix, from Baroque on period instruments to grand opera and twentieth-century orchestral showpieces, much of it in the famously vivid Decca sound.</p>
+        <p>This page holds 332 albums, more than any other series on the site. Georg Solti and the Wiener Philharmoniker and Chicago Symphony, Vladimir Ashkenazy as pianist and conductor, Neville Marriner and the Academy of St Martin in the Fields, Christopher Hogwood’s Academy of Ancient Music, the Choir of King’s College Cambridge, Antal Doráti, and Charles Dutoit and Ernest Ansermet with the Suisse Romande orchestra are all prominent. Mozart, Bach, Brahms and Handel are the most-represented composers, and this series has more Penguin Guide rosettes and Penguin 1000 listings than any other here.</p>
+        <p>Hover a cover to see its back; click for details. Album data from <a href="https://www.discogs.com/label/319462-Double-Decca" target="_blank" rel="noopener">Discogs</a>.</p>
+      </div>
     </div>
     <div class="meta-r"><span id="filter"></span><span class="count" id="count"></span></div>
   </header>
