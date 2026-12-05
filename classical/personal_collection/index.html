@@ -371,6 +371,19 @@ a.play-own { display: inline-flex; align-items: center; gap: 6px; min-height: 40
 .pager span { opacity: .5; padding: 0 2px; }
 .pager small { margin-left: auto; opacity: .6; font-size: 12px; }
 #out > .pager:last-child { margin: 26px 0 0; }
+/* Claude's pick: terracotta ribbon with the cream spark */
+.badges .cpk { width: 22px; height: 36px; display: block; clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%);
+  background: url(claude.svg) 50% 5px / 14px auto no-repeat,
+  linear-gradient(90deg, rgb(0 0 0 / .22), transparent 30%, transparent 70%, rgb(0 0 0 / .22)), #c96442; }
+.cpick { display: flex; gap: 12px; align-items: flex-start; background: var(--bg); border: 1px solid var(--line); border-radius: 10px;
+  padding: 10px 12px; margin: 0 0 16px; font-size: 13px; line-height: 1.45; overflow: hidden; }
+.cpick img { flex: none; box-sizing: border-box; width: 34px; height: 52px; margin: -11px 0 0; padding: 7px 5px 20px; object-fit: contain;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
+  background: linear-gradient(90deg, rgb(0 0 0 / .22), transparent 30%, transparent 70%, rgb(0 0 0 / .22)), #c96442; }
+.cpick b { font-size: 13.5px; }
+.cpick p { margin: 5px 0 0; }
+.cpick .r-cat { color: var(--muted); font-size: 12px; }
+.cpick .r-src { font-size: 11.5px; color: var(--muted); }
 ol.box { margin: 0 0 16px; padding: 0; list-style: none; font-size: 13px; line-height: 1.45; }
 ol.box li { display: flex; gap: 10px; padding: 3px 0; border-bottom: 1px solid var(--line); }
 </style>
@@ -472,6 +485,7 @@ ol.box li { display: flex; gap: 10px; padding: 3px 0; border-bottom: 1px solid v
 <script src="gramophones.js"></script>
 <script src="penguin1000.js"></script>
 <script src="diapason.js"></script>
+<script src="claude_picks.js"></script>
 <script src="../cross_data.js"></script>
 <script src="../cross.js"></script>
 <script>
@@ -510,10 +524,10 @@ ol.box li { display: flex; gap: 10px; padding: 3px 0; border-bottom: 1px solid v
   })();
   // Streaming availability is searchable: "youtube", "apple", "amazon" (or "spotify") match only albums
   // playable there, via tokens that ordinary text can't contain. Keep in sync with ../cross.js and ../build_cross.js.
-  const SVC_TERM = { youtube: '⟨ytm⟩', ytm: '⟨ytm⟩', apple: '⟨apple⟩', amazon: '⟨amazon⟩', spotify: '⟨spotify⟩', ripped: '⟨ripped⟩', unripped: '⟨unripped⟩', flac: '⟨ripped⟩' };
+  const SVC_TERM = { youtube: '⟨ytm⟩', ytm: '⟨ytm⟩', apple: '⟨apple⟩', amazon: '⟨amazon⟩', spotify: '⟨spotify⟩', ripped: '⟨ripped⟩', unripped: '⟨unripped⟩', flac: '⟨ripped⟩', top100: '⟨claude⟩', claudepick: '⟨claude⟩' };
   const svcTokens = a => Object.keys((window.STREAMING || {})[a.id] || {}).filter(k => ['spotify', 'apple', 'ytm', 'amazon'].includes(k)).map(k => '⟨' + k + '⟩');
   for (const a of A) {
-    a._s = [a.id, (window.ROSETTES || {})[a.id] ? 'rosette penguin guide' : '', (window.GRAMMYS || {})[a.id] ? 'grammy award' : '', (window.GRAMOPHONES || {})[a.id] ? 'gramophone award' : '', (window.PENGUIN1000 || {})[a.id] ? 'penguin 1000 finest' : '', (window.DIAPASON || {})[a.id] ? 'diapason d\'or d\u2019or golden tuning fork' : '', a.title, a.composers, a.performers, a.instruments, a.label, a.shelf, a.rip && a.rip !== 'none' ? '⟨ripped⟩' : '⟨unripped⟩', a.barcode || '', SHELF_NAME(a), (a.box || []).map(b => b.title), a.genre, a.year, a.desc, a.catalog, a.tracktext, a.credits, a.ocr, svcTokens(a)]
+    a._s = [a.id, (window.ROSETTES || {})[a.id] ? 'rosette penguin guide' : '', (window.GRAMMYS || {})[a.id] ? 'grammy award' : '', (window.GRAMOPHONES || {})[a.id] ? 'gramophone award' : '', (window.PENGUIN1000 || {})[a.id] ? 'penguin 1000 finest' : '', (window.DIAPASON || {})[a.id] ? 'diapason d\'or d\u2019or golden tuning fork' : '', (window.CLAUDE_PICKS || {})[a.id] ? '⟨claude⟩ claude\'s pick' : '', a.title, a.composers, a.performers, a.instruments, a.label, a.shelf, a.rip && a.rip !== 'none' ? '⟨ripped⟩' : '⟨unripped⟩', a.barcode || '', SHELF_NAME(a), (a.box || []).map(b => b.title), a.genre, a.year, a.desc, a.catalog, a.tracktext, a.credits, a.ocr, svcTokens(a)]
       .flat().join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
   }
 
@@ -593,7 +607,16 @@ ol.box li { display: flex; gap: 10px; padding: 3px 0; border-bottom: 1px solid v
   // Grammy Awards
   const GR = window.GRAMMYS || {};
   const gram = a => GR[a.id] ? '<span class="gram" title="Contains a Grammy Award-winning recording"></span>' : '';
-  const badges = a => (RO[a.id] || GR[a.id] || GM[a.id] || P1[a.id] || DI[a.id]) ? `<span class="badges">${rose(a)}${p1k(a)}${dia(a)}${gram(a)}${gmo(a)}</span>` : '';
+  const CP = window.CLAUDE_PICKS || {};
+  const cpk = a => CP[a.id] ? `<span class="cpk" title="Claude’s pick: one of the 100 albums to keep"></span>` : '';
+  function cpkBlock(a) {
+    const p = CP[a.id];
+    if (!p) return '';
+    return `<div class="cpick"><img src="claude.svg" alt="Claude" width="30" height="30"><div><b>Claude’s pick · one of 100 to keep</b>
+      <p><span class="r-cat">${esc(p.cat)}</span><br>${esc(p.note)}</p>
+      <p class="r-src">If the collection were cut to 100 albums, this one stays. Search “top100” to see all 100.</p></div></div>`;
+  }
+  const badges = a => (CP[a.id] || RO[a.id] || GR[a.id] || GM[a.id] || P1[a.id] || DI[a.id]) ? `<span class="badges">${cpk(a)}${rose(a)}${p1k(a)}${dia(a)}${gram(a)}${gmo(a)}</span>` : '';
   function gramBlock(a) {
     const L = GR[a.id];
     if (!L) return '';
@@ -773,6 +796,7 @@ ol.box li { display: flex; gap: 10px; padding: 3px 0; border-bottom: 1px solid v
       ${svcRow(cur)}
       ${cur.server && window.MUSIC_SERVER ? `<p><a class="play-own" href="${window.MUSIC_SERVER.replace(/\/$/, '')}/app/#/album/${encodeURIComponent(cur.server)}" target="_blank" rel="noopener">▶ Play on my server</a></p>`
         : cur.rip && cur.rip !== 'none' ? `<p class="hint">${RIP[cur.rip]}</p>` : ''}
+      ${cpkBlock(cur)}
       ${roseBlock(cur)}
       ${gramBlock(cur)}
       ${gmoBlock(cur)}
