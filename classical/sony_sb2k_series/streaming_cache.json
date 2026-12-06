@@ -1,0 +1,673 @@
+{
+ "SB2K 53240": {
+  "upc": [
+   "074645324029",
+   "5099705324028"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 53243": {
+  "upc": [
+   "074645324326",
+   "5099705324325"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 53246": {
+  "upc": [],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 53249": {
+  "upc": [
+   "074645324920",
+   "5099705324929"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 53252": {
+  "upc": [
+   "074645325224",
+   "5099705325223"
+  ],
+  "apple": {
+   "id": 363619358,
+   "name": "Verdi: Requiem - Rossini: Stabat Mater",
+   "artist": "The Philadelphia Orchestra, Eugene Ormandy, George London, Martina Arroyo, Tito del Bianco, Westminster Choir, Lucine Amara, Abraham Kaplan, Camerata Singers, Justino Diaz, Richard Tucker, Beverly Wolff, Thomas Schippers, Maureen Forrester & New York Philharmonic",
+   "tracks": 25,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_l_FNQNIyumESOm3v4XSFg_JEnJX-Auz2c"
+ },
+ "SB2K 53519": {
+  "upc": [
+   "074645351926",
+   "5099705351925"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 53522": {
+  "upc": [
+   "5099705352229"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 53525": {
+  "upc": [
+   "074645352527",
+   "5099705352526"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 53528": {
+  "upc": [
+   "074645352824",
+   "5099705352823"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 53531": {
+  "upc": [
+   "5099705353127"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 60095": {
+  "upc": [],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 60100": {
+  "upc": [
+   "074646010020"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 60115": {
+  "upc": [
+   "074646011522",
+   "5099706011521"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 60364": {
+  "upc": [
+   "5099706036425"
+  ],
+  "apple": {
+   "id": 1308831475,
+   "name": "Authentic Renaissance and Baroque Organs",
+   "artist": "Gustav Leonhardt",
+   "tracks": 33,
+   "match": "upc"
+  },
+  "ytm": "OLAK5uy_niKNGbXVvB7715zZB3w1GEPo-yjFRXnec"
+ },
+ "SB2K 60375": {
+  "upc": [
+   "5099706037521"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 60381": {
+  "upc": [
+   "5099706038122"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 60708": {
+  "upc": [
+   "5099706070825"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 60714": {
+  "upc": [
+   "5099706071426"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 60718": {
+  "upc": [
+   "5099706071822"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 60872": {
+  "upc": [
+   "5099706087226"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 60875": {
+  "upc": [
+   "5099706087526"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 60880": {
+  "upc": [
+   "5099706088028"
+  ],
+  "apple": {
+   "id": 401544036,
+   "name": "Bach: Six Suites for Violoncello, BWV 1007-1012",
+   "artist": "Anner Bylsma",
+   "tracks": 36,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": null
+ },
+ "SB2K 60883": {
+  "upc": [
+   "5099706088325"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 60886": {
+  "upc": [
+   "5099706088622"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 61780": {
+  "upc": [
+   "5099706178026"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 61789": {
+  "upc": [
+   "5099706178927"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 61792": {
+  "upc": [
+   "5099706179221"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 62406": {
+  "upc": [
+   "5099706240624"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 62409": {
+  "upc": [
+   "074646240922",
+   "5099706240921"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 62472": {
+  "upc": [
+   "074646247228"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 62942": {
+  "upc": [
+   "074646294222",
+   "5099706294221"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 62946": {
+  "upc": [
+   "074646294628",
+   "5099706294627"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 62949": {
+  "upc": [
+   "074646294925",
+   "5099706294924"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 63001": {
+  "upc": [
+   "5099706300120"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 63182": {
+  "upc": [
+   "5099706318224"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 63185": {
+  "upc": [
+   "074646318522",
+   "5099706318521"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 63190": {
+  "upc": [
+   "074646319024",
+   "5099706319023"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 63191": {
+  "upc": [
+   "074646319123"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 63231": {
+  "upc": [
+   "074646323120",
+   "5099706323129"
+  ],
+  "apple": {
+   "id": 401468611,
+   "name": "Essential Classics Take 2: Bach Keyboard Album",
+   "artist": "Charles Rosen & Rosalyn Tureck",
+   "tracks": 53,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B073J9ZB6T"
+  },
+  "ytm": "OLAK5uy_lKa4atWBSJpIwsoLrSxQ9ps5FDE7QsSmA"
+ },
+ "SB2K 63234": {
+  "upc": [
+   "074646323427",
+   "5099706323426"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 63237": {
+  "upc": [
+   "5099706323723"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 63240": {
+  "upc": [
+   "074646324028"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 63244": {
+  "upc": [
+   "074646324424",
+   "5099706324423"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 63247": {
+  "upc": [
+   "5099706324720"
+  ],
+  "apple": {
+   "id": 1768782462,
+   "name": "Elgar: Cello Concerto, Enigma Variations, Pomp and Circumstance",
+   "artist": "Eugene Ormandy, The Philadelphia Orchestra, Pinchas Zukerman, Philharmonia Orchestra & London Philharmonic Orchestra",
+   "tracks": 28,
+   "match": "upc"
+  },
+  "albumlink": {},
+  "ytm": "OLAK5uy_kv78jQ5-3LQxzidm8GfWt8U2-vLQ1beSs"
+ },
+ "SB2K 63251": {
+  "upc": [],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 63254": {
+  "upc": [
+   "074646325421"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 63257": {
+  "upc": [
+   "074646325728",
+   "5099706325727"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 63260": {
+  "upc": [
+   "074646326022"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 63266": {
+  "upc": [
+   "074646326626",
+   "5099706326625"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 63269": {
+  "upc": [
+   "074646326923"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 63272": {
+  "upc": [],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 63275": {
+  "upc": [
+   "074646327524"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 63278": {
+  "upc": [
+   "074646327821"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 63281": {
+  "upc": [
+   "074646328125"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 63284": {
+  "upc": [
+   "074646328422"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 63287": {
+  "upc": [
+   "074646328729",
+   "5099706328728"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 63290": {
+  "upc": [],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 64343": {
+  "upc": [
+   "5099706434320"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 64345": {
+  "upc": [
+   "5099706434528"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 64346": {
+  "upc": [
+   "5099706434627"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 64349": {
+  "upc": [
+   "5099706434924"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 64350": {
+  "upc": [
+   "5099706435020"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 64371": {
+  "upc": [
+   "5099706437123"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 64391": {
+  "upc": [
+   "5099706439127"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 66277": {
+  "upc": [
+   "5099706627722"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 87742": {
+  "upc": [
+   "5099708774226"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 87743": {
+  "upc": [
+   "5099708774325"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 87947": {
+  "upc": [
+   "5099708794729"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 87951": {
+  "upc": [
+   "5099708795122"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 89735": {
+  "upc": [
+   "5099704659220",
+   "5099708973520"
+  ],
+  "apple": {
+   "id": 1308575495,
+   "name": "Tchaikovsky: Swan Lake",
+   "artist": "Michael Tilson Thomas",
+   "tracks": 51,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B07T8Q7CTH"
+  },
+  "ytm": "OLAK5uy_mpEDDYFW47chtPYRJSAV-eLNNpp4al4Hc"
+ },
+ "SB2K 89778": {
+  "upc": [
+   "5099708977825"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 89784": {
+  "upc": [
+   "5099708978426"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 89785": {
+  "upc": [
+   "5099708978525"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 89786": {
+  "upc": [
+   "5099708978624"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 89893": {
+  "upc": [
+   "5099708989323"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 89905": {
+  "upc": [
+   "5099708990527"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 89976": {
+  "upc": [
+   "5099708997625"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 89977": {
+  "upc": [
+   "5099708997724"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB2K 89978": {
+  "upc": [
+   "5099708997823"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB3K 48397": {
+  "upc": [
+   "5099704654928",
+   "5099704765822",
+   "5099704816524",
+   "5099704839721"
+  ],
+  "apple": {
+   "id": 500191479,
+   "name": "Beethoven: Piano Concerto Nos. 1 & 3",
+   "artist": "Leon Fleisher, The Cleveland Orchestra & George Szell",
+   "tracks": 6,
+   "match": "upc"
+  },
+  "albumlink": {
+   "amazonMusic": "https://music.amazon.com/albums/B007NPUWS0"
+  },
+  "ytm": "OLAK5uy_nn9egBIGyS6vDK6tHz37CrW6g1rILGe94"
+ },
+ "SB3K 48398": {
+  "upc": [
+   "5099704839820"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB3K 64044": {
+  "upc": [
+   "5099706232827",
+   "5099706404422"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB3K 87746": {
+  "upc": [
+   "5099708774622"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB3K 87747": {
+  "upc": [
+   "5099708774721"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB3K 89974": {
+  "upc": [
+   "5099708997427"
+  ],
+  "apple": null,
+  "ytm": null
+ },
+ "SB3K 89975": {
+  "upc": [
+   "5099708997526"
+  ],
+  "apple": null,
+  "ytm": null
+ }
+}

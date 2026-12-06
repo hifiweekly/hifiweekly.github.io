@@ -316,6 +316,21 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 .diapason p { margin: 5px 0 0; }
 .diapason .r-cat { color: var(--muted); font-size: 12px; }
 .diapason .r-src { font-size: 11.5px; color: var(--muted); }
+/* Wiener Philharmoniker 175th Anniversary Edition: slate-navy ribbon (the box's colour) with the gold WPh emblem */
+.badges .wph { width: 22px; height: 36px; display: block; clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 78%, 0 100%);
+  background: url(../wph175.svg) 50% 3px / 14px auto no-repeat,
+  linear-gradient(90deg, #d9b24a 0 2px, transparent 2px calc(100% - 2px), #d9b24a calc(100% - 2px)),
+  linear-gradient(90deg, rgb(0 0 0 / .3), transparent 30%, transparent 70%, rgb(0 0 0 / .3)), #262d3d; }
+.wph175 { display: flex; gap: 12px; align-items: flex-start; background: var(--bg); border: 1px solid var(--line); border-radius: 10px;
+  padding: 10px 12px; margin: 0 0 16px; font-size: 13px; line-height: 1.45; overflow: hidden; }
+.wph175 img { flex: none; box-sizing: border-box; width: 34px; height: 52px; margin: -11px 0 0; padding: 5px 6px 15px; object-fit: contain;
+  clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
+  background: linear-gradient(90deg, #d9b24a 0 2.5px, transparent 2.5px calc(100% - 2.5px), #d9b24a calc(100% - 2.5px)),
+  linear-gradient(90deg, rgb(0 0 0 / .3), transparent 30%, transparent 70%, rgb(0 0 0 / .3)), #262d3d; }
+.wph175 b { font-size: 13.5px; }
+.wph175 p { margin: 5px 0 0; }
+.wph175 .r-cat { color: var(--muted); font-size: 12px; }
+.wph175 .r-src { font-size: 11.5px; color: var(--muted); }
 /* same ribbon for the award boxes in the popup: hangs from the top edge of the box */
 .rosette img, .grammy img, .gramo img { box-sizing: border-box; width: 34px; height: 52px; margin: -11px 0 0; padding: 6px 6px 24px;
   object-fit: contain; border-radius: 0; clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
@@ -444,6 +459,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 <script src="gramophones.js"></script>
 <script src="penguin1000.js"></script>
 <script src="diapason.js"></script>
+<script src="wph175.js"></script>
 <script src="../cross_data.js"></script>
 <script src="../cross.js"></script>
 <script>
@@ -460,7 +476,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
   const SVC_TERM = { youtube: '⟨ytm⟩', ytm: '⟨ytm⟩', apple: '⟨apple⟩', amazon: '⟨amazon⟩', spotify: '⟨spotify⟩' };
   const svcTokens = a => Object.keys((window.STREAMING || {})[a.id] || {}).filter(k => ['spotify', 'apple', 'ytm', 'amazon'].includes(k)).map(k => '⟨' + k + '⟩');
   for (const a of A) {
-    a._s = [a.id, (window.ROSETTES || {})[a.id] ? 'rosette penguin guide' : '', (window.GRAMMYS || {})[a.id] ? 'grammy award' : '', (window.GRAMOPHONES || {})[a.id] ? 'gramophone award' : '', (window.PENGUIN1000 || {})[a.id] ? 'penguin 1000 finest' : '', (window.DIAPASON || {})[a.id] ? 'diapason d\'or d\u2019or golden tuning fork' : '', a.title, a.composers, a.performers, a.instruments, a.label, a.genre, a.year, a.desc, a.catalog, a.tracktext, a.credits, a.ocr, svcTokens(a)]
+    a._s = [a.id, (window.ROSETTES || {})[a.id] ? 'rosette penguin guide' : '', (window.GRAMMYS || {})[a.id] ? 'grammy award' : '', (window.GRAMOPHONES || {})[a.id] ? 'gramophone award' : '', (window.PENGUIN1000 || {})[a.id] ? 'penguin 1000 finest' : '', (window.DIAPASON || {})[a.id] ? 'diapason d\'or d\u2019or golden tuning fork' : '', (window.WPH175 || {})[a.id] ? 'wiener philharmoniker 175 175th anniversary edition vienna philharmonic' : '', a.title, a.composers, a.performers, a.instruments, a.label, a.genre, a.year, a.desc, a.catalog, a.tracktext, a.credits, a.ocr, svcTokens(a)]
       .flat().join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
   }
 
@@ -529,10 +545,20 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
       <p><span class="r-cat">${esc(r.award)}${r.date ? ', ' + esc(r.date) : ''}${r.part ? ' · partly on this set' : ''}</span><br>${esc(r.rec)}${!r.date && r.ed ? `<br><span class="r-cat">Awarded edition: ${esc(r.ed)}</span>` : ''}</p>`).join('')}
       <p class="r-src">${L.every(r => r.part) ? 'This set includes part of the award-winning release.' : `This set contains the award-winning recording${L.length > 1 ? 's' : ''}.`} Awarded by the French magazine <i>Diapason</i>.</p></div></div>`;
   }
+  // Wiener Philharmoniker 175th Anniversary Edition
+  const WP = window.WPH175 || {};
+  const wph = a => WP[a.id] ? `<span class="wph" title="Recording also in the Wiener Philharmoniker 175th Anniversary Edition"></span>` : '';
+  function wphBlock(a) {
+    const L = WP[a.id];
+    if (!L) return '';
+    return `<div class="wph175"><img src="../wph175.svg" alt="Wiener Philharmoniker 175" width="30" height="40"><div><b>Wiener Philharmoniker · 175th Anniversary Edition</b>${L.map(r => `
+      <p><span class="r-cat">${esc(r.cd)} of the box${r.part ? ' · partly on this set' : ''}</span><br>${esc(r.rec)}</p>`).join('')}
+      <p class="r-src">${L.every(r => r.part) ? 'This set includes a recording' : 'This set holds the recordings'} chosen for the orchestra’s 175th-anniversary box (Deutsche Grammophon 479 7090, 2017; 44 CDs and a DVD).</p></div></div>`;
+  }
   // Grammy Awards
   const GR = window.GRAMMYS || {};
   const gram = a => GR[a.id] ? '<span class="gram" title="Contains a Grammy Award-winning recording"></span>' : '';
-  const badges = a => (RO[a.id] || GR[a.id] || GM[a.id] || P1[a.id] || DI[a.id]) ? `<span class="badges">${rose(a)}${p1k(a)}${dia(a)}${gram(a)}${gmo(a)}</span>` : '';
+  const badges = a => (RO[a.id] || GR[a.id] || GM[a.id] || P1[a.id] || DI[a.id] || WP[a.id]) ? `<span class="badges">${rose(a)}${p1k(a)}${dia(a)}${wph(a)}${gram(a)}${gmo(a)}</span>` : '';
   function gramBlock(a) {
     const L = GR[a.id];
     if (!L) return '';
@@ -689,6 +715,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
       ${gmoBlock(cur)}
       ${p1kBlock(cur)}
       ${diaBlock(cur)}
+      ${wphBlock(cur)}
       <p class="desc">${cur.pg ? `<span class="pg" title="Back cover carries a PG ${cur.pg} mark">PG ${cur.pg}</span> ` : ''}${esc(cur.desc)}</p>
       <h5 class="sec">Track list <small>from Deutsche Grammophon</small></h5>
       ${trackList(cur)}
