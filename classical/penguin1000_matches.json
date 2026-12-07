@@ -2251,5 +2251,65 @@
   "disc": "Decca (ADD) 478 1720 (3)",
   "perf": "Gueden, Danco, Della Casa, Dickie, Poell, Corena, Siepi, V. State Op. Ch., VPO, Kleiber",
   "quote": "Suzanne Danco and Della Casa are both at their finest."
+ },
+ {
+  "site": "dgg_virtuoso_series",
+  "id": "478 3351",
+  "part": true,
+  "comp": "Max Bruch",
+  "works": "Violin Concerto 1 in G min., Op. 26; Scottish Fantasy, Op. 46",
+  "disc": "Decca (ADD) 460 976-2",
+  "perf": "Chung, RPO, Kempe – MENDELSSOHN: Violin Concerto",
+  "quote": "Kyung-Wha Chung goes straight to the heart of Bruch’s G minor Concerto and couples it, not only with the composer’s other hit concertante work, the delightful Scottish Fantasy, but also with an equally sympathetic performance of Mendelssohn’s E minor Concerto."
+ },
+ {
+  "site": "dgg_virtuoso_series",
+  "id": "478 3621",
+  "part": false,
+  "comp": "Wolfgang Amadeus Mozart",
+  "works": "Symphonies 40; 41 (Jupiter)",
+  "disc": "DG 478 3621",
+  "perf": "VPO, Bernstein",
+  "quote": "Bernstein’s electrifying account of No. 40 is keenly dramatic, individual and stylish, with the finale delightfully airy and fresh. If anything, the Jupiter is even finer."
+ },
+ {
+  "site": "dgg_virtuoso_series",
+  "id": "478 4218",
+  "part": false,
+  "comp": "Johannes Brahms",
+  "works": "Symphonies 1–4",
+  "disc": "DG Virtuoso (ADD) 478 4218 (1&3); 478 4219 (2&4)",
+  "perf": "BPO, Karajan",
+  "quote": "Karajan’s set dates from the late 1970s and is unsurpassed among modern recordings."
+ },
+ {
+  "site": "dgg_virtuoso_series",
+  "id": "478 4219",
+  "part": false,
+  "comp": "Johannes Brahms",
+  "works": "Symphonies 1–4",
+  "disc": "DG Virtuoso (ADD) 478 4218 (1&3); 478 4219 (2&4)",
+  "perf": "BPO, Karajan",
+  "quote": "Karajan’s set dates from the late 1970s and is unsurpassed among modern recordings."
+ },
+ {
+  "site": "dgg_virtuoso_series",
+  "id": "478 5153",
+  "part": false,
+  "comp": "Ludwig van Beethoven",
+  "works": "Piano Trios: 4 in B flat, Op. 11; 5 in D (Ghost), Op. 70/1; 7 in B flat (Archduke), Op. 97",
+  "disc": "Ph. (ADD) 464 683-2",
+  "perf": "Beaux Arts Trio",
+  "quote": "The Beaux Arts Trio are on top form here and the recording has been given a pleasing bloom by the CD transfers."
+ },
+ {
+  "site": "dgg_virtuoso_series",
+  "id": "478 6404",
+  "part": true,
+  "comp": "Wolfgang Amadeus Mozart",
+  "works": "Die Zauberflöte (CD version)",
+  "disc": "DG 477 5789 (2)",
+  "perf": "Röschmann, Miklósa, Strehl, Pape, Müller-Brachmann, Kleiter, Azesberger, Zeppenfeld, Arnold Schoenberg Ch., Mahler CO, Abbado",
+  "quote": "As DG’s wording on the box makes clear, this is Abbado’s very first Magic Flute on record and indeed – as they claim – it is a triumphant success."
  }
 ]

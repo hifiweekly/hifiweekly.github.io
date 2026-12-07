@@ -340,5 +340,37 @@
   "rec": "Fleisher, Szell – Brahms: Piano Concerto 1; Beethoven: Piano Concerto 2",
   "part": true,
   "ed": "Les Indispensables de Diapason no. 609, 2011"
+ },
+ {
+  "site": "dgg_virtuoso_series",
+  "id": "478 3350",
+  "award": "Diapason d'Or",
+  "rec": "Kovacevich – Beethoven: Piano Concertos, Diabelli, Sonatas",
+  "ed": "Decca, 2005",
+  "part": true
+ },
+ {
+  "site": "dgg_virtuoso_series",
+  "id": "478 4225",
+  "award": "Diapason d'Or",
+  "rec": "Kovacevich – Beethoven: Piano Concertos, Diabelli, Sonatas",
+  "ed": "Decca, 2005",
+  "part": true
+ },
+ {
+  "site": "dgg_virtuoso_series",
+  "id": "478 4027",
+  "award": "Diapason d'Or",
+  "rec": "Kovacevich – Beethoven: Piano Concertos, Diabelli, Sonatas",
+  "ed": "Decca, 2005",
+  "part": true
+ },
+ {
+  "site": "dgg_virtuoso_series",
+  "id": "478 5695",
+  "award": "Diapason d'Or",
+  "rec": "Kempff – Beethoven: The Piano Sonatas",
+  "ed": "Deutsche Grammophon, 1995",
+  "part": true
  }
 ]
