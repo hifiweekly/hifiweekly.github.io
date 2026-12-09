@@ -935,6 +935,162 @@ window.ALBUMS = [
   "country": ""
  },
  {
+  "id": "470 942-2",
+  "file": "470942-2",
+  "title": "Complete Symphonies · Haydn Variations · Overtures",
+  "composers": [
+   "Johannes Brahms"
+  ],
+  "performers": [
+   "Philadelphia Orchestra",
+   "Riccardo Muti"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Philips",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Brahms: Symphony No.1 in C minor, Op.68",
+      "tracks": [
+       [
+        1,
+        "1. Un poco sostenuto - Allegro - Meno allegro"
+       ],
+       [
+        2,
+        "2. Andante sostenuto"
+       ],
+       [
+        3,
+        "3. Un poco allegretto e grazioso"
+       ],
+       [
+        4,
+        "4. Adagio - Piu andante - Allegro non troppo, ma con brio - Piu allegro"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Brahms: Variations on a Theme by Haydn, Op.56a",
+      "tracks": [],
+      "range": "5"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Brahms: Symphony No.2 in D major, Op.73",
+      "tracks": [
+       [
+        1,
+        "1. Allegro non troppo"
+       ],
+       [
+        2,
+        "2. Adagio non troppo - L'istesso tempo, ma grazioso"
+       ],
+       [
+        3,
+        "3. Allegretto grazioso (Quasi andantino) - Presto ma non assai"
+       ],
+       [
+        4,
+        "4. Allegro con spirito"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Brahms: Academic Festival Overture, Op.80",
+      "tracks": [],
+      "range": "5"
+     },
+     {
+      "title": "Brahms: Tragic Overture, Op.81",
+      "tracks": [],
+      "range": "6"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Brahms: Symphony No.3 in F major, Op.90",
+      "tracks": [
+       [
+        1,
+        "1. Allegro con brio - Un poco sostenuto - Tempo I"
+       ],
+       [
+        2,
+        "2. Andante"
+       ],
+       [
+        3,
+        "3. Poco allegretto"
+       ],
+       [
+        4,
+        "4. Allegro"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Brahms: Symphony No.4 in E minor, Op.98",
+      "tracks": [
+       [
+        5,
+        "1. Allegro non troppo"
+       ],
+       [
+        6,
+        "2. Andante moderato"
+       ],
+       [
+        7,
+        "3. Allegro giocoso - Poco meno presto - Tempo I"
+       ],
+       [
+        8,
+        "4. Allegro energico e passionato - Più allegro"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Philadelphia Orchestra",
+   "Riccardo Muti"
+  ],
+  "tracktext": "Symphonies Nos. 1–4 Variations on a Theme by Haydn Academic Festival Overture Tragic Overture Brahms: Symphony No.1 in C minor, Op.68 1. Un poco sostenuto - Allegro - Meno allegro 2. Andante sostenuto 3. Un poco allegretto e grazioso 4. Adagio - Piu andante - Allegro non troppo, ma con brio - Piu allegro Brahms: Variations on a Theme by Haydn, Op.56a  Brahms: Symphony No.2 in D major, Op.73 1. Allegro non troppo 2. Adagio non troppo - L'istesso tempo, ma grazioso 3. Allegretto grazioso (Quasi andantino) - Presto ma non assai 4. Allegro con spirito Brahms: Academic Festival Overture, Op.80  Brahms: Tragic Overture, Op.81  Brahms: Symphony No.3 in F major, Op.90 1. Allegro con brio - Un poco sostenuto - Tempo I 2. Andante 3. Poco allegretto 4. Allegro Brahms: Symphony No.4 in E minor, Op.98 1. Allegro non troppo 2. Andante moderato 3. Allegro giocoso - Poco meno presto - Tempo I 4. Allegro energico e passionato - Più allegro",
+  "year": 2002,
+  "yearInferred": true,
+  "recorded": "1988–1989",
+  "sound": "DDD",
+  "desc": "Brahms: Symphonies Nos. 1–4 · Variations on a Theme by Haydn · Academic Festival Overture · Tragic Overture — Philadelphia Orchestra, Riccardo Muti. 3 CDs, Philips.",
+  "back": true,
+  "ocr": "",
+  "catalog": [
+   "470 942-2",
+   "EAN 0028947094227"
+  ],
+  "discogs": [],
+  "dg": "",
+  "country": ""
+ },
+ {
   "id": "470 946-2",
   "file": "470946-2",
   "title": "Symphonies Nos. 1–5",
@@ -1271,6 +1427,280 @@ window.ALBUMS = [
   ],
   "discogs": [],
   "dg": "https://www.deutschegrammophon.com/en/catalogue/products/wagner-tannhaeuser-gerdes-10435",
+  "country": ""
+ },
+ {
+  "id": "471 750-2",
+  "file": "471750-2",
+  "title": "Carmen",
+  "composers": [
+   "Georges Bizet"
+  ],
+  "performers": [
+   "Marilyn Horne",
+   "James McCracken",
+   "Adriana Maliponte",
+   "Tom Krause",
+   "Manhattan Opera Chorus",
+   "Metropolitan Opera Orchestra",
+   "Leonard Bernstein"
+  ],
+  "instruments": [
+   "Voice",
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Opera",
+  "label": "Deutsche Grammophon",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Bizet: Carmen – Prélude",
+      "tracks": [],
+      "range": "1"
+     },
+     {
+      "title": "Act 1",
+      "tracks": [
+       [
+        2,
+        "Scene & Chorus. Sur la place chacun passe"
+       ],
+       [
+        3,
+        "Chorus of Street-Boys. Avec la garde montante"
+       ],
+       [
+        4,
+        "Dialogue. Dites-moi, brigadier"
+       ],
+       [
+        5,
+        "Voici la cloche qui sonne... La cloche a sonné"
+       ],
+       [
+        6,
+        "Chorus. Mais nous ne voyons pas la Carmencita"
+       ],
+       [
+        7,
+        "Habanera. L'amour est un oiseau rebelle"
+       ],
+       [
+        8,
+        "Carmen, sur tes pas"
+       ],
+       [
+        9,
+        "Monsieur le brigadier?... Duet. Parle-moi de ma mère!"
+       ],
+       [
+        10,
+        "Dialogue. Attends un peu maintenant"
+       ],
+       [
+        11,
+        "Eh bien! Qu'est-ce qui arrive?... Au secours!"
+       ],
+       [
+        12,
+        "Eh bien, brigadier? … Tra la la la ..."
+       ],
+       [
+        13,
+        "Seguidilla. Près des remparts de Séville"
+       ],
+       [
+        14,
+        "Le lieutenant! Prenez garde!"
+       ]
+      ],
+      "range": "2–14"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Act 2",
+      "tracks": [
+       [
+        1,
+        "Entracte (Les dragons d'Alcala)"
+       ],
+       [
+        2,
+        "Chanson bohème. Les tringles des sistres tintaient"
+       ],
+       [
+        3,
+        "Dialogue. Mon Dieu, messieurs, il commence à se faire tard"
+       ],
+       [
+        4,
+        "Vivat le toréro!"
+       ],
+       [
+        5,
+        "Toreador's Song. Votre toast, je peux vous le rendre"
+       ],
+       [
+        6,
+        "Dialogue. Dis-moi ton nom"
+       ],
+       [
+        7,
+        "Toréador, en garde"
+       ],
+       [
+        8,
+        "Dialogue. Eh bien, les nouvelles?"
+       ],
+       [
+        9,
+        "Nous avons en tête une affaire"
+       ],
+       [
+        10,
+        "Halte-là! Qui va là?"
+       ],
+       [
+        11,
+        "Je vais danser en votre honneur"
+       ],
+       [
+        12,
+        "La fleur que tu m'avais jetée \"Flower Song\""
+       ],
+       [
+        13,
+        "Non, tu ne m'aimes pas!"
+       ],
+       [
+        14,
+        "Holà! Carmen! Holà!"
+       ]
+      ],
+      "range": "1–14"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Act 3",
+      "tracks": [
+       [
+        1,
+        "Entracte (Intermezzo)"
+       ],
+       [
+        2,
+        "Sextet & Chorus. Écoute, compagnons, écoute"
+       ],
+       [
+        3,
+        "Dialogue. Voyons, Carmen ... faisons la paix"
+       ],
+       [
+        4,
+        "Trio. Mêlons! Coupons!"
+       ],
+       [
+        5,
+        "Carreau, pique ... La mort! ... En vain, pour éviter les réponses amères"
+       ],
+       [
+        6,
+        "Parlez encore, parlez, mes belles"
+       ],
+       [
+        7,
+        "Dialogue. Holà, les belles!"
+       ],
+       [
+        8,
+        "Ensemble. Quant au douanier, c'est notre affaire!"
+       ],
+       [
+        9,
+        "Je dis que rien ne m'épouvante \"Micaëla's Aria\""
+       ],
+       [
+        10,
+        "Duet. Je suis Escamillo"
+       ],
+       [
+        11,
+        "Holà, holà José!"
+       ],
+       [
+        12,
+        "Moi? Je viens te chercher"
+       ],
+       [
+        13,
+        "Entracte (Aragonaise)"
+       ]
+      ],
+      "range": "1–13"
+     },
+     {
+      "title": "Act 4",
+      "tracks": [
+       [
+        14,
+        "Duet & Final Chorus. C'est toi!"
+       ],
+       [
+        15,
+        "March & Chorus. Les voici!"
+       ],
+       [
+        16,
+        "Si tu m'aimes, Carmen"
+       ],
+       [
+        17,
+        "Carmen, un bon conseil"
+       ],
+       [
+        18,
+        "Duet & Final Chorus. C'est toi!"
+       ]
+      ],
+      "range": "14–18"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Marilyn Horne",
+   "James McCracken",
+   "Adriana Maliponte",
+   "Tom Krause",
+   "Manhattan Opera Chorus",
+   "Metropolitan Opera Orchestra",
+   "Leonard Bernstein"
+  ],
+  "tracktext": "Carmen Bizet: Carmen – Prélude  Act 1 Scene & Chorus. Sur la place chacun passe Chorus of Street-Boys. Avec la garde montante Dialogue. Dites-moi, brigadier Voici la cloche qui sonne... La cloche a sonné Chorus. Mais nous ne voyons pas la Carmencita Habanera. L'amour est un oiseau rebelle Carmen, sur tes pas Monsieur le brigadier?... Duet. Parle-moi de ma mère! Dialogue. Attends un peu maintenant Eh bien! Qu'est-ce qui arrive?... Au secours! Eh bien, brigadier? … Tra la la la ... Seguidilla. Près des remparts de Séville Le lieutenant! Prenez garde! Act 2 Entracte (Les dragons d'Alcala) Chanson bohème. Les tringles des sistres tintaient Dialogue. Mon Dieu, messieurs, il commence à se faire tard Vivat le toréro! Toreador's Song. Votre toast, je peux vous le rendre Dialogue. Dis-moi ton nom Toréador, en garde Dialogue. Eh bien, les nouvelles? Nous avons en tête une affaire Halte-là! Qui va là? Je vais danser en votre honneur La fleur que tu m'avais jetée \"Flower Song\" Non, tu ne m'aimes pas! Holà! Carmen! Holà! Act 3 Entracte (Intermezzo) Sextet & Chorus. Écoute, compagnons, écoute Dialogue. Voyons, Carmen ... faisons la paix Trio. Mêlons! Coupons! Carreau, pique ... La mort! ... En vain, pour éviter les réponses amères Parlez encore, parlez, mes belles Dialogue. Holà, les belles! Ensemble. Quant au douanier, c'est notre affaire! Je dis que rien ne m'épouvante \"Micaëla's Aria\" Duet. Je suis Escamillo Holà, holà José! Moi? Je viens te chercher Entracte (Aragonaise) Act 4 Duet & Final Chorus. C'est toi! March & Chorus. Les voici! Si tu m'aimes, Carmen Carmen, un bon conseil Duet & Final Chorus. C'est toi!",
+  "year": 2002,
+  "yearInferred": true,
+  "recorded": "1973",
+  "sound": "ADD",
+  "desc": "Bizet: Carmen — Marilyn Horne, James McCracken, Adriana Maliponte, Tom Krause. 3 CDs, Deutsche Grammophon.",
+  "back": false,
+  "ocr": "",
+  "catalog": [
+   "471 750-2",
+   "EAN 0028947175025"
+  ],
+  "discogs": [],
+  "dg": "",
   "country": ""
  },
  {
@@ -2209,6 +2639,161 @@ window.ALBUMS = [
   "country": ""
  },
  {
+  "id": "473 267-2",
+  "file": "473267-2",
+  "title": "Complete Concertos · Overtures",
+  "composers": [
+   "Johannes Brahms"
+  ],
+  "performers": [
+   "Alfred Brendel",
+   "Henryk Szeryng",
+   "János Starker",
+   "Royal Concertgebouw Orchestra",
+   "Bernard Haitink",
+   "Hans Schmidt-Isserstedt"
+  ],
+  "instruments": [
+   "Piano",
+   "Violin",
+   "Cello",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "label": "Philips",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Brahms: Piano Concerto No.1 in D minor, Op.15",
+      "tracks": [
+       [
+        1,
+        "1. Maestoso - Poco più moderato"
+       ],
+       [
+        2,
+        "2. Adagio"
+       ],
+       [
+        3,
+        "3. Rondo. Allegro non troppo"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Brahms: Variations on a Theme by Haydn, Op.56a",
+      "tracks": [],
+      "range": "4"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Brahms: Piano Concerto No.2 in B-flat, Op.83",
+      "tracks": [
+       [
+        1,
+        "1. Allegro non troppo"
+       ],
+       [
+        2,
+        "2. Allegro appassionato"
+       ],
+       [
+        3,
+        "3. Andante - Più adagio"
+       ],
+       [
+        4,
+        "4. Allegretto grazioso - Un poco più presto"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Brahms: Tragic Overture, Op.81",
+      "tracks": [],
+      "range": "5"
+     },
+     {
+      "title": "Brahms: Academic Festival Overture, Op.80",
+      "tracks": [],
+      "range": "6"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Brahms: Violin Concerto in D major, Op.77",
+      "tracks": [
+       [
+        1,
+        "1. Allegro non troppo"
+       ],
+       [
+        2,
+        "2. Adagio"
+       ],
+       [
+        3,
+        "3. Allegro giocoso, ma non troppo vivace - Poco più presto"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Brahms: Violin & Cello Concerto in A minor, Op.102",
+      "tracks": [
+       [
+        4,
+        "1. Allegro"
+       ],
+       [
+        5,
+        "2. Andante"
+       ],
+       [
+        6,
+        "3. Vivace non troppo - Poco meno allegro - Tempo I"
+       ]
+      ],
+      "range": "4–6"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Alfred Brendel",
+   "Henryk Szeryng",
+   "János Starker",
+   "Royal Concertgebouw Orchestra",
+   "Bernard Haitink",
+   "Hans Schmidt-Isserstedt"
+  ],
+  "tracktext": "Piano Concertos Nos. 1 & 2 Violin Concerto Double Concerto Haydn Variations Tragic Overture Academic Festival Overture Brahms: Piano Concerto No.1 in D minor, Op.15 1. Maestoso - Poco più moderato 2. Adagio 3. Rondo. Allegro non troppo Brahms: Variations on a Theme by Haydn, Op.56a  Brahms: Piano Concerto No.2 in B-flat, Op.83 1. Allegro non troppo 2. Allegro appassionato 3. Andante - Più adagio 4. Allegretto grazioso - Un poco più presto Brahms: Tragic Overture, Op.81  Brahms: Academic Festival Overture, Op.80  Brahms: Violin Concerto in D major, Op.77 1. Allegro non troppo 2. Adagio 3. Allegro giocoso, ma non troppo vivace - Poco più presto Brahms: Violin & Cello Concerto in A minor, Op.102 1. Allegro 2. Andante 3. Vivace non troppo - Poco meno allegro - Tempo I",
+  "year": 2002,
+  "yearInferred": true,
+  "recorded": "1970–1974",
+  "sound": "ADD",
+  "desc": "Brahms: Piano Concertos Nos. 1 & 2 · Violin Concerto · Double Concerto · Haydn Variations · Tragic Overture · Academic Festival Overture — Alfred Brendel, Henryk Szeryng, János Starker, Royal Concertgebouw Orchestra. 3 CDs, Philips.",
+  "back": true,
+  "ocr": "",
+  "catalog": [
+   "473 267-2",
+   "EAN 0028947326724"
+  ],
+  "discogs": [],
+  "dg": "",
+  "country": ""
+ },
+ {
   "id": "473 955-2",
   "file": "473955-2",
   "title": "Ariodante",
@@ -2701,6 +3286,189 @@ window.ALBUMS = [
   ],
   "discogs": [],
   "dg": "https://www.deutschegrammophon.com/en/catalogue/products/mozart-6-string-quartets-quatuor-ysaye-4613",
+  "country": ""
+ },
+ {
+  "id": "473 967-2",
+  "file": "473967-2",
+  "title": "Complete Overtures",
+  "composers": [
+   "Gioachino Rossini"
+  ],
+  "performers": [
+   "Academy of St Martin in the Fields",
+   "Neville Marriner"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Philips",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Rossini: William Tell – Overture",
+      "tracks": [],
+      "range": "1"
+     },
+     {
+      "title": "Rossini: Le siège de Corinthe – Overture",
+      "tracks": [],
+      "range": "2"
+     },
+     {
+      "title": "Rossini: La Cenerentola – Overture (Sinfonia)",
+      "tracks": [],
+      "range": "3"
+     },
+     {
+      "title": "Rossini: La gazza ladra – Overture",
+      "tracks": [],
+      "range": "4"
+     },
+     {
+      "title": "Rossini: La cambiale di matrimonio – Overture",
+      "tracks": [],
+      "range": "5"
+     },
+     {
+      "title": "Rossini: La scala di seta – Overture",
+      "tracks": [],
+      "range": "6"
+     },
+     {
+      "title": "Rossini: Tancredi – Overture",
+      "tracks": [],
+      "range": "7"
+     },
+     {
+      "title": "Rossini: Il Signor Bruschino – Overture",
+      "tracks": [],
+      "range": "8"
+     },
+     {
+      "title": "Rossini: Il Turco in Italia – Overture (Sinfonia)",
+      "tracks": [],
+      "range": "9"
+     },
+     {
+      "title": "Rossini: L'inganno felice – Overture",
+      "tracks": [],
+      "range": "10"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Rossini: Maometto II – Overture",
+      "tracks": [],
+      "range": "1"
+     },
+     {
+      "title": "Rossini: Ricciardo e Zoraide – Overture",
+      "tracks": [],
+      "range": "2"
+     },
+     {
+      "title": "Rossini: Sinfonia in D 'al Conventello'",
+      "tracks": [],
+      "range": "3"
+     },
+     {
+      "title": "Rossini: Sinfonia in D 'di Bologna'",
+      "tracks": [],
+      "range": "4"
+     },
+     {
+      "title": "Rossini: Semiramide – Overture",
+      "tracks": [],
+      "range": "5"
+     },
+     {
+      "title": "Rossini: Il viaggio a Reims – Overture",
+      "tracks": [],
+      "range": "6"
+     },
+     {
+      "title": "Rossini: Il barbiere di Siviglia – Overture (Sinfonia)",
+      "tracks": [],
+      "range": "7"
+     },
+     {
+      "title": "Rossini: L'italiana in Algeri – Overture",
+      "tracks": [],
+      "range": "8"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Rossini: Bianca e Faliero – Overture",
+      "tracks": [],
+      "range": "1"
+     },
+     {
+      "title": "Rossini: Otello – Overture",
+      "tracks": [],
+      "range": "2"
+     },
+     {
+      "title": "Rossini: Demetrio e Polibio – Overture",
+      "tracks": [],
+      "range": "3"
+     },
+     {
+      "title": "Rossini: Edoardo e Cristina – Overture",
+      "tracks": [],
+      "range": "4"
+     },
+     {
+      "title": "Rossini: Armida – Overture",
+      "tracks": [],
+      "range": "5"
+     },
+     {
+      "title": "Rossini: Edipo a Colono – Overture",
+      "tracks": [],
+      "range": "6"
+     },
+     {
+      "title": "Rossini: Ermione – Overture",
+      "tracks": [],
+      "range": "7"
+     },
+     {
+      "title": "Rossini: Torvaldo e Dorliska – Overture",
+      "tracks": [],
+      "range": "8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Academy of St Martin in the Fields",
+   "Neville Marriner"
+  ],
+  "tracktext": "Complete Overtures Rossini: William Tell – Overture  Rossini: Le siège de Corinthe – Overture  Rossini: La Cenerentola – Overture (Sinfonia)  Rossini: La gazza ladra – Overture  Rossini: La cambiale di matrimonio – Overture  Rossini: La scala di seta – Overture  Rossini: Tancredi – Overture  Rossini: Il Signor Bruschino – Overture  Rossini: Il Turco in Italia – Overture (Sinfonia)  Rossini: L'inganno felice – Overture  Rossini: Maometto II – Overture  Rossini: Ricciardo e Zoraide – Overture  Rossini: Sinfonia in D 'al Conventello'  Rossini: Sinfonia in D 'di Bologna'  Rossini: Semiramide – Overture  Rossini: Il viaggio a Reims – Overture  Rossini: Il barbiere di Siviglia – Overture (Sinfonia)  Rossini: L'italiana in Algeri – Overture  Rossini: Bianca e Faliero – Overture  Rossini: Otello – Overture  Rossini: Demetrio e Polibio – Overture  Rossini: Edoardo e Cristina – Overture  Rossini: Armida – Overture  Rossini: Edipo a Colono – Overture  Rossini: Ermione – Overture  Rossini: Torvaldo e Dorliska – Overture ",
+  "year": 2003,
+  "yearInferred": true,
+  "recorded": "1974–1979",
+  "sound": "ADD",
+  "desc": "Rossini: Complete Overtures — Academy of St Martin in the Fields, Neville Marriner. 3 CDs, Philips.",
+  "back": true,
+  "ocr": "",
+  "catalog": [
+   "473 967-2",
+   "EAN 0028947396727"
+  ],
+  "discogs": [],
+  "dg": "",
   "country": ""
  },
  {
@@ -3380,6 +4148,468 @@ window.ALBUMS = [
   "country": ""
  },
  {
+  "id": "475 252-2",
+  "file": "475252-2",
+  "title": "Don Carlo",
+  "composers": [
+   "Giuseppe Verdi"
+  ],
+  "performers": [
+   "Galina Gorchakova",
+   "Olga Borodina",
+   "Dmitri Hvorostovsky",
+   "Roberto Scandiuzzi",
+   "Richard Margison",
+   "Robert Lloyd",
+   "Chorus of the Royal Opera House, Covent Garden",
+   "Orchestra of the Royal Opera House, Covent Garden",
+   "Bernard Haitink"
+  ],
+  "instruments": [
+   "Voice",
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Opera",
+  "label": "Philips",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Act 1",
+      "tracks": [
+       [
+        1,
+        "Su, cacciator!"
+       ],
+       [
+        2,
+        "Fontainebleau! Foresta immensa e solitaria!"
+       ],
+       [
+        3,
+        "Io la vidi e al suo sorriso"
+       ],
+       [
+        4,
+        "Il suon del corno alfin nel bosco tace"
+       ],
+       [
+        5,
+        "Al mio piè, perché?"
+       ],
+       [
+        6,
+        "Di qual amor, di quant'ardor"
+       ],
+       [
+        7,
+        "Al fedel ch'ora viene, o signora"
+       ],
+       [
+        8,
+        "L'ora fatale è suonata!"
+       ],
+       [
+        9,
+        "Inni di festa lieti echeggiate"
+       ],
+       [
+        10,
+        "Il glorioso Re di Francia, il grande Enrico"
+       ]
+      ],
+      "range": "1–10"
+     },
+     {
+      "title": "Act 2",
+      "tracks": [
+       [
+        11,
+        "Carlo il sommo Imperatore"
+       ],
+       [
+        12,
+        "Al chiostro di San Giusto ove finì la vita"
+       ],
+       [
+        13,
+        "E lui! desso! l'Infante!"
+       ],
+       [
+        14,
+        "Dio, che nell'alma infodere"
+       ],
+       [
+        15,
+        "Sotto ai folti, immensi abeti"
+       ],
+       [
+        16,
+        "Nei giardin del bello"
+       ],
+       [
+        17,
+        "La Regina!"
+       ]
+      ],
+      "range": "11–17"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Act 2",
+      "tracks": [
+       [
+        1,
+        "Io vengo a domandar grazia mia Regina"
+       ],
+       [
+        2,
+        "I Re!"
+       ],
+       [
+        3,
+        "Non piangar, mia compagna"
+       ],
+       [
+        4,
+        "Restate!"
+       ],
+       [
+        5,
+        "Signor, di Fiandra arrivo"
+       ],
+       [
+        6,
+        "Osò lo sguardo tuo penetrar il mio soglio"
+       ]
+      ],
+      "range": "1–6"
+     },
+     {
+      "title": "Act 3",
+      "tracks": [
+       [
+        7,
+        "Preludio"
+       ],
+       [
+        8,
+        "A mezzanotte, ai giardin della Regina"
+       ],
+       [
+        9,
+        "Al mio furor sfuggitte invano"
+       ],
+       [
+        10,
+        "Spuntato ecco il di d'esultanza"
+       ],
+       [
+        11,
+        "Sire, no, l'ora estrema"
+       ],
+       [
+        12,
+        "Sire! egli è tempo ch'io viva!"
+       ]
+      ],
+      "range": "7–12"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Act 4",
+      "tracks": [
+       [
+        1,
+        "Ella giammai m'amò!"
+       ],
+       [
+        2,
+        "Il Grande Inquisitor!"
+       ],
+       [
+        3,
+        "Nell'ispano suol mai l'eresia dominò"
+       ],
+       [
+        4,
+        "Giustizia!"
+       ],
+       [
+        5,
+        "Ah! sii maledetto, sospetto fatale"
+       ],
+       [
+        6,
+        "Pietà! perdon! per la rea che si pente"
+       ],
+       [
+        7,
+        "O don fatale"
+       ],
+       [
+        8,
+        "Son io, mio Carlo"
+       ],
+       [
+        9,
+        "Per me giunto è il di supremo"
+       ],
+       [
+        10,
+        "O Carlo, ascolta"
+       ],
+       [
+        11,
+        "Mio Carlo, a te la spada io rendo!"
+       ]
+      ],
+      "range": "1–11"
+     },
+     {
+      "title": "Act 5",
+      "tracks": [
+       [
+        12,
+        "Tu che le vanità"
+       ],
+       [
+        13,
+        "Francia, nobile suol, si caro ai miei verd'anni!"
+       ],
+       [
+        14,
+        "E dessa!"
+       ],
+       [
+        15,
+        "Ma lassù ci vedremo in un mondo migliore"
+       ],
+       [
+        16,
+        "Si, per sempre!"
+       ]
+      ],
+      "range": "12–16"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Galina Gorchakova",
+   "Olga Borodina",
+   "Dmitri Hvorostovsky",
+   "Roberto Scandiuzzi",
+   "Richard Margison",
+   "Robert Lloyd",
+   "Chorus of the Royal Opera House, Covent Garden",
+   "Orchestra of the Royal Opera House, Covent Garden",
+   "Bernard Haitink"
+  ],
+  "tracktext": "Don Carlo Act 1 Su, cacciator! Fontainebleau! Foresta immensa e solitaria! Io la vidi e al suo sorriso Il suon del corno alfin nel bosco tace Al mio piè, perché? Di qual amor, di quant'ardor Al fedel ch'ora viene, o signora L'ora fatale è suonata! Inni di festa lieti echeggiate Il glorioso Re di Francia, il grande Enrico Act 2 Carlo il sommo Imperatore Al chiostro di San Giusto ove finì la vita E lui! desso! l'Infante! Dio, che nell'alma infodere Sotto ai folti, immensi abeti Nei giardin del bello La Regina! Act 2 Io vengo a domandar grazia mia Regina I Re! Non piangar, mia compagna Restate! Signor, di Fiandra arrivo Osò lo sguardo tuo penetrar il mio soglio Act 3 Preludio A mezzanotte, ai giardin della Regina Al mio furor sfuggitte invano Spuntato ecco il di d'esultanza Sire, no, l'ora estrema Sire! egli è tempo ch'io viva! Act 4 Ella giammai m'amò! Il Grande Inquisitor! Nell'ispano suol mai l'eresia dominò Giustizia! Ah! sii maledetto, sospetto fatale Pietà! perdon! per la rea che si pente O don fatale Son io, mio Carlo Per me giunto è il di supremo O Carlo, ascolta Mio Carlo, a te la spada io rendo! Act 5 Tu che le vanità Francia, nobile suol, si caro ai miei verd'anni! E dessa! Ma lassù ci vedremo in un mondo migliore Si, per sempre!",
+  "year": 2003,
+  "yearInferred": true,
+  "recorded": "1996",
+  "sound": "DDD",
+  "desc": "Verdi: Don Carlo — Galina Gorchakova, Olga Borodina, Dmitri Hvorostovsky, Roberto Scandiuzzi. 3 CDs, Philips.",
+  "back": true,
+  "ocr": "",
+  "catalog": [
+   "475 252-2",
+   "EAN 0028947525226"
+  ],
+  "discogs": [],
+  "dg": "",
+  "country": ""
+ },
+ {
+  "id": "475 256-2",
+  "file": "475256-2",
+  "title": "Complete Concertos",
+  "composers": [
+   "Pyotr Ilyich Tchaikovsky"
+  ],
+  "performers": [
+   "Werner Haas",
+   "Salvatore Accardo",
+   "Maurice Gendron",
+   "Orchestre National de l’Opéra de Monte-Carlo",
+   "Eliahu Inbal",
+   "BBC Symphony Orchestra",
+   "Colin Davis",
+   "Wiener Symphoniker",
+   "Christoph von Dohnányi"
+  ],
+  "instruments": [
+   "Piano",
+   "Violin",
+   "Cello",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "label": "Philips",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Tchaikovsky: Piano Concerto No.1 in B-flat minor, Op.23",
+      "tracks": [
+       [
+        1,
+        "1. Allegro non troppo e molto maestoso - Allegro con spirito"
+       ],
+       [
+        2,
+        "2. Andantino semplice - Prestissimo - Tempo I"
+       ],
+       [
+        3,
+        "3. Allegro con fuoco"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Tchaikovsky: Piano Concerto No.3 in E-flat major, Op.75 – 1. Allegro brillante",
+      "tracks": [],
+      "range": "4"
+     },
+     {
+      "title": "Tchaikovsky: Andante & Finale, Op.79",
+      "tracks": [
+       [
+        5,
+        "1. Andante"
+       ],
+       [
+        6,
+        "2. Finale. Allegro maestoso"
+       ]
+      ],
+      "range": "5–6"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Tchaikovsky: Piano Concerto No.2 in G major, Op.44",
+      "tracks": [
+       [
+        1,
+        "1. Allegro brillante"
+       ],
+       [
+        2,
+        "2. Andante non troppo"
+       ],
+       [
+        3,
+        "3. Allegro con fuoco"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Tchaikovsky: Concert Fantasy, Op.56",
+      "tracks": [
+       [
+        4,
+        "1. Quasi rondo. Andante mosso"
+       ],
+       [
+        5,
+        "2. Contrastes. Andante cantabile"
+       ]
+      ],
+      "range": "4–5"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Tchaikovsky: Violin Concerto in D, Op.35",
+      "tracks": [
+       [
+        1,
+        "1. Allegro moderato"
+       ],
+       [
+        2,
+        "2. Canzonetta. Andante"
+       ],
+       [
+        3,
+        "3. Finale. Allegro vivacissimo"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Tchaikovsky: Variations on a Rococo Theme, Op.33",
+      "tracks": [],
+      "range": "4"
+     },
+     {
+      "title": "Tchaikovsky: Pezzo capriccioso for cello and orchestra, Op.62",
+      "tracks": [],
+      "range": "5"
+     },
+     {
+      "title": "Tchaikovsky: Sérénade mélancolique in B-flat minor, Op.26",
+      "tracks": [],
+      "range": "6"
+     },
+     {
+      "title": "Tchaikovsky: Valse-Scherzo, Op.34",
+      "tracks": [],
+      "range": "7"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Werner Haas",
+   "Salvatore Accardo",
+   "Maurice Gendron",
+   "Orchestre National de l’Opéra de Monte-Carlo",
+   "Eliahu Inbal",
+   "BBC Symphony Orchestra",
+   "Colin Davis",
+   "Wiener Symphoniker",
+   "Christoph von Dohnányi"
+  ],
+  "tracktext": "Piano Concertos Nos. 1–3 Andante and Finale Concert Fantasy Violin Concerto Rococo Variations Pezzo capriccioso Sérénade mélancolique Valse-Scherzo Tchaikovsky: Piano Concerto No.1 in B-flat minor, Op.23 1. Allegro non troppo e molto maestoso - Allegro con spirito 2. Andantino semplice - Prestissimo - Tempo I 3. Allegro con fuoco Tchaikovsky: Piano Concerto No.3 in E-flat major, Op.75 – 1. Allegro brillante  Tchaikovsky: Andante & Finale, Op.79 1. Andante 2. Finale. Allegro maestoso Tchaikovsky: Piano Concerto No.2 in G major, Op.44 1. Allegro brillante 2. Andante non troppo 3. Allegro con fuoco Tchaikovsky: Concert Fantasy, Op.56 1. Quasi rondo. Andante mosso 2. Contrastes. Andante cantabile Tchaikovsky: Violin Concerto in D, Op.35 1. Allegro moderato 2. Canzonetta. Andante 3. Finale. Allegro vivacissimo Tchaikovsky: Variations on a Rococo Theme, Op.33  Tchaikovsky: Pezzo capriccioso for cello and orchestra, Op.62  Tchaikovsky: Sérénade mélancolique in B-flat minor, Op.26  Tchaikovsky: Valse-Scherzo, Op.34 ",
+  "year": 2003,
+  "yearInferred": false,
+  "recorded": "1962–1975",
+  "sound": "ADD",
+  "desc": "Tchaikovsky: Piano Concertos Nos. 1–3 · Andante and Finale · Concert Fantasy · Violin Concerto · Rococo Variations · Pezzo capriccioso · Sérénade mélancolique · Valse-Scherzo — Werner Haas, Salvatore Accardo, Maurice Gendron, Orchestre National de l’Opéra de Monte-Carlo. 3 CDs, Philips.",
+  "back": true,
+  "ocr": "",
+  "catalog": [
+   "475 256-2",
+   "EAN 0028947525622"
+  ],
+  "discogs": [],
+  "dg": "",
+  "country": ""
+ },
+ {
   "id": "475 260-2",
   "file": "475260-2",
   "title": "The Complete Concertos",
@@ -3718,6 +4948,508 @@ window.ALBUMS = [
   ],
   "discogs": [],
   "dg": "https://www.deutschegrammophon.com/en/catalogue/products/schubert-die-schoene-muellerin-schreier-8885",
+  "country": ""
+ },
+ {
+  "id": "475 501-2",
+  "file": "475501-2",
+  "title": "Esclarmonde",
+  "composers": [
+   "Jules Massenet"
+  ],
+  "performers": [
+   "Joan Sutherland",
+   "Huguette Tourangeau",
+   "Giacomo Aragall",
+   "Clifford Grant",
+   "Louis Quilico",
+   "Ryland Davies",
+   "Robert Lloyd",
+   "John Alldis Choir",
+   "National Philharmonic Orchestra",
+   "Richard Bonynge"
+  ],
+  "instruments": [
+   "Voice",
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Opera",
+  "label": "Decca",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Prologue",
+      "tracks": [
+       [
+        1,
+        "Dignitaires! Guerriers!"
+       ]
+      ],
+      "range": "1"
+     },
+     {
+      "title": "Act 1",
+      "tracks": [
+       [
+        2,
+        "Roland! Roland! Comme ce nom me trouble"
+       ],
+       [
+        3,
+        "Parséis! - O ma soeur"
+       ],
+       [
+        4,
+        "Ah! trop malheureuse Esclarmonde!"
+       ],
+       [
+        5,
+        "On vient, ma soeur!"
+       ],
+       [
+        6,
+        "C'en est fait!"
+       ],
+       [
+        7,
+        "Esprits de l'air! Esprits de onde!"
+       ],
+       [
+        8,
+        "Roland! Roland! Roland!"
+       ]
+      ],
+      "range": "2–8"
+     },
+     {
+      "title": "Act 2",
+      "tracks": [
+       [
+        9,
+        "\"Ah! Ah!\""
+       ],
+       [
+        10,
+        "Où suis-je?"
+       ],
+       [
+        11,
+        "Sois bénie, ô magie"
+       ],
+       [
+        12,
+        "Voici le divin moment"
+       ],
+       [
+        13,
+        "Hélas! Ma bien-aimée!"
+       ],
+       [
+        14,
+        "Ecoute encor!"
+       ],
+       [
+        15,
+        "O glaive, à ton aspect"
+       ]
+      ],
+      "range": "9–15"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Act 3",
+      "tracks": [
+       [
+        1,
+        "O Blois! Misérable cité!"
+       ],
+       [
+        2,
+        "Kyrie eleison"
+       ],
+       [
+        3,
+        "Dieu de miséricorde"
+       ],
+       [
+        4,
+        "Noble héros!"
+       ],
+       [
+        5,
+        "Gloire! Chantons notre victoire! A toi, Roland"
+       ],
+       [
+        6,
+        "Gloire! Chantons notre victoire! Gloire à Roland!"
+       ],
+       [
+        7,
+        "La nuit bientôt sera venue"
+       ],
+       [
+        8,
+        "Mon fils, je te bénis!"
+       ],
+       [
+        9,
+        "Je ne m'appartiens plus"
+       ],
+       [
+        10,
+        "\"A genoux!\""
+       ],
+       [
+        11,
+        "Ah! Roland!"
+       ],
+       [
+        12,
+        "Regarde-les, ces yeux plus purs"
+       ],
+       [
+        13,
+        "Non! Tu ne seras pas à mes tranports ravie!"
+       ]
+      ],
+      "range": "1–13"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Act 4",
+      "tracks": [
+       [
+        1,
+        "Entendez tous"
+       ],
+       [
+        2,
+        "Oui, le délai marqué s'avance"
+       ],
+       [
+        3,
+        "Les temps vont s'accomplir"
+       ],
+       [
+        4,
+        "Elle a voulu choisir"
+       ],
+       [
+        5,
+        "D'une longue torpeur"
+       ],
+       [
+        6,
+        "Où suis-je maintenant?"
+       ],
+       [
+        7,
+        "Donc, pour sauver la vie"
+       ],
+       [
+        8,
+        "Il vient! Ah! quel supplice!"
+       ],
+       [
+        9,
+        "Ne plus te voir!"
+       ]
+      ],
+      "range": "1–9"
+     },
+     {
+      "title": "Epilogue",
+      "tracks": [
+       [
+        10,
+        "Dignitaires! Guerriers! Sous ces augustes voûtes"
+       ]
+      ],
+      "range": "10"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Joan Sutherland",
+   "Huguette Tourangeau",
+   "Giacomo Aragall",
+   "Clifford Grant",
+   "Louis Quilico",
+   "Ryland Davies",
+   "Robert Lloyd",
+   "John Alldis Choir",
+   "National Philharmonic Orchestra",
+   "Richard Bonynge"
+  ],
+  "tracktext": "Esclarmonde Prologue Dignitaires! Guerriers! Act 1 Roland! Roland! Comme ce nom me trouble Parséis! - O ma soeur Ah! trop malheureuse Esclarmonde! On vient, ma soeur! C'en est fait! Esprits de l'air! Esprits de onde! Roland! Roland! Roland! Act 2 \"Ah! Ah!\" Où suis-je? Sois bénie, ô magie Voici le divin moment Hélas! Ma bien-aimée! Ecoute encor! O glaive, à ton aspect Act 3 O Blois! Misérable cité! Kyrie eleison Dieu de miséricorde Noble héros! Gloire! Chantons notre victoire! A toi, Roland Gloire! Chantons notre victoire! Gloire à Roland! La nuit bientôt sera venue Mon fils, je te bénis! Je ne m'appartiens plus \"A genoux!\" Ah! Roland! Regarde-les, ces yeux plus purs Non! Tu ne seras pas à mes tranports ravie! Act 4 Entendez tous Oui, le délai marqué s'avance Les temps vont s'accomplir Elle a voulu choisir D'une longue torpeur Où suis-je maintenant? Donc, pour sauver la vie Il vient! Ah! quel supplice! Ne plus te voir! Epilogue Dignitaires! Guerriers! Sous ces augustes voûtes",
+  "year": 2004,
+  "yearInferred": false,
+  "recorded": "1975",
+  "sound": "ADD",
+  "desc": "Massenet: Esclarmonde — Joan Sutherland, Huguette Tourangeau, Giacomo Aragall, Clifford Grant. 3 CDs, Decca.",
+  "back": true,
+  "ocr": "",
+  "catalog": [
+   "475 501-2",
+   "EAN 0028947550129"
+  ],
+  "discogs": [],
+  "dg": "",
+  "country": ""
+ },
+ {
+  "id": "475 509-2",
+  "file": "475509-2",
+  "title": "Maometto secondo",
+  "composers": [
+   "Gioachino Rossini"
+  ],
+  "performers": [
+   "June Anderson",
+   "Margarita Zimmermann",
+   "Ernesto Palacio",
+   "Samuel Ramey",
+   "Laurence Dale",
+   "Ambrosian Opera Chorus",
+   "Philharmonia Orchestra",
+   "Claudio Scimone"
+  ],
+  "instruments": [
+   "Voice",
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Opera",
+  "label": "Philips",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Act 1",
+      "tracks": [
+       [
+        1,
+        "No.1 Introduzione: 'Al tuo cenno, Erisso' (Coro, Erisso, Condulmiero, Calbo)"
+       ],
+       [
+        2,
+        "'Risponda a te primiero' (Coro, Condulmiero, Calbo, Erisso)"
+       ],
+       [
+        3,
+        "'Si, giuriam!' (Calbo, Condulmiero, Erisso, Coro)"
+       ],
+       [
+        4,
+        "No.2 Cavatina: 'Ah! che invan su questo ciglio' (Anna)"
+       ],
+       [
+        5,
+        "Scena: 'Pietoso ciel' (Anna, Erisso, Calbo)"
+       ],
+       [
+        6,
+        "No.3 Scena e Terzettone. Scena: 'No tacer non deggio' (Anna, Erisso)"
+       ],
+       [
+        7,
+        "(3a) Terzetto: 'Ohimè, qual fulmine' (Anna, Erisso, Calbo)"
+       ],
+       [
+        8,
+        "'Dal cor l'iniquo affetto' (Erisso, Anna)"
+       ],
+       [
+        9,
+        "Scena: 'Misere!... or dove, ahimè!' (Coro, Anna)"
+       ],
+       [
+        10,
+        "(3b) Preghiera: 'Giusto Cielo, in tal periglio' (Anna, Coro) - Scena: 'Ahi, padre!' (Anna, Erisso)"
+       ],
+       [
+        11,
+        "(3c) Terzetto: 'Figlia, mi lascia' (Erisso, Anna, Coro)"
+       ],
+       [
+        12,
+        "'Mira, signor, quel pianto' (Calbo, Anna, Erisso, Coro)"
+       ],
+       [
+        13,
+        "No.4 Coro e Cavatina. (4a) Coro: 'Dal ferro, dal foco' (Soldati musulmani)"
+       ],
+       [
+        14,
+        "(4b) Cavatina: 'Sorgete, sorgete' (Maometto)"
+       ],
+       [
+        15,
+        "'Del mondo al vincitor' (Soldati musulmani, Maometto)"
+       ]
+      ],
+      "range": "1–15"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Act 1",
+      "tracks": [
+       [
+        1,
+        "No.5 Scena, Coro, Terzetto e Finale I. Scena: 'Compiuta ancor del tutto' - (5a) Coro: 'Signor, di' (Guerrieri) - Scena: 'Appressatevi' (Maometto, Erisso)"
+       ],
+       [
+        2,
+        "(5b) Terzetto: 'Giusto Ciel, che strazio è questo!' (Erisso, Calbo, Maometto)"
+       ],
+       [
+        3,
+        "(5c) Finale I: 'Guardie, olà, costor si traggano' (Maometto, Anna, Erisso, Calbo, Selimo, Coro)"
+       ],
+       [
+        4,
+        "'Rendimi il padre, o barbaro' (Anna, Maometto, Calbo, Erisso)"
+       ],
+       [
+        5,
+        "'Ah! perchè fra le spade nemiche' (Anna, Calbo, Erisso, Maometto, Selimo, Coro)"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Act 2",
+      "tracks": [
+       [
+        6,
+        "No.6 Coro: 'E follia sul fior degli anni' (Donzelle musulmane)"
+       ],
+       [
+        7,
+        "No.7 Scena e Duetto. Scena: 'Tacete. - Ahimè!' (Maometto, Anna)"
+       ],
+       [
+        8,
+        "Duetto: 'Anna tu piangi?' (Maometto, Anna)"
+       ],
+       [
+        9,
+        "'Gli estremi sensi ascolta' (Anna, Maometto)"
+       ],
+       [
+        10,
+        "No.8 Scena, Aria e Coro. Scena: 'Ma qual tumulto ascolto?' (Maometto, Anna)"
+       ],
+       [
+        11,
+        "Coro: 'Ah che più tardi ancor?' (Duci musulmani) - (8a) Aria: All'invito generoso' (Maometto) - (8b) Coro: 'Dell'araba tromb' (Soldati musulmani)"
+       ]
+      ],
+      "range": "6–11"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Act 2",
+      "tracks": [
+       [
+        1,
+        "No.9 Scena ed Aria. Scena: 'Sieguimi, o Calbo' (Erisso, Calbo)"
+       ],
+       [
+        2,
+        "'Tenera sposa' (Erisso, Calbo)"
+       ],
+       [
+        3,
+        "Aria: 'Non Temer: d'un basso affetto' (Calbo)"
+       ],
+       [
+        4,
+        "Stretta: 'Del periglio al fiero aspetto' (Calbo)"
+       ],
+       [
+        5,
+        "No.10 Scena e Terzetto. Scena: 'Oh, come al cor soavi' (Erisso, Calbo, Anna)"
+       ],
+       [
+        6,
+        "Terzetto: 'In questi estremi istanti' (Calbo, Anna, Erisso)"
+       ],
+       [
+        7,
+        "No.11 Scena con Coro e Finale II. Scena: 'Alfin compita è la metà' (Anna)"
+       ],
+       [
+        8,
+        "(11a) Coro: 'Nume, cui 'l sole è trono' (Le Donne, Anna)"
+       ],
+       [
+        9,
+        "(11b) Finale II: 'Sventurata! fuggir sol ti resta' (Coro, Anna, Maometto)"
+       ],
+       [
+        10,
+        "'Quella morte che s'avanza' (Anna, Coro)"
+       ],
+       [
+        11,
+        "'Sì, ferite: il chieggo, il merto' (Anna, Coro)"
+       ],
+       [
+        12,
+        "Scena ultima: 'Già fra le tombe?' Maometto, Anna, Coro)"
+       ]
+      ],
+      "range": "1–12"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "June Anderson",
+   "Margarita Zimmermann",
+   "Ernesto Palacio",
+   "Samuel Ramey",
+   "Laurence Dale",
+   "Ambrosian Opera Chorus",
+   "Philharmonia Orchestra",
+   "Claudio Scimone"
+  ],
+  "tracktext": "Maometto II Act 1 No.1 Introduzione: 'Al tuo cenno, Erisso' (Coro, Erisso, Condulmiero, Calbo) 'Risponda a te primiero' (Coro, Condulmiero, Calbo, Erisso) 'Si, giuriam!' (Calbo, Condulmiero, Erisso, Coro) No.2 Cavatina: 'Ah! che invan su questo ciglio' (Anna) Scena: 'Pietoso ciel' (Anna, Erisso, Calbo) No.3 Scena e Terzettone. Scena: 'No tacer non deggio' (Anna, Erisso) (3a) Terzetto: 'Ohimè, qual fulmine' (Anna, Erisso, Calbo) 'Dal cor l'iniquo affetto' (Erisso, Anna) Scena: 'Misere!... or dove, ahimè!' (Coro, Anna) (3b) Preghiera: 'Giusto Cielo, in tal periglio' (Anna, Coro) - Scena: 'Ahi, padre!' (Anna, Erisso) (3c) Terzetto: 'Figlia, mi lascia' (Erisso, Anna, Coro) 'Mira, signor, quel pianto' (Calbo, Anna, Erisso, Coro) No.4 Coro e Cavatina. (4a) Coro: 'Dal ferro, dal foco' (Soldati musulmani) (4b) Cavatina: 'Sorgete, sorgete' (Maometto) 'Del mondo al vincitor' (Soldati musulmani, Maometto) Act 1 No.5 Scena, Coro, Terzetto e Finale I. Scena: 'Compiuta ancor del tutto' - (5a) Coro: 'Signor, di' (Guerrieri) - Scena: 'Appressatevi' (Maometto, Erisso) (5b) Terzetto: 'Giusto Ciel, che strazio è questo!' (Erisso, Calbo, Maometto) (5c) Finale I: 'Guardie, olà, costor si traggano' (Maometto, Anna, Erisso, Calbo, Selimo, Coro) 'Rendimi il padre, o barbaro' (Anna, Maometto, Calbo, Erisso) 'Ah! perchè fra le spade nemiche' (Anna, Calbo, Erisso, Maometto, Selimo, Coro) Act 2 No.6 Coro: 'E follia sul fior degli anni' (Donzelle musulmane) No.7 Scena e Duetto. Scena: 'Tacete. - Ahimè!' (Maometto, Anna) Duetto: 'Anna tu piangi?' (Maometto, Anna) 'Gli estremi sensi ascolta' (Anna, Maometto) No.8 Scena, Aria e Coro. Scena: 'Ma qual tumulto ascolto?' (Maometto, Anna) Coro: 'Ah che più tardi ancor?' (Duci musulmani) - (8a) Aria: All'invito generoso' (Maometto) - (8b) Coro: 'Dell'araba tromb' (Soldati musulmani) Act 2 No.9 Scena ed Aria. Scena: 'Sieguimi, o Calbo' (Erisso, Calbo) 'Tenera sposa' (Erisso, Calbo) Aria: 'Non Temer: d'un basso affetto' (Calbo) Stretta: 'Del periglio al fiero aspetto' (Calbo) No.10 Scena e Terzetto. Scena: 'Oh, come al cor soavi' (Erisso, Calbo, Anna) Terzetto: 'In questi estremi istanti' (Calbo, Anna, Erisso) No.11 Scena con Coro e Finale II. Scena: 'Alfin compita è la metà' (Anna) (11a) Coro: 'Nume, cui 'l sole è trono' (Le Donne, Anna) (11b) Finale II: 'Sventurata! fuggir sol ti resta' (Coro, Anna, Maometto) 'Quella morte che s'avanza' (Anna, Coro) 'Sì, ferite: il chieggo, il merto' (Anna, Coro) Scena ultima: 'Già fra le tombe?' Maometto, Anna, Coro)",
+  "year": 2004,
+  "yearInferred": true,
+  "recorded": "1983",
+  "sound": "DDD",
+  "desc": "Rossini: Maometto II — June Anderson, Margarita Zimmermann, Ernesto Palacio, Samuel Ramey. 3 CDs, Philips.",
+  "back": true,
+  "ocr": "",
+  "catalog": [
+   "475 509-2",
+   "EAN 0028947550921"
+  ],
+  "discogs": [],
+  "dg": "",
   "country": ""
  },
  {

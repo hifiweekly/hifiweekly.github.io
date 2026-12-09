@@ -1042,5 +1042,13 @@ window.PENGUIN1000 = {
    "perf": "Gueden, Danco, Della Casa, Dickie, Poell, Corena, Siepi, V. State Op. Ch., VPO, Kleiber",
    "part": true
   }
+ ],
+ "PKFV-008": [
+  {
+   "comp": "Sergei Prokofiev",
+   "works": "Piano Concertos 1–5",
+   "disc": "Double Decca (ADD) 452 588-2 (2)",
+   "perf": "Ashkenazy, LSO, Previn"
+  }
  ]
 };

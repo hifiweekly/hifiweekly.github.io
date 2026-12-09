@@ -31,5 +31,21 @@ window.PENGUIN1000 = {
    "disc": "DG 478 3621",
    "perf": "VPO, Bernstein"
   }
+ ],
+ "473 967-2": [
+  {
+   "comp": "Gioachino Rossini",
+   "works": "Overtures: Armida; Il barbiere di Siviglia; Bianca e Faliero; La cambiale di matrimonio; La Cenerentola; Demetrio e Polibio; Edipo a Colono; Edoardo e Cristina; Ermione; La gazza ladra; L’inganno felice; L’italiana in Algeri; Maometto II; Otello; Ricciardo e Zoraide; La scala di seta; Semiramide; Le siège de Corinthe; Il Signor Bruschino; Tancredi; Torvaldo e Dorliska; Il Turco in Italia; Il viaggio a Reims; William Tell; Sinfonia al Conventello; Sinfonia di Bologna",
+   "disc": "Decca (ADD) 473 967-2 (3)",
+   "perf": "ASMF, Marriner, (i) with Amb. S."
+  }
+ ],
+ "473 259-2": [
+  {
+   "comp": "Sergei Prokofiev",
+   "works": "Piano Concertos 1–5",
+   "disc": "Double Decca (ADD) 452 588-2 (2)",
+   "perf": "Ashkenazy, LSO, Previn"
+  }
  ]
 };

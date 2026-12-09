@@ -908,6 +908,28 @@ window.ROSETTES = {
    "note": "most distinguished of all B Mozart recordings; top of the list for this coupling."
   }
  ],
+ "MZRT-082": [
+  {
+   "label": "DG (M)",
+   "cat": "445 548-2",
+   "perf": "VPO, Bernstein",
+   "works": [
+    "Mozart, Symphonies 40, 41."
+   ],
+   "ed": "PG95",
+   "note": "most distinguished of all B Mozart recordings; top of the list for this coupling."
+  },
+  {
+   "label": "DG (M)",
+   "cat": "431 267-2",
+   "perf": "VPO, Bernstein",
+   "works": [
+    "Mozart, Symph #40, #41."
+   ],
+   "ed": "PG91",
+   "note": "most distinguished of Bernsteins Mozart."
+  }
+ ],
  "MZRT-094k": [
   {
    "label": "DG",
