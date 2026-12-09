@@ -305,7 +305,7 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Concerto",
-  "label": "Archiv Produktion",
+  "label": "Deutsche Grammophon",
   "tracks": [
    {
     "disc": 1,
@@ -459,7 +459,7 @@ window.ALBUMS = [
   "yearInferred": false,
   "recorded": "1984",
   "sound": "DDD",
-  "desc": "Handel: Die Orgelkonzerte · The Organ Concertos — Simon Preston, The English Concert, Trevor Pinnock. 3 CDs, Archiv Produktion.",
+  "desc": "Handel: Die Orgelkonzerte · The Organ Concertos — Simon Preston, The English Concert, Trevor Pinnock. 3 CDs, Deutsche Grammophon.",
   "back": false,
   "ocr": "",
   "catalog": [
@@ -2475,7 +2475,7 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Sacred choral",
-  "label": "Decca",
+  "label": "Philips",
   "tracks": [
    {
     "disc": 1,
@@ -2627,7 +2627,7 @@ window.ALBUMS = [
   "yearInferred": false,
   "recorded": "1998",
   "sound": "DDD",
-  "desc": "Bach: Matthäus-Passion — Nico van der Meel, Kristinn Sigmundsson, Netherlands Chamber Choir, Orchestra of the 18th Century. 3 CDs, Decca.",
+  "desc": "Bach: Matthäus-Passion — Nico van der Meel, Kristinn Sigmundsson, Netherlands Chamber Choir, Orchestra of the 18th Century. 3 CDs, Philips.",
   "back": false,
   "ocr": "",
   "catalog": [
@@ -2815,7 +2815,7 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Opera",
-  "label": "Decca",
+  "label": "Philips",
   "tracks": [
    {
     "disc": 1,
@@ -2996,7 +2996,7 @@ window.ALBUMS = [
   "yearInferred": false,
   "recorded": "1979",
   "sound": "ADD",
-  "desc": "Handel: Ariodante — Janet Baker, Edith Mathis, Norma Burrowes, James Bowman. 3 CDs, Decca.",
+  "desc": "Handel: Ariodante — Janet Baker, Edith Mathis, Norma Burrowes, James Bowman. 3 CDs, Philips.",
   "back": false,
   "ocr": "",
   "catalog": [
@@ -3031,7 +3031,7 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Opera",
-  "label": "Decca",
+  "label": "Philips",
   "tracks": [
    {
     "disc": 1,
@@ -3184,7 +3184,7 @@ window.ALBUMS = [
   "yearInferred": false,
   "recorded": "1991",
   "sound": "DDD",
-  "desc": "Mozart: Don Giovanni — Thomas Allen, Sharon Sweet, Karita Mattila, Simone Alaimo. 3 CDs, Decca.",
+  "desc": "Mozart: Don Giovanni — Thomas Allen, Sharon Sweet, Karita Mattila, Simone Alaimo. 3 CDs, Philips.",
   "back": false,
   "ocr": "",
   "catalog": [
@@ -4636,7 +4636,7 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Concerto",
-  "label": "Decca",
+  "label": "Philips",
   "tracks": [
    {
     "disc": 1,
@@ -4703,7 +4703,7 @@ window.ALBUMS = [
   "yearInferred": false,
   "recorded": "1989–1994",
   "sound": "DDD",
-  "desc": "Shostakovich: Violin Concertos · Cello Concertos · Piano Concertos — Viktoria Mullova, Gidon Kremer, Heinrich Schiff, Peter Jablonski. 3 CDs, Decca.",
+  "desc": "Shostakovich: Violin Concertos · Cello Concertos · Piano Concertos — Viktoria Mullova, Gidon Kremer, Heinrich Schiff, Peter Jablonski. 3 CDs, Philips.",
   "back": false,
   "ocr": "",
   "catalog": [
@@ -5474,7 +5474,7 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Opera",
-  "label": "Decca",
+  "label": "Philips",
   "tracks": [
    {
     "disc": 1,
@@ -5580,7 +5580,7 @@ window.ALBUMS = [
   "yearInferred": false,
   "recorded": "1971",
   "sound": "ADD",
-  "desc": "Mozart: Le Nozze di Figaro — Wladimiro Ganzarolli, Mirella Freni, Ingvar Wixell, Jessye Norman. 3 CDs, Decca.",
+  "desc": "Mozart: Le Nozze di Figaro — Wladimiro Ganzarolli, Mirella Freni, Ingvar Wixell, Jessye Norman. 3 CDs, Philips.",
   "back": false,
   "ocr": "",
   "catalog": [
