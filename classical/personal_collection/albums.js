@@ -8472,6 +8472,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Bach: 6 Suiten fur Violoncello solo, Fournier.",
   "rip": "none",
+  "series": {
+   "dir": "dg_originals_series",
+   "name": "DG The Originals",
+   "id": "449 711-2",
+   "file": "449711-2",
+   "back": true
+  },
   "shelfName": "BACH · Bach",
   "match": "catno",
   "barcode": "028944971125"
@@ -15785,6 +15792,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Bach / Beethoven / Brahms: Violin concertos, Brahms, Tchaikovsky: Violin concertos, Beethoven: Violinromanzen, Oistrach, Staatskapella Dresden, Konwitschny.",
   "rip": "none",
+  "series": {
+   "dir": "dg_originals_series",
+   "name": "DG The Originals",
+   "id": "447 427-2",
+   "file": "447427-2",
+   "back": true
+  },
   "shelfName": "BACH · Bach",
   "match": "catno",
   "barcode": "028944742725"
@@ -45907,6 +45921,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Bartók: Klavierkonzerte 1 - 3, Anda, Radio-Symphonie-Orchester Berlin, Fricsay.",
   "rip": "none",
+  "series": {
+   "dir": "dg_originals_series",
+   "name": "DG The Originals",
+   "id": "447 399-2",
+   "file": "447399-2",
+   "back": true
+  },
   "shelfName": "BRTK · Bartók",
   "match": "catno",
   "barcode": "028944739923"
@@ -52444,6 +52465,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Beethoven: Symphonien Nos. 5 & 7, Wiener Philharmoniker, Kleiber.",
   "rip": "none",
+  "series": {
+   "dir": "dg_originals_series",
+   "name": "DG The Originals",
+   "id": "447 400-2",
+   "file": "447400-2",
+   "back": true
+  },
   "shelfName": "BTVN · Beethoven",
   "match": "catno"
  },
@@ -52700,6 +52728,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Beethoven: Piano Concertos Nos. 1 & 3, Michelangeli, Wiener Symphoniker, Giulini.",
   "rip": "none",
+  "series": {
+   "dir": "dg_originals_series",
+   "name": "DG The Originals",
+   "id": "449 757-2",
+   "file": "449757-2",
+   "back": true
+  },
   "shelfName": "BTVN · Beethoven",
   "match": "catno",
   "barcode": "028944975727"
@@ -53267,6 +53302,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Beethoven: The Sonatas for Piano and Violin, Kempff, Schneiderhan.",
   "rip": "none",
+  "series": {
+   "dir": "dg_originals_series",
+   "name": "DG The Originals",
+   "id": "463 605-2",
+   "file": "463605-2",
+   "back": false
+  },
   "shelfName": "BTVN · Beethoven",
   "match": "catno",
   "barcode": "028946360521"
@@ -83811,6 +83853,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Brahms: The Piano Concertos, Fantasien op. 116, Gilels, Berliner Philharmoniker, Jochum.",
   "rip": "none",
+  "series": {
+   "dir": "dg_originals_series",
+   "name": "DG The Originals",
+   "id": "447 446-2",
+   "file": "447446-2",
+   "back": true
+  },
   "shelfName": "BRMS · Brahms",
   "match": "catno",
   "barcode": "028944744620"
@@ -83893,6 +83942,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Brahms: Symphonie No.4, Wiener Philharmoniker, Kleiber.",
   "rip": "none",
+  "series": {
+   "dir": "dg_originals_series",
+   "name": "DG The Originals",
+   "id": "457 706-2",
+   "file": "457706-2",
+   "back": true
+  },
   "shelfName": "BRMS · Brahms",
   "match": "catno",
   "barcode": "028945770628"
@@ -93004,6 +93060,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Brahms: Piano Quartet op.25, Balladen op. 10, Gilels, Amadeus Quartet.",
   "rip": "none",
+  "series": {
+   "dir": "dg_originals_series",
+   "name": "DG The Originals",
+   "id": "447 407-2",
+   "file": "447407-2",
+   "back": true
+  },
   "shelfName": "BRMS · Brahms",
   "match": "catno",
   "barcode": "028944740721"
@@ -95433,6 +95496,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Bruch / Mendelssohn: Violin Concertos, Mutter, Berliner Philharmoniker, Karajan.",
   "rip": "none",
+  "series": {
+   "dir": "dg_originals_series",
+   "name": "DG The Originals",
+   "id": "463 641-2",
+   "file": "463641-2",
+   "back": true
+  },
   "shelfName": "BRCH · Bruch",
   "match": "catno",
   "barcode": "028946364123"
@@ -104058,6 +104128,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Chopin / Prokofiev / Ravel: Piano Sonata no.2, Ravel: Gaspard de la nuit, Prokofiev: Piano Sonata no.6, Pogorelich.",
   "rip": "none",
+  "series": {
+   "dir": "dg_originals_series",
+   "name": "DG The Originals",
+   "id": "463 678-2",
+   "file": "463678-2",
+   "back": true
+  },
   "shelfName": "CHPN · Chopin",
   "match": "catno",
   "barcode": "9787799720173"
@@ -116324,6 +116401,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Debussy / Ravel: La Mer, Ravel: Bolero, Mussorgsky/Ravel: Tableaux d’une Exposition, Berliner Philharmoniker, Karajan.",
   "rip": "none",
+  "series": {
+   "dir": "dg_originals_series",
+   "name": "DG The Originals",
+   "id": "447 426-2",
+   "file": "447426-2",
+   "back": true
+  },
   "shelfName": "DBSY · Debussy",
   "match": "catno",
   "barcode": "028944742626"
@@ -123521,6 +123605,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Dvořák: Cellokonzert, Tschaikowsky: Rokoko-variationen, Rostropovich, Berliner Philharmoniker, Karajan.",
   "rip": "none",
+  "series": {
+   "dir": "dg_originals_series",
+   "name": "DG The Originals",
+   "id": "447 413-2",
+   "file": "447413-2",
+   "back": true
+  },
   "shelfName": "DVRK · Dvořák",
   "match": "catno",
   "barcode": "028944741322"
@@ -134187,6 +134278,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Grieg: Lyric Pieces, Gilels.",
   "rip": "none",
+  "series": {
+   "dir": "dg_originals_series",
+   "name": "DG The Originals",
+   "id": "449 721-2",
+   "file": "449721-2",
+   "back": true
+  },
   "shelfName": "GRIG · Grieg",
   "match": "catno",
   "barcode": "028944972122"
@@ -149570,6 +149668,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Haydn / Schubert: Symphonie No.88, Schubert: Symphonie No.9, Berliner Philharmoniker, Furtwangler.",
   "rip": "none",
+  "series": {
+   "dir": "dg_originals_series",
+   "name": "DG The Originals",
+   "id": "447 439-2",
+   "file": "447439-2",
+   "back": true
+  },
   "shelfName": "HYDN · Haydn",
   "match": "catno",
   "barcode": "028944743920"
@@ -156227,6 +156332,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Holst / Strauss: The Planets, Strauss: Also sprach Zarathustra, Boston Symphony Orchestra, Steinberg.",
   "rip": "none",
+  "series": {
+   "dir": "dg_originals_series",
+   "name": "DG The Originals",
+   "id": "463 627-2",
+   "file": "463627-2",
+   "back": true
+  },
   "shelfName": "HLST · Holst",
   "match": "catno",
   "barcode": "028946362723"
@@ -156363,6 +156475,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Strauss: The Planet, Strauss: Also sprach Zarathustra, Boston Symphony Orchestra, Steinberg.",
   "rip": "none",
+  "series": {
+   "dir": "dg_originals_series",
+   "name": "DG The Originals",
+   "id": "463 627-2",
+   "file": "463627-2",
+   "back": true
+  },
   "shelfName": "HLST · Holst",
   "match": "catno",
   "barcode": "028946362723"
@@ -157553,6 +157672,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Janáček: Piano Works, Firkusny, Symphonieorchester des Bayerischen Rundfunks, Kubelik.",
   "rip": "none",
+  "series": {
+   "dir": "dg_originals_series",
+   "name": "DG The Originals",
+   "id": "449 764-2",
+   "file": "449764-2",
+   "back": true
+  },
   "shelfName": "JNCK · Janáček",
   "match": "catno",
   "barcode": "028944976427"
@@ -175498,6 +175624,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Liszt / Smetana: Les Preludes, Mazeppa, Ungarische Rhapsodie Nr. 4, Smetana: Die Moldau, Vysehrad, Berliner Philharmoniker, Karajan.",
   "rip": "none",
+  "series": {
+   "dir": "dg_originals_series",
+   "name": "DG The Originals",
+   "id": "447 415-2",
+   "file": "447415-2",
+   "back": true
+  },
   "shelfName": "LSZT · Liszt",
   "match": "catno",
   "barcode": "028944741520"
@@ -179571,6 +179704,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Mahler: Symphonie.5, Berliner Philharmoniker, Karajan.",
   "rip": "none",
+  "series": {
+   "dir": "dg_originals_series",
+   "name": "DG The Originals",
+   "id": "447 450-2",
+   "file": "447450-2",
+   "back": true
+  },
   "shelfName": "MHLR · Mahler",
   "match": "catno",
   "barcode": "028944745023"
@@ -255262,6 +255402,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Ravel: L’Enfant et les Sortileges, L’heure Espagnole, Orchestre National de la R.T.F., Maazel.",
   "rip": "none",
+  "series": {
+   "dir": "dg_originals_series",
+   "name": "DG The Originals",
+   "id": "449 769-2",
+   "file": "449769-2",
+   "back": true
+  },
   "shelfName": "RAVL · Ravel",
   "match": "catno",
   "barcode": "028944976922"
@@ -272116,6 +272263,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Schubert: Symphonie Nr.3&8, Wiener Philharmoniker, Kleiber.",
   "rip": "none",
+  "series": {
+   "dir": "dg_originals_series",
+   "name": "DG The Originals",
+   "id": "449 745-2",
+   "file": "449745-2",
+   "back": true
+  },
   "shelfName": "SCHB · Schubert",
   "match": "catno",
   "barcode": "028944974522"
@@ -301631,6 +301785,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Tchaikovsky: Symphonies Nos. 4, 5 & 6 “Pathetique”, Leningrad Philharmonic Orchestra, Mravinsky.",
   "rip": "none",
+  "series": {
+   "dir": "dg_originals_series",
+   "name": "DG The Originals",
+   "id": "477 591-1",
+   "file": "477591-1",
+   "back": true
+  },
   "shelfName": "TCHK · Tchaikovsky",
   "match": "catno",
   "barcode": "028947759119"
@@ -302375,6 +302536,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Tchaikovsky: Pique Dame, Gougaloff, Vishnevskaya, Resnik.",
   "rip": "none",
+  "series": {
+   "dir": "dg_originals_series",
+   "name": "DG The Originals",
+   "id": "463 679-2",
+   "file": "463679-2",
+   "back": true
+  },
   "shelfName": "TCHK · Tchaikovsky",
   "match": "catno",
   "barcode": "028946367926"
@@ -318129,6 +318297,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Wagner: Tristan und Isolde, Windgassen, Talvela, Nilsson.",
   "rip": "none",
+  "series": {
+   "dir": "dg_originals_series",
+   "name": "DG The Originals",
+   "id": "449 772-2",
+   "file": "449772-2",
+   "back": true
+  },
   "shelfName": "WGNR · Wagner",
   "match": "catno",
   "barcode": "028944977226"

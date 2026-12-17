@@ -250,3 +250,25 @@ Bach, Schubert and Haydn close behind.
 
 Hover a cover to see its back; click for details. Album data from MusicBrainz and the
 albums' own tags.
+
+
+DG The Originals
+----------------
+The Originals was Deutsche Grammophon's mid-price line of "Legendary Recordings from the
+Deutsche Grammophon Catalogue", launched in 1995 with Carlos Kleiber's Beethoven Fifth
+and Seventh and continued until 2013. Each disc reissues a landmark analogue or early
+digital recording in its original LP cover art, set at an angle under the round "The
+Originals" badge, and remastered with DG's Original-Image Bit-Processing. Thirteen
+titles come from DG's early-music label Archiv Produktion.
+
+The 232 albums here, 316 CDs in all, hold recordings made between 1949 and 1990. Herbert
+von Karajan and the Berliner Philharmoniker appear most often, with Karl Böhm, Ferenc
+Fricsay, Eugen Jochum, Claudio Abbado, Carlos Kleiber and Igor Markevitch on the podium;
+Maurizio Pollini, Emil Gilels, Wilhelm Kempff, Martha Argerich and Dietrich
+Fischer-Dieskau lead the soloists. Twenty-nine albums hold complete operas, among them
+Karajan's Ring, Kleiber's Tristan, Traviata and Freischütz, and Böhm's Figaro and
+Zauberflöte. Beethoven and Mozart lead the repertoire, with Schubert, Brahms and Bach
+close behind.
+
+Hover a cover to see its back; click for details. Album data and recording credits from
+MusicBrainz and the albums' own tags.

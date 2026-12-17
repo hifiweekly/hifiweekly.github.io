@@ -372,5 +372,35 @@
   "rec": "Kempff – Beethoven: The Piano Sonatas",
   "ed": "Deutsche Grammophon, 1995",
   "part": true
+ },
+ {
+  "site": "dg_originals_series",
+  "id": "477 711-5",
+  "award": "Diapason d'Or",
+  "rec": "Carlos Kleiber – Verdi: La traviata",
+  "ed": "Deutsche Grammophon, 2007"
+ },
+ {
+  "site": "dg_originals_series",
+  "id": "457 701-2",
+  "award": "Diapason d'Or",
+  "rec": "Milstein – Bach: Sonatas & Partitas",
+  "ed": "Deutsche Grammophon, 1975"
+ },
+ {
+  "site": "dg_originals_series",
+  "id": "447 402-2",
+  "award": "Diapason d'Or",
+  "rec": "Kempff, Leitner – Beethoven: Piano Concertos",
+  "part": true,
+  "ed": "Deutsche Grammophon, 1992"
+ },
+ {
+  "site": "dg_originals_series",
+  "id": "457 733-2",
+  "award": "Diapason d'Or",
+  "rec": "Abbado – Rossini: Barbiere, Cenerentola, Italiana, Viaggio a Reims",
+  "part": true,
+  "ed": "Deutsche Grammophon, 2012"
  }
 ]
