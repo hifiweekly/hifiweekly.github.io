@@ -384,6 +384,22 @@ section.group > h2 small { font-family: Inter, system-ui, sans-serif; font-size:
   .card .k, .dlg .info .comp { font-size: 21px; }
   .card .k { font-size: 18px; }
 }
+/* albums in my own collection (CROSS.owned, from the personal_collection "series" links): green tick on the cover,
+   a "My collection" capsule pinned to the card bottom (under any streaming icons), and a box in the popup */
+.own-stamp { position: absolute; right: 7px; bottom: 7px; z-index: 3; width: 26px; height: 26px; border-radius: 50%; background: #1f8a4c;
+  border: 2px solid #fff; box-sizing: border-box; box-shadow: 0 1px 4px rgb(0 0 0 / .5); display: grid; place-items: center; }
+.own-stamp svg { width: 15px; height: 15px; }
+.card .own { order: 11; margin-top: auto; padding-top: 10px; display: flex; justify-content: center; min-width: 0; }
+.card .svc ~ .own { margin-top: 0; padding-top: 7px; }
+.own-pill { display: inline-flex; align-items: center; gap: 3px; max-width: 100%; box-sizing: border-box; padding: 2px 7px 2px 5px;
+  border-radius: 999px; background: #1f8a4c; color: #fff; font-size: 10px; line-height: 14px; font-weight: 600; letter-spacing: .01em;
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.own-pill svg { flex: none; width: 10px; height: 10px; }
+.mine-box { display: flex; gap: 12px; align-items: center; background: var(--bg); border: 1px solid #2f8f57; border-left: 4px solid #1f8a4c;
+  border-radius: 10px; padding: 10px 12px; margin: 0 0 16px; font-size: 13px; line-height: 1.45; }
+.mine-box .ic { flex: none; width: 30px; height: 30px; border-radius: 50%; background: #1f8a4c; display: grid; place-items: center; }
+.mine-box .ic svg { width: 18px; height: 18px; }
+.mine-box a { color: #5fd391; }
 </style>
 <link rel="stylesheet" href="../cross.css">
 </head>
@@ -639,18 +655,23 @@ section.group > h2 small { font-family: Inter, system-ui, sans-serif; font-size:
     'Kurt Weill': 'weill', 'Adrian Willaert': 'willaert' };
   const portrait = a => { const f = PORTRAIT[a.composers[0]]; return f ? `<span class="por" aria-hidden="true" style="--por:url('../portraits/${f}.jpg')"></span>` : ''; };
   const tint = a => { const c = COL[a.id]; return c ? ` style="--ac-bg:${c.bg};--ac-fg:${c.fg};--art:url('thumbs/${encodeURIComponent(a.file || a.id)}_front.jpg')"` : ''; };
+  // my own copies of this series' albums: { id: [[collection id, shelf name], ...] } (built by ../build_cross.js)
+  const OWNED = (() => { const o = (window.CROSS || {}).owned || {}, p = decodeURIComponent(location.pathname);
+    const k = Object.keys(o).find(dir => p.includes('/' + dir + '/')); return k ? o[k] : {}; })();
+  const OWN_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
   function card(a) {
     const who = a.composers.length ? a.composers.map(lastName).join(', ') : 'Various composers';
     const perf = a.performers.slice(0, 2).join(', ');
-    return `<div class="card${tint(a) ? ' tinted' : ''}" role="button" tabindex="0" data-id="${a.id}"${tint(a)}>
+    const own = OWNED[a.id];
+    return `<div class="card${tint(a) ? ' tinted' : ''}${own ? ' owned' : ''}" role="button" tabindex="0" data-id="${a.id}"${tint(a)}>
       ${tint(a) && a.year ? `<span class="yr" aria-hidden="true">${String(a.year).slice(-2)}</span>` : ''}
       ${tint(a) ? portrait(a) : ''}
-      <div class="cover">${badges(a)}<img loading="lazy" src="thumbs/${a.file}_front.jpg" alt="${esc(a.title)} — front cover">${a.back ? `<img class="back" loading="lazy" src="thumbs/${a.file}_back.jpg" alt="">` : ''}</div>
+      <div class="cover">${badges(a)}${own ? `<span class="own-stamp" title="In my collection">${OWN_SVG}</span>` : ''}<img loading="lazy" src="thumbs/${a.file}_front.jpg" alt="${esc(a.title)} — front cover">${a.back ? `<img class="back" loading="lazy" src="thumbs/${a.file}_back.jpg" alt="">` : ''}</div>
       ${svcRow(a)}
       <div class="k">${esc(who)}</div>
       <div class="t">${esc(a.title)}</div>
       <div class="c">${esc(perf)}</div>
-      <div class="n">${a.id}${a.year ? ' · ' + a.year : ''}${a.pg ? ` <span class="pg" title="Back cover carries a PG ${a.pg} mark">PG ${a.pg}</span>` : ''}</div></div>`;
+      <div class="n">${a.id}${a.year ? ' · ' + a.year : ''}${a.pg ? ` <span class="pg" title="Back cover carries a PG ${a.pg} mark">PG ${a.pg}</span>` : ''}</div>${own ? `<div class="own"><span class="own-pill" title="In my collection: ${own.map(o => o[0]).join(', ')}">${OWN_SVG} My collection · ${own[0][0]}${own.length > 1 ? ' +' + (own.length - 1) : ''}</span></div>` : ''}</div>`;
   }
 
   let order = [];
@@ -728,6 +749,7 @@ section.group > h2 small { font-family: Inter, system-ui, sans-serif; font-size:
       <h3>${esc(cur.title)}</h3>
       <p class="comp">${esc(cur.composers.join(', ') || 'Various composers')}</p>
       ${svcRow(cur)}
+      ${OWNED[cur.id] ? `<div class="mine-box"><span class="ic">${OWN_SVG}</span><div><b>In my collection</b>${OWNED[cur.id].map(([id, shelf]) => `<br><a href="../personal_collection/index.html#a=${encodeURIComponent(id)}">${esc(id)}${shelf ? ' · ' + esc(shelf) : ''} →</a>`).join('')}</div></div>` : ''}
       ${roseBlock(cur)}
       ${gramBlock(cur)}
       ${gmoBlock(cur)}
