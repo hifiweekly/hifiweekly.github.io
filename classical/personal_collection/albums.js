@@ -57543,6 +57543,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Beethoven: Isaac Stern plays Beethoven, Violin Concerto, Triple Concerto, Violin Sonatas, Piano Trios, New York Philharmonic, Barenboim, Boston Symphony Orchestra.",
   "rip": "none",
+  "series": {
+   "dir": "sony_masters_series",
+   "name": "Sony Classical Masters",
+   "id": "88697826772",
+   "file": "88697826772",
+   "back": true
+  },
   "shelfName": "BTVN · Beethoven",
   "match": "catno",
   "barcode": "886978267726"
@@ -58458,6 +58465,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Beethoven: The Complete String Quartets, Budapest String Quartet.",
   "rip": "none",
+  "series": {
+   "dir": "sony_masters_series",
+   "name": "Sony Classical Masters",
+   "id": "88697 77678 2",
+   "file": "88697776782",
+   "back": true
+  },
   "shelfName": "BTVN · Beethoven",
   "match": "catno",
   "barcode": "886977767821"
@@ -228531,6 +228545,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Mozart: The Complete Piano Concertos, Perahia.",
   "rip": "none",
+  "series": {
+   "dir": "sony_masters_series",
+   "name": "Sony Classical Masters",
+   "id": "82876872302",
+   "file": "82876872302",
+   "back": true
+  },
   "shelfName": "MZRT · Mozart",
   "match": "catno",
   "barcode": "828768723029"
@@ -267396,6 +267417,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Schoenberg: Pierre Boulez conducts Schoenberg: Chamber Works, Orchestral Works, Vocal Works; Suite, Verklarte Nacht, Serenade, 5 Pieces for Orchestra, Ode to Napoleon Buonaparte, Die gluckliche Hand, Variations for Orchestra, Erwartung Pierrot Lunaire, Lied der Waldtaube, Friede auf Erden, Kol Nidre, Folk Songs, Canons, 4 Pieces, 3 Satires, 6 Pieces, Dreimal tausend Jahre, Psalm, Moderner Psalm, Survivor from Warsaw, Gurre-Lieder, 4 Orchestral Songs, Die Jakobsleiter, Kammersymphonie No.1, Begleitmusik zu einer Lichtspielszene, Moses und Aron, Kammersymphonie Nr.2, London Sinfonietta, BBC Symphony Orchestra, etc., Boulez.",
   "rip": "none",
+  "series": {
+   "dir": "sony_masters_series",
+   "name": "Sony Classical Masters",
+   "id": "88765429572",
+   "file": "88765429572",
+   "back": true
+  },
   "shelfName": "SCHN · Schoenberg",
   "match": "catno",
   "barcode": "887654295729"

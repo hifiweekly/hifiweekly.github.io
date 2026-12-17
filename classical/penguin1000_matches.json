@@ -2331,5 +2331,75 @@
   "disc": "Double Decca (ADD) 452 588-2 (2)",
   "perf": "Ashkenazy, LSO, Previn",
   "quote": "Ashkenazy is a commanding soloist in both the First and Second Concertos, and his virtuosity in the First is quite dazzling."
+ },
+ {
+  "site": "sony_masters_series",
+  "id": "88697727252",
+  "part": false,
+  "comp": "Johannes Brahms",
+  "works": "Variations and Fugue on a Theme by Handel, Op. 24; 6 Pieces, Op. 118; 4 Pieces, Op. 119; 2 Rhapsodies, Op. 79",
+  "disc": "Sony 8869 772725-2",
+  "perf": "Murray Perahia",
+  "quote": "Murray Perahia’s 2010 Brahms collection, recorded in Berlin, is one of his finest CDs yet."
+ },
+ {
+  "site": "sony_masters_series",
+  "id": "19439788352",
+  "part": true,
+  "comp": "Johannes Brahms",
+  "works": "Variations and Fugue on a Theme by Handel, Op. 24; 6 Pieces, Op. 118; 4 Pieces, Op. 119; 2 Rhapsodies, Op. 79",
+  "disc": "Sony 8869 772725-2",
+  "perf": "Murray Perahia",
+  "quote": "Murray Perahia’s 2010 Brahms collection, recorded in Berlin, is one of his finest CDs yet."
+ },
+ {
+  "site": "sony_masters_series",
+  "id": "88843062432",
+  "part": true,
+  "comp": "Frédéric Chopin",
+  "works": "Études, Op. 10/1–12; Op. 25/1–12",
+  "disc": "Sony SK 61885",
+  "perf": "Murray Perahia",
+  "quote": "Murray Perahia’s expressive range, variety of keyboard colour and musical imagination are of exceptional quality."
+ },
+ {
+  "site": "sony_masters_series",
+  "id": "19439708562",
+  "part": false,
+  "comp": "Gustav Mahler",
+  "works": "Symphonies 1–10 (Adagio); Das Lied von der Erde",
+  "disc": "Sony Classical (ADD) 88697-45369-2 (12)",
+  "perf": "New York Philharmonic, London Symphony Orchestra, Israel Philharmonic Orchestra, Leonard Bernstein",
+  "quote": "Bernstein’s Mahler cycle with the New York Philharmonic, made during the 1960s and early 1970s, was the pioneering set, and the first complete survey on record."
+ },
+ {
+  "site": "sony_masters_series",
+  "id": "88697683652",
+  "part": true,
+  "comp": "Gustav Mahler",
+  "works": "Symphonies 1–10 (Adagio)",
+  "disc": "Sony Classical (ADD) 88697-45369-2 (12)",
+  "perf": "New York Philharmonic, London Symphony Orchestra, Leonard Bernstein",
+  "quote": "Bernstein’s Mahler cycle with the New York Philharmonic, made during the 1960s and early 1970s, was the pioneering set, and the first complete survey on record."
+ },
+ {
+  "site": "sony_masters_series",
+  "id": "82876872302",
+  "part": false,
+  "comp": "Wolfgang Amadeus Mozart",
+  "works": "Piano Concertos 1–6; 8–9; 11–27; Concert Rondos 1–2; Double Piano Concerto in E flat, K.365; Triple Piano Concerto in F, K.242",
+  "disc": "Sony (ADD/DDD) 82876 872302 (12)",
+  "perf": "Murray Perahia; Radu Lupu; English Chamber Orchestra",
+  "quote": "The Perahia cycle is a remarkable achievement; in terms of poetic insight and musical spontaneity the performances are in a class of their own."
+ },
+ {
+  "site": "sony_masters_series",
+  "id": "88875167972",
+  "part": true,
+  "comp": "Carl Nielsen",
+  "works": "Violin Concerto, Op. 33",
+  "disc": "Sony SMK 89748",
+  "perf": "Cho-Liang Lin, Swedish Radio Symphony Orchestra, Esa-Pekka Salonen (with SIBELIUS: Violin Concerto)",
+  "quote": "Cho-Liang Lin brings as much authority to Nielsen’s Violin Concerto as he does to the Sibelius, and he handles the numerous technical hurdles with breathtaking assurance."
  }
 ]

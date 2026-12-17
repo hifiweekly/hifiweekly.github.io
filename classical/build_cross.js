@@ -24,6 +24,7 @@ const ALL_SITES = [
   { k: 'virtuoso', dir: 'dgg_virtuoso_series', name: 'DG & Decca Virtuoso' },
   { k: 'trio', dir: 'universal_trio_series', name: 'Universal Trio' },
   { k: 'p50', dir: 'philips_greatest_50', name: 'Philips 50 Great Recordings' },
+  { k: 'masters', dir: 'sony_masters_series', name: 'Sony Classical Masters' },
   { k: 'mine', dir: 'personal_collection', name: 'My CD Collection' },
 ];
 // skip series whose albums.js is not built yet
