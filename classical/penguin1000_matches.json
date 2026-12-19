@@ -2611,5 +2611,35 @@
   "disc": "DG (ADD) 457 726-2 (2)",
   "perf": "Elisabeth Schwarzkopf, Dietrich Fischer-Dieskau, Gerald Moore",
   "quote": "In this superb DG reissue, the sacred songs provide a dark, intense prelude, with Fischer-Dieskau at his very finest, sustaining slow tempi impeccably."
+ },
+ {
+  "site": "bbc_legends_series",
+  "id": "BBCL 4002-2",
+  "part": false,
+  "comp": "Dmitri Shostakovich",
+  "works": "Symphony 8 in C min., Op. 65",
+  "disc": "BBC (ADD) BBCL 4002-2",
+  "perf": "Leningrad Philharmonic Orchestra, Evgeny Mravinsky (with MOZART: Symphony 33 in B flat, K.319)",
+  "quote": "This reading has tremendous intensity and authenticity of feeling."
+ },
+ {
+  "site": "bbc_legends_series",
+  "id": "BBCL 4165-2",
+  "part": false,
+  "comp": "Dmitri Shostakovich",
+  "works": "Symphony 5 in D min., Op. 47",
+  "disc": "BBC (ADD) BBCL 4169-2",
+  "perf": "London Symphony Orchestra, Leopold Stokowski (with VAUGHAN WILLIAMS: Symphony 8)",
+  "quote": "It vividly demonstrates that, even in his eighties, Stokowski was unsurpassed in this great work, his own favourite among the series."
+ },
+ {
+  "site": "bbc_legends_series",
+  "id": "BBCL 4267-2",
+  "part": false,
+  "comp": "Dmitri Shostakovich",
+  "works": "Violin Concerto 2, Op. 129",
+  "disc": "BBC Legends BBCL 4267",
+  "perf": "David Oistrakh, London Symphony Orchestra, Eugene Ormandy (with TCHAIKOVSKY: Violin Concerto; BLISS: Fanfare; LPO, Maxim Shostakovich)",
+  "quote": "This 1967 Festival Hall performance under Eugene Ormandy was its première in the West, and its freshness and urgency tell."
  }
 ]

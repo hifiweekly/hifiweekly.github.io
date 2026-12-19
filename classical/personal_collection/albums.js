@@ -48448,6 +48448,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Schubert / Wagner: Missa Solemnis, Schubert Symphony No.8, Wagner A Faust Overture, Stich-Randall, Procter, Lewis, Borg, BBC Chorus, BBC Symphony Orchestra, BBC Northern Symphony Orcestra, Horenstein.",
   "rip": "none",
+  "series": {
+   "dir": "bbc_legends_series",
+   "name": "BBC Legends",
+   "id": "BBCL 4150-2",
+   "file": "BBCL4150-2",
+   "back": true
+  },
   "shelfName": "BTVN · Beethoven",
   "match": "catno",
   "barcode": "684911415025"
@@ -48578,6 +48585,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Beethoven / Wagner: Missa Solemnis, Schubert Symphony No.8, Wagner: A Faust Overture, Stich-Randall, Procter, Lewis.",
   "rip": "none",
+  "series": {
+   "dir": "bbc_legends_series",
+   "name": "BBC Legends",
+   "id": "BBCL 4150-2",
+   "file": "BBCL4150-2",
+   "back": true
+  },
   "shelfName": "BTVN · Beethoven",
   "match": "catno",
   "barcode": "684911415025"
@@ -82200,6 +82214,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Brahms / Mahler: Alto Rhapsody, Mahler Das Lied von der Erde, Baker, BBC Northern Symphony Orchestra, BBC Symphony Orchestra.",
   "rip": "none",
+  "series": {
+   "dir": "bbc_legends_series",
+   "name": "BBC Legends",
+   "id": "BBCL 4243-2",
+   "file": "BBCL4243-2",
+   "back": true
+  },
   "shelfName": "BRMS · Brahms",
   "match": "catno",
   "barcode": "684911424324"
@@ -283347,6 +283368,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Scriabin: Piano Music: Etude in C sharp minor, Piano Sonata No.1.",
   "rip": "none",
+  "series": {
+   "dir": "bbc_legends_series",
+   "name": "BBC Legends",
+   "id": "BBCL 4250-2",
+   "file": "BBCL4250-2",
+   "back": true
+  },
   "shelfName": "SCRB · Scriabin",
   "match": "text",
   "barcode": "684911425024"
