@@ -2701,5 +2701,24 @@
   "disc": "DG (ADD) 477 7580-5 (9)",
   "perf": "BPO, Karajan",
   "quote": "Karajan’s magnificent cycle of Bruckner symphonies, recorded between 1976 and 1978, brings a yardstick by which others have been measured and – at mid-price – must be a clear first choice."
+ },
+ {
+  "site": "sony_newspaper_series",
+  "id": "MYK 37225",
+  "part": true,
+  "comp": "Gustav Mahler",
+  "works": "(i) Symphony 4; (ii) Lieder eines Fahrenden Gesellen",
+  "disc": "Sony SBK 46535",
+  "perf": "(i) Raskin, Cleveland O, Szell; (ii) Von Stade, LPO, A. Davis",
+  "quote": "George Szell’s 1966 record of Mahler’s Fourth represented his partnership with the Cleveland Orchestra at its highest peak, and the digital remastering for CD brings out the very best of the early recording."
+ },
+ {
+  "site": "sony_newspaper_series",
+  "id": "MYK 37242",
+  "part": true,
+  "comp": "George Gershwin",
+  "works": "(i) An American in Paris; (ii) Piano Concerto in F; (iii) Rhapsody in Blue",
+  "disc": "Sony (ADD) 82876 78768-2",
+  "perf": "(i) NYPO, Bernstein; (ii) Previn, O, Kostelanetz; (iii) Bernstein (piano) with Columbia SO"
  }
 ]

@@ -89092,6 +89092,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Brahms: Symphony No. 4 in E Minor, OP.98, Academic Festival Overture, Op. 80, Cleveland Orchestra, Szell.",
   "rip": "none",
+  "series": {
+   "dir": "sony_newspaper_series",
+   "name": "CBS Great Performances",
+   "id": "MYK 37778",
+   "file": "MYK37778",
+   "back": true
+  },
   "shelfName": "BRMS · Brahms",
   "match": "catno",
   "barcode": "07464377782"

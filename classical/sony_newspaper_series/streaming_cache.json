@@ -1,0 +1,1312 @@
+{
+ "MYK 36714": {
+  "upc": [
+   "074643671422"
+  ],
+  "apple": null
+ },
+ "MYK 36715": {
+  "upc": [
+   "074643671521"
+  ],
+  "apple": null
+ },
+ "MYK 36716": {
+  "upc": [
+   "074643671620"
+  ],
+  "apple": null
+ },
+ "MYK 36717": {
+  "upc": [
+   "074643671729"
+  ],
+  "apple": {
+   "id": 350198713,
+   "name": "Rodrigo: Concierto de Aranjuez; Fantasia Para Gentilhombre",
+   "artist": "John Williams, Andrés Segovia, Eugene Ormandy, Sir Charles Groves & The Philadelphia Orchestra",
+   "tracks": 4,
+   "match": "upc",
+   "lengths": [
+    357,
+    601,
+    296,
+    1303
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_n48yghIHHZzNQ9Qj1WumA6_6_K-e8Uz5c",
+   "name": "Rodrigo: Concierto de Aranjuez & Fantasía para un Gentilhombre"
+  }
+ },
+ "MYK 36718": {
+  "upc": [
+   "074643671828"
+  ],
+  "apple": null
+ },
+ "MYK 36719": {
+  "upc": [
+   "074643671927"
+  ],
+  "apple": null
+ },
+ "MYK 36720": {
+  "upc": [
+   "074643672023"
+  ],
+  "apple": null
+ },
+ "MYK 36721": {
+  "upc": [
+   "074643672122"
+  ],
+  "apple": {
+   "id": 193937167,
+   "name": "Great Performances - Strauss: Til Eulenspiegel's Merry Pranks, Don Juan, Death and Transfiguration",
+   "artist": "George Szell & The Cleveland Orchestra",
+   "tracks": 3,
+   "match": "upc",
+   "lengths": [
+    860,
+    953,
+    1440
+   ]
+  },
+  "ytm": null
+ },
+ "MYK 36722": {
+  "upc": [
+   "074643672221"
+  ],
+  "apple": {
+   "id": 202388685,
+   "name": "Rachmaninov: Concerto No. 2, Rhapsody on a Theme of Paganini",
+   "artist": "Leonard Bernstein, Gary Graffman & New York Philharmonic",
+   "tracks": 4,
+   "match": "upc",
+   "lengths": [
+    633,
+    718,
+    667,
+    1386
+   ]
+  },
+  "ytm": null
+ },
+ "MYK 36723": {
+  "upc": [
+   "074643672320"
+  ],
+  "apple": null
+ },
+ "MYK 36724": {
+  "upc": [
+   "074643672429"
+  ],
+  "apple": {
+   "id": 260834392,
+   "name": "Tchaikovsky & Mendelssohn: Violin Concertos",
+   "artist": "Eugene Ormandy & Isaac Stern",
+   "tracks": 6,
+   "match": "upc",
+   "lengths": [
+    751,
+    554,
+    335,
+    1045,
+    387,
+    548
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_m4NEHKtP77Qn5r5XL9exTYoivo1L6OVrc",
+   "name": "Tchaikovsky & Mendelssohn: Violin Concertos"
+  }
+ },
+ "MYK 36725": {
+  "upc": [
+   "074643672528"
+  ],
+  "apple": null
+ },
+ "MYK 36726": {
+  "upc": [
+   "074643672627"
+  ],
+  "apple": {
+   "id": 260835286,
+   "name": "Mussorgsky: Pictures At an Exhibition & Night On Bald Mountain",
+   "artist": "Leonard Bernstein & New York Philharmonic",
+   "tracks": 16,
+   "match": "upc",
+   "lengths": [
+    111,
+    168,
+    60,
+    243,
+    37,
+    72,
+    144,
+    52,
+    72,
+    153,
+    92,
+    114,
+    119,
+    198,
+    364,
+    661
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_k-6pLdQ5w-XrVgnt1WuOBTYLyZuM832HA",
+   "name": "Mussorgsky: Pictures at an Exhibition & Night on Bald Mountain"
+  }
+ },
+ "MYK 36727": {
+  "upc": [
+   "074643672726"
+  ],
+  "apple": {
+   "id": 260836134,
+   "name": "Copland: Four Dance Episodes from Rodeo - Billy the Kid Suite",
+   "artist": "Leonard Bernstein & New York Philharmonic",
+   "tracks": 12,
+   "match": "upc",
+   "lengths": [
+    421,
+    242,
+    251,
+    187,
+    194,
+    203,
+    190,
+    193,
+    109,
+    142,
+    79,
+    108
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_lgH05LYNtzLC_axFkcd3Yy--zvqSzXFnA",
+   "name": "Copland: 4 Dance Episodes from Rodeo & Billy the Kid Suite"
+  }
+ },
+ "MYK 36728": {
+  "upc": [
+   "074643672825"
+  ],
+  "apple": null
+ },
+ "MYK 37217": {
+  "upc": [
+   "074643721721"
+  ],
+  "apple": {
+   "id": 260834325,
+   "name": "Orff: Carmina Burana",
+   "artist": "The Philadelphia Orchestra, Eugene Ormandy, F. Austin Walter, Harve Presnell, Janice Harsanyi, Rudolf Petrak & The Rutgers University Choir",
+   "tracks": 26,
+   "match": "upc",
+   "lengths": [
+    165,
+    159,
+    206,
+    108,
+    155,
+    97,
+    195,
+    191,
+    109,
+    150,
+    54,
+    133,
+    210,
+    97,
+    191,
+    181,
+    129,
+    109,
+    129,
+    60,
+    62,
+    128,
+    134,
+    39,
+    108,
+    160
+   ]
+  },
+  "ytm": null
+ },
+ "MYK 37218": {
+  "upc": [
+   "074643721820"
+  ],
+  "apple": null
+ },
+ "MYK 37219": {
+  "upc": [
+   "074643721929"
+  ],
+  "apple": {
+   "id": 363609775,
+   "name": "Beethoven: Sonatas for Piano No. 14, 8, & 23",
+   "artist": "Rudolf Serkin",
+   "tracks": 9,
+   "match": "upc",
+   "lengths": [
+    388,
+    134,
+    414,
+    564,
+    349,
+    253,
+    555,
+    417,
+    487
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_lrKET-7urNICXv89UoOSX06Du9p_SMcj4",
+   "name": "Beethoven: Piano Sonatas Nos. 8, 14 & 23"
+  }
+ },
+ "MYK 37220": {
+  "upc": [
+   "074643722025"
+  ],
+  "apple": null
+ },
+ "MYK 37221": {
+  "upc": [
+   "074643722124"
+  ],
+  "apple": null
+ },
+ "MYK 37222": {
+  "upc": [
+   "074643722223"
+  ],
+  "apple": null
+ },
+ "MYK 37223": {
+  "upc": [
+   "074643722322"
+  ],
+  "apple": {
+   "id": 358192483,
+   "name": "Beethoven: Concerto No. 5 in E-Flat Major for Piano and Orchestra, Op. 73 \"Emperor\"",
+   "artist": "Leonard Bernstein, Rudolf Serkin & New York Philharmonic",
+   "tracks": 3,
+   "match": "upc",
+   "lengths": [
+    1172,
+    526,
+    596
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_k4usCqiTeHW9fclGY4jG9lW0-V1vkPm7A",
+   "name": "Beethoven: Piano Concerto No. 5 in E-Flat Major, Op. 73 \"Emperor\""
+  }
+ },
+ "MYK 37224": {
+  "upc": [
+   "074643722421"
+  ],
+  "apple": {
+   "id": 260834286,
+   "name": "Beethoven: Concerto In D Major for Violin and Orchestra, Op. 61",
+   "artist": "Leonard Bernstein, Isaac Stern & New York Philharmonic",
+   "tracks": 2,
+   "match": "upc",
+   "lengths": [
+    1430,
+    1203
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_lAZnx5CdsNvOv_YQP4dUWW3iCmnqStrQA",
+   "name": "Beethoven: Violin Concerto in D Major, Op. 61"
+  }
+ },
+ "MYK 37225": {
+  "upc": [
+   "074643722520"
+  ],
+  "apple": null
+ },
+ "MYK 37226": {
+  "upc": [
+   "074643722629"
+  ],
+  "apple": null
+ },
+ "MYK 37233": {
+  "upc": [
+   "074643723329"
+  ],
+  "apple": null
+ },
+ "MYK 37234": {
+  "upc": [
+   "074643723428"
+  ],
+  "apple": null
+ },
+ "MYK 37235": {
+  "upc": [
+   "074643723527"
+  ],
+  "apple": null
+ },
+ "MYK 37236": {
+  "upc": [
+   "074643723626"
+  ],
+  "apple": {
+   "id": 401535300,
+   "name": "Mozart: Piano Concertos No. 19 & 20",
+   "artist": "George Szell, Columbia Symphony Orchestra & Rudolf Serkin",
+   "tracks": 6,
+   "match": "upc",
+   "lengths": [
+    801,
+    491,
+    454,
+    863,
+    588,
+    438
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_k3MF5YGHTaECC8CaFFgu4XrpF81Qnph80",
+   "name": "Mozart: Piano Concertos Nos. 19 & 20"
+  }
+ },
+ "MYK 37237": {
+  "upc": [
+   "074643723725"
+  ],
+  "apple": null
+ },
+ "MYK 37238": {
+  "upc": [
+   "074643723824"
+  ],
+  "apple": null
+ },
+ "MYK 37239": {
+  "upc": [
+   "074643723923"
+  ],
+  "apple": null
+ },
+ "MYK 37240": {
+  "upc": [
+   "074643724029"
+  ],
+  "apple": {
+   "id": 196768933,
+   "name": "Favorite Overtures",
+   "artist": "Leonard Bernstein & New York Philharmonic",
+   "tracks": 5,
+   "match": "upc",
+   "lengths": [
+    504,
+    516,
+    460,
+    591,
+    687
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_mmjEfd6bVQVUjHMJNP5xJQVp6MLT7L6OE",
+   "name": "Favorite Overtures"
+  }
+ },
+ "MYK 37241": {
+  "upc": [
+   "074643724128"
+  ],
+  "apple": {
+   "id": 260834285,
+   "name": "Beethoven: Symphony No. 9 In D Minor, Op. 125 \"Choral\"",
+   "artist": "Eugene Ormandy, The Tabernacle Choir at Temple Square, The Philadelphia Orchestra, Lili Chookasian, John Alexander, Lucine Amara & John Macurdy",
+   "tracks": 4,
+   "match": "upc",
+   "lengths": [
+    915,
+    622,
+    913,
+    1435
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_kp-FttKau2UpE-GKf8-h4lvOJDZXUbFxs",
+   "name": "Beethoven: Symphony No. 9 in D Minor, Op. 125 \"Choral\""
+  }
+ },
+ "MYK 37242": {
+  "upc": [
+   "074643724227"
+  ],
+  "apple": {
+   "id": 358192773,
+   "name": "Gershwin: Rhapsody in Blue & An American in Paris",
+   "artist": "Leonard Bernstein, Columbia Symphony Orchestra & New York Philharmonic",
+   "tracks": 2,
+   "match": "upc",
+   "lengths": [
+    987,
+    1103
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_msPMHm5G7Xnm_AitIKlCtKCgw1ikeuRnw",
+   "name": "Gershwin: Rhapsody in Blue & An American in Paris"
+  }
+ },
+ "MYK 37254": {
+  "upc": [
+   "074643725422"
+  ],
+  "apple": null
+ },
+ "MYK 37255": {
+  "upc": [
+   "074643725521"
+  ],
+  "apple": null
+ },
+ "MYK 37256": {
+  "upc": [
+   "074643725620"
+  ],
+  "apple": {
+   "id": 352691409,
+   "name": "Schumann: Piano Concerto and Piano and String Quintet",
+   "artist": "Eugene Ormandy, Alexander Schneider, Boris Kroyt, Budapest String Quartet, Charles Dutoit, Joseph Roisman, Mischa Schneider, Rudolf Serkin & The Philadelphia Orchestra",
+   "tracks": 7,
+   "match": "upc",
+   "lengths": [
+    893,
+    324,
+    629,
+    516,
+    569,
+    282,
+    418
+   ]
+  },
+  "ytm": null
+ },
+ "MYK 37257": {
+  "upc": [
+   "074643725729"
+  ],
+  "apple": {
+   "id": 179122571,
+   "name": "Great Performances - Bernstein Conducts Copland",
+   "artist": "Leonard Bernstein & New York Philharmonic",
+   "tracks": 10,
+   "match": "upc",
+   "lengths": [
+    163,
+    163,
+    232,
+    215,
+    224,
+    75,
+    406,
+    121,
+    656,
+    407
+   ]
+  },
+  "ytm": null
+ },
+ "MYK 37258": {
+  "upc": [
+   "074643725828"
+  ],
+  "apple": {
+   "id": 260833336,
+   "name": "Brahms: Concerto No. 2 in B-Flat Major for Piano and Orchestra, Op. 83",
+   "artist": "George Szell, Rudolf Serkin & The Cleveland Orchestra",
+   "tracks": 4,
+   "match": "upc",
+   "lengths": [
+    1028,
+    516,
+    757,
+    575
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_mC3b0o2LP7WH4zcIdZ13m8PYXPGm5ayjg",
+   "name": "Brahms: Piano Concerto No. 2 in B-Flat Major, Op. 83"
+  }
+ },
+ "MYK 37259": {
+  "upc": [
+   "074643725927"
+  ],
+  "apple": null
+ },
+ "MYK 37260": {
+  "upc": [
+   "074643726023"
+  ],
+  "apple": {
+   "id": 260833994,
+   "name": "Bizet: Carmen and L'Arlésienne Suites (Excerpts)",
+   "artist": "Leopold Stokowski & National Philharmonic Orchestra",
+   "tracks": 17,
+   "match": "upc",
+   "lengths": [
+    129,
+    59,
+    142,
+    185,
+    105,
+    103,
+    296,
+    129,
+    223,
+    267,
+    403,
+    224,
+    166,
+    303,
+    104,
+    252,
+    214
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_nB9oG_R4n-gMUKoNug-cOHNih5s8P1hX8",
+   "name": "Bizet: Carmen & L'Arlésienne Suite Excerpts"
+  }
+ },
+ "MYK 37261": {
+  "upc": [
+   "074643726122"
+  ],
+  "apple": null
+ },
+ "MYK 37262": {
+  "upc": [
+   "074643726221"
+  ],
+  "apple": {
+   "id": 339283635,
+   "name": "Brahms: Concerto In D Major for Violin and Orchestra, Op. 77",
+   "artist": "The Philadelphia Orchestra, Isaac Stern & Eugene Ormandy",
+   "tracks": 3,
+   "match": "upc",
+   "lengths": [
+    1334,
+    609,
+    466
+   ]
+  },
+  "ytm": null
+ },
+ "MYK 37263": {
+  "upc": [
+   "074643726320"
+  ],
+  "apple": null
+ },
+ "MYK 37759": {
+  "upc": [
+   "074643775922"
+  ],
+  "apple": {
+   "id": 260833289,
+   "name": "Grofé: Grand Canyon Suite & Mississippi Suite",
+   "artist": "Leonard Bernstein, New York Philharmonic & André Kostelanetz",
+   "tracks": 9,
+   "match": "upc",
+   "lengths": [
+    310,
+    346,
+    440,
+    322,
+    537,
+    182,
+    133,
+    146,
+    246
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_mY1qyIm_g6kraHuqytV56XGZCyOZIL1bM",
+   "name": "Grofé: Grand Canyon & Mississippi Suites"
+  }
+ },
+ "MYK 37760": {
+  "upc": [
+   "074643776028"
+  ],
+  "apple": null
+ },
+ "MYK 37761": {
+  "upc": [
+   "074643776127"
+  ],
+  "apple": null
+ },
+ "MYK 37762": {
+  "upc": [
+   "074643776226"
+  ],
+  "apple": {
+   "id": 349351525,
+   "name": "Beethoven: Concerto No. 4 for Piano and Orchestra In G Major, Op. 58 and Mozart: Concerto No. 25 for Piano and Orchestra In C Major, K. 503",
+   "artist": "The Cleveland Orchestra, Leon Fleisher & George Szell",
+   "tracks": 6,
+   "match": "upc",
+   "lengths": [
+    1080,
+    308,
+    544,
+    872,
+    449,
+    481
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_mfVO_-L_OSTOXuGBAqv0FBl_N6TchKWNg",
+   "name": "Beethoven: Piano Concerto No. 4 in G Major, Op. 58 - Mozart: Piano Concerto No. 25 in C Major, K. 503"
+  }
+ },
+ "MYK 37763": {
+  "upc": [
+   "074643776325"
+  ],
+  "apple": {
+   "id": 344778602,
+   "name": "Dvořák: Symphony No. 9 in E Minor, Op. 95 \"From the New World\"",
+   "artist": "George Szell & The Cleveland Orchestra",
+   "tracks": 4,
+   "match": "upc",
+   "lengths": [
+    517,
+    727,
+    471,
+    654
+   ]
+  },
+  "ytm": null
+ },
+ "MYK 37764": {
+  "upc": [
+   "074643776424"
+  ],
+  "apple": null
+ },
+ "MYK 37765": {
+  "upc": [
+   "074643776523"
+  ],
+  "apple": {
+   "id": 199045195,
+   "name": "Prokofiev: Peter and the Wolf - Saint-Saëns: Carnival of the Animals",
+   "artist": "Leonard Bernstein & New York Philharmonic",
+   "tracks": 13,
+   "match": "upc",
+   "lengths": [
+    1634,
+    201,
+    127,
+    132,
+    126,
+    65,
+    205,
+    200,
+    78,
+    89,
+    213,
+    205,
+    149
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_kr4euBNp3RSrM5X2suneWqIAL_CuFq3ag",
+   "name": "Prokofiev: Peter and the Wolf - Saint-Saëns: Carnival of the Animals"
+  }
+ },
+ "MYK 37766": {
+  "upc": [
+   "074643776622"
+  ],
+  "apple": null
+ },
+ "MYK 37767": {
+  "upc": [
+   "074643776721"
+  ],
+  "apple": {
+   "id": 998303398,
+   "name": "Tchaikovsky - Symphony No. 5",
+   "artist": "The Cleveland Orchestra & George Szell",
+   "tracks": 4,
+   "match": "upc",
+   "lengths": [
+    881,
+    789,
+    364,
+    713
+   ]
+  },
+  "ytm": null
+ },
+ "MYK 37768": {
+  "upc": [
+   "074643776820"
+  ],
+  "apple": null
+ },
+ "MYK 37769": {
+  "upc": [
+   "074643776929"
+  ],
+  "apple": null
+ },
+ "MYK 37770": {
+  "upc": [
+   "074643777025"
+  ],
+  "apple": null
+ },
+ "MYK 37771": {
+  "upc": [
+   "074643777124"
+  ],
+  "apple": null
+ },
+ "MYK 37772": {
+  "upc": [
+   "074643777223"
+  ],
+  "apple": null
+ },
+ "MYK 37773": {
+  "upc": [
+   "074643777322"
+  ],
+  "apple": null
+ },
+ "MYK 37774": {
+  "upc": [
+   "074643777421"
+  ],
+  "apple": {
+   "id": 352691403,
+   "name": "Mozart: Eine Kleine Nachtmusik; Opera Overtures; Masonic Funeral Music",
+   "artist": "Bruno Walter & Columbia Symphony Orchestra",
+   "tracks": 9,
+   "match": "upc",
+   "lengths": [
+    274,
+    328,
+    136,
+    197,
+    239,
+    291,
+    280,
+    450,
+    460
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_nBI7TlXRtcos2tFpVjL3FsRAlH6q7CN9Y",
+   "name": "Walter Conducts Mozart"
+  }
+ },
+ "MYK 37775": {
+  "upc": [
+   "074643777520"
+  ],
+  "apple": null
+ },
+ "MYK 37776": {
+  "upc": [
+   "074643777629"
+  ],
+  "apple": null
+ },
+ "MYK 37777": {
+  "upc": [
+   "074643777728"
+  ],
+  "apple": null
+ },
+ "MYK 37778": {
+  "upc": [
+   "074643777827"
+  ],
+  "apple": null
+ },
+ "MYK 37803": {
+  "upc": [
+   "074643780322"
+  ],
+  "apple": null
+ },
+ "MYK 37804": {
+  "upc": [
+   "074643780421"
+  ],
+  "apple": null
+ },
+ "MYK 37805": {
+  "upc": [
+   "074643780520"
+  ],
+  "apple": null
+ },
+ "MYK 37806": {
+  "upc": [
+   "074643780629"
+  ],
+  "apple": {
+   "id": 260832922,
+   "name": "Prokofiev: Piano Concertos Nos. 1 and 3 & Sonata No. 3 in A Minor, Op. 28",
+   "artist": "The Cleveland Orchestra, Gary Graffman & George Szell",
+   "tracks": 7,
+   "match": "upc",
+   "lengths": [
+    532,
+    568,
+    572,
+    404,
+    224,
+    281,
+    426
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_mhZzZsEM51rHv9SGIGpMWNuPsIlAKn0OM",
+   "name": "Prokofiev: Piano Concertos Nos. 1 & 3"
+  }
+ },
+ "MYK 37807": {
+  "upc": [
+   "074643780728"
+  ],
+  "apple": null
+ },
+ "MYK 37808": {
+  "upc": [
+   "074643780827"
+  ],
+  "apple": {
+   "id": 202995906,
+   "name": "Mozart: Violin Concertos Nos. 4 & 5",
+   "artist": "Alexander Schneider, Columbia Symphony Orchestra, English Chamber Orchestra, George Szell & Isaac Stern",
+   "tracks": 6,
+   "match": "upc",
+   "lengths": [
+    565,
+    532,
+    467,
+    575,
+    652,
+    526
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_mphdeRU6XnX6TIrIBVf2LlTapAo6cJ9I8",
+   "name": "Mozart: Violin Concertos Nos. 4 & 5"
+  }
+ },
+ "MYK 37809": {
+  "upc": [
+   "074643780926"
+  ],
+  "apple": null
+ },
+ "MYK 37810": {
+  "upc": [
+   "074643781022"
+  ],
+  "apple": null
+ },
+ "MYK 37811": {
+  "upc": [
+   "074643781121"
+  ],
+  "apple": null
+ },
+ "MYK 37812": {
+  "upc": [
+   "074643781220"
+  ],
+  "apple": {
+   "id": 212218765,
+   "name": "Rachmaninoff: Rhapsody on a Theme of Paganini - Franck: Symphonic Variations - Ravel: Alborada del gracioso",
+   "artist": "Leon Fleisher, George Szell & The Cleveland Orchestra",
+   "tracks": 26,
+   "match": "upc",
+   "lengths": [
+    27,
+    37,
+    24,
+    28,
+    27,
+    54,
+    59,
+    32,
+    30,
+    49,
+    88,
+    78,
+    30,
+    43,
+    64,
+    88,
+    96,
+    170,
+    27,
+    36,
+    25,
+    96,
+    47,
+    65,
+    870,
+    348
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_k5BnHcF5ounnwYpKtxdVleMHYMnMqEpPo",
+   "name": "Rachmaninoff: Rhapsody on a Theme of Paganini - Franck: Symphonic Variations - Ravel: Alborada del gracioso"
+  }
+ },
+ "MYK 38468": {
+  "upc": [
+   "074643846820"
+  ],
+  "apple": null
+ },
+ "MYK 38469": {
+  "upc": [
+   "074643846929"
+  ],
+  "apple": null
+ },
+ "MYK 38470": {
+  "upc": [
+   "074643847025"
+  ],
+  "apple": {
+   "id": 260832956,
+   "name": "Dvořák: Symphony No. 8",
+   "artist": "George Szell & The Cleveland Orchestra",
+   "tracks": 4,
+   "match": "upc",
+   "lengths": [
+    601,
+    606,
+    380,
+    546
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_mfbrg3zQqPeiIZKoyX2703-8LkX3W2X3Y",
+   "name": "Dvorák: Symphony No. 8 in G Major, Op. 88"
+  }
+ },
+ "MYK 38471": {
+  "upc": [
+   "074643847124"
+  ],
+  "apple": null
+ },
+ "MYK 38472": {
+  "upc": [
+   "074643847223"
+  ],
+  "apple": null
+ },
+ "MYK 38473": {
+  "upc": [
+   "074643847322"
+  ],
+  "apple": null
+ },
+ "MYK 38474": {
+  "upc": [
+   "074643847421"
+  ],
+  "apple": null
+ },
+ "MYK 38475": {
+  "upc": [
+   "074643847520"
+  ],
+  "apple": null
+ },
+ "MYK 38476": {
+  "upc": [
+   "074643847629"
+  ],
+  "apple": null
+ },
+ "MYK 38477": {
+  "upc": [
+   "074643847728"
+  ],
+  "apple": null
+ },
+ "MYK 38478": {
+  "upc": [
+   "074643847827"
+  ],
+  "apple": {
+   "id": 260835351,
+   "name": "Vivaldi: the Four Seasons",
+   "artist": "English Chamber Orchestra & Pinchas Zukerman",
+   "tracks": 12,
+   "match": "upc",
+   "lengths": [
+    217,
+    162,
+    275,
+    304,
+    153,
+    177,
+    313,
+    134,
+    212,
+    223,
+    159,
+    214
+   ]
+  },
+  "ytm": null
+ },
+ "MYK 38479": {
+  "upc": [
+   "074643847926"
+  ],
+  "apple": null
+ },
+ "MYK 38480": {
+  "upc": [
+   "074643848022"
+  ],
+  "apple": null
+ },
+ "MYK 38481": {
+  "upc": [
+   "074643848121"
+  ],
+  "apple": {
+   "id": 196777243,
+   "name": "Handel: Messiah Highlights",
+   "artist": "Leonard Bernstein",
+   "tracks": 11,
+   "match": "upc",
+   "lengths": [
+    212,
+    188,
+    160,
+    327,
+    236,
+    402,
+    190,
+    289,
+    488,
+    242,
+    437
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_kHRxsJnboHHymamhRrXOR-4NreVMuA24Y",
+   "name": "Handel: Messiah Highlights"
+  }
+ },
+ "MYK 38482": {
+  "upc": [
+   "074643848220"
+  ],
+  "apple": {
+   "id": 165217398,
+   "name": "Great Performances: Baroque Favorites - Pachelbel's Canon",
+   "artist": "English Chamber Orchestra, Jean-Claude Malgoire, Philharmonia Virtuosi of New York, Raymond Leppard & Siegfried Behrend",
+   "tracks": 15,
+   "match": "upc",
+   "lengths": [
+    385,
+    185,
+    164,
+    175,
+    332,
+    75,
+    91,
+    503,
+    170,
+    105,
+    253,
+    108,
+    97,
+    217,
+    125
+   ]
+  },
+  "ytm": null
+ },
+ "MYK 38483": {
+  "upc": [
+   "074643848329"
+  ],
+  "apple": null
+ },
+ "MYK 38484": {
+  "upc": [
+   "074643848428"
+  ],
+  "apple": {
+   "id": 192692092,
+   "name": "Great Performances - Barber's Adagio and Other Romantic Favorites for Strings",
+   "artist": "David Nadien, Leonard Bernstein & New York Philharmonic",
+   "tracks": 5,
+   "match": "upc",
+   "lengths": [
+    597,
+    1093,
+    297,
+    565,
+    666
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_mwUbw8Chybu_cKyWphj1OxE_o-P87j888",
+   "name": "Romantic Favorites for Strings"
+  }
+ },
+ "MYK 38485": {
+  "upc": [
+   "074643848527"
+  ],
+  "apple": null
+ },
+ "MYK 38486": {
+  "upc": [
+   "074643848626"
+  ],
+  "apple": null
+ },
+ "MYK 38487": {
+  "upc": [
+   "074643848725"
+  ],
+  "apple": {
+   "id": 327529209,
+   "name": "Bach: \"Double\" Concerto for Two Violins In D Minor & Violin Concertos Nos. 1 & 2",
+   "artist": "Isaac Stern, Itzhak Perlman & English Chamber Orchestra",
+   "tracks": 9,
+   "match": "upc",
+   "lengths": [
+    231,
+    417,
+    305,
+    267,
+    413,
+    246,
+    512,
+    443,
+    176
+   ]
+  },
+  "ytm": null
+ },
+ "MYK 38523": {
+  "upc": [
+   "074643852326"
+  ],
+  "apple": {
+   "id": 213743636,
+   "name": "Mozart: Piano Concertos Nos. 21 \"Elvira Madigan\" & 24",
+   "artist": "George Szell, Robert Casadesus & The Cleveland Orchestra",
+   "tracks": 6,
+   "match": "upc",
+   "lengths": [
+    857,
+    466,
+    374,
+    778,
+    471,
+    523
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_lxzplaD00pBJvW8-GY1CWryCYvllbPRL8",
+   "name": "Mozart: Piano Concerto No. 21 in C Major, K. 467 \"Elvira Madigan\" & Piano Concerto No. 24 in C Minor, K. 491"
+  }
+ },
+ "MYK 38524": {
+  "upc": [
+   "074643852425"
+  ],
+  "apple": null
+ },
+ "MYK 38525": {
+  "upc": [
+   "074643852524"
+  ],
+  "apple": {
+   "id": 260835300,
+   "name": "Prokofiev: Concertos No. 1 & 2 for Violin and Orchestra",
+   "artist": "The Philadelphia Orchestra, Eugene Ormandy & Isaac Stern",
+   "tracks": 6,
+   "match": "upc",
+   "lengths": [
+    562,
+    217,
+    478,
+    626,
+    573,
+    361
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_lBeuf_mtG7hauz0m2FYQQP1aYhE-02RMU",
+   "name": "Prokofiev: Violin Concertos Nos. 1 & 2"
+  }
+ },
+ "MYK 38526": {
+  "upc": [
+   "074643852623"
+  ],
+  "apple": {
+   "id": 260836123,
+   "name": "Beethoven: Piano Concerto No. 3",
+   "artist": "Leonard Bernstein, New York Philharmonic & Rudolf Serkin",
+   "tracks": 4,
+   "match": "upc",
+   "lengths": [
+    938,
+    662,
+    577,
+    1099
+   ]
+  },
+  "ytm": {
+   "id": "OLAK5uy_naQ1jALFCh1_TOZWExhl_M9scf3uUYjYM",
+   "name": "Beethoven: Piano Concerto No. 3 in C Minor, Op. 37 & Choral Fantasy, Op. 80"
+  }
+ },
+ "MYK 38527": {
+  "upc": [
+   "074643852722"
+  ],
+  "apple": null
+ }
+}
