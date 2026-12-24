@@ -2641,5 +2641,65 @@
   "disc": "BBC Legends BBCL 4267",
   "perf": "David Oistrakh, London Symphony Orchestra, Eugene Ormandy (with TCHAIKOVSKY: Violin Concerto; BLISS: Fanfare; LPO, Maxim Shostakovich)",
   "quote": "This 1967 Festival Hall performance under Eugene Ormandy was its première in the West, and its freshness and urgency tell."
+ },
+ {
+  "site": "dg_galleria_series",
+  "id": "437 253-2",
+  "part": true,
+  "comp": "Sergei Prokofiev",
+  "works": "Symphony 5 in B flat, Op. 100 (with STRAVINSKY: The Rite of Spring)",
+  "disc": "DG 463 613-2",
+  "perf": "Berliner Philharmoniker, Herbert von Karajan",
+  "quote": "Karajan, whose Berlin Philharmonic account also remains in a class of its own and is coupled with the Rite of Spring (DG 463 613-2), obviously takes precedence for this work."
+ },
+ {
+  "site": "dg_galleria_series",
+  "id": "419 062-2",
+  "part": false,
+  "comp": "Maurice Ravel",
+  "works": "(i) Piano Concerto in G. Gaspard de la nuit",
+  "disc": "DG 447 438-2",
+  "perf": "Argerich; (i) BPO, Abbado – PROKOFIEV: Piano Concerto 3",
+  "quote": "Argerich’s half-tones and clear fingerwork give the G major Concerto unusual delicacy, but its urgent virility – with jazz an important element – comes over the more forcefully by contrast."
+ },
+ {
+  "site": "dg_galleria_series",
+  "id": "437 645-2",
+  "part": true,
+  "comp": "Johannes Brahms",
+  "works": "Symphonies 1–4",
+  "disc": "DG Virtuoso (ADD) 478 4218 (1&3); 478 4219 (2&4)",
+  "perf": "BPO, Karajan",
+  "quote": "Karajan’s set dates from the late 1970s and is unsurpassed among modern recordings."
+ },
+ {
+  "site": "dg_galleria_series",
+  "id": "439 981-2",
+  "part": true,
+  "comp": "Niccolò Paganini",
+  "works": "",
+  "disc": "DG 463 754-2 (6)",
+  "perf": "Accardo, LPO, Dutoit",
+  "quote": "The Accardo/Dutoit Paganini cycle remains a secure first choice: the Concertos are brilliantly and imaginatively played and well recorded."
+ },
+ {
+  "site": "dg_galleria_series",
+  "id": "439 522-2",
+  "part": true,
+  "comp": "Anton Bruckner",
+  "works": "Symphonies 1–9 (complete)",
+  "disc": "DG (ADD) 477 7580-5 (9)",
+  "perf": "BPO, Karajan",
+  "quote": "Karajan’s magnificent cycle of Bruckner symphonies, recorded between 1976 and 1978, brings a yardstick by which others have been measured and – at mid-price – must be a clear first choice."
+ },
+ {
+  "site": "dg_galleria_series",
+  "id": "447 525-2",
+  "part": true,
+  "comp": "Anton Bruckner",
+  "works": "Symphonies 1–9 (complete)",
+  "disc": "DG (ADD) 477 7580-5 (9)",
+  "perf": "BPO, Karajan",
+  "quote": "Karajan’s magnificent cycle of Bruckner symphonies, recorded between 1976 and 1978, brings a yardstick by which others have been measured and – at mid-price – must be a clear first choice."
  }
 ]

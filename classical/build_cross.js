@@ -27,6 +27,7 @@ const ALL_SITES = [
   { k: 'masters', dir: 'sony_masters_series', name: 'Sony Classical Masters' },
   { k: 'originals', dir: 'dg_originals_series', name: 'DG The Originals' },
   { k: 'bbcl', dir: 'bbc_legends_series', name: 'BBC Legends' },
+  { k: 'galleria', dir: 'dg_galleria_series', name: 'DG Galleria' },
   { k: 'mine', dir: 'personal_collection', name: 'My CD Collection' },
 ];
 // skip series whose albums.js is not built yet

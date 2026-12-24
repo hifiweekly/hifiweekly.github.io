@@ -10033,6 +10033,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Bach: Goldberg-Variationen, Kempff.",
   "rip": "none",
+  "series": {
+   "dir": "dg_galleria_series",
+   "name": "DG Galleria",
+   "id": "439 978-2",
+   "file": "439978-2",
+   "back": true
+  },
   "shelfName": "BACH · Bach",
   "match": "catno",
   "barcode": "028943997829"
@@ -42502,6 +42509,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Bach: Brandenburg Concertos, Konzert fur Oboe d’amore, Streicher BWV 1055, Konzert fur Violine, Oboe, Streicher BWV 1060, Munchener Bach-Orchester, Richter.",
   "rip": "none",
+  "series": {
+   "dir": "dg_galleria_series",
+   "name": "DG Galleria",
+   "id": "427 143-2",
+   "file": "427143-2",
+   "back": true
+  },
   "shelfName": "BACH · Bach",
   "match": "catno",
   "barcode": "028942714328"
@@ -55336,6 +55350,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Beethoven / Mozart: Missa Solemnis, Mozart: Coronation Mass, Janowitz, Ludwig, Wunderlich.",
   "rip": "none",
+  "series": {
+   "dir": "dg_galleria_series",
+   "name": "DG Galleria",
+   "id": "423 913-2",
+   "file": "423913-2",
+   "back": true
+  },
   "shelfName": "BTVN · Beethoven",
   "match": "catno",
   "barcode": "028942391321"
@@ -78991,6 +79012,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Borodin / Rimsky-Korsakov: Dance of the Polovtsian Maidens, Polovtsian Dances, Rimsky-Korsakov: Scheherazade, Berliner Philharmoniker, Schwalbe, Karajan.",
   "rip": "none",
+  "series": {
+   "dir": "dg_galleria_series",
+   "name": "DG Galleria",
+   "id": "419 063-2",
+   "file": "419063-2",
+   "back": true
+  },
   "shelfName": "BRDN · Borodin",
   "match": "catno",
   "barcode": "028941906328"
@@ -95629,6 +95657,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Bruch / Dvořák: Violin Concerto Nr.1, Dvorak: Violin Concerto, Mintz, Berliner Philharmoniker, Levine.",
   "rip": "none",
+  "series": {
+   "dir": "dg_galleria_series",
+   "name": "DG Galleria",
+   "id": "449 091-2",
+   "file": "449091-2",
+   "back": true
+  },
   "shelfName": "BRCH · Bruch",
   "match": "catno",
   "barcode": "028944909128"
@@ -98706,6 +98741,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Bruckner: Symphonie Nr.7, Wiener Philharmoniker, Bohm.",
   "rip": "none",
+  "series": {
+   "dir": "dg_galleria_series",
+   "name": "DG Galleria",
+   "id": "419 858-2",
+   "file": "419858-2",
+   "back": true
+  },
   "shelfName": "BRKN · Bruckner",
   "match": "catno",
   "barcode": "028941985828"
@@ -135902,6 +135944,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Grieg / Schumann: Piano Concerto, Schumann: Piano Concerto, Anda, Berliner Philharmoniker, Kubelik.",
   "rip": "none",
+  "series": {
+   "dir": "dg_galleria_series",
+   "name": "DG Galleria",
+   "id": "415 850-2",
+   "file": "415850-2",
+   "back": true
+  },
   "shelfName": "GRIG · Grieg",
   "match": "catno",
   "barcode": "028941585028"
@@ -171905,6 +171954,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Liszt: 19 Hungarian Rhapsodies, Szidon.",
   "rip": "none",
+  "series": {
+   "dir": "dg_galleria_series",
+   "name": "DG Galleria",
+   "id": "423 925-2",
+   "file": "423925-2",
+   "back": false
+  },
   "shelfName": "LSZT · Liszt",
   "match": "catno",
   "barcode": "028942392526"
@@ -173578,6 +173634,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Liszt: Klavierkonzerte Nr.1 & 2, Venezia ae Napoli, Gondoliera, Canzone & Tarantella, Berman, Wiener Symphoniker, Giulini.",
   "rip": "none",
+  "series": {
+   "dir": "dg_galleria_series",
+   "name": "DG Galleria",
+   "id": "415 839-2",
+   "file": "415839-2",
+   "back": true
+  },
   "shelfName": "LSZT · Liszt",
   "match": "catno",
   "barcode": "028941583925"
@@ -178726,6 +178789,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Mahler: Symphonie No.4, Mathis, Berlin Philharmoniker, Karajan.",
   "rip": "none",
+  "series": {
+   "dir": "dg_galleria_series",
+   "name": "DG Galleria",
+   "id": "419 863-2",
+   "file": "419863-2",
+   "back": false
+  },
   "shelfName": "MHLR · Mahler",
   "match": "catno",
   "barcode": "028941986320"
@@ -182021,6 +182091,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Mahler: Symphonie No. 9, Chicago Symphony Orchestra, Giulini.",
   "rip": "none",
+  "series": {
+   "dir": "dg_galleria_series",
+   "name": "DG Galleria",
+   "id": "423 910-2",
+   "file": "423910-2",
+   "back": false
+  },
   "shelfName": "MHLR · Mahler",
   "match": "catno",
   "barcode": "028942391024"
@@ -183533,6 +183610,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Mahler: Das Lied von der Erde, Ludwig, Kollo, Berliner Philharmoniker.",
   "rip": "none",
+  "series": {
+   "dir": "dg_galleria_series",
+   "name": "DG Galleria",
+   "id": "419 058-2",
+   "file": "419058-2",
+   "back": true
+  },
   "shelfName": "MHLR · Mahler",
   "match": "catno",
   "barcode": "028941905826"
@@ -196136,6 +196220,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Mendelssohn / Tchaikovsky: Violin Concerto, Tchaikovsky: Concerto, Milstein, Wiener Philharmoniker, Abbado.",
   "rip": "none",
+  "series": {
+   "dir": "dg_galleria_series",
+   "name": "DG Galleria",
+   "id": "419 067-2",
+   "file": "419067-2",
+   "back": true
+  },
   "shelfName": "MDLS · Mendelssohn",
   "match": "catno",
   "barcode": "028941906724"
@@ -236334,6 +236425,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Paganini: 24 Capricci, Accardo.",
   "rip": "none",
+  "series": {
+   "dir": "dg_galleria_series",
+   "name": "DG Galleria",
+   "id": "429 714-2",
+   "file": "429714-2",
+   "back": true
+  },
   "shelfName": "PGNN · Paganini",
   "match": "catno",
   "barcode": "028942971424"
@@ -341022,6 +341120,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Various: Harp concertos, Boieldieu, Saint-Saens, Tailleferre.",
   "rip": "none",
+  "series": {
+   "dir": "dg_galleria_series",
+   "name": "DG Galleria",
+   "id": "463 084-2",
+   "file": "463084-2",
+   "back": true
+  },
   "match": "catno",
   "barcode": "028946308424"
  },
@@ -349242,6 +349347,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Corelli / Vivaldi / Pachelbel: Albinoni, Giazotto: Adagio, Corelli: Concerto grosso fatto per la notte di Natale, Vivaldi: Concerto a 4 RV 151, Concerto a 5 RV 271, Pachelbel: Canon & Gigue, Manfredini: Concerto grosso per il, Santissimo Natale, Berliner Philharmoniker, Karajan.",
   "rip": "none",
+  "series": {
+   "dir": "dg_galleria_series",
+   "name": "DG Galleria",
+   "id": "419 046-2",
+   "file": "419046-2",
+   "back": true
+  },
   "match": "catno",
   "barcode": "028941904621"
  },
