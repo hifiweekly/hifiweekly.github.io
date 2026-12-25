@@ -12,24 +12,25 @@
 const fs = require('fs'), path = require('path');
 const HERE = __dirname;
 const ALL_SITES = [
-  { k: 'philips', dir: 'philips_duo_series', name: 'Philips Duo' },
-  { k: 'gemini', dir: 'emi_gemini_series', name: 'EMI Gemini' },
+  // grouped by record label (A–Z), then by series name; my own collection last
+  { k: 'bbcl', dir: 'bbc_legends_series', name: 'BBC Legends' },
   { k: 'decca', dir: 'double_decca_series', name: 'Double Decca' },
-  { k: 'forte', dir: 'double_forte_series', name: 'EMI Double Forte' },
-  { k: 'dyad', dir: 'hyperion_dyad_series', name: 'Hyperion Dyad' },
-  { k: 'veritas', dir: 'virgin_veritas_x2_series', name: 'Virgin Veritas x2' },
-  { k: 'ultima', dir: 'erato_ultima_series', name: 'Erato Ultima' },
   { k: 'dg', dir: 'dg_double_duo_series', name: 'DG Double & Duo' },
+  { k: 'galleria', dir: 'dg_galleria_series', name: 'DG Galleria' },
+  { k: 'originals', dir: 'dg_originals_series', name: 'DG The Originals' },
+  { k: 'forte', dir: 'double_forte_series', name: 'EMI Double Forte' },
+  { k: 'gemini', dir: 'emi_gemini_series', name: 'EMI Gemini' },
+  { k: 'ultima', dir: 'erato_ultima_series', name: 'Erato Ultima' },
+  { k: 'dyad', dir: 'hyperion_dyad_series', name: 'Hyperion Dyad' },
+  { k: 'p50', dir: 'philips_greatest_50', name: 'Philips 50 Great Recordings' },
+  { k: 'philips', dir: 'philips_duo_series', name: 'Philips Duo' },
+  { k: 'newspaper', dir: 'sony_newspaper_series', name: 'CBS Great Performances' },
+  { k: 'masters', dir: 'sony_masters_series', name: 'Sony Classical Masters' },
   { k: 'sony', dir: 'sony_sb2k_series', name: 'Sony SB2K & SB3K' },
   { k: 'virtuoso', dir: 'dgg_virtuoso_series', name: 'DG & Decca Virtuoso' },
-  { k: 'trio', dir: 'universal_trio_series', name: 'Universal Trio' },
-  { k: 'p50', dir: 'philips_greatest_50', name: 'Philips 50 Great Recordings' },
-  { k: 'masters', dir: 'sony_masters_series', name: 'Sony Classical Masters' },
-  { k: 'originals', dir: 'dg_originals_series', name: 'DG The Originals' },
-  { k: 'bbcl', dir: 'bbc_legends_series', name: 'BBC Legends' },
-  { k: 'galleria', dir: 'dg_galleria_series', name: 'DG Galleria' },
-  { k: 'newspaper', dir: 'sony_newspaper_series', name: 'CBS Great Performances' },
   { k: 'eloq', dir: 'eloquence_series', name: 'Eloquence' },
+  { k: 'trio', dir: 'universal_trio_series', name: 'Universal Trio' },
+  { k: 'veritas', dir: 'virgin_veritas_x2_series', name: 'Virgin Veritas x2' },
   { k: 'mine', dir: 'personal_collection', name: 'My CD Collection' },
 ];
 // skip series whose albums.js is not built yet
