@@ -29,6 +29,7 @@ const ALL_SITES = [
   { k: 'bbcl', dir: 'bbc_legends_series', name: 'BBC Legends' },
   { k: 'galleria', dir: 'dg_galleria_series', name: 'DG Galleria' },
   { k: 'newspaper', dir: 'sony_newspaper_series', name: 'CBS Great Performances' },
+  { k: 'eloq', dir: 'eloquence_series', name: 'Eloquence' },
   { k: 'mine', dir: 'personal_collection', name: 'My CD Collection' },
 ];
 // skip series whose albums.js is not built yet

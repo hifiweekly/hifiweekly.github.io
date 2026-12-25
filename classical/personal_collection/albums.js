@@ -29823,6 +29823,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Bach: Das wohltemperierte Klavier, Franzosische & Englische Suiten, Golderg-Variationen, u.a., Schiff.",
   "rip": "none",
+  "series": {
+   "dir": "eloquence_series",
+   "name": "Eloquence",
+   "id": "480 1226",
+   "file": "4801226",
+   "back": true
+  },
   "shelfName": "BACH · Bach",
   "match": "catno",
   "barcode": "028948012268"
@@ -107864,6 +107871,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Chopin: Die Klavierkonzerte und Klavierwerke solo, Harasiewicz, Wiener Symphoniker, Hollreiser.",
   "rip": "none",
+  "series": {
+   "dir": "eloquence_series",
+   "name": "Eloquence",
+   "id": "442 8746",
+   "file": "4428746",
+   "back": true
+  },
   "shelfName": "CHPN · Chopin",
   "match": "catno",
   "barcode": "028944287462"
@@ -194209,6 +194223,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Mahler: Das Lied von der Erde, Baker, King, Royal Concertgebouw Orchestra.",
   "rip": "none",
+  "series": {
+   "dir": "eloquence_series",
+   "name": "Eloquence",
+   "id": "468 1822",
+   "file": "4681822",
+   "back": true
+  },
   "shelfName": "MHLR · Mahler",
   "match": "catno",
   "barcode": "028946818220"
