@@ -14,6 +14,7 @@ const HERE = __dirname;
 const ALL_SITES = [
   // grouped by record label (A–Z), then by series name; my own collection last
   { k: 'bbcl', dir: 'bbc_legends_series', name: 'BBC Legends' },
+  { k: 'legends', dir: 'decca_legends_series', name: 'Decca Legends' },
   { k: 'decca', dir: 'double_decca_series', name: 'Double Decca' },
   { k: 'dg', dir: 'dg_double_duo_series', name: 'DG Double & Duo' },
   { k: 'galleria', dir: 'dg_galleria_series', name: 'DG Galleria' },

@@ -80676,6 +80676,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Brahms: The Violin Sonatas, Suk, Katchen.",
   "rip": "none",
+  "series": {
+   "dir": "decca_legends_series",
+   "name": "Decca Legends",
+   "id": "466 393-2",
+   "file": "4663932",
+   "back": true
+  },
   "shelfName": "BRMS · Brahms",
   "match": "catno",
   "barcode": "028946639320"
@@ -175261,6 +175268,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Liszt / Prokofiev: Piano Sonatas 7 & 8, LIszt: Mephisto Waltz, Ashkenazy.",
   "rip": "none",
+  "series": {
+   "dir": "decca_legends_series",
+   "name": "Decca Legends",
+   "id": "468 497-2",
+   "file": "4684972",
+   "back": true
+  },
   "shelfName": "PKFV · Prokofiev",
   "match": "catno",
   "barcode": "028946849729"
@@ -183732,6 +183746,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Mahler: Das Lied von der Erde, King, Fischer-Dieskau, Wiener Philharmoniker.",
   "rip": "none",
+  "series": {
+   "dir": "decca_legends_series",
+   "name": "Decca Legends",
+   "id": "466 381-2",
+   "file": "4663812",
+   "back": true
+  },
   "shelfName": "MHLR · Mahler",
   "match": "text",
   "barcode": "028946638125"
@@ -192993,6 +193014,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Mahler: Symphony No.8 in E flat major “Symphony of a Thousand”, Harper, Popp, Auger.",
   "rip": "none",
+  "series": {
+   "dir": "decca_legends_series",
+   "name": "Decca Legends",
+   "id": "460 972-2",
+   "file": "4609722",
+   "back": true
+  },
   "shelfName": "MHLR · Mahler",
   "match": "catno",
   "barcode": "028946097229"
@@ -342923,6 +342951,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Various: Romantic Russia, Borodin, Glinka, Mussorgsky.",
   "rip": "none",
+  "series": {
+   "dir": "decca_legends_series",
+   "name": "Decca Legends",
+   "id": "460 977-2",
+   "file": "4609772",
+   "back": true
+  },
   "match": "catno",
   "barcode": "028946097724"
  },

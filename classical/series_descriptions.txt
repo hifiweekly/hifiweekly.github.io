@@ -42,6 +42,25 @@ Hover over a cover to see its back; click it for track lists, credits, awards an
 streaming links. Album data comes from Discogs.
 
 
+Decca Legends Series
+--------------------
+Decca Legends was Decca's mid-price series of its most celebrated analogue recordings,
+issued from 1999 to 2002. Each title was remastered at 96kHz in 24-bit from the original
+master tapes and came in a facsimile of its first LP cover, with the original sleeve art
+on the inlay and the session details on the back: venue, dates, producer and engineer.
+
+The 80 albums here, 97 CDs in all, span recordings from 1949 to 1982. The Wiener
+Philharmoniker appears most often, under Georg Solti, Herbert von Karajan, Erich
+Kleiber, Hans Knappertsbusch, Karl Böhm and Lorin Maazel, mostly in Vienna's
+Sofiensaal; Kingsway Hall in London is the other great venue. Ernest Ansermet, István Kertész, Benjamin
+Britten and Clifford Curzon recur, with complete operas from Kleiber's Figaro and
+Karajan's Aida and Tosca to Britten's Peter Grimes. Behind the glass were producers John
+Culshaw, Erik Smith and Victor Olof and engineers Kenneth Wilkinson and Gordon Parry.
+
+Hover a cover to see its back; click for details. Track lists from the albums' tags and
+MusicBrainz; recording credits and review quotes from the back covers.
+
+
 EMI Double Forte Series
 -----------------------
 EMI Classics' answer to Double Decca, Double ƒƒorte (written with the two-f fortissimo
