@@ -86796,6 +86796,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Brahms: Arthur Rubinstein plays Brahms, Piano Concertos, Intermezzo, Rhapsody in G, Piano Sonata, Romance, ballades, Piano Trios, etc., Szeryng, Fournier, Chicago Symphony Orchestra.",
   "rip": "none",
+  "series": {
+   "dir": "sony_masters_series",
+   "name": "Sony Classical Masters",
+   "id": "88697760992",
+   "file": "88697760992",
+   "back": false
+  },
   "shelfName": "BRMS · Brahms",
   "match": "catno",
   "barcode": "886977609923"
@@ -189917,6 +189924,13 @@ window.ALBUMS = [
   "country": "",
   "desc": "Mahler: Symphonies 1, 3, 4, 5, 6, 7, 9 & 10, The Philadelphia Orchestra, Blegen, Chicago Symphony Orchestra.",
   "rip": "none",
+  "series": {
+   "dir": "sony_masters_series",
+   "name": "Sony Classical Masters",
+   "id": "88697686092",
+   "file": "88697686092",
+   "back": true
+  },
   "shelfName": "MHLR · Mahler",
   "match": "catno",
   "barcode": "886976860929"
