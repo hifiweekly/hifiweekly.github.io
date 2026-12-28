@@ -3,6 +3,18 @@
 /* sidebar: other series + search summary, pinned to the bottom of the sidebar */
 .xsites { margin-top: auto; position: sticky; bottom: 0; background: var(--panel); border-top: 1px solid var(--line);
   padding: 12px 0 16px; margin-bottom: -28px; display: flex; flex-direction: column; gap: 2px; }
+.xsites > * { flex-shrink: 0; }
+/* desktop: the sidebar is two frames that scroll separately. The top one (brand, search, browse buttons, jump list)
+   takes whatever height this panel leaves; this panel takes at most 2/3 of the window. */
+@media (min-width: 861px) {
+  .side { overflow: hidden; }
+  .side-top { flex: 1 1 0; min-height: 0; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin;
+    display: flex; flex-direction: column; gap: 20px; margin: -20px -14px 0; padding: 20px 14px 0; overflow-x: hidden; }
+  .side-top > * { flex-shrink: 0; }
+  .side > .xsites { position: static; flex: 0 0 auto; max-height: 66.667vh; overflow-x: hidden;
+    overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; }
+}
+@media (max-width: 860px) { .side-top { display: contents; } }
 .xsites h6 { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .xs-h { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; padding: 6px 10px; border-radius: 8px;
   color: var(--text); text-decoration: none; font-size: 13.5px; }

@@ -406,28 +406,30 @@ section.group > h2 small { font-family: Inter, system-ui, sans-serif; font-size:
 <body>
 <div class="app">
 <aside class="side" aria-label="Browse controls">
-  <div class="brand">
-    <a href="../../index.html">← Hifiweekly</a>
-    <b>Eloquence</b>
-    <span>357 classical albums, 1164 CDs</span>
-  </div>
-  <label class="search">
-    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-    <input id="q" class="q" type="search" placeholder="Search" aria-label="Search albums" autocomplete="off">
-  </label>
-  <div>
-    <h6>Browse</h6>
-    <nav class="views" id="group">
-      <button data-g="none"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>All albums</button>
-      <button data-g="year"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>By year</button>
-      <button data-g="composer"><svg viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>By composer</button>
-      <button data-g="performer"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>By performer</button>
-      <button data-g="instrument"><svg viewBox="0 0 24 24"><path d="M14.5 3.5l6 6M17.5 6.5 9 15M7 13l4 4-3.5 3.5a2.8 2.8 0 0 1-4-4z"/></svg>By instrument</button>
-    </nav>
-  </div>
-  <div class="jump-wrap" id="jumpWrap" hidden>
-    <h6 id="jumpH"></h6>
-    <nav class="jump" id="jump"></nav>
+  <div class="side-top">
+    <div class="brand">
+      <a href="../../index.html">← Hifiweekly</a>
+      <b>Eloquence</b>
+      <span>357 classical albums, 1164 CDs</span>
+    </div>
+    <label class="search">
+      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+      <input id="q" class="q" type="search" placeholder="Search" aria-label="Search albums" autocomplete="off">
+    </label>
+    <div>
+      <h6>Browse</h6>
+      <nav class="views" id="group">
+        <button data-g="none"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>All albums</button>
+        <button data-g="year"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>By year</button>
+        <button data-g="composer"><svg viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>By composer</button>
+        <button data-g="performer"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>By performer</button>
+        <button data-g="instrument"><svg viewBox="0 0 24 24"><path d="M14.5 3.5l6 6M17.5 6.5 9 15M7 13l4 4-3.5 3.5a2.8 2.8 0 0 1-4-4z"/></svg>By instrument</button>
+      </nav>
+    </div>
+    <div class="jump-wrap" id="jumpWrap" hidden>
+      <h6 id="jumpH"></h6>
+      <nav class="jump" id="jump"></nav>
+    </div>
   </div>
   <div class="xsites" id="xsites" aria-label="Other series"></div>
 </aside>
