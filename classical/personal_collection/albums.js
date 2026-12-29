@@ -5039,7 +5039,14 @@ window.ALBUMS = [
   "rip": "none",
   "shelfName": "BACH · Bach",
   "match": "catno",
-  "barcode": "034571120010"
+  "barcode": "034571120010",
+  "series": {
+   "dir": "hyperion_dyad_series",
+   "name": "Hyperion Dyad",
+   "id": "CDD22001",
+   "file": "CDD22001",
+   "back": true
+  }
  },
  {
   "id": "BACH-010",
@@ -5259,7 +5266,14 @@ window.ALBUMS = [
   "rip": "none",
   "shelfName": "BACH · Bach",
   "match": "catno",
-  "barcode": "034571120416"
+  "barcode": "034571120416",
+  "series": {
+   "dir": "hyperion_dyad_series",
+   "name": "Hyperion Dyad",
+   "id": "CDD22041",
+   "file": "CDD22041",
+   "back": true
+  }
  },
  {
   "id": "BACH-011",
@@ -19483,7 +19497,14 @@ window.ALBUMS = [
   "rip": "none",
   "shelfName": "BACH · Bach",
   "match": "catno",
-  "barcode": "034571120515"
+  "barcode": "034571120515",
+  "series": {
+   "dir": "hyperion_dyad_series",
+   "name": "Hyperion Dyad",
+   "id": "CDD22051",
+   "file": "CDD22051",
+   "back": true
+  }
  },
  {
   "id": "BACH-044",
@@ -52365,7 +52386,14 @@ window.ALBUMS = [
   "rip": "none",
   "shelfName": "BTVN · Beethoven",
   "match": "catno",
-  "barcode": "034571120041"
+  "barcode": "034571120041",
+  "series": {
+   "dir": "hyperion_dyad_series",
+   "name": "Hyperion Dyad",
+   "id": "CDD22004",
+   "file": "CDD22004",
+   "back": true
+  }
  },
  {
   "id": "BTVN-006",
@@ -91016,7 +91044,14 @@ window.ALBUMS = [
   "rip": "none",
   "shelfName": "BRMS · Brahms",
   "match": "catno",
-  "barcode": "0034571120188"
+  "barcode": "0034571120188",
+  "series": {
+   "dir": "hyperion_dyad_series",
+   "name": "Hyperion Dyad",
+   "id": "CDD22018",
+   "file": "CDD22018",
+   "back": false
+  }
  },
  {
   "id": "BRMS-008",
@@ -92354,7 +92389,14 @@ window.ALBUMS = [
   "rip": "none",
   "shelfName": "BRMS · Brahms",
   "match": "catno",
-  "barcode": "028947326724"
+  "barcode": "028947326724",
+  "series": {
+   "dir": "universal_trio_series",
+   "name": "Universal Trio",
+   "id": "473 267-2",
+   "file": "473267-2",
+   "back": true
+  }
  },
  {
   "id": "BRMS-019",
@@ -115434,7 +115476,14 @@ window.ALBUMS = [
   "rip": "none",
   "shelfName": "CHPN · Chopin",
   "match": "catno",
-  "barcode": "034571120133"
+  "barcode": "034571120133",
+  "series": {
+   "dir": "hyperion_dyad_series",
+   "name": "Hyperion Dyad",
+   "id": "CDD22013",
+   "file": "CDD22013",
+   "back": true
+  }
  },
  {
   "id": "CHPN-005",
@@ -129350,7 +129399,14 @@ window.ALBUMS = [
   "rip": "none",
   "shelfName": "CORL · Corelli",
   "match": "catno",
-  "barcode": "034571120119"
+  "barcode": "034571120119",
+  "series": {
+   "dir": "hyperion_dyad_series",
+   "name": "Hyperion Dyad",
+   "id": "CDD22011",
+   "file": "CDD22011",
+   "back": true
+  }
  },
  {
   "id": "CORL-002",
@@ -171776,7 +171832,14 @@ window.ALBUMS = [
   "rip": "none",
   "shelfName": "HYDN · Haydn",
   "match": "catno",
-  "barcode": "034571120195"
+  "barcode": "034571120195",
+  "series": {
+   "dir": "hyperion_dyad_series",
+   "name": "Hyperion Dyad",
+   "id": "CDD22019",
+   "file": "CDD22019",
+   "back": true
+  }
  },
  {
   "id": "HYDN-006",
@@ -222175,7 +222238,14 @@ window.ALBUMS = [
   "rip": "none",
   "shelfName": "MSNT · Massenet",
   "match": "catno",
-  "barcode": "028947550129"
+  "barcode": "028947550129",
+  "series": {
+   "dir": "universal_trio_series",
+   "name": "Universal Trio",
+   "id": "475 501-2",
+   "file": "475501-2",
+   "back": true
+  }
  },
  {
   "id": "MSNT-002",
@@ -222728,7 +222798,14 @@ window.ALBUMS = [
   "rip": "none",
   "shelfName": "MTNU · Martinů",
   "match": "catno",
-  "barcode": "034571120393"
+  "barcode": "034571120393",
+  "series": {
+   "dir": "hyperion_dyad_series",
+   "name": "Hyperion Dyad",
+   "id": "CDD22039",
+   "file": "CDD22039",
+   "back": true
+  }
  },
  {
   "id": "MTNU-002",
@@ -223595,7 +223672,14 @@ window.ALBUMS = [
   "desc": "Mendelssohn: Songs Without Words, Rev.",
   "rip": "none",
   "shelfName": "MDLS · Mendelssohn",
-  "match": "catno"
+  "match": "catno",
+  "series": {
+   "dir": "hyperion_dyad_series",
+   "name": "Hyperion Dyad",
+   "id": "CDD22020",
+   "file": "CDD22020",
+   "back": true
+  }
  },
  {
   "id": "MDLS-005",
@@ -236589,7 +236673,14 @@ window.ALBUMS = [
   "rip": "none",
   "shelfName": "MZRT · Mozart",
   "match": "catno",
-  "barcode": "034571120058"
+  "barcode": "034571120058",
+  "series": {
+   "dir": "hyperion_dyad_series",
+   "name": "Hyperion Dyad",
+   "id": "CDD22005",
+   "file": "CDD22005",
+   "back": true
+  }
  },
  {
   "id": "MZRT-020",
@@ -293500,7 +293591,14 @@ window.ALBUMS = [
   "rip": "none",
   "shelfName": "RSSN · Rossini",
   "match": "catno",
-  "barcode": "028947550921"
+  "barcode": "028947550921",
+  "series": {
+   "dir": "universal_trio_series",
+   "name": "Universal Trio",
+   "id": "475 509-2",
+   "file": "475509-2",
+   "back": true
+  }
  },
  {
   "id": "RSSN-002",
@@ -293870,7 +293968,14 @@ window.ALBUMS = [
   "rip": "none",
   "shelfName": "RSSN · Rossini",
   "match": "catno",
-  "barcode": "028947396727"
+  "barcode": "028947396727",
+  "series": {
+   "dir": "universal_trio_series",
+   "name": "Universal Trio",
+   "id": "473 967-2",
+   "file": "473967-2",
+   "back": true
+  }
  },
  {
   "id": "RSSN-004",
@@ -327052,7 +327157,14 @@ window.ALBUMS = [
   "rip": "none",
   "shelfName": "SHPD · Sheppard",
   "match": "catno",
-  "barcode": "034571120218"
+  "barcode": "034571120218",
+  "series": {
+   "dir": "hyperion_dyad_series",
+   "name": "Hyperion Dyad",
+   "id": "CDD22021",
+   "file": "CDD22021",
+   "back": true
+  }
  },
  {
   "id": "SHTK-001",
@@ -338817,7 +338929,14 @@ window.ALBUMS = [
    "from": "Discogs",
    "n": 1
   },
-  "shelfName": "STRS · Strauss"
+  "shelfName": "STRS · Strauss",
+  "series": {
+   "dir": "hyperion_dyad_series",
+   "name": "Hyperion Dyad",
+   "id": "CDD22015",
+   "file": "CDD22015",
+   "back": true
+  }
  },
  {
   "id": "STRV-001",
@@ -344972,7 +345091,14 @@ window.ALBUMS = [
   "rip": "none",
   "shelfName": "TCHK · Tchaikovsky",
   "match": "catno",
-  "barcode": "028947525622"
+  "barcode": "028947525622",
+  "series": {
+   "dir": "universal_trio_series",
+   "name": "Universal Trio",
+   "id": "475 256-2",
+   "file": "475256-2",
+   "back": true
+  }
  },
  {
   "id": "TCHK-006",
@@ -353266,7 +353392,14 @@ window.ALBUMS = [
   "rip": "none",
   "shelfName": "VRDI · Verdi",
   "match": "catno",
-  "barcode": "252382"
+  "barcode": "252382",
+  "series": {
+   "dir": "universal_trio_series",
+   "name": "Universal Trio",
+   "id": "475 252-2",
+   "file": "475252-2",
+   "back": true
+  }
  },
  {
   "id": "VRDI-002",
@@ -355818,7 +355951,14 @@ window.ALBUMS = [
   "rip": "none",
   "shelfName": "VVLD · Vivaldi",
   "match": "catno",
-  "barcode": "03457116881"
+  "barcode": "03457116881",
+  "series": {
+   "dir": "hyperion_dyad_series",
+   "name": "Hyperion Dyad",
+   "id": "CDD22065",
+   "file": "CDD22065",
+   "back": true
+  }
  },
  {
   "id": "VVLD-001b",
