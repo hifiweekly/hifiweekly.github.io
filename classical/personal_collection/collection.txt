@@ -194,8 +194,8 @@ Bach, Johann Sebastian (1685 - 1750)
 * [BACH-006] Organ Toccatas & Passacaglia, Herrick, Organ of the Stadtkirche, Zofingen, Switzerland, Hyperion CDA66434
 * [BACH-007] The Complete Flute Sonatas, Beznosiuk, Nicholson, Tunnicliffe, Hyperion CDA67264/5
 * [BACH-008] The Art of Fugue, Two Ricercari, Four Duettos, Nikolayeva, Hyperion CDA66631/2
-* [BACH-009] The brandenburg Concertos, The Brandenburg Consort, Goodman, Hyperion CDD22001
-* [BACH-010] Cantatas Nos 82, 202, 208, Kirkby, Smith, Davies, Thomas, George, Parrott, Goodman, Holman, Hyperion CDD22041
+* [BACH-009] The brandenburg Concertos, The Brandenburg Consort, Goodman, Hyperion CDA66711/2, reissued as Hyperion Dyad CDD22001
+* [BACH-010] Cantatas Nos 82, 202, 208, Kirkby, Smith, Davies, Thomas, George, Parrott, Goodman, Holman, Hyperion CDA66036, CDA66169, reissued as Hyperion Dyad CDD22041
 * [BACH-011] The Complete Sonatas & Partitas for Solo Violin Vol.1, Ross, Gaudeamus CD GAU 358
 * [BACH-012] The Complete Sonatas & Partitas for Solo Violin Vol.2, Ross, Gaudeamus CD GAU 359
 * [BACH-013] Flute Concertos, Trio Sonatas, Suite No. 2, Galway, Chung, Moll, Zargreb Socolists, RCA Victor / BMG GD86517
@@ -229,7 +229,7 @@ Bach, Johann Sebastian (1685 - 1750)
 * [BACH-040] Complete Works for Organ, Alain, Erato 2564 69902-8
 * [BACH-041] Das Wohltermperierte Clavier I&II, Chorzempa, Philips 446 690-2
 * [BACH-042] The Brandenburg Concertos, Hanover Band, Halstead, EMI 7243 5 86043 2 0
-* [BACH-043] Mass in B Minor, Ritter, Mrasek, Schloderer, Fraas, Johnson, George, Knabenchor, Choir of The King’s Consort, The King’s Consort, King, Hyperion CDD22051
+* [BACH-043] Mass in B Minor, Ritter, Mrasek, Schloderer, Fraas, Johnson, George, Knabenchor, Choir of The King’s Consort, The King’s Consort, King, Hyperion CDA67201/2, reissued as Hyperion Dyad CDD22051
 * [BACH-044] The Well-Tempered Clavier, Book 1, Hewitt, Hyperion CDA67301/2
 * [BACH-045] The Well-Tempered Clavier, Book 2, Hewitt, Hyperion CDA67303/4
 * [BACH-046] Fantasia in C minor, Fiften Two-Part Inventions, Fifteen Three-part Sinfonias (Inventions), Chromatic Fantasia and Fugue in D minor, Hewitt, Hyperion CDA66746
@@ -360,7 +360,7 @@ Beethoven, Ludwig van (1770 - 1827)
 * [BTVN-002] Cantatas, Opferlied, Meeresstille, Soloists, Corydon Singers and Orchestra, Best, Hyperion CDA66880
 * [BTVN-003] Serenade, String Trio, Leopold Trio, Hyperion CDA67253
 * [BTVN-004] Songs, Genz, Vignoles, Hyperion CDA67055
-* [BTVN-005] Music for Cello and Piano, Pleeth, Tan, Hyperion CDD22004
+* [BTVN-005] Music for Cello and Piano, Pleeth, Tan, Hyperion CDA66281/2, reissued as Hyperion Dyad CDD22004
 * [BTVN-006] The Piano Sonatas Volume I, Schiff, ECM 1940/41
 * [BTVN-007] The Piano Sonatas Voume II, Schiff, ECM 1942
 * [BTVN-008] The Piano Sonatas Volume III, Schiff, ECM 1943
@@ -563,7 +563,7 @@ Brahms, Johannes (1833 - 1987)
 * [BRMS-003] The Symphonies, Berliner Philharmoniker, Harnoncourt, Teldec 0630-13136-2
 * [BRMS-004] Motets, Corydon Singers, Scott, Best, Hyperion CDA66389
 * [BRMS-005] String Quintets, The Raphael Ensemble, Hyperion CDA66804
-* [BRMS-006] String Quartets, Piano Quintet, New Budapest Quartet, Lane, Hyperion CDD22018
+* [BRMS-006] String Quartets, Piano Quintet, New Budapest Quartet, Lane, Hyperion CDA66651, CDA66652, reissued as Hyperion Dyad CDD22018
 
 
   
@@ -676,7 +676,7 @@ Brahms, Johannes (1833 - 1987)
    * [BRMS-107] Ein Deutsches Requiem, Andreas Schmidt, Rudolf Scholz, Barbara Bonney, Wiener Philharmoniker, Carlo Maria Giulini, Deutsche Grammophon 445 546-2, 1995 {P}
 Britten, Benjamin (1913 - 1976)
    * [BRTN-001] Sacred and Profane and other choral music, Polyphony, Layton, Hyperion CDA67140
-   * [BRTN-002] Folksong Arrangements, Anderson, Nathan, MacDougall, Martineau, Lewis, Ogden, Hyperion CDD22042
+   * [BRTN-002] Folksong Arrangements, Anderson, Nathan, MacDougall, Martineau, Lewis, Ogden, Hyperion CDA66941/2, reissued as Hyperion Dyad CDD22042
    * [HLST-002] The planets, Britten: The Young Person’s Guide to the Orchestra, Cincinnati Symphony Orchestra, Jarvi, Telarc CD-80743
    * [BRTN-003] An American Overture, Ballad of Heroes, Diversions for piano (left hand) and orchestra, The Building of the House, Praise We Great Men, Suite on English Folk Tunes: ‘A time there was ...’, Canadian Carnival, Young Apollo, Quartre Chansons francaises, Scottish Ballad, Occasional Overture, Sinfonia da Requiem, Donohoe, Gomez, CBSO Chorus, City of Birmingham Symphony Orchestra, Rattle, EMI Classics 7243 5 73983 2 9
 Bruch, Max (1838 - 1920)
@@ -739,7 +739,7 @@ Chopin, Frederic (1810 - 1849)
    * [CHPN-001] Piano concertos Nos. 1 & 2, Demidenko, The Philharmonia, Schiff, Helios CDH55180
    * [CHPN-002] Ballades, Third Sonata, Demidenko, Helios CDH55182
    * [CHPN-003] The Four Scherzi, Variations on a German air, Variations on La ci Darem, Demidenko, Helios CDH55181
-   * [CHPN-004] Nocturnes, Rev, Hyperion CDD22013
+   * [CHPN-004] Nocturnes, Rev, Hyperion CDA66341/2, reissued as Hyperion Dyad CDD22013
    * [CHPN-005] Waltzes and Impromptus, Cziffra, EMI 7243 5 74974 2 8
    * [CHPN-006] Piano concertos Nos. 1 & 2, Weissenberg, Orchestre de la Societe des Concerts du Conservatoire, Skrowaczewski, EMI 7243 5 74958 2 0
    * [CHPN-007] Horowitz Plays Chopin Volume 3, Horowitz, RCA Victor / BMG 09026-60987-2
@@ -807,7 +807,7 @@ Chopin, Frederic (1810 - 1849)
    * [CHPN-069] The Complete Nocturnes - The Complete Impromptus, Claudio Arrau, Philips Classics 456 336-2 (2), ADD
    * [CHPN-070] The 21 Nocturnes / The 26 Préludes, Adam Harasiewicz, Philips 442 266-2 (2), ADD
 Corelli, Arcangelo (1653 - 1713)
-   * [CORL-001] Twelve Concerti Grossi, The Brandenburg Consort, Goodman, Hyperion CDD22001
+   * [CORL-001] Twelve Concerti Grossi, The Brandenburg Consort, Goodman, Hyperion CDA66741/2, reissued as Hyperion Dyad CDD22011
    * [CORL-002] Concerti grossi, op.6, I Musici, Philips 468 179-2, ADD, 1967 {R, M, P}
 Cornelius, Peer (1824 - 1874)
    * [CRNL-001] The Three Kings and other choral music, Polyphony, Layton, Hyperion CDA67206
@@ -1049,7 +1049,7 @@ Haydn, Franz Joseph (1732 - 1809)
    * [HYDN-002] Piano Sonatas, Planes, Harmonia Mundi HMX 2961761.63
    * [HYDN-003] The Creation, Harper, Shirley-Quirk, Choir of King’s College, Academy of St Martin-in-the-Fields, Willcoks, EMI / HMV 5 72764 2
    * [HYDN-004] The Seven Last Words of Our Saviour on the Cross, Delme Quartet, Hyperion CDA66337
-   * [HYDN-005] Messiah, The Sixteen, Christophers, Hyperion CDD22019
+   * [HYDN-005] Messiah, The Sixteen, Christophers, Hyperion CDA66251/2, reissued as Hyperion Dyad CDD22019
    * [HYDN-006] Piano Trios Nos.25-27, Cohen, Hobarth, Coin, Harmonia Mundi HMA 1951277
    * [HYDN-007] The Creation, Orchestre de Chambre de Lausanne, Choeurs de la Radio Suisse Romande & Pro Arte de Lausanne, Jordan, Erato 8573-85664-2
    * [HYDN-008] The Seven Last Words of Our Saviour From the Cross, Lindsay String Quartet, ASV CD DCA 853
@@ -1334,7 +1334,7 @@ Martin, Frank (1890 - 1974)
    * [DBSY-034] Premier Trio in G major, Turina: Piano Trio No. 1 Op. 35, Martin: Piano Trio on Popular Irish Folk Tunes, The Borodin Trio {L. Edlina, R. Dubinsky, Y. Turovsky}, Chandos CHAN 9016, DDD, 1992 {R, M, P}
    * [MRTN-001] Violin Concertos, Dene Olding, Melbourne Symphony Orchestra, Hiroyuki Iwaki, ABC Classics 8.77000 4, DDD, 1993 {P}
 Martinu, Bohuslav (1890 - 1959)
-   * [MTNU-001] La Revue de Cuisine, Nonet, Three Madrigals and Other Chamber Music, The Dartington Ensemble, Hyperion CDD22039
+   * [MTNU-001] La Revue de Cuisine, Nonet, Three Madrigals and Other Chamber Music, The Dartington Ensemble, Hyperion CDA66084, CDA66133, CDA66473, reissued as Hyperion Dyad CDD22039
    * [MTNU-002] Works For Violin And Orchestra, Wiener Symphoniker, Jan Pospichal, Florian Zwiauer, Marcello Viotti, Arte Nova Classics ANO 776350, DDD, 2005 {P}
 Messiaen, Olivier (1908 - 1991)
    * [MESN-001] Quartet For The End of Time, Shaham, Meyer, Wang, Chung, Deutsche Grammophon 469 052-2
@@ -1342,7 +1342,7 @@ Mendelssohn, Felix (1809 - 1847)
    * [MDLS-001] The complete music for cello and piano, Lester, Tomes, Helios CDH55064
    * [MDLS-002] String Quintets, The Raphael Ensemble, Hyperion CDA66993
    * [MDLS-003] String Quartets op 44/1,3, Capriccio, Fugue op 81, Coull String Quartet, Hyperion CDA66615
-   * [MDLS-004] Songs Without Words, Rev, Hyperion CDD22020
+   * [MDLS-004] Songs Without Words, Rev, Hyperion CDA66221/2, reissued as Hyperion Dyad CDD22020
    * [BRCH-001] Violin Concerto, & Violin Concerto of Mendelssohn, McDuffie, Scottish Chamber Orchestra, Swensen, Telarc CD-80507
    * [BTVN-029] Violin Concerto, Mendelssohn: Violin Concerto, Menuhin, Philharmonia Orcehstra, Merliner Philharmoniker, Furtwangler, EMI 7243 5 66990 2 1
    * [BRCH-004] Violin Concertos, Mutter, Berliner Philharmoniker, Deutsche Grammophon Karajan, 463 641-2
@@ -1396,7 +1396,7 @@ Mozart, Wolfgang Amadeus (1756 - 1791)
    * [MZRT-016] Quintet for Piano and Wind, Horn Quintet, Oboe Quartet, The Gaudier Ensemble, Hyperion CDA67277
    * [MZRT-017] Divertimento K247, Divertimento K334, The Gaudier Ensemble, Hyperion CDA67386
    * [MZRT-018] Flute / Flute and Harp Concertos, Andante in C, Grauwels, Herbert, Les Violons Du Roy, Labadie, Hyperion CDA66393
-   * [MZRT-019] String Quintets, K515 516 593 614, The Salomon Quartet, Whistler, Hyperion CDD22005
+   * [MZRT-019] String Quintets, K515 516 593 614, The Salomon Quartet, Whistler, Hyperion CDA66431, CDA66432, reissued as Hyperion Dyad CDD22005
    * [MZRT-020] Symphony No. 1, 4, 5, 6, 7, “55”, Prague Chamber Orchestra, Mackerras, Telarc CD-80256
    * [MZRT-021] Symphony No. 8, 9, 44, 47, 45, 11, Prague Chamber Orchestra, Mackerras, Telarc CD-80272
    * [MZRT-022] Symphony No. 10, “42”, 12, “46”, 13, Prague Chamber Orchestra, Mackerras, Telarc CD-80273
@@ -1949,7 +1949,7 @@ Scriabin, Alexander (1871/1782 - 1915)
       * [SCRB-011] The Complete Works, Aimard, Ashkenazy, Fergus-Thompson, Gergiev, Grosvenor, Horowtiz, Kissin, Lisitsa, Maazel, Pogorelich, Richter, Szidon, Trifonov, Decca 478 8168 [D|C|18], DDD/ADD, 2015 {R}
       * [SCRB-012] Complete Symphonies / Poème de L'extase, Radio-Sinfonie-Orchester Frankfurt, Eliahu Inbal, Philips 454 271-2 (2), ADD, 1996 {P}
 Sheppard, John (c1515 - 1558)
-      * [SHPD-001] ‘Cantate’ Mass and other sacred music, The Sixteen, Christophers, Hyperion CDD22021
+      * [SHPD-001] ‘Cantate’ Mass and other sacred music, The Sixteen, Christophers, Hyperion CDA66259, CDA66418, reissued as Hyperion Dyad CDD22021
 Shostakovich, Dimitri (1906 - 1975)
       * [SHTK-001] The String Quartets, Brodsky Quartet, Teldec 2564 60867-2
       * [SHTK-002] Symphony No.1, No.7, Chicago Symphony Orchestra, Bernstein, Deutsche Grammophon D 205587
@@ -2029,7 +2029,7 @@ Strauss, Richard (1864 - 1949)
       * [STRS-086] Macbeth, Op.23; Aus Italien, Op.16, Norman Del Mar, ASV CD DCA 750, 1991 {P}
       * [STRS-087] Verklungene Feste, Tokyo Metropolitan Symphony Orchestra, Hiroshi Wakasugi, Denon CO-76366, DDD, 1990 {P}
       * [STRS-088] 5 Great Tone Poems including Also Sprach Zarathustra, Don Juan, Till Eulenspiegel, Herman Krebbers, Concertgebouworkest, Bernard Haitink, Eugen Jochum, Philips 442 281-2 (2), ADD, 1994 {P}
-      * [STRS-089] Complete Music for Winds, London Winds, Michael Collins, Hyperion CDA66731/2 (2), 1993 {P}
+      * [STRS-089] Complete Music for Winds, London Winds, Michael Collins, Hyperion CDA66731/2 (2), 1993 {P}, reissued as Hyperion Dyad CDD22015
 Stravinsky, Igor (1882 - 1971)
       * [STRV-001] Panorama: L’Oiseau de feu, Le Sacre du printemps, Symphonie de psaumes, Pulcinella Suite, Concerto in E flat, Petrouchka, Circus Polka, Radio-Symphonie-Orchester Berlin, Maazel, Berliner Philharmoniker, Karajan, Russian State Academy Choir, Russhian State Academy Orchestra, Markevitch, Academy of St Martin in the Fields, Marriner, Ensemble Intercontemporain, Boulez, London Symphony Orchestra, Dutoit, Deutsche Grammophon 289 469 205-2
       * [STRV-002] Petrouchka, Le Sacre du Printemps, New York Philharmonic, Cleveland Orchestra, Boulez, Sony SMK 64109

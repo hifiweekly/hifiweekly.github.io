@@ -4881,7 +4881,7 @@ window.ALBUMS = [
   "genre": "Concerto",
   "label": "Hyperion",
   "catalog": [
-   "CDD22001"
+   "CDA66711/2"
   ],
   "discs": 2,
   "sound": "",
@@ -4892,7 +4892,9 @@ window.ALBUMS = [
   "year": 1996,
   "yearInferred": false,
   "original": "",
-  "extra": [],
+  "extra": [
+   "reissued as Hyperion Dyad CDD22001"
+  ],
   "tracks": [
    {
     "disc": 1,
@@ -5024,8 +5026,8 @@ window.ALBUMS = [
   "tracktext": "Brandenburg Concerto No 1 In F Major Allegro Adagio Allegro Menuetto - Trio I - Polacca - Trio II Brandenburg Concerto No 2 In F Major Allegro Andante Allegro Assai Brandenburg Concerto No 3 In G Major Allegro Adagio (Violin Sonata In G, BWV 1021) Allegro Brandenburg Concerto No 4 In G Major Allegro Andante Presto Brandenburg Concerto No 5 In D Major Allegro Affettuoso Allegro Brandenburg Concerto No 6 In B Flat Major Allegro Adagio Ma Non Tanto Allegro",
   "back": true,
   "cover": true,
-  "ocr": "The brandenburg Concertos, The Brandenburg Consort, Goodman, Hyperion CDD22001",
-  "raw": "The brandenburg Concertos, The Brandenburg Consort, Goodman, Hyperion CDD22001",
+  "ocr": "The brandenburg Concertos, The Brandenburg Consort, Goodman, Hyperion CDA66711/2, reissued as Hyperion Dyad CDD22001",
+  "raw": "The brandenburg Concertos, The Brandenburg Consort, Goodman, Hyperion CDA66711/2, reissued as Hyperion Dyad CDD22001",
   "lines": [
    195
   ],
@@ -5062,7 +5064,8 @@ window.ALBUMS = [
   "genre": "Sacred choral",
   "label": "Hyperion",
   "catalog": [
-   "CDD22041"
+   "CDA66036",
+   "CDA66169"
   ],
   "discs": 2,
   "sound": "",
@@ -5073,7 +5076,9 @@ window.ALBUMS = [
   "year": null,
   "yearInferred": false,
   "original": "",
-  "extra": [],
+  "extra": [
+   "reissued as Hyperion Dyad CDD22041"
+  ],
   "tracks": [
    {
     "disc": 1,
@@ -5241,8 +5246,8 @@ window.ALBUMS = [
   "tracktext": "Cantata No. 82 “Ich Habe Genug” BWV 82 Aria: Ich Habe Genug Recitative Aria: Schlummert Ein... Recitative Aria: Ich Freue Mich Auf Meinen Tod Cantata No. 202 “The Wedding Cantata” BWV 202 Aria: Weichet Nur,... Recitative Aria: Phoebus Eilt... Recitative Aria: Wenn Die Fruhlingslufte... Recitative Aria: Sich Uben Im Lieben Recitative Gavotte: Sehet In Zufriedenheit Cantata No. 208 “The Hunt Cantata”  BWV 208 Sinfonia In F, Bwv 1046a Recitative Aria: Diana Recitative Aria: Endymion Recitative; Diane/Endymion Recitative Aria: Pan... Recitative Aria: Pales... Recitative Coro Lebe, Sonne Dieser Erden Duetto: Diana/Endymion Aria: Pales “Weil Die Wollenreichen Helden...” Aria: Pan... Coro: Ich Lieblichste Blicke! Sinfonia In F, Bwv 1046a",
   "back": true,
   "cover": true,
-  "ocr": "Cantatas Nos 82, 202, 208, Kirkby, Smith, Davies, Thomas, George, Parrott, Goodman, Holman, Hyperion CDD22041",
-  "raw": "Cantatas Nos 82, 202, 208, Kirkby, Smith, Davies, Thomas, George, Parrott, Goodman, Holman, Hyperion CDD22041",
+  "ocr": "Cantatas Nos 82, 202, 208, Kirkby, Smith, Davies, Thomas, George, Parrott, Goodman, Holman, Hyperion CDA66036, CDA66169, reissued as Hyperion Dyad CDD22041",
+  "raw": "Cantatas Nos 82, 202, 208, Kirkby, Smith, Davies, Thomas, George, Parrott, Goodman, Holman, Hyperion CDA66036, CDA66169, reissued as Hyperion Dyad CDD22041",
   "lines": [
    196
   ],
@@ -19292,7 +19297,7 @@ window.ALBUMS = [
   "genre": "Sacred choral",
   "label": "Hyperion",
   "catalog": [
-   "CDD22051"
+   "CDA67201/2"
   ],
   "discs": 2,
   "sound": "",
@@ -19303,7 +19308,9 @@ window.ALBUMS = [
   "year": 2005,
   "yearInferred": false,
   "original": "",
-  "extra": [],
+  "extra": [
+   "reissued as Hyperion Dyad CDD22051"
+  ],
   "tracks": [
    {
     "disc": 1,
@@ -19463,8 +19470,8 @@ window.ALBUMS = [
   "tracktext": "Part I __ Missa Chorus: Kyrie Eleison Duet: Christe Eleison Chorus: Kyrie Eleison Chorus: Gloria In Excelsis Deo Chorus: Et In Terra Pax Hominibus Aria: Laudamus Te Chorus: Gratias Agimus Tibi Duet: Domine Deus Chorus: Qui Tollis Peccata Mundi Aria: Qui Sedes Ad Dextram Patris Aria: Quoniam Tu Solus Sanctus Chorus: Cum Sancto Spiritu Part II __ Symbolum Nicenum Chorus: Credo In Unum Deum Chorus: Patrem Omnipotentem Duet: Et In Unum Dominum Chorus: Et Incarnatus Est Chorus: Crucifixus Etiam Pro Nobis Chorus: Et Resurrexit Tertia Die Aria: Et In Spiritum Sanctum Chorus: Confiteor Unum Baptisma Chorus: Et Expecto Resurrectionem Part III __ Sanctus Chorus: Sanctus Part IV __ Osanna, Benedictus, Agnus Dei And Dona Nobis Pacem Chorus: Osanna In Excelsis Aria: Benedictus Chorus: Osanna In Excelsis Aria: Agnus Dei Chorus: Dona Nobis Pacem",
   "back": true,
   "cover": true,
-  "ocr": "Mass in B Minor, Ritter, Mrasek, Schloderer, Fraas, Johnson, George, Knabenchor, Choir of The King’s Consort, The King’s Consort, King, Hyperion CDD22051",
-  "raw": "Mass in B Minor, Ritter, Mrasek, Schloderer, Fraas, Johnson, George, Knabenchor, Choir of The King’s Consort, The King’s Consort, King, Hyperion CDD22051",
+  "ocr": "Mass in B Minor, Ritter, Mrasek, Schloderer, Fraas, Johnson, George, Knabenchor, Choir of The King’s Consort, The King’s Consort, King, Hyperion CDA67201/2, reissued as Hyperion Dyad CDD22051",
+  "raw": "Mass in B Minor, Ritter, Mrasek, Schloderer, Fraas, Johnson, George, Knabenchor, Choir of The King’s Consort, The King’s Consort, King, Hyperion CDA67201/2, reissued as Hyperion Dyad CDD22051",
   "lines": [
    230
   ],
@@ -52199,7 +52206,7 @@ window.ALBUMS = [
   "genre": "Instrumental",
   "label": "Hyperion",
   "catalog": [
-   "CDD22004"
+   "CDA66281/2"
   ],
   "discs": 2,
   "sound": "",
@@ -52210,7 +52217,9 @@ window.ALBUMS = [
   "year": 1996,
   "yearInferred": false,
   "original": "",
-  "extra": [],
+  "extra": [
+   "reissued as Hyperion Dyad CDD22004"
+  ],
   "tracks": [
    {
     "disc": 1,
@@ -52343,8 +52352,8 @@ window.ALBUMS = [
   "tracktext": "Sonata In F Major Op. 5 No. 1 Adagio Sostenuto Allegro Allegro Vivace 12 Variations In G Major WoO45  Sonata In G Minor Op. 5 No. 2 Adagio Sostenuto Ed Espressivo Allegro Molto Piu Tosto Presto Rondo: Allegro 12 Variations In F Major Op. 66  7 Variations In E Flat Major WoO46  Sonata In A Major Op. 69 Allegro, Ma Non Tanto Scherzo: Allegro Molto Adagio Cantabile Allegro Vivace Sonata In C Major Op. 102 No. 1 Andante Allegro Vivace Adagio - Tempo D'Andante Allegro Vivace Sonata In D Major Op. 102 No. 2 Allegro Con Brio Adagio Con Molto Sentimento D'Affetto Allegro - Allegro Fugato",
   "back": false,
   "cover": true,
-  "ocr": "Music for Cello and Piano, Pleeth, Tan, Hyperion CDD22004",
-  "raw": "Music for Cello and Piano, Pleeth, Tan, Hyperion CDD22004",
+  "ocr": "Music for Cello and Piano, Pleeth, Tan, Hyperion CDA66281/2, reissued as Hyperion Dyad CDD22004",
+  "raw": "Music for Cello and Piano, Pleeth, Tan, Hyperion CDA66281/2, reissued as Hyperion Dyad CDD22004",
   "lines": [
    344
   ],
@@ -90872,7 +90881,8 @@ window.ALBUMS = [
   "genre": "Chamber",
   "label": "Hyperion",
   "catalog": [
-   "CDD22018"
+   "CDA66651",
+   "CDA66652"
   ],
   "discs": 2,
   "sound": "",
@@ -90883,7 +90893,9 @@ window.ALBUMS = [
   "year": 1997,
   "yearInferred": false,
   "original": "",
-  "extra": [],
+  "extra": [
+   "reissued as Hyperion Dyad CDD22018"
+  ],
   "tracks": [
    {
     "disc": 1,
@@ -90991,8 +91003,8 @@ window.ALBUMS = [
   "tracktext": "String Quartet In C Minor Op 51 No 1 Allegro Romanze: Poco Adagio Allegretto Molto Moderato E Comodo - Un Poco Più Animato Allegro String Quartet In A Minor Op 51 No 2 Allegro Non Troppo Andante Moderato Quasi Menuetto, Moderato - Allegro Vivace Finale: Allegro Non Assai String Quartet In B Flat Minor Op 67 Vivace Andante Agitato, Allegretto Non Troppo Poco Allegretto Con Variazioni Piano Quintet In F Minor Op 34 Allegro Non Troppo Andante, Un Poco Adagio Scherzo: Allegro Finale: Poco Sostenuto - Allegro Non Troppo - Presto Non Troppo",
   "back": false,
   "cover": false,
-  "ocr": "String Quartets, Piano Quintet, New Budapest Quartet, Lane, Hyperion CDD22018",
-  "raw": "String Quartets, Piano Quintet, New Budapest Quartet, Lane, Hyperion CDD22018",
+  "ocr": "String Quartets, Piano Quintet, New Budapest Quartet, Lane, Hyperion CDA66651, CDA66652, reissued as Hyperion Dyad CDD22018",
+  "raw": "String Quartets, Piano Quintet, New Budapest Quartet, Lane, Hyperion CDA66651, CDA66652, reissued as Hyperion Dyad CDD22018",
   "lines": [
    532
   ],
@@ -107107,7 +107119,7 @@ window.ALBUMS = [
   "genre": "Instrumental",
   "label": "Hyperion",
   "catalog": [
-   "CDD22042"
+   "CDA66941/2"
   ],
   "discs": null,
   "sound": "",
@@ -107118,7 +107130,9 @@ window.ALBUMS = [
   "year": null,
   "yearInferred": false,
   "original": "",
-  "extra": [],
+  "extra": [
+   "reissued as Hyperion Dyad CDD22042"
+  ],
   "tracks": [],
   "credits": [
    "Anderson",
@@ -107131,8 +107145,8 @@ window.ALBUMS = [
   "tracktext": "",
   "back": false,
   "cover": false,
-  "ocr": "Folksong Arrangements, Anderson, Nathan, MacDougall, Martineau, Lewis, Ogden, Hyperion CDD22042",
-  "raw": "Folksong Arrangements, Anderson, Nathan, MacDougall, Martineau, Lewis, Ogden, Hyperion CDD22042",
+  "ocr": "Folksong Arrangements, Anderson, Nathan, MacDougall, Martineau, Lewis, Ogden, Hyperion CDA66941/2, reissued as Hyperion Dyad CDD22042",
+  "raw": "Folksong Arrangements, Anderson, Nathan, MacDougall, Martineau, Lewis, Ogden, Hyperion CDA66941/2, reissued as Hyperion Dyad CDD22042",
   "lines": [
    631
   ],
@@ -115270,7 +115284,7 @@ window.ALBUMS = [
   "genre": "Instrumental",
   "label": "Hyperion",
   "catalog": [
-   "CDD22013"
+   "CDA66341/2"
   ],
   "discs": 2,
   "sound": "",
@@ -115281,7 +115295,9 @@ window.ALBUMS = [
   "year": 1998,
   "yearInferred": false,
   "original": "",
-  "extra": [],
+  "extra": [
+   "reissued as Hyperion Dyad CDD22013"
+  ],
   "tracks": [
    {
     "disc": 1,
@@ -115405,8 +115421,8 @@ window.ALBUMS = [
   "tracktext": "Nocturne In E Minor Op 72 No 1  Nocturne In C Sharp Minor  Nocturne In B Flat Minor Op 9 No 1  Nocturne In E Flat Major Op 9 No 2  Nocturne In B Major Op 9 No 3  Nocturne In F Major Op 15 No 1  Nocturne In F Sharp Major Op 15 No 2  Nocturne In G Minor Op 15 No 3  Nocturne In C Sharp Minor Op 27 No 1  Nocturne In D Flat Major Op 27 No 2  Nocturne In B Major Op 32 No 1  Nocturne In A Flat Major Op 32 No 2  Nocturne In C Minor (without Opus Number)  Nocturne In G Minor Op 37 No 1  Nocturne In G Major Op 37 No 2  Nocturne In C Minor Op 48 No 1  Nocturne In F Sharp Minor Op 48 No 2  Nocturne In F Minor Op 55 No 1  Nocturne In E Flat Major Op 55 No 2  Nocturne In B Major Op 62 No 1  Nocturne In E Major Op 62 No 2 ",
   "back": false,
   "cover": true,
-  "ocr": "Nocturnes, Rev, Hyperion CDD22013",
-  "raw": "Nocturnes, Rev, Hyperion CDD22013",
+  "ocr": "Nocturnes, Rev, Hyperion CDA66341/2, reissued as Hyperion Dyad CDD22013",
+  "raw": "Nocturnes, Rev, Hyperion CDA66341/2, reissued as Hyperion Dyad CDD22013",
   "lines": [
    682
   ],
@@ -128960,7 +128976,7 @@ window.ALBUMS = [
   "genre": "Concerto",
   "label": "Hyperion",
   "catalog": [
-   "CDD22001"
+   "CDA66741/2"
   ],
   "discs": 2,
   "sound": "",
@@ -128968,24 +128984,26 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": 1996,
+  "year": 1997,
   "yearInferred": false,
   "original": "",
-  "extra": [],
+  "extra": [
+   "reissued as Hyperion Dyad CDD22011"
+  ],
   "tracks": [
    {
     "disc": 1,
     "items": [
      {
-      "title": "Brandenburg Concerto No 1 In F Major",
+      "title": "Concerto Grosso No 1 In D Major",
       "tracks": [
        [
         1,
-        "Allegro"
+        "Largo Allegro"
        ],
        [
         2,
-        "Adagio"
+        "Largo"
        ],
        [
         3,
@@ -128993,46 +129011,144 @@ window.ALBUMS = [
        ],
        [
         4,
-        "Menuetto - Trio I - Polacca - Trio II"
-       ]
-      ],
-      "range": "1–4"
-     },
-     {
-      "title": "Brandenburg Concerto No 2 In F Major",
-      "tracks": [
+        "Largo"
+       ],
        [
         5,
         "Allegro"
        ],
        [
         6,
-        "Andante"
-       ],
-       [
-        7,
-        "Allegro Assai"
+        "Allegro"
        ]
       ],
-      "range": "5–7"
+      "range": "1–6"
      },
      {
-      "title": "Brandenburg Concerto No 3 In G Major",
+      "title": "Concerto Grosso No 2 In F Major",
       "tracks": [
+       [
+        7,
+        "Vivace"
+       ],
        [
         8,
         "Allegro"
        ],
        [
         9,
-        "Adagio (Violin Sonata In G, BWV 1021)"
+        "Grave — Andante Largo"
        ],
        [
         10,
         "Allegro"
        ]
       ],
-      "range": "8–10"
+      "range": "7–10"
+     },
+     {
+      "title": "Concerto Grosso No 3 In C Minor",
+      "tracks": [
+       [
+        11,
+        "Largo"
+       ],
+       [
+        12,
+        "Allegro"
+       ],
+       [
+        13,
+        "Grave"
+       ],
+       [
+        14,
+        "Vivace"
+       ],
+       [
+        15,
+        "Allegro"
+       ]
+      ],
+      "range": "11–15"
+     },
+     {
+      "title": "Concerto Grosso No 4 In D Major",
+      "tracks": [
+       [
+        16,
+        "Adagio — Allegro"
+       ],
+       [
+        17,
+        "Adagio"
+       ],
+       [
+        18,
+        "Vivace"
+       ],
+       [
+        19,
+        "Allegro"
+       ],
+       [
+        20,
+        "Allegro"
+       ]
+      ],
+      "range": "16–20"
+     },
+     {
+      "title": "Concerto Grosso No 5 In B Flat Major",
+      "tracks": [
+       [
+        21,
+        "Adagio — Allegro"
+       ],
+       [
+        22,
+        "Adagio"
+       ],
+       [
+        23,
+        "Allegro"
+       ],
+       [
+        24,
+        "Largo"
+       ],
+       [
+        25,
+        "Allegro"
+       ]
+      ],
+      "range": "21–25"
+     },
+     {
+      "title": "Concerto Grosso No 6 In F Major",
+      "tracks": [
+       [
+        26,
+        "Adagio"
+       ],
+       [
+        27,
+        "Allegro"
+       ],
+       [
+        28,
+        "Largo"
+       ],
+       [
+        29,
+        "Vivace"
+       ],
+       [
+        30,
+        "Allegro"
+       ]
+      ],
+      "range": "26–30"
      }
     ]
    },
@@ -129040,58 +129156,176 @@ window.ALBUMS = [
     "disc": 2,
     "items": [
      {
-      "title": "Brandenburg Concerto No 4 In G Major",
+      "title": "Concerto Grosso No 7 In D Major",
       "tracks": [
        [
         1,
-        "Allegro"
+        "Vivace — Allegro"
        ],
        [
         2,
-        "Andante"
+        "Allegro"
        ],
        [
         3,
-        "Presto"
-       ]
-      ],
-      "range": "1–3"
-     },
-     {
-      "title": "Brandenburg Concerto No 5 In D Major",
-      "tracks": [
+        "Andante Largo"
+       ],
        [
         4,
         "Allegro"
        ],
        [
         5,
-        "Affettuoso"
-       ],
-       [
-        6,
-        "Allegro"
+        "Vivace"
        ]
       ],
-      "range": "4–6"
+      "range": "1–5"
      },
      {
-      "title": "Brandenburg Concerto No 6 In B Flat Major",
+      "title": "Concerto Grosso No 8 In G Minor 'Fatto Per La Notte Di Natale'",
       "tracks": [
+       [
+        6,
+        "Vivace — Grave"
+       ],
        [
         7,
         "Allegro"
        ],
        [
         8,
-        "Adagio Ma Non Tanto"
+        "Adagio — Allegro — Adagio"
        ],
        [
         9,
+        "Vivace"
+       ],
+       [
+        10,
         "Allegro"
+       ],
+       [
+        11,
+        "Largo (Pastorale)"
        ]
       ],
-      "range": "7–9"
+      "range": "6–11"
+     },
+     {
+      "title": "Concerto Grosso No 9 In F Major",
+      "tracks": [
+       [
+        12,
+        "Preludio (Largo)"
+       ],
+       [
+        13,
+        "Allemanda (Allegro)"
+       ],
+       [
+        14,
+        "Corrente (Vivace)"
+       ],
+       [
+        15,
+        "Gavotta (Allegro)"
+       ],
+       [
+        16,
+        "Adagio"
+       ],
+       [
+        17,
+        "Minuetto (Vivace)"
+       ]
+      ],
+      "range": "12–17"
+     },
+     {
+      "title": "Concerto Grosso No 10 In C Major",
+      "tracks": [
+       [
+        18,
+        "Preludio (Andante Largo)"
+       ],
+       [
+        19,
+        "Allemanda (Allegro)"
+       ],
+       [
+        20,
+        "Adagio"
+       ],
+       [
+        21,
+        "Corrente (Vivace)"
+       ],
+       [
+        22,
+        "Allegro"
+       ],
+       [
+        23,
+        "Minuetto (Vivace)"
+       ]
+      ],
+      "range": "18–23"
+     },
+     {
+      "title": "Concerto Grosso No 11 In B Flat Major",
+      "tracks": [
+       [
+        24,
+        "Preludio (Andante Largo)"
+       ],
+       [
+        25,
+        "Allemanda (Allegro)"
+       ],
+       [
+        26,
+        "Adagio"
+       ],
+       [
+        27,
+        "Andante Largo"
+       ],
+       [
+        28,
+        "Sarabanda (Largo)"
+       ],
+       [
+        29,
+        "Giga (Vivace)"
+       ]
+      ],
+      "range": "24–29"
+     },
+     {
+      "title": "Concerto Grosso No 12 In F Major",
+      "tracks": [
+       [
+        30,
+        "Preludio (Adagio)"
+       ],
+       [
+        31,
+        "Allegro"
+       ],
+       [
+        32,
+        "Adagio"
+       ],
+       [
+        33,
+        "Sarabanda (Vivace)"
+       ],
+       [
+        34,
+        "Giga (Allegro)"
+       ]
+      ],
+      "range": "30–34"
      }
     ]
    }
@@ -129100,23 +129334,23 @@ window.ALBUMS = [
    "The Brandenburg Consort",
    "Goodman"
   ],
-  "tracktext": "Brandenburg Concerto No 1 In F Major Allegro Adagio Allegro Menuetto - Trio I - Polacca - Trio II Brandenburg Concerto No 2 In F Major Allegro Andante Allegro Assai Brandenburg Concerto No 3 In G Major Allegro Adagio (Violin Sonata In G, BWV 1021) Allegro Brandenburg Concerto No 4 In G Major Allegro Andante Presto Brandenburg Concerto No 5 In D Major Allegro Affettuoso Allegro Brandenburg Concerto No 6 In B Flat Major Allegro Adagio Ma Non Tanto Allegro",
+  "tracktext": "Concerto Grosso No 1 In D Major Largo Allegro Largo Allegro Largo Allegro Allegro Concerto Grosso No 2 In F Major Vivace Allegro Grave — Andante Largo Allegro Concerto Grosso No 3 In C Minor Largo Allegro Grave Vivace Allegro Concerto Grosso No 4 In D Major Adagio — Allegro Adagio Vivace Allegro Allegro Concerto Grosso No 5 In B Flat Major Adagio — Allegro Adagio Allegro Largo Allegro Concerto Grosso No 6 In F Major Adagio Allegro Largo Vivace Allegro Concerto Grosso No 7 In D Major Vivace — Allegro Allegro Andante Largo Allegro Vivace Concerto Grosso No 8 In G Minor 'Fatto Per La Notte Di Natale' Vivace — Grave Allegro Adagio — Allegro — Adagio Vivace Allegro Largo (Pastorale) Concerto Grosso No 9 In F Major Preludio (Largo) Allemanda (Allegro) Corrente (Vivace) Gavotta (Allegro) Adagio Minuetto (Vivace) Concerto Grosso No 10 In C Major Preludio (Andante Largo) Allemanda (Allegro) Adagio Corrente (Vivace) Allegro Minuetto (Vivace) Concerto Grosso No 11 In B Flat Major Preludio (Andante Largo) Allemanda (Allegro) Adagio Andante Largo Sarabanda (Largo) Giga (Vivace) Concerto Grosso No 12 In F Major Preludio (Adagio) Allegro Adagio Sarabanda (Vivace) Giga (Allegro)",
   "back": true,
   "cover": true,
-  "ocr": "Twelve Concerti Grossi, The Brandenburg Consort, Goodman, Hyperion CDD22001",
-  "raw": "Twelve Concerti Grossi, The Brandenburg Consort, Goodman, Hyperion CDD22001",
+  "ocr": "Twelve Concerti Grossi, The Brandenburg Consort, Goodman, Hyperion CDA66741/2, reissued as Hyperion Dyad CDD22011",
+  "raw": "Twelve Concerti Grossi, The Brandenburg Consort, Goodman, Hyperion CDA66741/2, reissued as Hyperion Dyad CDD22011",
   "lines": [
    739
   ],
   "discogs": [
-   "https://www.discogs.com/release/4703591"
+   "https://www.discogs.com/release/4224267"
   ],
   "country": "",
   "desc": "Corelli: Twelve Concerti Grossi, The Brandenburg Consort, Goodman.",
   "rip": "none",
   "shelfName": "CORL · Corelli",
   "match": "catno",
-  "barcode": "034571120010"
+  "barcode": "034571120119"
  },
  {
   "id": "CORL-002",
@@ -171252,7 +171486,7 @@ window.ALBUMS = [
   "genre": "Orchestral",
   "label": "Hyperion",
   "catalog": [
-   "CDD22019"
+   "CDA66251/2"
   ],
   "discs": 2,
   "sound": "",
@@ -171263,7 +171497,9 @@ window.ALBUMS = [
   "year": 1997,
   "yearInferred": false,
   "original": "",
-  "extra": [],
+  "extra": [
+   "reissued as Hyperion Dyad CDD22019"
+  ],
   "tracks": [
    {
     "disc": 1,
@@ -171527,8 +171763,8 @@ window.ALBUMS = [
   "tracktext": "Part One Symphony Recitative: Comfort ye, my people (tenor) Aria: Every valley shall be exalted (tenor) Chorus: And the glory of the Lord shall be revealed Recitative: Thus saith the Lord of hosts (bass) Aria: But who may abide the day of his coming? (alto/bass) Chorus: And he shall purify the sons of Levi Recitative: Behold, a virgin shall conceive, and bear a son (alto) Aria with chorus: O thou that tellest good tidings to Zion (alto) Recitative: For behold, darkness shall cover the earth (bass) Aria: The people that walked in darkness have seen a great light (bass) Chorus: For unto us a child is born Pifa Recitative: There were shepherds, abiding in the field (soprano) Recitative: And lo, the angel of the Lord came upon them (soprano) Recitative: And the angel said unto them, fear not (soprano) Recitative: And suddenly there was with the angel a multitude (soprano) Chorus: Glory to God in the highest Aria: Rejoice greatly, O daughter of Zion (soprano) Recitative: Then shall the eyes of the blind be opened (alto) Aria: He shall feed his flock like a shepherd (alto/soprano) Chorus: His yoke is easy and his burthen is light Part Two Chorus: Behold the Lamb of God Aria: He was despised and rejected of men (alto) Part Two (continued) Chorus: Surely he hath borne our griefs Chorus: And with his stripes we are healed Chorus: All we like sheep have gone astray Recitative: All they that see him laugh him to scorn (tenor) Chorus: He trusted in God that he would deliver him Recitative: Thy rebuke hath broken his heart (soprano/tenor) Aria: Behold and see if there be any sorrow like unto his sorrow (soprano/tenor) Recitative: He was cut off out of the land of the living (soprano/tenor) Aria: But thou didst not leave his soul in hell (soprano/tenor) Chorus: Lift up your heads, O ye gates Recitative: Unto which of the angels said he at any time? (tenor) Chorus: Let all the angels of God worship him Aria: Thou art gone up on high (alto/bass) Chorus: The Lord gave the word Aria: How beautiful are the feet of them that preach (soprano) Chorus: Their sound is gone out into all lands Aria: Why do the nations so furiously rage together? (bass) Chorus: Let us break their bonds asunder Recitative: He that dwelleth in heaven shall laugh them to scorn (tenor) Aria: Thou shalt break them with a rod of iron (tenor) Chorus: Hallelujah, for the Lord God omnipotent reigneth Part Three Aria: I know that my Redeemer liveth (soprano) Chorus: Since by man came death Recitative: Behold, I tell you a mystery (bass) Aria: The trumpet shall sound (bass) Recitative: Then shall be brought to pass (alto) Aria: O Death, where is thy sting? (alto/tenor) Chorus: But thanks be to God who giveth us the victory Aria: If God be for us, who can be against us? (soprano) Chorus: Worthy is the Lamb that was slain Chorus: Amen",
   "back": true,
   "cover": true,
-  "ocr": "Messiah, The Sixteen, Christophers, Hyperion CDD22019",
-  "raw": "Messiah, The Sixteen, Christophers, Hyperion CDD22019",
+  "ocr": "Messiah, The Sixteen, Christophers, Hyperion CDA66251/2, reissued as Hyperion Dyad CDD22019",
+  "raw": "Messiah, The Sixteen, Christophers, Hyperion CDA66251/2, reissued as Hyperion Dyad CDD22019",
   "lines": [
    959
   ],
@@ -222289,7 +222525,9 @@ window.ALBUMS = [
   "genre": "Chamber",
   "label": "Hyperion",
   "catalog": [
-   "CDD22039"
+   "CDA66084",
+   "CDA66133",
+   "CDA66473"
   ],
   "discs": 2,
   "sound": "",
@@ -222300,7 +222538,9 @@ window.ALBUMS = [
   "year": null,
   "yearInferred": false,
   "original": "",
-  "extra": [],
+  "extra": [
+   "reissued as Hyperion Dyad CDD22039"
+  ],
   "tracks": [
    {
     "disc": 1,
@@ -222475,8 +222715,8 @@ window.ALBUMS = [
   "tracktext": "Five Madrigal Stanzas Part 1 Part 2 Part 3 Part 4 Part 5 Four Madrigals Part 1 Part 2 Part 3 Part 4 Three Madrigals Part 1 Part 2 Part 3 Madrigal Sonata Madrigal Sonata Nonet (1959) I Poco Allegro II Andante III Allegretto Trio In F I Poco Allegretto II Adagio Andante - Allegretto Scherzando Sonatina For 2 Violins & Piano Part 1 Part 2 Part 3 Part 4 La Revue De Cuisine (1927) I Prologue: Allegretto (Marche) II Tango (Lento) III Charleston (Poco A Poco Allegro) IV Finale: Tempo Di Marcia",
   "back": true,
   "cover": true,
-  "ocr": "La Revue de Cuisine, Nonet, Three Madrigals and Other Chamber Music, The Dartington Ensemble, Hyperion CDD22039",
-  "raw": "La Revue de Cuisine, Nonet, Three Madrigals and Other Chamber Music, The Dartington Ensemble, Hyperion CDD22039",
+  "ocr": "La Revue de Cuisine, Nonet, Three Madrigals and Other Chamber Music, The Dartington Ensemble, Hyperion CDA66084, CDA66133, CDA66473, reissued as Hyperion Dyad CDD22039",
+  "raw": "La Revue de Cuisine, Nonet, Three Madrigals and Other Chamber Music, The Dartington Ensemble, Hyperion CDA66084, CDA66133, CDA66473, reissued as Hyperion Dyad CDD22039",
   "lines": [
    1214
   ],
@@ -223061,7 +223301,7 @@ window.ALBUMS = [
   "genre": "Song",
   "label": "Hyperion",
   "catalog": [
-   "CDD22020"
+   "CDA66221/2"
   ],
   "discs": 2,
   "sound": "",
@@ -223072,7 +223312,9 @@ window.ALBUMS = [
   "year": 1997,
   "yearInferred": false,
   "original": "",
-  "extra": [],
+  "extra": [
+   "reissued as Hyperion Dyad CDD22020"
+  ],
   "tracks": [
    {
     "disc": 1,
@@ -223341,8 +223583,8 @@ window.ALBUMS = [
   "tracktext": "First Book Op 19 No 1 In E Major No 2 In A Minor No 3 In A Major No 4 In A Major No 5 In F Sharp Minor No 6 In G Minor \"Venetianisches Gondellied\" Second Book Op 30 No 7 In E Flat Major No 8 In B Flat Minor No 9 In E Major No 10 In B Minor No 11 In D Major No 12 In F Sharp Minor \"Venetianisches Gondellied\" Third Book Op 38 No 13 In E Flat Major No 14 In C Minor No 15 In E Major No 16 In A Major No 17 In A Minor No 18 In A Flat Major Fourth Book Op 53 No 19 In A Flat Major No 20 In E Flat Major No 21 In G Minor No 22 In F Major No 23 In A Minor \"Volkslied\" No 24 In A Major Fifth Book Op 62 No 25 In G Major No 26 In B Flat Major No 27 In E Minor No 28 In G Major No 29 In A Minor \"Venetianisches Gondellied\" No 30 In A Major Sixth Book Op 67 No 31 In E Flat Major No 32 In F Sharp Minor No 33 In B Flat Major No 34 In C Major No 35 In B Minor No 36 In E Major Seventh Book Op 85 No 37 In F Major No 38 In A Minor No 39 In E Flat Major No 40 In D Major No 41 In A Major No 42 In B Flat Major Eighth Book Op 102 No 43 In E Minor No 44 In D Major No 45 In C Major No 46 In G Minor No 47 In A Major No 48 In C Major - No 49 In G Minor Op Posth",
   "back": false,
   "cover": true,
-  "ocr": "Songs Without Words, Rev, Hyperion CDD22020",
-  "raw": "Songs Without Words, Rev, Hyperion CDD22020",
+  "ocr": "Songs Without Words, Rev, Hyperion CDA66221/2, reissued as Hyperion Dyad CDD22020",
+  "raw": "Songs Without Words, Rev, Hyperion CDA66221/2, reissued as Hyperion Dyad CDD22020",
   "lines": [
    1221
   ],
@@ -236311,7 +236553,8 @@ window.ALBUMS = [
   "genre": "Chamber",
   "label": "Hyperion",
   "catalog": [
-   "CDD22005"
+   "CDA66431",
+   "CDA66432"
   ],
   "discs": 2,
   "sound": "",
@@ -236322,7 +236565,9 @@ window.ALBUMS = [
   "year": 1996,
   "yearInferred": false,
   "original": "",
-  "extra": [],
+  "extra": [
+   "reissued as Hyperion Dyad CDD22005"
+  ],
   "tracks": [],
   "credits": [
    "The Salomon Quartet",
@@ -236331,8 +236576,8 @@ window.ALBUMS = [
   "tracktext": "",
   "back": true,
   "cover": true,
-  "ocr": "String Quintets, K515 516 593 614, The Salomon Quartet, Whistler, Hyperion CDD22005",
-  "raw": "String Quintets, K515 516 593 614, The Salomon Quartet, Whistler, Hyperion CDD22005",
+  "ocr": "String Quintets, K515 516 593 614, The Salomon Quartet, Whistler, Hyperion CDA66431, CDA66432, reissued as Hyperion Dyad CDD22005",
+  "raw": "String Quintets, K515 516 593 614, The Salomon Quartet, Whistler, Hyperion CDA66431, CDA66432, reissued as Hyperion Dyad CDD22005",
   "lines": [
    1274
   ],
@@ -326658,7 +326903,8 @@ window.ALBUMS = [
   "genre": "Sacred choral",
   "label": "Hyperion",
   "catalog": [
-   "CDD22021"
+   "CDA66259",
+   "CDA66418"
   ],
   "discs": 2,
   "sound": "",
@@ -326669,7 +326915,9 @@ window.ALBUMS = [
   "year": 1997,
   "yearInferred": false,
   "original": "",
-  "extra": [],
+  "extra": [
+   "reissued as Hyperion Dyad CDD22021"
+  ],
   "tracks": [
    {
     "disc": 1,
@@ -326791,8 +327039,8 @@ window.ALBUMS = [
   "tracktext": "Verbum Caro Factum Est  Laudem Dicite Deo  Reges Tharsis Et Insulae  In Manus Tuas Domine I  Filiae Herusalem  In Pace In Idipsum  Paschal Kyrie  Haec Dies Quam Fecit Dominus  Spiritus Sanctus Procedens I  Justi In Perpetuum Vivent  Libera Nos, Salva Nos I  Jesu Salvator Saeculi, Verbum  Deus Tuorum Militum I  Ave Maris Stella  Jesu Salvator Saeculi, Redemptis  'Cantate' Mass Gloria Credo Sanctus And Benedictus Agnus Dei Salvator Mundi, Domine ",
   "back": true,
   "cover": true,
-  "ocr": "‘Cantate’ Mass and other sacred music, The Sixteen, Christophers, Hyperion CDD22021",
-  "raw": "‘Cantate’ Mass and other sacred music, The Sixteen, Christophers, Hyperion CDD22021",
+  "ocr": "‘Cantate’ Mass and other sacred music, The Sixteen, Christophers, Hyperion CDA66259, CDA66418, reissued as Hyperion Dyad CDD22021",
+  "raw": "‘Cantate’ Mass and other sacred music, The Sixteen, Christophers, Hyperion CDA66259, CDA66418, reissued as Hyperion Dyad CDD22021",
   "lines": [
    1767
   ],
@@ -338457,7 +338705,9 @@ window.ALBUMS = [
   "year": 1993,
   "yearInferred": false,
   "original": "",
-  "extra": [],
+  "extra": [
+   "reissued as Hyperion Dyad CDD22015"
+  ],
   "tracks": [
    {
     "disc": 1,
@@ -338549,8 +338799,8 @@ window.ALBUMS = [
   "tracktext": "Sonatina No.1 In F Major (Aus Der Werkstatt Eines Invaliden - 'From An Invalid's Workshop') Allegro Moderato Romanze Und Menuetto: Andante - Tempo Di Menuetto Finale: Molto Allegro Suite In B Flat Major Op.4 Praeludium: Allegretto Romanze: Andante Gavotte: Allegro Introduction And Fugue: Andante Cantabile - Allegro Con Brio Serenade In E Flat Major Op.7 Andante Sonatina No.2 (Symphony) In E Flat Major (Fröhliche Werkstatt - 'Happy Workshop') Allegro Con Brio - Etwas Bewegter Andantino, Sehr Gemächlich Menuet Einleitung Und Allegro (Andante - Allegro)",
   "back": true,
   "cover": true,
-  "ocr": "Complete Music for Winds, London Winds, Michael Collins, Hyperion CDA66731/2 (2), 1993 {P}",
-  "raw": "Complete Music for Winds, London Winds, Michael Collins, Hyperion CDA66731/2 (2), 1993 {P}",
+  "ocr": "Complete Music for Winds, London Winds, Michael Collins, Hyperion CDA66731/2 (2), 1993 {P}, reissued as Hyperion Dyad CDD22015",
+  "raw": "Complete Music for Winds, London Winds, Michael Collins, Hyperion CDA66731/2 (2), 1993 {P}, reissued as Hyperion Dyad CDD22015",
   "lines": [
    1835
   ],
