@@ -47463,6 +47463,218 @@ window.ALBUMS = [
   "barcode": "028944739923"
  },
  {
+  "id": "BRTK-017",
+  "file": "BRTK-017",
+  "shelf": "BRTK",
+  "section": "COMPOSER",
+  "title": "String Quartets Nos. 1-6",
+  "composers": [
+   "Béla Bartók"
+  ],
+  "performers": [
+   "The Lindsays"
+  ],
+  "instruments": [
+   "String quartet"
+  ],
+  "genre": "Chamber",
+  "label": "Decca",
+  "catalog": [
+   "484 3693"
+  ],
+  "discs": 3,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2021",
+  "year": 2021,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "String Quartet No. 1 In A minor, Sz. 40 [Op. 7] (1908)",
+      "tracks": [
+       [
+        1,
+        "Lento"
+       ],
+       [
+        2,
+        "Allegretto"
+       ],
+       [
+        3,
+        "Introduzione. Allegro - Allegro vivace"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "String Quartet No. 2 In A minor, Sz. 67 [Op. 17] (1915/17)",
+      "tracks": [
+       [
+        4,
+        "Moderato"
+       ],
+       [
+        5,
+        "Allegro Molto Capriccioso"
+       ],
+       [
+        6,
+        "Lento"
+       ]
+      ],
+      "range": "4–6"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "String Quartet No. 3 In C Sharp Major, Sz. 85 (1927)",
+      "tracks": [
+       [
+        1,
+        "Prima Parte (Moderato)"
+       ],
+       [
+        2,
+        "Seconda Parte (Allegro)"
+       ],
+       [
+        3,
+        "Recapitulazione Della Prima Parte (Moderato)"
+       ],
+       [
+        4,
+        "Coda (Allegro Molto)"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "String Quartet No. 4 In C Major, Sz. 91 (1928)",
+      "tracks": [
+       [
+        5,
+        "Allegro"
+       ],
+       [
+        6,
+        "Prestissimo, Con Sordino"
+       ],
+       [
+        7,
+        "Non Troppo Lento"
+       ],
+       [
+        8,
+        "Allegretto Pizzicato"
+       ],
+       [
+        9,
+        "Allegro Molto"
+       ]
+      ],
+      "range": "5–9"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "String Quartet No. 5 In B Flat Major, Sz. 102 (1934)",
+      "tracks": [
+       [
+        1,
+        "Allegro"
+       ],
+       [
+        2,
+        "Adagio Molto"
+       ],
+       [
+        3,
+        "Scherzo. Alla Bulgarese"
+       ],
+       [
+        4,
+        "Andante"
+       ],
+       [
+        5,
+        "Finale. Allegro Vivace - Presto"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "String Quartet No. 6 In D Major, Sz. 114 (1939)",
+      "tracks": [
+       [
+        6,
+        "Mesto - Piu Mosso, Pesante - Vivace"
+       ],
+       [
+        7,
+        "Mesto - Marcia"
+       ],
+       [
+        8,
+        "Mesto - Burletta: Moderato"
+       ],
+       [
+        9,
+        "Mesto"
+       ]
+      ],
+      "range": "6–9"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "The Lindsays"
+  ],
+  "tracktext": "String Quartet No. 1 In A minor, Sz. 40 [Op. 7] (1908) Lento Allegretto Introduzione. Allegro - Allegro vivace String Quartet No. 2 In A minor, Sz. 67 [Op. 17] (1915/17) Moderato Allegro Molto Capriccioso Lento String Quartet No. 3 In C Sharp Major, Sz. 85 (1927) Prima Parte (Moderato) Seconda Parte (Allegro) Recapitulazione Della Prima Parte (Moderato) Coda (Allegro Molto) String Quartet No. 4 In C Major, Sz. 91 (1928) Allegro Prestissimo, Con Sordino Non Troppo Lento Allegretto Pizzicato Allegro Molto String Quartet No. 5 In B Flat Major, Sz. 102 (1934) Allegro Adagio Molto Scherzo. Alla Bulgarese Andante Finale. Allegro Vivace - Presto String Quartet No. 6 In D Major, Sz. 114 (1939) Mesto - Piu Mosso, Pesante - Vivace Mesto - Marcia Mesto - Burletta: Moderato Mesto",
+  "back": true,
+  "cover": true,
+  "ocr": "String Quartets Nos. 1-6, The Lindsays, Decca 484 3693 (3), DDD, 2021 {P}",
+  "raw": "String Quartets Nos. 1-6, The Lindsays, Decca 484 3693 (3), DDD, 2021 {P}",
+  "lines": [
+   334
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/22980686"
+  ],
+  "country": "Australasia",
+  "desc": "Bartók: String Quartets Nos. 1-6, The Lindsays.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028948436934",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "series": {
+   "dir": "eloquence_series",
+   "name": "Eloquence",
+   "id": "484 3693",
+   "file": "4843693",
+   "back": false
+  },
+  "shelfName": "BRTK · Bartók"
+ },
+ {
   "id": "BAXA-001",
   "file": "BAXA-001",
   "shelf": "BAXA",
@@ -77990,6 +78202,109 @@ window.ALBUMS = [
   "barcode": "028941420329"
  },
  {
+  "id": "BRLZ-013",
+  "file": "BRLZ-013",
+  "shelf": "BRLZ",
+  "section": "COMPOSER",
+  "title": "Symphonie Fantastique · Excerpts From Lélio",
+  "composers": [
+   "Hector Berlioz"
+  ],
+  "performers": [
+   "San Francisco Symphony",
+   "Michael Tilson Thomas"
+  ],
+  "instruments": [],
+  "genre": "Symphony",
+  "label": "RCA Victor Red Seal",
+  "catalog": [
+   "09026-68930-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1998",
+  "year": 1998,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphonie Fantastique, Op. 14",
+      "tracks": [
+       [
+        1,
+        "Rêveries-Passions | Reveries-Passions"
+       ],
+       [
+        2,
+        "Un Bal | A Ball"
+       ],
+       [
+        3,
+        "Scène Aux Champs | Scene In The Country"
+       ],
+       [
+        4,
+        "Marche Au Supplice | March To The Scaffold"
+       ],
+       [
+        5,
+        "Songe D'une Nuit Du Sabbat | Dream Of A Witches' Sabbath"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Lélio (Ou Le Retour À La Vie | Or The Return To Life), Op. 14bis (Excerpts | Extraits)",
+      "tracks": [
+       [
+        6,
+        "II. Chœur Des Ombres | Chorus Of The Shades"
+       ],
+       [
+        7,
+        "VI. Fantaisie Sur La Tempête De Shakespeare | Fantasia On Shakespeare's The Tempest"
+       ]
+      ],
+      "range": "6–7"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "San Francisco Symphony",
+   "Michael Tilson Thomas"
+  ],
+  "tracktext": "Symphonie Fantastique, Op. 14 Rêveries-Passions | Reveries-Passions Un Bal | A Ball Scène Aux Champs | Scene In The Country Marche Au Supplice | March To The Scaffold Songe D'une Nuit Du Sabbat | Dream Of A Witches' Sabbath Lélio (Ou Le Retour À La Vie | Or The Return To Life), Op. 14bis (Excerpts | Extraits) II. Chœur Des Ombres | Chorus Of The Shades VI. Fantaisie Sur La Tempête De Shakespeare | Fantasia On Shakespeare's The Tempest",
+  "back": false,
+  "cover": true,
+  "ocr": "Symphonie Fantastique · Excerpts From Lélio, San Francisco Symphony, Michael Tilson Thomas, RCA Victor Red Seal 09026-68930-2, DDD, 1998 {P}",
+  "raw": "Symphonie Fantastique · Excerpts From Lélio, San Francisco Symphony, Michael Tilson Thomas, RCA Victor Red Seal 09026-68930-2, DDD, 1998 {P}",
+  "lines": [
+   499
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/11119084"
+  ],
+  "country": "US",
+  "desc": "Berlioz: Symphonie Fantastique · Excerpts From Lélio, San Francisco Symphony, Michael Tilson Thomas.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "090266893027",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BRLZ · Berlioz"
+ },
+ {
   "id": "BSTN-001",
   "file": "BSTN-001",
   "shelf": "BSTN",
@@ -79725,6 +80040,249 @@ window.ALBUMS = [
   "rip": "none",
   "shelfName": "BSTN · Bernstein",
   "match": "catno"
+ },
+ {
+  "id": "BBRX-001",
+  "file": "BBRX-001",
+  "shelf": "BBRX",
+  "section": "COMPOSER",
+  "title": "Violin Sonatas - 8 Sonatae A Violino Solo, Salzburg 1681; Sonata Representativa; Sonata \"La Pastorella\"; 2 Passagalias",
+  "composers": [
+   "Heinrich Ignaz Franz Biber"
+  ],
+  "performers": [
+   "Romanesca",
+   "Andrew Manze",
+   "Nigel North",
+   "John Toll"
+  ],
+  "instruments": [
+   "Violin"
+  ],
+  "genre": "Chamber",
+  "label": "Harmonia Mundi",
+  "catalog": [
+   "HMU 907134.35"
+  ],
+  "discs": 2,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1994",
+  "year": 1994,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Sonata I",
+      "tracks": [
+       [
+        1,
+        "(Praeludium) / Presto"
+       ],
+       [
+        2,
+        "Variatio / Finale"
+       ]
+      ],
+      "range": "1–2"
+     },
+     {
+      "title": "Sonata II",
+      "tracks": [
+       [
+        3,
+        "(Praeludium) / Aria E Variatio / Finale"
+       ]
+      ],
+      "range": "3"
+     },
+     {
+      "title": "Sonata III",
+      "tracks": [
+       [
+        4,
+        "(Praeludium) / Aria E Variatio"
+       ],
+       [
+        5,
+        "Variatio"
+       ]
+      ],
+      "range": "4–5"
+     },
+     {
+      "title": "Sonata IV",
+      "tracks": [
+       [
+        6,
+        "(Sonata) / Gigue"
+       ],
+       [
+        7,
+        "Adagio / Aria E Variatio / Finale"
+       ]
+      ],
+      "range": "6–7"
+     },
+     {
+      "title": "Passacaglia For Solo Lute",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Sonata Representativa",
+      "tracks": [
+       [
+        9,
+        "Allegro"
+       ],
+       [
+        10,
+        "Nachtigal (Nightingale)"
+       ],
+       [
+        11,
+        "CuCu (Cuckoo)"
+       ],
+       [
+        12,
+        "Fresch (Frog)"
+       ],
+       [
+        13,
+        "Die Henn & Der Hann (Cock & Hen)"
+       ],
+       [
+        14,
+        "Die Wachtel (Quail)"
+       ],
+       [
+        15,
+        "Die Katz (Cat)"
+       ],
+       [
+        16,
+        "Musqetir Mars (Musketeer's March)"
+       ],
+       [
+        17,
+        "Allemande"
+       ]
+      ],
+      "range": "9–17"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Sonata V",
+      "tracks": [
+       [
+        1,
+        "(Praeludium)"
+       ],
+       [
+        2,
+        "Variatio / Presto"
+       ],
+       [
+        3,
+        "Aria E Variatio"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Sonata VI",
+      "tracks": [
+       [
+        4,
+        "(Sonata) / Passacagli"
+       ],
+       [
+        5,
+        "(Sonata) / Gavotte / (Finale)"
+       ]
+      ],
+      "range": "4–5"
+     },
+     {
+      "title": "Sonata VII",
+      "tracks": [
+       [
+        6,
+        "(Sonata) / Aria"
+       ],
+       [
+        7,
+        "Adagio / Ciacona"
+       ]
+      ],
+      "range": "6–7"
+     },
+     {
+      "title": "Sonata VIII",
+      "tracks": [
+       [
+        8,
+        "À Violino Solo: (Sonata) / Aria / Sarabanda"
+       ],
+       [
+        9,
+        "Allegro / (Gigue)"
+       ]
+      ],
+      "range": "8–9"
+     },
+     {
+      "title": "Sonata \"La Pastorella\"",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Passagalia For Solo Violin",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Romanesca",
+   "Andrew Manze",
+   "Nigel North",
+   "John Toll"
+  ],
+  "tracktext": "Sonata I (Praeludium) / Presto Variatio / Finale Sonata II (Praeludium) / Aria E Variatio / Finale Sonata III (Praeludium) / Aria E Variatio Variatio Sonata IV (Sonata) / Gigue Adagio / Aria E Variatio / Finale Passacaglia For Solo Lute  Sonata Representativa Allegro Nachtigal (Nightingale) CuCu (Cuckoo) Fresch (Frog) Die Henn & Der Hann (Cock & Hen) Die Wachtel (Quail) Die Katz (Cat) Musqetir Mars (Musketeer's March) Allemande Sonata V (Praeludium) Variatio / Presto Aria E Variatio Sonata VI (Sonata) / Passacagli (Sonata) / Gavotte / (Finale) Sonata VII (Sonata) / Aria Adagio / Ciacona Sonata VIII À Violino Solo: (Sonata) / Aria / Sarabanda Allegro / (Gigue) Sonata \"La Pastorella\"  Passagalia For Solo Violin ",
+  "back": true,
+  "cover": true,
+  "ocr": "Violin Sonatas - 8 Sonatae A Violino Solo, Salzburg 1681; Sonata Representativa; Sonata \"La Pastorella\"; 2 Passagalias, Romanesca, Andrew Manze, Nigel North, John Toll, Harmonia Mundi HMU 907134.35 (2), 1994 {P}",
+  "raw": "Violin Sonatas - 8 Sonatae A Violino Solo, Salzburg 1681; Sonata Representativa; Sonata \"La Pastorella\"; 2 Passagalias, Romanesca, Andrew Manze, Nigel North, John Toll, Harmonia Mundi HMU 907134.35 (2), 1994 {P}",
+  "lines": [
+   504
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/1241293"
+  ],
+  "country": "France",
+  "desc": "Biber: Violin Sonatas - 8 Sonatae A Violino Solo, Salzburg 1681; Sonata Representativa; Sonata \"La Pastorella\"; 2 Passagalias, Romanesca, Andrew Manze, Nigel North.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "093046713423",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 2
+  },
+  "shelfName": "BBRX · Biber"
  },
  {
   "id": "BIZT-001",
@@ -96897,6 +97455,467 @@ window.ALBUMS = [
   "shelfName": "BRMS · Brahms"
  },
  {
+  "id": "BRMS-096",
+  "file": "BRMS-096",
+  "shelf": "BRMS",
+  "section": "COMPOSER",
+  "title": "The Piano Quartets, Opp. 25, 26 & 60",
+  "composers": [
+   "Johannes Brahms"
+  ],
+  "performers": [
+   "Emanuel Ax",
+   "Isaac Stern",
+   "Jaime Laredo",
+   "Yo-Yo Ma"
+  ],
+  "instruments": [
+   "Piano",
+   "String quartet"
+  ],
+  "genre": "Chamber",
+  "label": "Sony Classical",
+  "catalog": [
+   "S2K 45846"
+  ],
+  "discs": 2,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1992",
+  "year": 1992,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Piano Quartet, Op. 25 (G Minor)",
+      "tracks": [
+       [
+        1,
+        "I.  Allegro"
+       ],
+       [
+        2,
+        "II.  Intermezzo: Allegro, ma non troppo; Trio: Animato"
+       ],
+       [
+        3,
+        "III.  Andante con moto"
+       ],
+       [
+        4,
+        "IV.  Rondo alla Zingarese:  Presto"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Piano Quartet, Op. 60 (C Minor)",
+      "tracks": [
+       [
+        5,
+        "I.  Allegro non troppo"
+       ],
+       [
+        6,
+        "II.  Scherzo: Allegro"
+       ],
+       [
+        7,
+        "III.  Andante"
+       ],
+       [
+        8,
+        "IV.  Finale:  Allegro comodo"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Piano Quartet, Op. 26 (A Major)",
+      "tracks": [
+       [
+        1,
+        "I.. Allegro non troppo"
+       ],
+       [
+        2,
+        "II.  Poco adagio"
+       ],
+       [
+        3,
+        "III.  Scherzo; Trio: Poco allegro"
+       ],
+       [
+        4,
+        "IV.  Finale: Allegro"
+       ]
+      ],
+      "range": "1–4"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Emanuel Ax",
+   "Isaac Stern",
+   "Jaime Laredo",
+   "Yo-Yo Ma"
+  ],
+  "tracktext": "Piano Quartet, Op. 25 (G Minor) I.  Allegro II.  Intermezzo: Allegro, ma non troppo; Trio: Animato III.  Andante con moto IV.  Rondo alla Zingarese:  Presto Piano Quartet, Op. 60 (C Minor) I.  Allegro non troppo II.  Scherzo: Allegro III.  Andante IV.  Finale:  Allegro comodo Piano Quartet, Op. 26 (A Major) I.. Allegro non troppo II.  Poco adagio III.  Scherzo; Trio: Poco allegro IV.  Finale: Allegro",
+  "back": true,
+  "cover": true,
+  "ocr": "The Piano Quartets, Opp. 25, 26 & 60, Emanuel Ax, Isaac Stern, Jaime Laredo, Yo-Yo Ma, Sony Classical S2K 45846 (2), DDD, 1992 {P}",
+  "raw": "The Piano Quartets, Opp. 25, 26 & 60, Emanuel Ax, Isaac Stern, Jaime Laredo, Yo-Yo Ma, Sony Classical S2K 45846 (2), DDD, 1992 {P}",
+  "lines": [
+   628
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/8382481"
+  ],
+  "country": "US",
+  "desc": "Brahms: The Piano Quartets, Opp. 25, 26 & 60, Emanuel Ax, Isaac Stern, Jaime Laredo.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "074644584622",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BRMS · Brahms"
+ },
+ {
+  "id": "BRMS-097",
+  "file": "BRMS-097",
+  "shelf": "BRMS",
+  "section": "COMPOSER",
+  "title": "The 4 Symphonies",
+  "composers": [
+   "Johannes Brahms"
+  ],
+  "performers": [
+   "NBC Symphony Orchestra",
+   "Arturo Toscanini"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "RCA Red Seal",
+  "catalog": [
+   "74321 55838 2"
+  ],
+  "discs": 2,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1999",
+  "year": 1999,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Symphony No. 1 In C Minor, Op.68",
+      "tracks": [
+       [
+        1,
+        "Un Poco Sostenuto - Allegro"
+       ],
+       [
+        2,
+        "Andante Sostenuto"
+       ],
+       [
+        3,
+        "Un Poco Allegretto E Grazioso"
+       ],
+       [
+        4,
+        "Adagio - Più Andante - Allegro Non Troppo, Ma Con Brio"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No. 4 In E Minor, Op.98",
+      "tracks": [
+       [
+        5,
+        "Allegro Non Troppo"
+       ],
+       [
+        6,
+        "Andante Moderato"
+       ],
+       [
+        7,
+        "Allegro Giocoso"
+       ],
+       [
+        8,
+        "Allegro Energico E Passionato"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Symphony No. 2 In D Major, Op.73",
+      "tracks": [
+       [
+        1,
+        "Allegro Non Troppo"
+       ],
+       [
+        2,
+        "Adagio Non Troppo"
+       ],
+       [
+        3,
+        "Allegretto Grazioso (Quasi Andantino)"
+       ],
+       [
+        4,
+        "Allegro Con Spirito"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No. 3 In F Major, Op.90",
+      "tracks": [
+       [
+        5,
+        "Allegro Con Brio"
+       ],
+       [
+        6,
+        "Andante"
+       ],
+       [
+        7,
+        "Poco Allegretto"
+       ],
+       [
+        8,
+        "Allegro"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "NBC Symphony Orchestra",
+   "Arturo Toscanini"
+  ],
+  "tracktext": "Symphony No. 1 In C Minor, Op.68 Un Poco Sostenuto - Allegro Andante Sostenuto Un Poco Allegretto E Grazioso Adagio - Più Andante - Allegro Non Troppo, Ma Con Brio Symphony No. 4 In E Minor, Op.98 Allegro Non Troppo Andante Moderato Allegro Giocoso Allegro Energico E Passionato Symphony No. 2 In D Major, Op.73 Allegro Non Troppo Adagio Non Troppo Allegretto Grazioso (Quasi Andantino) Allegro Con Spirito Symphony No. 3 In F Major, Op.90 Allegro Con Brio Andante Poco Allegretto Allegro",
+  "back": true,
+  "cover": true,
+  "ocr": "The 4 Symphonies, NBC Symphony Orchestra, Arturo Toscanini, RCA Red Seal 74321 55838 2 (2), ADD, 1999 {P}",
+  "raw": "The 4 Symphonies, NBC Symphony Orchestra, Arturo Toscanini, RCA Red Seal 74321 55838 2 (2), ADD, 1999 {P}",
+  "lines": [
+   628
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/5227112"
+  ],
+  "country": "Europe",
+  "desc": "Brahms: The 4 Symphonies, NBC Symphony Orchestra, Arturo Toscanini.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "743215583820",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BRMS · Brahms"
+ },
+ {
+  "id": "BRMS-098",
+  "file": "BRMS-098",
+  "shelf": "BRMS",
+  "section": "COMPOSER",
+  "title": "The Complete Intermezzos",
+  "composers": [
+   "Johannes Brahms"
+  ],
+  "performers": [
+   "Luba Edlina"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "Chandos",
+  "catalog": [
+   "CHAN 8467"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1986",
+  "year": 1986,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Intermezzi Op. 76",
+      "tracks": [
+       [
+        1,
+        "No 3 - Grazioso"
+       ],
+       [
+        2,
+        "No 4 - Allegretto Grazioso"
+       ],
+       [
+        3,
+        "No 6 - Andante Con Moto"
+       ],
+       [
+        4,
+        "No 7 - Moderato Semplice"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Intermezzi Op. 116",
+      "tracks": [
+       [
+        5,
+        "No 2 - Andante"
+       ],
+       [
+        6,
+        "No 4 - Adagio"
+       ],
+       [
+        7,
+        "No 5 - Andante Con Grazia Ed Intimissimo Sentimento"
+       ],
+       [
+        8,
+        "No 6 - Andantino Teneramente"
+       ]
+      ],
+      "range": "5–8"
+     },
+     {
+      "title": "Intermezzi Op. 117",
+      "tracks": [
+       [
+        9,
+        "No 1 - Andante Moderato"
+       ],
+       [
+        10,
+        "No 2 - Andante Non Troppo E Con Molto Espressione"
+       ],
+       [
+        11,
+        "No 3 - Andante Con Moto"
+       ]
+      ],
+      "range": "9–11"
+     },
+     {
+      "title": "Intermezzi Op. 118",
+      "tracks": [
+       [
+        12,
+        "No 1 - Allegro Non Assai, Ma Molto Appassionato"
+       ],
+       [
+        13,
+        "No 2 - Andante Teneramente"
+       ],
+       [
+        14,
+        "No 4 - Allegretto Un Poco Agitato"
+       ],
+       [
+        15,
+        "No 6 - Andante, Largo E Mesto"
+       ]
+      ],
+      "range": "12–15"
+     },
+     {
+      "title": "Intermezzi Op. 119",
+      "tracks": [
+       [
+        16,
+        "Adagio"
+       ],
+       [
+        17,
+        "Andantino Un Poco Agitato"
+       ],
+       [
+        18,
+        "Grazioso E Giocoso"
+       ]
+      ],
+      "range": "16–18"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Luba Edlina"
+  ],
+  "tracktext": "Intermezzi Op. 76 No 3 - Grazioso No 4 - Allegretto Grazioso No 6 - Andante Con Moto No 7 - Moderato Semplice Intermezzi Op. 116 No 2 - Andante No 4 - Adagio No 5 - Andante Con Grazia Ed Intimissimo Sentimento No 6 - Andantino Teneramente Intermezzi Op. 117 No 1 - Andante Moderato No 2 - Andante Non Troppo E Con Molto Espressione No 3 - Andante Con Moto Intermezzi Op. 118 No 1 - Allegro Non Assai, Ma Molto Appassionato No 2 - Andante Teneramente No 4 - Allegretto Un Poco Agitato No 6 - Andante, Largo E Mesto Intermezzi Op. 119 Adagio Andantino Un Poco Agitato Grazioso E Giocoso",
+  "back": true,
+  "cover": true,
+  "ocr": "The Complete Intermezzos, Luba Edlina, Chandos CHAN 8467, 1986 {P}",
+  "raw": "The Complete Intermezzos, Luba Edlina, Chandos CHAN 8467, 1986 {P}",
+  "lines": [
+   628
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/12478635"
+  ],
+  "country": "UK & Europe",
+  "desc": "Brahms: The Complete Intermezzos, Luba Edlina.",
+  "rip": "none",
+  "match": "catno",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BRMS · Brahms"
+ },
+ {
   "id": "BRTN-001",
   "file": "BRTN-001",
   "shelf": "BRTN",
@@ -102970,6 +103989,213 @@ window.ALBUMS = [
    "n": 1
   },
   "shelfName": "BRKN · Bruckner"
+ },
+ {
+  "id": "BRKN-030",
+  "file": "BRKN-030",
+  "shelf": "BRKN",
+  "section": "COMPOSER",
+  "title": "Symphonies Nos 4 “ Romantic”, 9",
+  "composers": [
+   "Anton Bruckner"
+  ],
+  "performers": [
+   "Staatskapelle Dresden",
+   "Eugen Jochum"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Seraphim",
+  "catalog": [
+   "7243 5 68527 2 3"
+  ],
+  "discs": 2,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1995",
+  "year": 1995,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Compact Disc 1 - Symphony No. 4 in E flat \"Romantic\" (Edition: Leopold Nowak) ",
+      "tracks": [
+       [
+        1,
+        "Bewegt, nicht Zu Schnell"
+       ],
+       [
+        2,
+        "Andante Quasi Allegretto"
+       ],
+       [
+        3,
+        "Sherzo (Bewegt) – Trio (Nicht Zu Schnell)"
+       ],
+       [
+        4,
+        "Finale (Bewegt, Doch Nicht Scnell)"
+       ]
+      ],
+      "range": "1–4"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Compact Disc 2 - Symphony No. 9 in D (Edition: Leopold Nowak) ",
+      "tracks": [
+       [
+        1,
+        "Feierlich, misterioso"
+       ],
+       [
+        2,
+        "Scherzo (Bewegt, Lebhaft) – Trio (Schnell)"
+       ],
+       [
+        3,
+        "Adagio – Langasm, feierlich"
+       ]
+      ],
+      "range": "1–3"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Staatskapelle Dresden",
+   "Eugen Jochum"
+  ],
+  "tracktext": "Compact Disc 1 - Symphony No. 4 in E flat \"Romantic\" (Edition: Leopold Nowak)  Bewegt, nicht Zu Schnell Andante Quasi Allegretto Sherzo (Bewegt) – Trio (Nicht Zu Schnell) Finale (Bewegt, Doch Nicht Scnell) Compact Disc 2 - Symphony No. 9 in D (Edition: Leopold Nowak)  Feierlich, misterioso Scherzo (Bewegt, Lebhaft) – Trio (Schnell) Adagio – Langasm, feierlich",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphonies Nos 4 “ Romantic”, 9, Staatskapelle Dresden, Eugen Jochum, Seraphim 7243 5 68527 2 3 (2), ADD, 1995 {P}",
+  "raw": "Symphonies Nos 4 “ Romantic”, 9, Staatskapelle Dresden, Eugen Jochum, Seraphim 7243 5 68527 2 3 (2), ADD, 1995 {P}",
+  "lines": [
+   668
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/9273043"
+  ],
+  "country": "Netherlands",
+  "desc": "Bruckner: Symphonies Nos 4 “ Romantic”, 9, Staatskapelle Dresden, Eugen Jochum.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "724356852723",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BRKN · Bruckner"
+ },
+ {
+  "id": "BSNX-001",
+  "file": "BSNX-001",
+  "shelf": "BSNX",
+  "section": "COMPOSER",
+  "title": "Piano Concerto",
+  "composers": [
+   "Ferruccio Busoni"
+  ],
+  "performers": [
+   "Garrick Ohlsson",
+   "The Cleveland Orchestra",
+   "The Cleveland Orchestra Chorus",
+   "Christoph von Dohnányi"
+  ],
+  "instruments": [
+   "Piano",
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "label": "Telarc",
+  "catalog": [
+   "CD-82012"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1994",
+  "year": 1994,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Concerto In C Major For Piano And Orchestra (With Men's Chorus), Op. 39",
+      "tracks": [
+       [
+        1,
+        "l: Prologo E Introito: Allegro, Dolce E Solenne"
+       ],
+       [
+        2,
+        "ll: Pezzo Giocoso: Vivacemente, Ma Senza Fretta"
+       ],
+       [
+        3,
+        "lll: Pezzo Serioso: Andante Sostenuto, Pensoso"
+       ],
+       [
+        4,
+        "lV: All' Italiana: Vivace"
+       ],
+       [
+        5,
+        "V: Cantico: Largamente Più Moderato"
+       ]
+      ],
+      "range": "1–5"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Garrick Ohlsson",
+   "The Cleveland Orchestra",
+   "The Cleveland Orchestra Chorus",
+   "Christoph von Dohnányi"
+  ],
+  "tracktext": "Concerto In C Major For Piano And Orchestra (With Men's Chorus), Op. 39 l: Prologo E Introito: Allegro, Dolce E Solenne ll: Pezzo Giocoso: Vivacemente, Ma Senza Fretta lll: Pezzo Serioso: Andante Sostenuto, Pensoso lV: All' Italiana: Vivace V: Cantico: Largamente Più Moderato",
+  "back": true,
+  "cover": true,
+  "ocr": "Piano Concerto, Garrick Ohlsson, The Cleveland Orchestra, The Cleveland Orchestra Chorus, Christoph von Dohnányi, Telarc CD-82012, DDD, 1994 {P}",
+  "raw": "Piano Concerto, Garrick Ohlsson, The Cleveland Orchestra, The Cleveland Orchestra Chorus, Christoph von Dohnányi, Telarc CD-82012, DDD, 1994 {P}",
+  "lines": [
+   668
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/15391110"
+  ],
+  "country": "US",
+  "desc": "Busoni: Piano Concerto, Garrick Ohlsson, The Cleveland Orchestra, The Cleveland Orchestra Chorus.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "089408201226",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 2
+  },
+  "shelfName": "BSNX · Busoni"
  },
  {
   "id": "BYRD-001",
@@ -132629,6 +133855,94 @@ window.ALBUMS = [
   "barcode": "028947450429"
  },
  {
+  "id": "ENSC-001",
+  "file": "ENSC-001",
+  "shelf": "ENSC",
+  "section": "COMPOSER",
+  "title": "Symphony No.3 • Concert Overture",
+  "composers": [
+   "George Enescu"
+  ],
+  "performers": [
+   "George Enescu Bucharest Philharmonic Orchestra",
+   "Cristian Mandeal"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Arte Nova Classics",
+  "catalog": [
+   "ANO 378630"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2007",
+  "year": 2007,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No.3 In C Minor, Op.21",
+      "tracks": [
+       [
+        1,
+        "I. Moderato, Un Poco Mosso"
+       ],
+       [
+        2,
+        "II. Vivace Ma Non Troppo. Largo Pesante. Vivace Ma Non Troppo"
+       ],
+       [
+        3,
+        "III. Lento Ma Non Troppo"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Concert Overture In A Major, Op.32 \"Sur Des Thèmes Dans Le Caractère Populaire Roumain\"",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "George Enescu Bucharest Philharmonic Orchestra",
+   "Cristian Mandeal"
+  ],
+  "tracktext": "Symphony No.3 In C Minor, Op.21 I. Moderato, Un Poco Mosso II. Vivace Ma Non Troppo. Largo Pesante. Vivace Ma Non Troppo III. Lento Ma Non Troppo Concert Overture In A Major, Op.32 \"Sur Des Thèmes Dans Le Caractère Populaire Roumain\" ",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphony No.3 • Concert Overture, George Enescu Bucharest Philharmonic Orchestra, Cristian Mandeal, Arte Nova Classics ANO 378630, DDD, 2007 {P}",
+  "raw": "Symphony No.3 • Concert Overture, George Enescu Bucharest Philharmonic Orchestra, Cristian Mandeal, Arte Nova Classics ANO 378630, DDD, 2007 {P}",
+  "lines": [
+   833
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/10133114"
+  ],
+  "country": "US",
+  "desc": "Enescu: Symphony No.3 • Concert Overture, George Enescu Bucharest Philharmonic Orchestra, Cristian Mandeal.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "723721295554",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 2
+  },
+  "shelfName": "ENSC · Enescu"
+ },
+ {
   "id": "FAUR-001",
   "file": "FAUR-001",
   "shelf": "FAUR",
@@ -135847,6 +137161,112 @@ window.ALBUMS = [
   "shelfName": "GSWN · Gershwin",
   "match": "catno",
   "barcode": "724356694323"
+ },
+ {
+  "id": "GSWN-007",
+  "file": "GSWN-007",
+  "shelf": "GSWN",
+  "section": "COMPOSER",
+  "title": "An American In Paris / A Symphonic Picture Of Porgy And Bess / Grand Canyon Suite",
+  "composers": [
+   "George Gershwin",
+   "Ferde Grofé"
+  ],
+  "performers": [
+   "William Smith",
+   "Norman Carol",
+   "The Philadelphia Orchestra",
+   "Eugene Ormandy"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Sony Classical",
+  "catalog": [
+   "SBK 62402"
+  ],
+  "discs": 1,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1996",
+  "year": 1996,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "An American In Paris / Ein Amerikaner In Paris / Un Américain À Paris",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "A Symphonic Picture Of Porgy And Bess",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Grand Canyon Suite",
+      "tracks": [
+       [
+        3,
+        "I. Sunrise"
+       ],
+       [
+        4,
+        "II. Painted Desert"
+       ],
+       [
+        5,
+        "III. On The Trail"
+       ],
+       [
+        6,
+        "IV. Sunset"
+       ],
+       [
+        7,
+        "V. Cloudburst"
+       ]
+      ],
+      "range": "3–7"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "William Smith",
+   "Norman Carol",
+   "The Philadelphia Orchestra",
+   "Eugene Ormandy"
+  ],
+  "tracktext": "An American In Paris / Ein Amerikaner In Paris / Un Américain À Paris  A Symphonic Picture Of Porgy And Bess  Grand Canyon Suite I. Sunrise II. Painted Desert III. On The Trail IV. Sunset V. Cloudburst",
+  "back": true,
+  "cover": true,
+  "ocr": "An American In Paris / A Symphonic Picture Of Porgy And Bess / Grand Canyon Suite, William Smith, Norman Carol, The Philadelphia Orchestra, Eugene Ormandy, Sony Classical SBK 62402, ADD, 1996 {P}",
+  "raw": "An American In Paris / A Symphonic Picture Of Porgy And Bess / Grand Canyon Suite, William Smith, Norman Carol, The Philadelphia Orchestra, Eugene Ormandy, Sony Classical SBK 62402, ADD, 1996 {P}",
+  "lines": [
+   865
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/13223772"
+  ],
+  "country": "US",
+  "desc": "Gershwin / Grofé: An American In Paris / A Symphonic Picture Of Porgy And Bess / Grand Canyon Suite, William Smith, Norman Carol, The Philadelphia Orchestra.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "074646240229",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "GSWN · Gershwin"
  },
  {
   "id": "GLBT-001",
@@ -141108,6 +142528,136 @@ window.ALBUMS = [
   "shelfName": "GRIG · Grieg",
   "match": "catno",
   "barcode": ""
+ },
+ {
+  "id": "GRIG-016",
+  "file": "GRIG-016",
+  "shelf": "GRIG",
+  "section": "COMPOSER",
+  "title": "Piano Concertos",
+  "composers": [
+   "Edvard Grieg",
+   "Franz Liszt"
+  ],
+  "performers": [
+   "Stephen Hough",
+   "Bergen Filharmoniske Orkester",
+   "Andrew Litton"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Concerto",
+  "label": "Hyperion",
+  "catalog": [
+   "CDA67824"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2011",
+  "year": 2011,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Piano Concerto No 1 In E Flat Major S124",
+      "tracks": [
+       [
+        1,
+        "Allegro Maestoso. Tempo Giusto"
+       ],
+       [
+        2,
+        "Quasi Adagio"
+       ],
+       [
+        3,
+        "Allegretto Vivace"
+       ],
+       [
+        4,
+        "Allegro Marziale Animato"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Piano Concerto No 2 In A Major S125",
+      "tracks": [
+       [
+        5,
+        "Adagio Sostenuto Assai – Allegro Agitato Assai"
+       ],
+       [
+        6,
+        "Allegro Moderato – Allegro Deciso – Marziale, Un Poco Meno Allegro"
+       ],
+       [
+        7,
+        "Un Poco Meno Mosso"
+       ],
+       [
+        8,
+        "Allegro Animato"
+       ]
+      ],
+      "range": "5–8"
+     },
+     {
+      "title": "Piano Concerto In A Minor Op 16",
+      "tracks": [
+       [
+        9,
+        "Allegro Molto Moderato"
+       ],
+       [
+        10,
+        "Adagio"
+       ],
+       [
+        11,
+        "Allegro Moderato Molto E Marcato"
+       ]
+      ],
+      "range": "9–11"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Stephen Hough",
+   "Bergen Filharmoniske Orkester",
+   "Andrew Litton"
+  ],
+  "tracktext": "Piano Concerto No 1 In E Flat Major S124 Allegro Maestoso. Tempo Giusto Quasi Adagio Allegretto Vivace Allegro Marziale Animato Piano Concerto No 2 In A Major S125 Adagio Sostenuto Assai – Allegro Agitato Assai Allegro Moderato – Allegro Deciso – Marziale, Un Poco Meno Allegro Un Poco Meno Mosso Allegro Animato Piano Concerto In A Minor Op 16 Allegro Molto Moderato Adagio Allegro Moderato Molto E Marcato",
+  "back": true,
+  "cover": true,
+  "ocr": "Piano Concertos, Stephen Hough, Bergen Filharmoniske Orkester, Andrew Litton, Hyperion CDA67824, DDD, 2011 {P}",
+  "raw": "Piano Concertos, Stephen Hough, Bergen Filharmoniske Orkester, Andrew Litton, Hyperion CDA67824, DDD, 2011 {P}",
+  "lines": [
+   910
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/9342428"
+  ],
+  "country": "UK",
+  "desc": "Grieg / Liszt: Piano Concertos, Stephen Hough, Bergen Filharmoniske Orkester, Andrew Litton.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "034571178240",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "GRIG · Grieg"
  },
  {
   "id": "HNDL-001",
@@ -161323,6 +162873,455 @@ window.ALBUMS = [
   "shelfName": "HYDN · Haydn"
  },
  {
+  "id": "HYDN-036",
+  "file": "HYDN-036",
+  "shelf": "HYDN",
+  "section": "COMPOSER",
+  "title": "Symphonies Nos. 88-92 & Sinfonia Concertante - The Esterházy Recordings - Volume Seven",
+  "composers": [
+   "Joseph Haydn"
+  ],
+  "performers": [
+   "Austro-Hungarian Haydn Orchestra",
+   "Adam Fischer"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Nimbus Records",
+  "catalog": [
+   "NI 5417/8"
+  ],
+  "discs": 2,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1994",
+  "year": 1994,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Symphony No. 88 In G Major",
+      "tracks": [
+       [
+        1,
+        "I. Adagio - Allegro"
+       ],
+       [
+        2,
+        "II. Largo"
+       ],
+       [
+        3,
+        "III. Menuetto & Trio - Allegretto"
+       ],
+       [
+        4,
+        "IV. Finale: Allegro Con Spirito"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No. 89 In F Major",
+      "tracks": [
+       [
+        5,
+        "I. Vivace"
+       ],
+       [
+        6,
+        "II. Andante Con Moto"
+       ],
+       [
+        7,
+        "III. Menuet & Trio: Allegretto"
+       ],
+       [
+        8,
+        "IV. Finale: Vivace Assai"
+       ]
+      ],
+      "range": "5–8"
+     },
+     {
+      "title": "Symphony No. 90 In C Major",
+      "tracks": [
+       [
+        9,
+        "I. Adagio - Allegro Assai"
+       ],
+       [
+        10,
+        "II. Andante"
+       ],
+       [
+        11,
+        "III. Menuet & Trio"
+       ],
+       [
+        12,
+        "IV. Finale: Allegro Assai"
+       ]
+      ],
+      "range": "9–12"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Symphony No. 91 In E Flat Major",
+      "tracks": [
+       [
+        1,
+        "I. Largo - Allegro Assai"
+       ],
+       [
+        2,
+        "II. Andante"
+       ],
+       [
+        3,
+        "III. Menuet & Trio: Un Poco Allegretto"
+       ],
+       [
+        4,
+        "IV. Finale: Vivace"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No. 92 In G Major, 'Oxford'",
+      "tracks": [
+       [
+        5,
+        "I. Adagio - Allegro Spiritoso"
+       ],
+       [
+        6,
+        "II. Adagio"
+       ],
+       [
+        7,
+        "III. Menuet & Trio: Allegretto"
+       ],
+       [
+        8,
+        "IV. Presto"
+       ]
+      ],
+      "range": "5–8"
+     },
+     {
+      "title": "Sinfonia Concertante In B Flat Major For Violin, Cello, Oboe And Bassoon",
+      "tracks": [
+       [
+        9,
+        "I. Allegro"
+       ],
+       [
+        10,
+        "II. Andante"
+       ],
+       [
+        11,
+        "III. Allegro Con Spirito"
+       ]
+      ],
+      "range": "9–11"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Austro-Hungarian Haydn Orchestra",
+   "Adam Fischer"
+  ],
+  "tracktext": "Symphony No. 88 In G Major I. Adagio - Allegro II. Largo III. Menuetto & Trio - Allegretto IV. Finale: Allegro Con Spirito Symphony No. 89 In F Major I. Vivace II. Andante Con Moto III. Menuet & Trio: Allegretto IV. Finale: Vivace Assai Symphony No. 90 In C Major I. Adagio - Allegro Assai II. Andante III. Menuet & Trio IV. Finale: Allegro Assai Symphony No. 91 In E Flat Major I. Largo - Allegro Assai II. Andante III. Menuet & Trio: Un Poco Allegretto IV. Finale: Vivace Symphony No. 92 In G Major, 'Oxford' I. Adagio - Allegro Spiritoso II. Adagio III. Menuet & Trio: Allegretto IV. Presto Sinfonia Concertante In B Flat Major For Violin, Cello, Oboe And Bassoon I. Allegro II. Andante III. Allegro Con Spirito",
+  "back": false,
+  "cover": true,
+  "ocr": "Symphonies Nos. 88-92 & Sinfonia Concertante - The Esterházy Recordings - Volume Seven, Austro-Hungarian Haydn Orchestra, Adam Fischer, Nimbus Records NI 5417/8 (2), 1994 {P}",
+  "raw": "Symphonies Nos. 88-92 & Sinfonia Concertante - The Esterházy Recordings - Volume Seven, Austro-Hungarian Haydn Orchestra, Adam Fischer, Nimbus Records NI 5417/8 (2), 1994 {P}",
+  "lines": [
+   990
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/2442590"
+  ],
+  "country": "UK",
+  "desc": "Haydn: Symphonies Nos. 88-92 & Sinfonia Concertante - The Esterházy Recordings - Volume Seven, Austro-Hungarian Haydn Orchestra, Adam Fischer.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "710357541728",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "HYDN · Haydn"
+ },
+ {
+  "id": "HYDN-037",
+  "file": "HYDN-037",
+  "shelf": "HYDN",
+  "section": "COMPOSER",
+  "title": "The London Symphonies Nos. 93-100",
+  "composers": [
+   "Joseph Haydn"
+  ],
+  "performers": [
+   "Austro-Hungarian Haydn Orchestra",
+   "Adam Fischer"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Musical Heritage Society",
+  "catalog": [
+   "533232Z"
+  ],
+  "discs": 3,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1993",
+  "year": 1993,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Symphony No. 93 In D Major",
+      "tracks": [
+       [
+        1,
+        "I Adagio - Allegro Assai"
+       ],
+       [
+        2,
+        "II Largo Cantabile"
+       ],
+       [
+        3,
+        "III Menuetto & Trio: Allegro"
+       ],
+       [
+        4,
+        "IV Finale: Presto Ma Non Troppo"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No. 94 In G Major Surprise",
+      "tracks": [
+       [
+        5,
+        "I Adagio - Vivace Assai"
+       ],
+       [
+        6,
+        "II Andante"
+       ],
+       [
+        7,
+        "III Menuet & Trio: Allegro Molto"
+       ],
+       [
+        8,
+        "IV Finale: Allegro Di Molto"
+       ]
+      ],
+      "range": "5–8"
+     },
+     {
+      "title": "Symphony No. 95 In C Minor",
+      "tracks": [
+       [
+        9,
+        "I Allegro Moderato"
+       ],
+       [
+        10,
+        "II Andante"
+       ],
+       [
+        11,
+        "III Menuetto & Trio"
+       ],
+       [
+        12,
+        "IV Finale: Vivace"
+       ]
+      ],
+      "range": "9–12"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Symphony No. 96 In D Major",
+      "tracks": [
+       [
+        1,
+        "I Adagio - Allegro"
+       ],
+       [
+        2,
+        "II Andante"
+       ],
+       [
+        3,
+        "III Menuetto & Trio: Allegretto"
+       ],
+       [
+        4,
+        "IV Finale: Vivace (Assai)"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No. 97 In C Major",
+      "tracks": [
+       [
+        5,
+        "I Adagio - Vivace"
+       ],
+       [
+        6,
+        "II Adagio Ma Non Troppo"
+       ],
+       [
+        7,
+        "III Menuetto & Trio: Allegretto"
+       ],
+       [
+        8,
+        "IV Finale: Presto Assai"
+       ]
+      ],
+      "range": "5–8"
+     },
+     {
+      "title": "Symphony No. 98 In B-Flat Major",
+      "tracks": [
+       [
+        9,
+        "I Adagio - Allegro"
+       ],
+       [
+        10,
+        "II Adagio"
+       ],
+       [
+        11,
+        "III Menuet & Trio: Allegro"
+       ],
+       [
+        12,
+        "IV Finale: Presto"
+       ]
+      ],
+      "range": "9–12"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Symphony No. 99 In E-Flat Major",
+      "tracks": [
+       [
+        1,
+        "I Adagio - Vivace Assai"
+       ],
+       [
+        2,
+        "II Adagio"
+       ],
+       [
+        3,
+        "III Menuet & Trio: Allegretto"
+       ],
+       [
+        4,
+        "IV Finale: Vivace"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No. 100 In G Major Military",
+      "tracks": [
+       [
+        5,
+        "I Adagio - Allegro"
+       ],
+       [
+        6,
+        "II Allegretto"
+       ],
+       [
+        7,
+        "III Menuet & Trio: Moderato"
+       ],
+       [
+        8,
+        "IV Finale: Presto"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Austro-Hungarian Haydn Orchestra",
+   "Adam Fischer"
+  ],
+  "tracktext": "Symphony No. 93 In D Major I Adagio - Allegro Assai II Largo Cantabile III Menuetto & Trio: Allegro IV Finale: Presto Ma Non Troppo Symphony No. 94 In G Major Surprise I Adagio - Vivace Assai II Andante III Menuet & Trio: Allegro Molto IV Finale: Allegro Di Molto Symphony No. 95 In C Minor I Allegro Moderato II Andante III Menuetto & Trio IV Finale: Vivace Symphony No. 96 In D Major I Adagio - Allegro II Andante III Menuetto & Trio: Allegretto IV Finale: Vivace (Assai) Symphony No. 97 In C Major I Adagio - Vivace II Adagio Ma Non Troppo III Menuetto & Trio: Allegretto IV Finale: Presto Assai Symphony No. 98 In B-Flat Major I Adagio - Allegro II Adagio III Menuet & Trio: Allegro IV Finale: Presto Symphony No. 99 In E-Flat Major I Adagio - Vivace Assai II Adagio III Menuet & Trio: Allegretto IV Finale: Vivace Symphony No. 100 In G Major Military I Adagio - Allegro II Allegretto III Menuet & Trio: Moderato IV Finale: Presto",
+  "back": true,
+  "cover": true,
+  "ocr": "The London Symphonies Nos. 93-100, Austro-Hungarian Haydn Orchestra, Adam Fischer, Musical Heritage Society 533232Z (3), DDD, 1993 {P}",
+  "raw": "The London Symphonies Nos. 93-100, Austro-Hungarian Haydn Orchestra, Adam Fischer, Musical Heritage Society 533232Z (3), DDD, 1993 {P}",
+  "lines": [
+   990
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/9917134"
+  ],
+  "country": "US",
+  "desc": "Haydn: The London Symphonies Nos. 93-100, Austro-Hungarian Haydn Orchestra, Adam Fischer.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "717794323221",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "HYDN · Haydn"
+ },
+ {
   "id": "HENZ-001",
   "file": "HENZ-001",
   "shelf": "HENZ",
@@ -162797,6 +164796,145 @@ window.ALBUMS = [
   "rip": "none",
   "match": "barcode",
   "barcode": "089408046629",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "HLST · Holst"
+ },
+ {
+  "id": "HLST-006",
+  "file": "HLST-006",
+  "shelf": "HLST",
+  "section": "COMPOSER",
+  "title": "Cotswolds Symphony / Walt Whitman Overture / Hampshire Suite / Ballet Music",
+  "composers": [
+   "Gustav Holst"
+  ],
+  "performers": [
+   "Münchner Symphoniker",
+   "Douglas Bostock"
+  ],
+  "instruments": [],
+  "genre": "Ballet",
+  "label": "Classico",
+  "catalog": [
+   "CLASSCD 284"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1999",
+  "year": 1999,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony In F Major, Op. 8 \"The Cotswolds\"",
+      "tracks": [
+       [
+        1,
+        "I. Allegro Con Brio"
+       ],
+       [
+        2,
+        "II. Elegy (In Memoriam William Morris) Molto Adagio"
+       ],
+       [
+        3,
+        "III. Scherzo: Presto. Allegretto"
+       ],
+       [
+        4,
+        "IV. Finale: Allegro Moderato"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Walt Whitman Overture, Op. 7",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "A Hampshire Suite, Op. 28, No. 2",
+      "tracks": [
+       [
+        6,
+        "I. March: Allegro"
+       ],
+       [
+        7,
+        "II. Song Without Words: I'll Love My Love (Andante)"
+       ],
+       [
+        8,
+        "III. Song Of The Blacksmith: Moderato E Maestoso"
+       ],
+       [
+        9,
+        "IV. Fantasia On The Dargason: Allegro Moderato"
+       ]
+      ],
+      "range": "6–9"
+     },
+     {
+      "title": " The Perfect Fool Ballet Music, Op. 39",
+      "tracks": [
+       [
+        10,
+        "Andante"
+       ],
+       [
+        11,
+        "Dance Of The Spirits Of Earth: Moderato"
+       ],
+       [
+        12,
+        "Dance Of The Spirits Of Water: Allegretto"
+       ],
+       [
+        13,
+        "Dance Of The Spirits Of Fire: Allegro Moderato"
+       ]
+      ],
+      "range": "10–13"
+     },
+     {
+      "title": "Scherzo For Orchestra (From An Unfinished Symphony)",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Münchner Symphoniker",
+   "Douglas Bostock"
+  ],
+  "tracktext": "Symphony In F Major, Op. 8 \"The Cotswolds\" I. Allegro Con Brio II. Elegy (In Memoriam William Morris) Molto Adagio III. Scherzo: Presto. Allegretto IV. Finale: Allegro Moderato Walt Whitman Overture, Op. 7  A Hampshire Suite, Op. 28, No. 2 I. March: Allegro II. Song Without Words: I'll Love My Love (Andante) III. Song Of The Blacksmith: Moderato E Maestoso IV. Fantasia On The Dargason: Allegro Moderato  The Perfect Fool Ballet Music, Op. 39 Andante Dance Of The Spirits Of Earth: Moderato Dance Of The Spirits Of Water: Allegretto Dance Of The Spirits Of Fire: Allegro Moderato Scherzo For Orchestra (From An Unfinished Symphony) ",
+  "back": false,
+  "cover": true,
+  "ocr": "Cotswolds Symphony / Walt Whitman Overture / Hampshire Suite / Ballet Music, Münchner Symphoniker, Douglas Bostock, Classico CLASSCD 284, 1999 {P}",
+  "raw": "Cotswolds Symphony / Walt Whitman Overture / Hampshire Suite / Ballet Music, Münchner Symphoniker, Douglas Bostock, Classico CLASSCD 284, 1999 {P}",
+  "lines": [
+   1003
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/12980138"
+  ],
+  "country": "Denmark",
+  "desc": "Holst: Cotswolds Symphony / Walt Whitman Overture / Hampshire Suite / Ballet Music, Münchner Symphoniker, Douglas Bostock.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "5709644986415",
   "added": {
    "on": "2026-12-28",
    "from": "Discogs",
@@ -165721,6 +167859,191 @@ window.ALBUMS = [
   "rip": "none",
   "match": "barcode",
   "barcode": "095115892725",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "KTRN · Khachaturian"
+ },
+ {
+  "id": "KTRN-003",
+  "file": "KTRN-003",
+  "shelf": "KTRN",
+  "section": "COMPOSER",
+  "title": "Famous Ballet Music",
+  "composers": [
+   "Aram Khachaturian",
+   "Pyotr Ilyich Tchaikovsky",
+   "Sergei Prokofiev"
+  ],
+  "performers": [
+   "Brno State Philharmonic Orchestra",
+   "Prague Radio Symphony Orchestra",
+   "The Prague Symphony Orchestra",
+   "Jean Meylan",
+   "Jindřich Rohan",
+   "Jiří Bělohlávek"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Ballet",
+  "label": "Supraphon",
+  "catalog": [
+   "11 0643-2 011"
+  ],
+  "discs": 1,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1988",
+  "year": 1988,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "The Nutcracker - Ballet Suite Op. 71A",
+      "tracks": [
+       [
+        1,
+        "I. Ouverture Miniature"
+       ],
+       [
+        2,
+        "II. Danses Caracteristiques - Marche"
+       ],
+       [
+        3,
+        "II. Danses Caracteristiques - Danse De La Fée Dragée"
+       ],
+       [
+        4,
+        "II. Danses Caracteristiques - Danse Russe"
+       ],
+       [
+        5,
+        "II. Danses Caracteristiques - Danse Arabe"
+       ],
+       [
+        6,
+        "II. Danses Caracteristiques - Danse Chinoise"
+       ],
+       [
+        7,
+        "II. Danses Caracteristiques - Danse Des Mirlitons"
+       ],
+       [
+        8,
+        "III. Danse Des Fleurs"
+       ]
+      ],
+      "range": "1–8"
+     },
+     {
+      "title": "The Sleeping Beauty - Mallet Suite, Op. 66A",
+      "tracks": [
+       [
+        9,
+        "I. Introduction. La FéeDes Lilas"
+       ],
+       [
+        10,
+        "II. Adagio. Pas D'Action"
+       ],
+       [
+        11,
+        "III. Pas De Caractére. Le Chat Botté De La Chatte Blanche"
+       ],
+       [
+        12,
+        "IV. Panorama"
+       ],
+       [
+        13,
+        "V. Valse"
+       ]
+      ],
+      "range": "9–13"
+     },
+     {
+      "title": "Masquerade",
+      "tracks": [
+       [
+        14,
+        "Valse (From The Orchestral Suite)"
+       ]
+      ],
+      "range": "14"
+     },
+     {
+      "title": "Gayaneh (Excerpts From The Ballet Suites)",
+      "tracks": [
+       [
+        15,
+        "Lezghinka (I/8)"
+       ],
+       [
+        16,
+        "Dance Of Rose Maidens (I/2)"
+       ],
+       [
+        17,
+        "Sabre Dance (III/5)"
+       ]
+      ],
+      "range": "15–17"
+     },
+     {
+      "title": "Cinderella (Ballet Suite)",
+      "tracks": [
+       [
+        18,
+        "Marred Departure"
+       ],
+       [
+        19,
+        "Scene With The Clock"
+       ],
+       [
+        20,
+        "Cinderella Departs To The Ball"
+       ]
+      ],
+      "range": "18–20"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Brno State Philharmonic Orchestra",
+   "Prague Radio Symphony Orchestra",
+   "The Prague Symphony Orchestra",
+   "Jean Meylan",
+   "Jindřich Rohan",
+   "Jiří Bělohlávek"
+  ],
+  "tracktext": "The Nutcracker - Ballet Suite Op. 71A I. Ouverture Miniature II. Danses Caracteristiques - Marche II. Danses Caracteristiques - Danse De La Fée Dragée II. Danses Caracteristiques - Danse Russe II. Danses Caracteristiques - Danse Arabe II. Danses Caracteristiques - Danse Chinoise II. Danses Caracteristiques - Danse Des Mirlitons III. Danse Des Fleurs The Sleeping Beauty - Mallet Suite, Op. 66A I. Introduction. La FéeDes Lilas II. Adagio. Pas D'Action III. Pas De Caractére. Le Chat Botté De La Chatte Blanche IV. Panorama V. Valse Masquerade Valse (From The Orchestral Suite) Gayaneh (Excerpts From The Ballet Suites) Lezghinka (I/8) Dance Of Rose Maidens (I/2) Sabre Dance (III/5) Cinderella (Ballet Suite) Marred Departure Scene With The Clock Cinderella Departs To The Ball",
+  "back": true,
+  "cover": true,
+  "ocr": "Famous Ballet Music, Brno State Philharmonic Orchestra, Prague Radio Symphony Orchestra, The Prague Symphony Orchestra, Jean Meylan, Jindřich Rohan, Jiří Bělohlávek, Supraphon 11 0643-2 011, ADD, 1988 {P}",
+  "raw": "Famous Ballet Music, Brno State Philharmonic Orchestra, Prague Radio Symphony Orchestra, The Prague Symphony Orchestra, Jean Meylan, Jindřich Rohan, Jiří Bělohlávek, Supraphon 11 0643-2 011, ADD, 1988 {P}",
+  "lines": [
+   1024
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/998542"
+  ],
+  "country": "Czechoslovakia",
+  "desc": "Khachaturian / Tchaikovsky / Prokofiev: Famous Ballet Music, Brno State Philharmonic Orchestra, Prague Radio Symphony Orchestra, The Prague Symphony Orchestra.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "8596911064320",
   "added": {
    "on": "2026-12-28",
    "from": "Discogs",
@@ -201274,6 +203597,229 @@ window.ALBUMS = [
   "shelfName": "MHLR · Mahler"
  },
  {
+  "id": "MHLR-107",
+  "file": "MHLR-107",
+  "shelf": "MHLR",
+  "section": "COMPOSER",
+  "title": "VIII (Symphony Of A Thousand)",
+  "composers": [
+   "Gustav Mahler"
+  ],
+  "performers": [
+   "Atlanta Symphony Orchestra",
+   "Atlanta Symphony Chorus",
+   "Robert Shaw"
+  ],
+  "instruments": [
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Telarc",
+  "catalog": [
+   "CD-80267"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1991",
+  "year": 1991,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No. 8 (In E-flat Major, In Es-dur, En Mi Bémol Majeur) \"Symphony Of A Thousand\"",
+      "tracks": [
+       [
+        1,
+        "I. Hymnus: Veni, Creator Spiritus"
+       ],
+       [
+        2,
+        "II.  Final Scene From Faust: Orchestral Introduction (Poco Adagio)"
+       ],
+       [
+        3,
+        "II.  Final Scene From Faust: Gerettet Ist Das Edle Giled"
+       ],
+       [
+        4,
+        "II.  Final Scene From Faust: Junfrau, Rein Im Schönsten Sinne"
+       ]
+      ],
+      "range": "1–4"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Atlanta Symphony Orchestra",
+   "Atlanta Symphony Chorus",
+   "Robert Shaw"
+  ],
+  "tracktext": "Symphony No. 8 (In E-flat Major, In Es-dur, En Mi Bémol Majeur) \"Symphony Of A Thousand\" I. Hymnus: Veni, Creator Spiritus II.  Final Scene From Faust: Orchestral Introduction (Poco Adagio) II.  Final Scene From Faust: Gerettet Ist Das Edle Giled II.  Final Scene From Faust: Junfrau, Rein Im Schönsten Sinne",
+  "back": true,
+  "cover": true,
+  "ocr": "VIII (Symphony Of A Thousand), Atlanta Symphony Orchestra, Atlanta Symphony Chorus, Robert Shaw, Telarc CD-80267, DDD, 1991 {P}",
+  "raw": "VIII (Symphony Of A Thousand), Atlanta Symphony Orchestra, Atlanta Symphony Chorus, Robert Shaw, Telarc CD-80267, DDD, 1991 {P}",
+  "lines": [
+   1200
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/3878509"
+  ],
+  "country": "US",
+  "desc": "Mahler: VIII (Symphony Of A Thousand), Atlanta Symphony Orchestra, Atlanta Symphony Chorus, Robert Shaw.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "089408026720",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MHLR · Mahler"
+ },
+ {
+  "id": "MHLR-108",
+  "file": "MHLR-108",
+  "shelf": "MHLR",
+  "section": "COMPOSER",
+  "title": "Symphony No.5 in C sharp minor",
+  "composers": [
+   "Gustav Mahler"
+  ],
+  "performers": [
+   "Sir Charles Mackerras"
+  ],
+  "instruments": [
+   "Harp"
+  ],
+  "genre": "Symphony",
+  "label": "EMI",
+  "catalog": [
+   "727458562224"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1990",
+  "year": 1990,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [],
+  "credits": [
+   "Sir Charles Mackerras"
+  ],
+  "tracktext": "",
+  "back": false,
+  "cover": false,
+  "ocr": "Symphony No.5 in C sharp minor, Sir Charles Mackerras, EMI 727458562224, 1990 {P}",
+  "raw": "Symphony No.5 in C sharp minor, Sir Charles Mackerras, EMI 727458562224, 1990 {P}",
+  "lines": [
+   1200
+  ],
+  "discogs": [],
+  "country": "",
+  "desc": "Mahler: Symphony No.5 in C sharp minor, Sir Charles Mackerras.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "724358562224",
+  "added": {
+   "on": "2026-12-28",
+   "from": "typed in",
+   "n": 1
+  },
+  "shelfName": "MHLR · Mahler"
+ },
+ {
+  "id": "MRXX-001",
+  "file": "MRXX-001",
+  "shelf": "MRXX",
+  "section": "COMPOSER",
+  "title": "Eine Frühlingsmusik • Feste Im Herbst • Idylle",
+  "composers": [
+   "Joseph Marx"
+  ],
+  "performers": [
+   "RSO Wien",
+   "Johannes Wildner"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "cpo",
+  "catalog": [
+   "777 320-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2008",
+  "year": 2008,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Eine Frühlingsmusik",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Idylle",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fest Im Herbst",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "RSO Wien",
+   "Johannes Wildner"
+  ],
+  "tracktext": "Eine Frühlingsmusik  Idylle  Fest Im Herbst ",
+  "back": true,
+  "cover": true,
+  "ocr": "Eine Frühlingsmusik • Feste Im Herbst • Idylle, RSO Wien, Johannes Wildner, cpo 777 320-2, DDD, 2008 {P}",
+  "raw": "Eine Frühlingsmusik • Feste Im Herbst • Idylle, RSO Wien, Johannes Wildner, cpo 777 320-2, DDD, 2008 {P}",
+  "lines": [
+   1200
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/13324686"
+  ],
+  "country": "Germany",
+  "desc": "Marx: Eine Frühlingsmusik • Feste Im Herbst • Idylle, RSO Wien, Johannes Wildner.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "761203732029",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 2
+  },
+  "shelfName": "MRXX · Marx"
+ },
+ {
   "id": "MSCN-001",
   "file": "MSCN-001",
   "shelf": "MSCN",
@@ -202288,6 +204834,130 @@ window.ALBUMS = [
   "barcode": "028943063623"
  },
  {
+  "id": "MRTN-001",
+  "file": "MRTN-001",
+  "shelf": "MRTN",
+  "section": "COMPOSER",
+  "title": "Violin Concertos",
+  "composers": [
+   "Frank Martin",
+   "Darius Milhaud",
+   "Samuel Barber"
+  ],
+  "performers": [
+   "Dene Olding",
+   "Melbourne Symphony Orchestra",
+   "Hiroyuki Iwaki"
+  ],
+  "instruments": [
+   "Violin",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "label": "ABC Classics",
+  "catalog": [
+   "8.77000 4"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1993",
+  "year": 1993,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Concerto For Violin And Orchestra",
+      "tracks": [
+       [
+        1,
+        "Allegro Tranquillo"
+       ],
+       [
+        2,
+        "Andante Molto Moderato"
+       ],
+       [
+        3,
+        "Presto"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Violin Concerto No. 2 Op. 263",
+      "tracks": [
+       [
+        4,
+        "Dramatique Récitatif - Animé"
+       ],
+       [
+        5,
+        "Lent Et Sombre"
+       ],
+       [
+        6,
+        "Emporté"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Concerto For Violin And Orchestra, Op. 14",
+      "tracks": [
+       [
+        7,
+        "Allegro"
+       ],
+       [
+        8,
+        "Andante"
+       ],
+       [
+        9,
+        "Presto In Moto Perpetuo"
+       ]
+      ],
+      "range": "7–9"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Dene Olding",
+   "Melbourne Symphony Orchestra",
+   "Hiroyuki Iwaki"
+  ],
+  "tracktext": "Concerto For Violin And Orchestra Allegro Tranquillo Andante Molto Moderato Presto Violin Concerto No. 2 Op. 263 Dramatique Récitatif - Animé Lent Et Sombre Emporté Concerto For Violin And Orchestra, Op. 14 Allegro Andante Presto In Moto Perpetuo",
+  "back": true,
+  "cover": true,
+  "ocr": "Violin Concertos, Dene Olding, Melbourne Symphony Orchestra, Hiroyuki Iwaki, ABC Classics 8.77000 4, DDD, 1993 {P}",
+  "raw": "Violin Concertos, Dene Olding, Melbourne Symphony Orchestra, Hiroyuki Iwaki, ABC Classics 8.77000 4, DDD, 1993 {P}",
+  "lines": [
+   1212
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/6274536"
+  ],
+  "country": "Australia",
+  "desc": "Martin / Milhaud / Barber: Violin Concertos, Dene Olding, Melbourne Symphony Orchestra, Hiroyuki Iwaki.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "730099700429",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MRTN · Martin"
+ },
+ {
   "id": "MTNU-001",
   "file": "MTNU-001",
   "shelf": "MTNU",
@@ -202503,6 +205173,131 @@ window.ALBUMS = [
   "shelfName": "MTNU · Martinů",
   "match": "catno",
   "barcode": "034571120393"
+ },
+ {
+  "id": "MTNU-002",
+  "file": "MTNU-002",
+  "shelf": "MTNU",
+  "section": "COMPOSER",
+  "title": "Works For Violin And Orchestra",
+  "composers": [
+   "Bohuslav Martinů"
+  ],
+  "performers": [
+   "Wiener Symphoniker",
+   "Jan Pospichal",
+   "Florian Zwiauer",
+   "Marcello Viotti"
+  ],
+  "instruments": [
+   "Violin",
+   "Cello",
+   "Orchestra"
+  ],
+  "genre": "Instrumental",
+  "label": "Arte Nova Classics",
+  "catalog": [
+   "ANO 776350"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2005",
+  "year": 2005,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Duo Concertant For 2 Violins And Orchestra, 1937",
+      "tracks": [
+       [
+        1,
+        "Poco Allegro"
+       ],
+       [
+        2,
+        "Adagio"
+       ],
+       [
+        3,
+        "Allegro"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Concerto For Violin And Orchestra No. 2, 1943",
+      "tracks": [
+       [
+        4,
+        "Andante"
+       ],
+       [
+        5,
+        "Andante Moderato"
+       ],
+       [
+        6,
+        "Poco Allegro"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Concerto For 2 Violins And Orchestra, 1950",
+      "tracks": [
+       [
+        7,
+        "Poco Allegro"
+       ],
+       [
+        8,
+        "Moderato"
+       ],
+       [
+        9,
+        "Allegro Con Brio"
+       ]
+      ],
+      "range": "7–9"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Wiener Symphoniker",
+   "Jan Pospichal",
+   "Florian Zwiauer",
+   "Marcello Viotti"
+  ],
+  "tracktext": "Duo Concertant For 2 Violins And Orchestra, 1937 Poco Allegro Adagio Allegro Concerto For Violin And Orchestra No. 2, 1943 Andante Andante Moderato Poco Allegro Concerto For 2 Violins And Orchestra, 1950 Poco Allegro Moderato Allegro Con Brio",
+  "back": true,
+  "cover": true,
+  "ocr": "Works For Violin And Orchestra, Wiener Symphoniker, Jan Pospichal, Florian Zwiauer, Marcello Viotti, Arte Nova Classics ANO 776350, DDD, 2005 {P}",
+  "raw": "Works For Violin And Orchestra, Wiener Symphoniker, Jan Pospichal, Florian Zwiauer, Marcello Viotti, Arte Nova Classics ANO 776350, DDD, 2005 {P}",
+  "lines": [
+   1214
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/18092515"
+  ],
+  "country": "Germany",
+  "desc": "Martinů: Works For Violin And Orchestra, Wiener Symphoniker, Jan Pospichal, Florian Zwiauer.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "723721138257",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MTNU · Martinů"
  },
  {
   "id": "MESN-001",
@@ -241891,6 +244686,204 @@ window.ALBUMS = [
   "shelfName": "MZRT · Mozart"
  },
  {
+  "id": "MZRT-126",
+  "file": "MZRT-126",
+  "shelf": "MZRT",
+  "section": "COMPOSER",
+  "title": "The Last 6 Symphonies",
+  "composers": [
+   "W. A. Mozart"
+  ],
+  "performers": [
+   "Columbia Symphony Orchestra",
+   "Bruno Walter"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "CBS Masterworks",
+  "catalog": [
+   "MB2K 45676"
+  ],
+  "discs": 2,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1989",
+  "year": 1989,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Symphony No. 35 In D Major, K. 385 “Haffner”",
+      "tracks": [
+       [
+        1,
+        "I – Allegro Con Spirito"
+       ],
+       [
+        2,
+        "II – Andante"
+       ],
+       [
+        3,
+        "III – Menuetto"
+       ],
+       [
+        4,
+        "IV – Presto"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No. 36 In C Major, K. 425 “Linz”",
+      "tracks": [
+       [
+        5,
+        "I – Adagio; Allegro Spiritoso"
+       ],
+       [
+        6,
+        "II – Poco Adagio"
+       ],
+       [
+        7,
+        "III – Menuetto"
+       ],
+       [
+        8,
+        "IV – Presto"
+       ]
+      ],
+      "range": "5–8"
+     },
+     {
+      "title": "Symphony No. 41 In C Major, K. 551 “Jupiter”",
+      "tracks": [
+       [
+        9,
+        "I – Allegro Vivace"
+       ],
+       [
+        10,
+        "II – Andante Cantabile"
+       ],
+       [
+        11,
+        "III – Menuetto: Allegretto"
+       ],
+       [
+        12,
+        "IV – Allegro Molto"
+       ]
+      ],
+      "range": "9–12"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Symphony No. 38 in D Major, K. 505 “Prague”",
+      "tracks": [
+       [
+        1,
+        "I – Adagio; Allegro"
+       ],
+       [
+        2,
+        "II – Andante"
+       ],
+       [
+        3,
+        "III – Finale: Presto"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Symphony No. 39 In E-flat Major, K. 543",
+      "tracks": [
+       [
+        4,
+        "I – Adagio; Allegro"
+       ],
+       [
+        5,
+        "II – Andante"
+       ],
+       [
+        6,
+        "III – Menuetto: Allegretto"
+       ],
+       [
+        7,
+        "IV – Finale: Allegro"
+       ]
+      ],
+      "range": "4–7"
+     },
+     {
+      "title": "Symphony No. 40 In G Minor, K. 550",
+      "tracks": [
+       [
+        8,
+        "I – Allegro Molto"
+       ],
+       [
+        9,
+        "II – Andante"
+       ],
+       [
+        10,
+        "III – Menuetto: Allegretto"
+       ],
+       [
+        11,
+        "IV – Allegro Molto"
+       ]
+      ],
+      "range": "8–11"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Columbia Symphony Orchestra",
+   "Bruno Walter"
+  ],
+  "tracktext": "Symphony No. 35 In D Major, K. 385 “Haffner” I – Allegro Con Spirito II – Andante III – Menuetto IV – Presto Symphony No. 36 In C Major, K. 425 “Linz” I – Adagio; Allegro Spiritoso II – Poco Adagio III – Menuetto IV – Presto Symphony No. 41 In C Major, K. 551 “Jupiter” I – Allegro Vivace II – Andante Cantabile III – Menuetto: Allegretto IV – Allegro Molto Symphony No. 38 in D Major, K. 505 “Prague” I – Adagio; Allegro II – Andante III – Finale: Presto Symphony No. 39 In E-flat Major, K. 543 I – Adagio; Allegro II – Andante III – Menuetto: Allegretto IV – Finale: Allegro Symphony No. 40 In G Minor, K. 550 I – Allegro Molto II – Andante III – Menuetto: Allegretto IV – Allegro Molto",
+  "back": false,
+  "cover": true,
+  "ocr": "The Last 6 Symphonies, Columbia Symphony Orchestra, Bruno Walter, CBS Masterworks MB2K 45676 (2), ADD, 1989 {P}",
+  "raw": "The Last 6 Symphonies, Columbia Symphony Orchestra, Bruno Walter, CBS Masterworks MB2K 45676 (2), ADD, 1989 {P}",
+  "lines": [
+   1412
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/8188443"
+  ],
+  "country": "US",
+  "desc": "Mozart: The Last 6 Symphonies, Columbia Symphony Orchestra, Bruno Walter.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "074644567625",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MZRT · Mozart"
+ },
+ {
   "id": "MSGS-001",
   "file": "MSGS-001",
   "shelf": "MSGS",
@@ -262750,6 +265743,93 @@ window.ALBUMS = [
   "shelfName": "RMNN · Rachmaninoff"
  },
  {
+  "id": "RMNN-053",
+  "file": "RMNN-053",
+  "shelf": "RMNN",
+  "section": "COMPOSER",
+  "title": "Symphonie Nr. 2",
+  "composers": [
+   "Sergei Rachmaninoff"
+  ],
+  "performers": [
+   "Philharmonia Orchestra",
+   "Kurt Sanderling"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Teldec Classics",
+  "catalog": [
+   "246 008-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1989",
+  "year": 1989,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphonie Nr. 2 E-moll, Op. 27",
+      "tracks": [
+       [
+        1,
+        "Largo • Allegro Moderato"
+       ],
+       [
+        2,
+        "Allegro Molto"
+       ],
+       [
+        3,
+        "Adagio"
+       ],
+       [
+        4,
+        "Allegro Vivace"
+       ]
+      ],
+      "range": "1–4"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Philharmonia Orchestra",
+   "Kurt Sanderling"
+  ],
+  "tracktext": "Symphonie Nr. 2 E-moll, Op. 27 Largo • Allegro Moderato Allegro Molto Adagio Allegro Vivace",
+  "back": false,
+  "cover": true,
+  "ocr": "Symphonie Nr. 2, Philharmonia Orchestra, Kurt Sanderling, Teldec Classics 246 008-2, 1989 {P}",
+  "raw": "Symphonie Nr. 2, Philharmonia Orchestra, Kurt Sanderling, Teldec Classics 246 008-2, 1989 {P}",
+  "lines": [
+   1547
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/10089249"
+  ],
+  "country": "Germany",
+  "desc": "Rachmaninoff: Symphonie Nr. 2, Philharmonia Orchestra, Kurt Sanderling.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "022924600821",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "RMNN · Rachmaninoff"
+ },
+ {
   "id": "RTVR-001",
   "file": "RTVR-001",
   "shelf": "RTVR",
@@ -266621,6 +269701,90 @@ window.ALBUMS = [
   "barcode": "5099704826721"
  },
  {
+  "id": "RSPG-002",
+  "file": "RSPG-002",
+  "shelf": "RSPG",
+  "section": "COMPOSER",
+  "title": "Roman Festivals / Fountains Of Rome / Pines Of Rome",
+  "composers": [
+   "Ottorino Respighi"
+  ],
+  "performers": [
+   "New Philharmonia Orchestra",
+   "Royal Philharmonic Orchestra",
+   "Massimo Freccia",
+   "Rudolf Kempe"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Chesky Records",
+  "catalog": [
+   "CD18"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1988",
+  "year": 1988,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Roman Festivals",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fountains of Rome",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Pines of Rome",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "New Philharmonia Orchestra",
+   "Royal Philharmonic Orchestra",
+   "Massimo Freccia",
+   "Rudolf Kempe"
+  ],
+  "tracktext": "Roman Festivals  Fountains of Rome  Pines of Rome ",
+  "back": true,
+  "cover": true,
+  "ocr": "Roman Festivals / Fountains Of Rome / Pines Of Rome, New Philharmonia Orchestra, Royal Philharmonic Orchestra, Massimo Freccia, Rudolf Kempe, Chesky Records CD18, 1988 {P}",
+  "raw": "Roman Festivals / Fountains Of Rome / Pines Of Rome, New Philharmonia Orchestra, Royal Philharmonic Orchestra, Massimo Freccia, Rudolf Kempe, Chesky Records CD18, 1988 {P}",
+  "lines": [
+   1582
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/7498702"
+  ],
+  "country": "USA & Canada",
+  "desc": "Respighi: Roman Festivals / Fountains Of Rome / Pines Of Rome, New Philharmonia Orchestra, Royal Philharmonic Orchestra, Massimo Freccia.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "090368101822",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "RSPG · Respighi"
+ },
+ {
   "id": "RMKS-001",
   "file": "RMKS-001",
   "shelf": "RMKS",
@@ -268390,6 +271554,134 @@ window.ALBUMS = [
   "shelfName": "RDRG · Rodrigo",
   "match": "text",
   "barcode": "5099708982829"
+ },
+ {
+  "id": "RDRG-002",
+  "file": "RDRG-002",
+  "shelf": "RDRG",
+  "section": "COMPOSER",
+  "title": "Concierto De Aranjuez / Fantasía Para Un Gentilhombre / Granada / Asturias / Majorca / Cordoba",
+  "composers": [
+   "Joaquín Rodrigo",
+   "Isaac Albéniz"
+  ],
+  "performers": [
+   "John Williams",
+   "Louis Frémaux",
+   "Philharmonia Orchestra"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "CBS",
+  "catalog": [
+   "MDK 45648"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1989",
+  "year": 1989,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Concierto De Aranjuez - I - Allegro Con Spirito",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Concierto De Aranjuez - II - Adagio",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Concierto De Aranjuez - III - Allegro Gentile",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fantasía Para Un Gentilhombre - I - Villano Y Ricercare - Adagio, Andante Moderato",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fantasía Para Un Gentilhombre - II - Españoleta Y Fanfare De La Caballería De Napoles - Adagio",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fantasía Para Un Gentilhombre - III - Danza De Las Hachas - Allegro Con Brio",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fantasía Para Un Gentilhombre - IV - Canario - Allegro, Non Troppo",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Granada",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Asturias",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Sevilla",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Majorca",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Cordoba",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "John Williams",
+   "Louis Frémaux",
+   "Philharmonia Orchestra"
+  ],
+  "tracktext": "Concierto De Aranjuez - I - Allegro Con Spirito  Concierto De Aranjuez - II - Adagio  Concierto De Aranjuez - III - Allegro Gentile  Fantasía Para Un Gentilhombre - I - Villano Y Ricercare - Adagio, Andante Moderato  Fantasía Para Un Gentilhombre - II - Españoleta Y Fanfare De La Caballería De Napoles - Adagio  Fantasía Para Un Gentilhombre - III - Danza De Las Hachas - Allegro Con Brio  Fantasía Para Un Gentilhombre - IV - Canario - Allegro, Non Troppo  Granada  Asturias  Sevilla  Majorca  Cordoba ",
+  "back": false,
+  "cover": true,
+  "ocr": "Concierto De Aranjuez / Fantasía Para Un Gentilhombre / Granada / Asturias / Majorca / Cordoba, John Williams, Louis Frémaux, Philharmonia Orchestra, CBS MDK 45648, 1989 {P}",
+  "raw": "Concierto De Aranjuez / Fantasía Para Un Gentilhombre / Granada / Asturias / Majorca / Cordoba, John Williams, Louis Frémaux, Philharmonia Orchestra, CBS MDK 45648, 1989 {P}",
+  "lines": [
+   1598
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/7709906"
+  ],
+  "country": "US",
+  "desc": "Rodrigo / Albéniz: Concierto De Aranjuez / Fantasía Para Un Gentilhombre / Granada / Asturias / Majorca / Cordoba, John Williams, Louis Frémaux, Philharmonia Orchestra.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "074644564822",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "RDRG · Rodrigo"
  },
  {
   "id": "RSSN-001",
@@ -272444,6 +275736,167 @@ window.ALBUMS = [
   "rip": "none",
   "match": "barcode",
   "barcode": "077776264325",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "STSN · Saint-Saëns"
+ },
+ {
+  "id": "STSN-016",
+  "file": "STSN-016",
+  "shelf": "STSN",
+  "section": "COMPOSER",
+  "title": "The 5 Piano Concertos",
+  "composers": [
+   "Camille Saint-Saëns"
+  ],
+  "performers": [
+   "Philippe Entremont",
+   "Orchestre National Du Capitole De Toulouse",
+   "Michel Plasson"
+  ],
+  "instruments": [
+   "Piano",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "label": "CBS Masterworks",
+  "catalog": [
+   "MB2K 45624"
+  ],
+  "discs": 2,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1989",
+  "year": 1989,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Piano Concerto No. 1 In D Major, Op. 17",
+      "tracks": [
+       [
+        1,
+        "I - Andante - Allegro Assai"
+       ],
+       [
+        2,
+        "II - Andante Sostenuto Quasi Adagio"
+       ],
+       [
+        3,
+        "III - Allegro Con Fuoco"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Piano Concerto No. 2 In G Minor, Op. 22",
+      "tracks": [
+       [
+        4,
+        "I - Andante Sostenuto"
+       ],
+       [
+        5,
+        "II - Allegroscherzando"
+       ],
+       [
+        6,
+        "III - Presto"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Piano Concerto No. 3 In E-Flat Major, Op. 29",
+      "tracks": [
+       [
+        7,
+        "I - Moderato Assai"
+       ]
+      ],
+      "range": "7"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Piano Concerto No. 3 In E-Flat Major, Op. 29",
+      "tracks": [
+       [
+        1,
+        "II - Andante / III - Allegro Non Troppo"
+       ]
+      ],
+      "range": "1"
+     },
+     {
+      "title": "Piano Concerto No. 4 In C Minor, Op. 44",
+      "tracks": [
+       [
+        2,
+        "I - Allegro Moderato"
+       ],
+       [
+        3,
+        "II - Allegro Vivace"
+       ]
+      ],
+      "range": "2–3"
+     },
+     {
+      "title": "Piano Concerto No. 5 In F Major, Op. 108",
+      "tracks": [
+       [
+        4,
+        "I - Allegro Animato"
+       ],
+       [
+        5,
+        "II - Andante - Allegretto Tranquillo - Andante"
+       ],
+       [
+        6,
+        "IIII - Molto Allegro"
+       ]
+      ],
+      "range": "4–6"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Philippe Entremont",
+   "Orchestre National Du Capitole De Toulouse",
+   "Michel Plasson"
+  ],
+  "tracktext": "Piano Concerto No. 1 In D Major, Op. 17 I - Andante - Allegro Assai II - Andante Sostenuto Quasi Adagio III - Allegro Con Fuoco Piano Concerto No. 2 In G Minor, Op. 22 I - Andante Sostenuto II - Allegroscherzando III - Presto Piano Concerto No. 3 In E-Flat Major, Op. 29 I - Moderato Assai Piano Concerto No. 3 In E-Flat Major, Op. 29 II - Andante / III - Allegro Non Troppo Piano Concerto No. 4 In C Minor, Op. 44 I - Allegro Moderato II - Allegro Vivace Piano Concerto No. 5 In F Major, Op. 108 I - Allegro Animato II - Andante - Allegretto Tranquillo - Andante IIII - Molto Allegro",
+  "back": true,
+  "cover": true,
+  "ocr": "The 5 Piano Concertos, Philippe Entremont, Orchestre National Du Capitole De Toulouse, Michel Plasson, CBS Masterworks MB2K 45624 (2), ADD, 1989 {P}",
+  "raw": "The 5 Piano Concertos, Philippe Entremont, Orchestre National Du Capitole De Toulouse, Michel Plasson, CBS Masterworks MB2K 45624 (2), ADD, 1989 {P}",
+  "lines": [
+   1627
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/23848922"
+  ],
+  "country": "US",
+  "desc": "Saint-Saëns: The 5 Piano Concertos, Philippe Entremont, Orchestre National Du Capitole De Toulouse, Michel Plasson.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "074644562422",
   "added": {
    "on": "2026-12-28",
    "from": "Discogs",
@@ -288972,6 +292425,180 @@ window.ALBUMS = [
   "match": "catno"
  },
  {
+  "id": "SCHB-056",
+  "file": "SCHB-056",
+  "shelf": "SCHB",
+  "section": "COMPOSER",
+  "title": "Piano Sonatas D 894 & D 960 / Impromptus D 935 / Moments Musicaux",
+  "composers": [
+   "Franz Schubert"
+  ],
+  "performers": [
+   "András Schiff"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Instrumental",
+  "label": "ECM Records",
+  "catalog": [
+   "ECM 2425/26"
+  ],
+  "discs": 2,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2015",
+  "year": 2015,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Ungarische Melodie In h-Moll D 817",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Sonate In G-Dur D 894 (Op. 78)",
+      "tracks": [
+       [
+        2,
+        "Molto Moderato E Cantabile"
+       ],
+       [
+        3,
+        "Andante"
+       ],
+       [
+        4,
+        "Menuett. Allegro Moderato – Trio"
+       ],
+       [
+        5,
+        "Allegretto"
+       ]
+      ],
+      "range": "2–5"
+     },
+     {
+      "title": "Moments Musicaux D 780 (Op. 94)",
+      "tracks": [
+       [
+        6,
+        "Moderato In C-Dur"
+       ],
+       [
+        7,
+        "Andantino In As-Dur"
+       ],
+       [
+        8,
+        "Allegretto Moderato In f-Moll"
+       ],
+       [
+        9,
+        "Moderato In cis-Moll"
+       ],
+       [
+        10,
+        "Allegro vivace In f-Moll"
+       ],
+       [
+        11,
+        "Allegretto In As-Dur"
+       ]
+      ],
+      "range": "6–11"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Allegretto In c-Moll D 915",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Vier Impromptus D 935 (Op. 142)",
+      "tracks": [
+       [
+        2,
+        "Allegro Moderato In f-Moll"
+       ],
+       [
+        3,
+        "Allegretto In As-Dur"
+       ],
+       [
+        4,
+        "Andante In B-Dur"
+       ],
+       [
+        5,
+        "Allegro Scherzando In f-Moll"
+       ]
+      ],
+      "range": "2–5"
+     },
+     {
+      "title": "Sonate In B-Dur D 960",
+      "tracks": [
+       [
+        6,
+        "Molto Moderato"
+       ],
+       [
+        7,
+        "Andante Sostenuto"
+       ],
+       [
+        8,
+        "Scherzo. Allegro Vivace Con Delicatezza – Trio"
+       ],
+       [
+        9,
+        "Allegro Ma Non Troppo – Presto"
+       ]
+      ],
+      "range": "6–9"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "András Schiff"
+  ],
+  "tracktext": "Ungarische Melodie In h-Moll D 817  Sonate In G-Dur D 894 (Op. 78) Molto Moderato E Cantabile Andante Menuett. Allegro Moderato – Trio Allegretto Moments Musicaux D 780 (Op. 94) Moderato In C-Dur Andantino In As-Dur Allegretto Moderato In f-Moll Moderato In cis-Moll Allegro vivace In f-Moll Allegretto In As-Dur Allegretto In c-Moll D 915  Vier Impromptus D 935 (Op. 142) Allegro Moderato In f-Moll Allegretto In As-Dur Andante In B-Dur Allegro Scherzando In f-Moll Sonate In B-Dur D 960 Molto Moderato Andante Sostenuto Scherzo. Allegro Vivace Con Delicatezza – Trio Allegro Ma Non Troppo – Presto",
+  "back": true,
+  "cover": true,
+  "ocr": "Piano Sonatas D 894 & D 960 / Impromptus D 935 / Moments Musicaux, András Schiff, ECM Records ECM 2425/26 (2), DDD, 2015 {P}",
+  "raw": "Piano Sonatas D 894 & D 960 / Impromptus D 935 / Moments Musicaux, András Schiff, ECM Records ECM 2425/26 (2), DDD, 2015 {P}",
+  "lines": [
+   1725
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/6830565"
+  ],
+  "country": "Germany",
+  "desc": "Schubert: Piano Sonatas D 894 & D 960 / Impromptus D 935 / Moments Musicaux, András Schiff.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028948115723",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SCHB · Schubert"
+ },
+ {
   "id": "SCHM-001",
   "file": "SCHM-001",
   "shelf": "SCHM",
@@ -292172,6 +295799,168 @@ window.ALBUMS = [
   "rip": "none",
   "match": "barcode",
   "barcode": "077776481524",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SCHM · Schumann"
+ },
+ {
+  "id": "SCHM-020",
+  "file": "SCHM-020",
+  "shelf": "SCHM",
+  "section": "COMPOSER",
+  "title": "The Symphonies",
+  "composers": [
+   "Robert Schumann"
+  ],
+  "performers": [
+   "Staatskapelle Berlin",
+   "Daniel Barenboim"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Teldec Classics",
+  "catalog": [
+   "2564-61179-2"
+  ],
+  "discs": 2,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2003",
+  "year": 2003,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Symphony No. 1 In B Flat Major, Op. 38 \"Spring\"",
+      "tracks": [
+       [
+        1,
+        "Andante Un Poco Maestoso. Allegro Molto Vivace"
+       ],
+       [
+        2,
+        "Larghetto – Attacca"
+       ],
+       [
+        3,
+        "Scherzo: Molto Vivace"
+       ],
+       [
+        4,
+        "Allegro Animato Grazioso"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No. 2 In C Major, Op. 61",
+      "tracks": [
+       [
+        5,
+        "Sostenuto Assai. Allegro, Ma Non Troppo"
+       ],
+       [
+        6,
+        "Scherzo: Allegro Vivace"
+       ],
+       [
+        7,
+        "Adagio Espressivo"
+       ],
+       [
+        8,
+        "Allegro Molto Vivace"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Symphony No. 3 In E Flat Major, Op. 97 \"Rhenish\"",
+      "tracks": [
+       [
+        1,
+        "Lebhaft"
+       ],
+       [
+        2,
+        "Scherzo: Sehr Mäßig"
+       ],
+       [
+        3,
+        "Nicht Schnell"
+       ],
+       [
+        4,
+        "Feierlich – (Quasi Attacca)"
+       ],
+       [
+        5,
+        "Lebhaft"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Symphony No. 4 In D Minor, Op. 120",
+      "tracks": [
+       [
+        6,
+        "Ziemlich Langsam – Lebhaft – (Attacca)"
+       ],
+       [
+        7,
+        "Romanze, Ziemlich Langsam – (Attacca)"
+       ],
+       [
+        8,
+        "Scherzo. Lebhaft – Trio – (Attacca)"
+       ],
+       [
+        9,
+        "Langsam – Lebhaft"
+       ]
+      ],
+      "range": "6–9"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Staatskapelle Berlin",
+   "Daniel Barenboim"
+  ],
+  "tracktext": "Symphony No. 1 In B Flat Major, Op. 38 \"Spring\" Andante Un Poco Maestoso. Allegro Molto Vivace Larghetto – Attacca Scherzo: Molto Vivace Allegro Animato Grazioso Symphony No. 2 In C Major, Op. 61 Sostenuto Assai. Allegro, Ma Non Troppo Scherzo: Allegro Vivace Adagio Espressivo Allegro Molto Vivace Symphony No. 3 In E Flat Major, Op. 97 \"Rhenish\" Lebhaft Scherzo: Sehr Mäßig Nicht Schnell Feierlich – (Quasi Attacca) Lebhaft Symphony No. 4 In D Minor, Op. 120 Ziemlich Langsam – Lebhaft – (Attacca) Romanze, Ziemlich Langsam – (Attacca) Scherzo. Lebhaft – Trio – (Attacca) Langsam – Lebhaft",
+  "back": true,
+  "cover": true,
+  "ocr": "The Symphonies, Staatskapelle Berlin, Daniel Barenboim, Teldec Classics 2564-61179-2 (2), 2003 {P}",
+  "raw": "The Symphonies, Staatskapelle Berlin, Daniel Barenboim, Teldec Classics 2564-61179-2 (2), 2003 {P}",
+  "lines": [
+   1751
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/3332121"
+  ],
+  "country": "Europe",
+  "desc": "Schumann: The Symphonies, Staatskapelle Berlin, Daniel Barenboim.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "825646117925",
   "added": {
    "on": "2026-12-28",
    "from": "Discogs",
@@ -301744,6 +305533,61 @@ window.ALBUMS = [
   "added": {
    "on": "2026-12-28",
    "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SHTK · Shostakovich"
+ },
+ {
+  "id": "SHTK-018",
+  "file": "SHTK-018",
+  "shelf": "SHTK",
+  "section": "COMPOSER",
+  "title": "Shostakovich Symphony No.5",
+  "composers": [
+   "Dmitri Shostakovich"
+  ],
+  "performers": [
+   "Maxim Shostakovich",
+   "London Symphony Orchestra"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "",
+  "catalog": [],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2010",
+  "year": 2010,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [],
+  "credits": [
+   "Maxim Shostakovich",
+   "London Symphony Orchestra"
+  ],
+  "tracktext": "",
+  "back": false,
+  "cover": true,
+  "ocr": "Shostakovich Symphony No.5, Maxim Shostakovich, London Symphony Orchestra, 2010 {P}",
+  "raw": "Shostakovich Symphony No.5, Maxim Shostakovich, London Symphony Orchestra, 2010 {P}",
+  "lines": [
+   1787
+  ],
+  "discogs": [],
+  "country": "",
+  "desc": "Shostakovich: Shostakovich Symphony No.5, Maxim Shostakovich, London Symphony Orchestra.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "894640001677",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Apple Music",
    "n": 1
   },
   "shelfName": "SHTK · Shostakovich"
@@ -312806,6 +316650,252 @@ window.ALBUMS = [
   "shelfName": "STRV · Stravinsky"
  },
  {
+  "id": "STRV-019",
+  "file": "STRV-019",
+  "shelf": "STRV",
+  "section": "COMPOSER",
+  "title": "Symphony In C - Symphony of Psalms",
+  "composers": [
+   "Igor Stravinsky"
+  ],
+  "performers": [
+   "London Symphony Orchestra",
+   "London Symphony Chorus",
+   "Michael Tilson Thomas"
+  ],
+  "instruments": [
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Sacred choral",
+  "label": "Sony Classical",
+  "catalog": [
+   "SK 53275"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1993",
+  "year": 1993,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony of Psalms",
+      "tracks": [
+       [
+        1,
+        "Part I. Exaudi orationem meam"
+       ],
+       [
+        2,
+        "Part II. Expectans expectavi Dominum"
+       ],
+       [
+        3,
+        "Part III. Alleluja. Laudate Dominum"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Symphony in C",
+      "tracks": [
+       [
+        4,
+        "I. Moderato alla breve"
+       ],
+       [
+        5,
+        "II. Larghetto concertante"
+       ],
+       [
+        6,
+        "III. Allegretto"
+       ],
+       [
+        7,
+        "IV. Largo - Tempo giusto, alla breve"
+       ]
+      ],
+      "range": "4–7"
+     },
+     {
+      "title": "Symphony in Three Movements",
+      "tracks": [
+       [
+        8,
+        "I. Overture. Allegro"
+       ],
+       [
+        9,
+        "II. Andante - Interlude: L'istesso tempo"
+       ],
+       [
+        10,
+        "III. Con moto"
+       ]
+      ],
+      "range": "8–10"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "London Symphony Orchestra",
+   "London Symphony Chorus",
+   "Michael Tilson Thomas"
+  ],
+  "tracktext": "Symphony of Psalms Part I. Exaudi orationem meam Part II. Expectans expectavi Dominum Part III. Alleluja. Laudate Dominum Symphony in C I. Moderato alla breve II. Larghetto concertante III. Allegretto IV. Largo - Tempo giusto, alla breve Symphony in Three Movements I. Overture. Allegro II. Andante - Interlude: L'istesso tempo III. Con moto",
+  "back": false,
+  "cover": true,
+  "ocr": "Symphony In C - Symphony of Psalms, London Symphony Orchestra, London Symphony Chorus, Michael Tilson Thomas, Sony Classical SK 53275, 1993 {P}",
+  "raw": "Symphony In C - Symphony of Psalms, London Symphony Orchestra, London Symphony Chorus, Michael Tilson Thomas, Sony Classical SK 53275, 1993 {P}",
+  "lines": [
+   1857
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/7889886"
+  ],
+  "country": "US",
+  "desc": "Stravinsky: Symphony In C - Symphony of Psalms, London Symphony Orchestra, London Symphony Chorus, Michael Tilson Thomas.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "074645327525",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "STRV · Stravinsky"
+ },
+ {
+  "id": "STRV-020",
+  "file": "STRV-020",
+  "shelf": "STRV",
+  "section": "COMPOSER",
+  "title": "Stravinsky In America",
+  "composers": [
+   "Igor Stravinsky"
+  ],
+  "performers": [
+   "London Symphony Orchestra",
+   "Michael Tilson Thomas"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "RCA Victor Red Seal",
+  "catalog": [
+   "09026-68865-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1997",
+  "year": 1997,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "The Star-Spangled Banner",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Circus Polka (Composed For A Young Elephant)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Ode (Tryptychon For Orchestra)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Scherzo À La Russe (Symphonic Version)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Scènes De Ballet",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Concertino For Twelve Instruments",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Agon (Ballet For Twelve Dancers)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Greeting Prelude (For The Eightieth Birthday Of Pierre Monteux)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Canon (On A Russian Popular Tune)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Variations",
+      "tracks": [
+       [
+        10,
+        "Aldous Huxley In Memoriam"
+       ]
+      ],
+      "range": "10"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "London Symphony Orchestra",
+   "Michael Tilson Thomas"
+  ],
+  "tracktext": "The Star-Spangled Banner  Circus Polka (Composed For A Young Elephant)  Ode (Tryptychon For Orchestra)  Scherzo À La Russe (Symphonic Version)  Scènes De Ballet  Concertino For Twelve Instruments  Agon (Ballet For Twelve Dancers)  Greeting Prelude (For The Eightieth Birthday Of Pierre Monteux)  Canon (On A Russian Popular Tune)  Variations Aldous Huxley In Memoriam",
+  "back": true,
+  "cover": true,
+  "ocr": "Stravinsky In America, London Symphony Orchestra, Michael Tilson Thomas, RCA Victor Red Seal 09026-68865-2, DDD, 1997 {P}",
+  "raw": "Stravinsky In America, London Symphony Orchestra, Michael Tilson Thomas, RCA Victor Red Seal 09026-68865-2, DDD, 1997 {P}",
+  "lines": [
+   1857
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/6625973"
+  ],
+  "country": "US",
+  "desc": "Stravinsky: Stravinsky In America, London Symphony Orchestra, Michael Tilson Thomas.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "090266886524",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "STRV · Stravinsky"
+ },
+ {
   "id": "SVDN-001",
   "file": "SVDN-001",
   "shelf": "SVDN",
@@ -313102,6 +317192,121 @@ window.ALBUMS = [
    "on": "2026-12-28",
    "from": "Discogs",
    "n": 2
+  },
+  "shelfName": "SZMN · Szymanowski"
+ },
+ {
+  "id": "SZMN-002",
+  "file": "SZMN-002",
+  "shelf": "SZMN",
+  "section": "COMPOSER",
+  "title": "Musica Mirabilis",
+  "composers": [
+   "Karol Szymanowski",
+   "Paul Hindemith",
+   "Francis Poulenc"
+  ],
+  "performers": [
+   "Christine Pryn",
+   "Joachim Olsson"
+  ],
+  "instruments": [],
+  "genre": "Anthology",
+  "label": "Classico",
+  "catalog": [
+   "CLASSCD 407"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2002",
+  "year": 2002,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Three Myths Op. 30",
+      "tracks": [
+       [
+        1,
+        "The Fountain Of Arethusa"
+       ],
+       [
+        2,
+        "Narcissus"
+       ],
+       [
+        3,
+        "Dryads And Pan"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Sonata In E",
+      "tracks": [
+       [
+        4,
+        "Ruhig Bewegt"
+       ],
+       [
+        5,
+        "Langsam - Sehr Lebhaft"
+       ]
+      ],
+      "range": "4–5"
+     },
+     {
+      "title": "Sonata In D Minor",
+      "tracks": [
+       [
+        6,
+        "Allegro Con Fuoco"
+       ],
+       [
+        7,
+        "Intermezzo"
+       ],
+       [
+        8,
+        "Presto Tragico"
+       ]
+      ],
+      "range": "6–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Christine Pryn",
+   "Joachim Olsson"
+  ],
+  "tracktext": "Three Myths Op. 30 The Fountain Of Arethusa Narcissus Dryads And Pan Sonata In E Ruhig Bewegt Langsam - Sehr Lebhaft Sonata In D Minor Allegro Con Fuoco Intermezzo Presto Tragico",
+  "back": false,
+  "cover": true,
+  "ocr": "Musica Mirabilis, Christine Pryn, Joachim Olsson, Classico CLASSCD 407, 2002 {P}",
+  "raw": "Musica Mirabilis, Christine Pryn, Joachim Olsson, Classico CLASSCD 407, 2002 {P}",
+  "lines": [
+   1859
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/13770106"
+  ],
+  "country": "Denmark",
+  "desc": "Szymanowski / Hindemith / Poulenc: Musica Mirabilis, Christine Pryn, Joachim Olsson.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "5709644026081",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
   },
   "shelfName": "SZMN · Szymanowski"
  },
@@ -336685,6 +340890,260 @@ window.ALBUMS = [
   "rip": "none",
   "match": "barcode",
   "barcode": "825646908066",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "WGNR · Wagner"
+ },
+ {
+  "id": "WGNR-029",
+  "file": "WGNR-029",
+  "shelf": "WGNR",
+  "section": "COMPOSER",
+  "title": "Wagner Without Words",
+  "composers": [
+   "Richard Wagner"
+  ],
+  "performers": [
+   "The Cleveland Orchestra",
+   "George Szell"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "CBS",
+  "catalog": [
+   "MDK 46286"
+  ],
+  "discs": 1,
+  "sound": "AAD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1990",
+  "year": 1990,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Entrance Of The Gods Into Valhalla",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Ride Of The Valkyries",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Magic Fire Music",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Forest Murmurs",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Dawn And Siegfried's Rhine Journey",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Siegfried's Funeral Music And Final Scene",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Prelude And Love-Death (Liebestod)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Prelude To Act 1",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "The Cleveland Orchestra",
+   "George Szell"
+  ],
+  "tracktext": "Entrance Of The Gods Into Valhalla  Ride Of The Valkyries  Magic Fire Music  Forest Murmurs  Dawn And Siegfried's Rhine Journey  Siegfried's Funeral Music And Final Scene  Prelude And Love-Death (Liebestod)  Prelude To Act 1 ",
+  "back": true,
+  "cover": true,
+  "ocr": "Wagner Without Words, The Cleveland Orchestra, George Szell, CBS MDK 46286, AAD, 1990 {P}",
+  "raw": "Wagner Without Words, The Cleveland Orchestra, George Szell, CBS MDK 46286, AAD, 1990 {P}",
+  "lines": [
+   1999
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/1001874"
+  ],
+  "country": "US",
+  "desc": "Wagner: Wagner Without Words, The Cleveland Orchestra, George Szell.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "074644628623",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "WGNR · Wagner"
+ },
+ {
+  "id": "WGNR-030",
+  "file": "WGNR-030",
+  "shelf": "WGNR",
+  "section": "COMPOSER",
+  "title": "Meistersinger - An Orchestral Tribute • Deux Entreactes Tragiques • Eine Faust-Ouvertüre • Overture To 'Columbus'",
+  "composers": [
+   "Richard Wagner"
+  ],
+  "performers": [
+   "Royal Scottish National Orchestra",
+   "Neeme Järvi"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Chandos",
+  "catalog": [
+   "CHSA 5092"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2011",
+  "year": 2011,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Meistersinger, An Orchestral Tribute",
+      "tracks": [
+       [
+        1,
+        "1. Vorspiel I. Sehr Mäßig Bewegt - Bewegt, Doch Immer Noch Etwas Breit - Mäßig Im Hauptzeitmaß - Im Mäßigen Hauptzeitmaß - Sehr Gewichtig -"
+       ],
+       [
+        2,
+        "2. Versammlung Der Meistersinger. Mäßig - Etwas Zurückhaltend -"
+       ],
+       [
+        3,
+        "3. Gesang Der Lehrbuben. Lebhaft, Doch Nicht Zu Schnell - Gemächlich -"
+       ],
+       [
+        4,
+        "4. Sachsens Monolog. Lebhaft - Sehr mäßig - Sehr breit - Mäßig langsam - Ein wenig belebend - Sehr breit"
+       ],
+       [
+        5,
+        "5. Vorspiel Iii. Etwas Gedehnt - Sehr Feierlich - Etwas Zögernd - Sehr Breit"
+       ],
+       [
+        6,
+        "6. Taufspruch. Langsam, Doch Leicht Fließend -"
+       ],
+       [
+        7,
+        "7. Züge Der Zünfte. Gleiche Bewegung - Allmählich Etwas Belebter Im Zeitmaß - Ein Wenig Zurückhaltend - Wieder Im Früheren Zeitmaß -"
+       ],
+       [
+        8,
+        "8. Tanz Der Lehrbuben. Lebhaft - Mäßiges Walzer-Zeitmaß -"
+       ],
+       [
+        9,
+        "9. Aufzug Der Meistersinger. Mäßig - Sehr Mäßig Und Zögernd -"
+       ],
+       [
+        10,
+        "10. Walthers Preislied. Sehr Mäßig - Ein Wenig Zurückhaltend - Allmählich Wieder In Etwas Bewegterem Früherem Zeitmaß - Zurückhaltend - Sehr Mäßig Und Zögernd -"
+       ],
+       [
+        11,
+        "Schlußgesang. Schnell - Mäßig Bewegt - Etwas Breiter"
+       ]
+      ],
+      "range": "1–11"
+     },
+     {
+      "title": "Eine Faust-Ouvertüre",
+      "tracks": [
+       [
+        12,
+        "Sehr Gehalten - Sehr Bewegt - Sehr Allmählich Das Tempo Etwas Zurückhalten"
+       ]
+      ],
+      "range": "12"
+     },
+     {
+      "title": "Deux Entreactes Tragiques",
+      "tracks": [
+       [
+        13,
+        "1. Allegro"
+       ],
+       [
+        14,
+        "2. Allegro Con Brio - Adagio - Tempo I"
+       ]
+      ],
+      "range": "13–14"
+     },
+     {
+      "title": "Overture To \"Columbus\"",
+      "tracks": [
+       [
+        15,
+        "Allegro Molto Agitato - Andante Maestoso - Tempo I - Andante Maestoso - Tempo I - Andante Maestoso - Tempo I - Andante - Tempo I - Andante - Presto"
+       ]
+      ],
+      "range": "15"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Royal Scottish National Orchestra",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Meistersinger, An Orchestral Tribute 1. Vorspiel I. Sehr Mäßig Bewegt - Bewegt, Doch Immer Noch Etwas Breit - Mäßig Im Hauptzeitmaß - Im Mäßigen Hauptzeitmaß - Sehr Gewichtig - 2. Versammlung Der Meistersinger. Mäßig - Etwas Zurückhaltend - 3. Gesang Der Lehrbuben. Lebhaft, Doch Nicht Zu Schnell - Gemächlich - 4. Sachsens Monolog. Lebhaft - Sehr mäßig - Sehr breit - Mäßig langsam - Ein wenig belebend - Sehr breit 5. Vorspiel Iii. Etwas Gedehnt - Sehr Feierlich - Etwas Zögernd - Sehr Breit 6. Taufspruch. Langsam, Doch Leicht Fließend - 7. Züge Der Zünfte. Gleiche Bewegung - Allmählich Etwas Belebter Im Zeitmaß - Ein Wenig Zurückhaltend - Wieder Im Früheren Zeitmaß - 8. Tanz Der Lehrbuben. Lebhaft - Mäßiges Walzer-Zeitmaß - 9. Aufzug Der Meistersinger. Mäßig - Sehr Mäßig Und Zögernd - 10. Walthers Preislied. Sehr Mäßig - Ein Wenig Zurückhaltend - Allmählich Wieder In Etwas Bewegterem Früherem Zeitmaß - Zurückhaltend - Sehr Mäßig Und Zögernd - Schlußgesang. Schnell - Mäßig Bewegt - Etwas Breiter Eine Faust-Ouvertüre Sehr Gehalten - Sehr Bewegt - Sehr Allmählich Das Tempo Etwas Zurückhalten Deux Entreactes Tragiques 1. Allegro 2. Allegro Con Brio - Adagio - Tempo I Overture To \"Columbus\" Allegro Molto Agitato - Andante Maestoso - Tempo I - Andante Maestoso - Tempo I - Andante Maestoso - Tempo I - Andante - Tempo I - Andante - Presto",
+  "back": true,
+  "cover": true,
+  "ocr": "Meistersinger - An Orchestral Tribute • Deux Entreactes Tragiques • Eine Faust-Ouvertüre • Overture To 'Columbus', Royal Scottish National Orchestra, Neeme Järvi, Chandos CHSA 5092, DDD, 2011 {P}",
+  "raw": "Meistersinger - An Orchestral Tribute • Deux Entreactes Tragiques • Eine Faust-Ouvertüre • Overture To 'Columbus', Royal Scottish National Orchestra, Neeme Järvi, Chandos CHSA 5092, DDD, 2011 {P}",
+  "lines": [
+   1999
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/22326859"
+  ],
+  "country": "UK",
+  "desc": "Wagner: Meistersinger - An Orchestral Tribute • Deux Entreactes Tragiques • Eine Faust-Ouvertüre • Overture To 'Columbus', Royal Scottish National Orchestra, Neeme Järvi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "095115509227",
   "added": {
    "on": "2026-12-28",
    "from": "Discogs",
@@ -400604,6 +405063,511 @@ window.ALBUMS = [
   "desc": "Chopin / Debussy / Beethoven: Dreams Of Love: The Ultimate Romantic Piano Album.",
   "rip": "none",
   "match": "catno",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-162",
+  "file": "MISC-162",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "Trio Leandro",
+  "composers": [
+   "Claude Debussy",
+   "Gian Paolo Chiti",
+   "Harald Genzmer",
+   "Marc Lavry",
+   "André Jolivet"
+  ],
+  "performers": [
+   "Trio Leandro"
+  ],
+  "instruments": [],
+  "genre": "Chamber",
+  "label": "New Classical Adventure",
+  "catalog": [
+   "60158-207"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2006",
+  "year": 2006,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Sonate Für Flöte, Viola Und Harfe",
+      "tracks": [
+       [
+        1,
+        "1. Pastorale"
+       ],
+       [
+        2,
+        "2. Interlude"
+       ],
+       [
+        3,
+        "3. Finale"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Prélude d'automne",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Trio Für Flöte, Viola Und Harfe",
+      "tracks": [
+       [
+        5,
+        "1. Fantasia"
+       ],
+       [
+        6,
+        "2. Scherzo"
+       ],
+       [
+        7,
+        "3. Notturno"
+       ],
+       [
+        8,
+        "4. Thema mit Variationen über ein altes Volkslied"
+       ]
+      ],
+      "range": "5–8"
+     },
+     {
+      "title": "Suite Concertante, Op. 348",
+      "tracks": [
+       [
+        9,
+        "1. Allegro"
+       ],
+       [
+        10,
+        "2. Andante"
+       ],
+       [
+        11,
+        "3. Vivo"
+       ]
+      ],
+      "range": "9–11"
+     },
+     {
+      "title": "Petite Suite",
+      "tracks": [
+       [
+        12,
+        "1. Prélude: Modéré"
+       ],
+       [
+        13,
+        "2. Modéré sans traîner"
+       ],
+       [
+        14,
+        "3. Vivement"
+       ],
+       [
+        15,
+        "4. Allant"
+       ],
+       [
+        16,
+        "5. (ohne Satzbezeichnung)"
+       ]
+      ],
+      "range": "12–16"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Trio Leandro"
+  ],
+  "tracktext": "Sonate Für Flöte, Viola Und Harfe 1. Pastorale 2. Interlude 3. Finale Prélude d'automne  Trio Für Flöte, Viola Und Harfe 1. Fantasia 2. Scherzo 3. Notturno 4. Thema mit Variationen über ein altes Volkslied Suite Concertante, Op. 348 1. Allegro 2. Andante 3. Vivo Petite Suite 1. Prélude: Modéré 2. Modéré sans traîner 3. Vivement 4. Allant 5. (ohne Satzbezeichnung)",
+  "back": false,
+  "cover": true,
+  "ocr": "Trio Leandro, New Classical Adventure 60158-207, DDD, 2006 {P}",
+  "raw": "Trio Leandro, New Classical Adventure 60158-207, DDD, 2006 {P}",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/11609760"
+  ],
+  "country": "Europe",
+  "desc": "Debussy / Chiti / Genzmer: Trio Leandro, Trio Leandro.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "9783865629029",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-163",
+  "file": "MISC-163",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "Denver Brass: From Age to Age",
+  "composers": [],
+  "performers": [
+   "Denver Brass"
+  ],
+  "instruments": [],
+  "genre": "Orchestral",
+  "label": "",
+  "catalog": [],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2007",
+  "year": 2007,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [],
+  "credits": [
+   "Denver Brass"
+  ],
+  "tracktext": "",
+  "back": false,
+  "cover": true,
+  "ocr": "Denver Brass: From Age to Age, Denver Brass, 2007 {P}",
+  "raw": "Denver Brass: From Age to Age, Denver Brass, 2007 {P}",
+  "lines": [
+   2231
+  ],
+  "discogs": [],
+  "country": "",
+  "desc": "Various: Denver Brass: From Age to Age, Denver Brass.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "019688116521",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Apple Music",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-164",
+  "file": "MISC-164",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "Piano Concertos Of The '20s",
+  "composers": [
+   "George Antheil",
+   "Aaron Copland",
+   "Arthur Honegger",
+   "Maurice Ravel"
+  ],
+  "performers": [
+   "Michael Rische",
+   "WDR Sinfonieorchester Köln",
+   "Christoph Poppen",
+   "Steven Sloane",
+   "Israel Yinon"
+  ],
+  "instruments": [
+   "Piano",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "label": "Arte Nova Classics",
+  "catalog": [
+   "74321 91014 2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2002",
+  "year": 2002,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Concerto For Piano And Orchestra No. 1 (1922)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Concerto For Piano And Orchestra (1926)",
+      "tracks": [
+       [
+        2,
+        "Andante Sostenuto"
+       ],
+       [
+        3,
+        "Molto Moderato - Allegro Assai"
+       ]
+      ],
+      "range": "2–3"
+     },
+     {
+      "title": "Concertino Pour Piano Et Orchestre (1924)",
+      "tracks": [
+       [
+        4,
+        "Allegro Molto Moderato - Larghetto - Allegro"
+       ]
+      ],
+      "range": "4"
+     },
+     {
+      "title": "Concerto Pour Piano Et Orchestre (1930)",
+      "tracks": [
+       [
+        5,
+        "Allegramente"
+       ],
+       [
+        6,
+        "Adagio Assai"
+       ],
+       [
+        7,
+        "Presto"
+       ]
+      ],
+      "range": "5–7"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Michael Rische",
+   "WDR Sinfonieorchester Köln",
+   "Christoph Poppen",
+   "Steven Sloane",
+   "Israel Yinon"
+  ],
+  "tracktext": "Concerto For Piano And Orchestra No. 1 (1922)  Concerto For Piano And Orchestra (1926) Andante Sostenuto Molto Moderato - Allegro Assai Concertino Pour Piano Et Orchestre (1924) Allegro Molto Moderato - Larghetto - Allegro Concerto Pour Piano Et Orchestre (1930) Allegramente Adagio Assai Presto",
+  "back": true,
+  "cover": true,
+  "ocr": "Piano Concertos Of The '20s, Michael Rische, WDR Sinfonieorchester Köln, Christoph Poppen, Steven Sloane, Israel Yinon, Arte Nova Classics 74321 91014 2, DDD, 2002 {P}",
+  "raw": "Piano Concertos Of The '20s, Michael Rische, WDR Sinfonieorchester Köln, Christoph Poppen, Steven Sloane, Israel Yinon, Arte Nova Classics 74321 91014 2, DDD, 2002 {P}",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/2747740"
+  ],
+  "country": "Europe",
+  "desc": "Antheil / Copland / Honegger: Piano Concertos Of The '20s, Michael Rische, WDR Sinfonieorchester Köln, Christoph Poppen.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "743219101426",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-165",
+  "file": "MISC-165",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "Great Romantic Concertos",
+  "composers": [
+   "Ludwig van Beethoven",
+   "Johannes Brahms",
+   "Max Bruch",
+   "Felix Mendelssohn",
+   "Niccolò Paganini",
+   "Pyotr Ilyich Tchaikovsky"
+  ],
+  "performers": [
+   "Itzhak Perlman"
+  ],
+  "instruments": [],
+  "genre": "Concerto",
+  "label": "Musical Heritage Society, Inc.",
+  "catalog": [
+   "533540Z"
+  ],
+  "discs": 3,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1994",
+  "year": 1994,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Violin Concerto In D, Op. 77",
+      "tracks": [
+       [
+        1,
+        "1. Allegro Non Troppo (Cadenza)"
+       ],
+       [
+        2,
+        "2. Adagio"
+       ],
+       [
+        3,
+        "3. Allegro Giocoso, Ma Non Troppo Vivace"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Violin Concerto No. 1 In G Minor, Op. 26",
+      "tracks": [
+       [
+        4,
+        "1. Vorspiel (Allegro Moderato)"
+       ],
+       [
+        5,
+        "2. Adagio"
+       ],
+       [
+        6,
+        "3. Finale (Allegro Energico)"
+       ]
+      ],
+      "range": "4–6"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Violin Concerto In D, Op. 61",
+      "tracks": [
+       [
+        1,
+        "1. Allegro Ma Non Troppo"
+       ],
+       [
+        2,
+        "2. Larghetto"
+       ],
+       [
+        3,
+        "3. Rondo (Allegro)"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Violin Concerto No. 1 In D, Op. 6",
+      "tracks": [
+       [
+        4,
+        "1. Allegro Maestoso"
+       ],
+       [
+        5,
+        "2. Adagio Espressivo"
+       ],
+       [
+        6,
+        "3. Rondo (Allegro Spiritoso)"
+       ]
+      ],
+      "range": "4–6"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Violin Concerto In E Minor, Op. 64",
+      "tracks": [
+       [
+        1,
+        "1. Allegro Molto Appassionato"
+       ],
+       [
+        2,
+        "2. Andante"
+       ],
+       [
+        3,
+        "3 Allegretto Non Troppo -- Allegro Molto Vivac"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Violin Concerto In D, Op. 35",
+      "tracks": [
+       [
+        4,
+        "1. Allegro Moderato"
+       ],
+       [
+        5,
+        "2. Canzonetta (Andante)"
+       ],
+       [
+        6,
+        "3. Allegro Vivacissimo"
+       ]
+      ],
+      "range": "4–6"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Itzhak Perlman"
+  ],
+  "tracktext": "Violin Concerto In D, Op. 77 1. Allegro Non Troppo (Cadenza) 2. Adagio 3. Allegro Giocoso, Ma Non Troppo Vivace Violin Concerto No. 1 In G Minor, Op. 26 1. Vorspiel (Allegro Moderato) 2. Adagio 3. Finale (Allegro Energico) Violin Concerto In D, Op. 61 1. Allegro Ma Non Troppo 2. Larghetto 3. Rondo (Allegro) Violin Concerto No. 1 In D, Op. 6 1. Allegro Maestoso 2. Adagio Espressivo 3. Rondo (Allegro Spiritoso) Violin Concerto In E Minor, Op. 64 1. Allegro Molto Appassionato 2. Andante 3 Allegretto Non Troppo -- Allegro Molto Vivac Violin Concerto In D, Op. 35 1. Allegro Moderato 2. Canzonetta (Andante) 3. Allegro Vivacissimo",
+  "back": true,
+  "cover": true,
+  "ocr": "Great Romantic Concertos, Itzhak Perlman, Musical Heritage Society, Inc. 533540Z (3), 1994 {P}",
+  "raw": "Great Romantic Concertos, Itzhak Perlman, Musical Heritage Society, Inc. 533540Z (3), 1994 {P}",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/10490504"
+  ],
+  "country": "US",
+  "desc": "Beethoven / Brahms / Bruch: Great Romantic Concertos, Itzhak Perlman.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "717794354027",
   "added": {
    "on": "2026-12-28",
    "from": "Discogs",
