@@ -487,6 +487,8 @@ Beethoven, Ludwig van (1770 - 1827)
 * [BTVN-139] Concerto for Piano & Orchestra No. 5 in E-flat Major, Op. 73 “Emperor”, Concerto for Piano, Violin, Cello & Orchestra, Fleisher, The Cleveland Orchestra, Szell, Istomin, Stern, Rose, The Philadelphia Orchestra, Ormandy, Sony SBK 46549, ADD, 1961/64 {R} 1991 {M, P}
 * [BTVN-140] The 5 Piano Concertos, Brendel, Wiener Philharmoniker, Rattle, Philips 462 781-2 [P|H], DDD, 1997/98 {R} 1999 {M, P}
 * [BTVN-141] The Late Piano Sonatas, Alfred Brendel, Philips Classics 438 374-2 (2), 1993 {P}
+* [BTVN-142] Symphonies Nos. 4 & 6, Gewandhausorchester Leipzig, Kurt Masur, Universal Classics B0003440-02, DDD, 2004 {P}
+* [BTVN-143] Symphony No.3 and No. 8, Wiener Philharmoniker, Karl Böhm, Universal Classics Group B0002174-02, 2004 {P}
 Berg, Alban (1885 - 1935)
 * [BERG-001] Violin Concerto, Stravinsky: Violin Concerto, Kaplan, Budapest Festival Orchestra, Foster, Koch 3-7530-2 HI
 Berlioz, Hector (1803 - 1869)
@@ -678,6 +680,7 @@ Bruckner, Anton (1824 - 1896)
    * [BRKN-024] Symphony No. 7, Christoph von Dohnányi, The Cleveland Orchestra, London Records 430 841-2, DDD, 1992 {P}
    * [BRKN-025] Symphonies 3 & 8, The Cleveland Orchestra, Christoph von Dohnányi, Decca 466 333-2 (2), DDD, 1999 {P}
    * [BRKN-026] Symphony No. 4, The Cleveland Orchestra, Christoph von Dohnányi, London Records 430 099-2, DDD
+   * [BRKN-027] Symphony No. 2, Concertgebouworkest, Riccardo Chailly, Decca 436 154-2, DDD, 1994 {P}
 Byrd, William (c1540 - 1623)
    * [BYRD-001] The Complete Keyboard Music, Moroney, Hyperion CDA66551/7
 Chabrier, Emmanuel (1841 - 1894)
@@ -749,6 +752,7 @@ Chopin, Frederic (1810 - 1849)
    * [CHPN-059] The Piano Concertos, Lugansky, Sinfonia Varsovia, Vedernikov, ambroisie | Naive AM 212, 2013 {R, M, P}
    * [CHPN-060] Frédéric Chopin - Favourite Piano Pieces, Martha Argerich, Tamás Vásáry, Stanislav Bunin, Jean-Marc Luisada, Lazar Berman, Anatol Ugorski, Deutsche Grammophon 469 610-2
    * [CHPN-061] 24 Préludes Op.28 / 4 Nocturnes, Jorge Bolet, London Records 421 363-2, DDD, 1988 {P}
+   * [CHPN-062] The Chopin I Love, Jean-Yves Thibaudet, Decca 289 466 357-2, DDD, 1999 {P}
 Corelli, Arcangelo (1653 - 1713)
    * [CORL-001] Twelve Concerti Grossi, The Brandenburg Consort, Goodman, Hyperion CDD22001
    * [CORL-002] Concerti grossi, op.6, I Musici, Philips 468 179-2, ADD, 1967 {R, M, P}
@@ -966,6 +970,7 @@ Handel, George Frideric (1685 - 1759)
    * [HNDL-033] The Water Music, Royal Fireworks Music, Concerto a Due Cori, Concerto Grosso, Pittsburgh Symphony Orchestra, Steinberg, London Symphony Orchestra, English Chamber Orchestra, Mackerras, Linde Consort, Linde, Seraphim CDE 7243 5 69025 2 7, ADD, 1959, 1967, 1977 {R} 1995 {M, P}
    * [HNDL-034] Messiah: Arias & Choruses, Te Kanawa, Gjevang, Lewis, Howell, Chicago Symphony Orchestra and Chorus, Solti, London 430 098-2 [L|H], DDD, 1985 {R} 1990 {M, P}
    * [HNDL-035] Messiah, Schlick, Piau, Scholl, Padmore, Berg, Les Arts Florissants, Christie, Harmonia Mundi HMX 2901498.99 [HM|30x2], DDD, 1994 {R} 1999 {M, P}
+   * [HNDL-036] Concerti Grossi, Op. 6, The Handel & Haydn Society Of Boston, Christopher Hogwood, Decca 458 817-2 (2), DDD, 1998 {P}
 Hanson, Howard (1896 - 1981)
    * [HNSN-001] Symphony No.2 “Romantic”, Barber: Violin Concerto, Oliveira, Saint Louis Symphony Orchestra, Slatkin, EMI CDC-7 47850 2
 Hartmann, Karl Amadeus (1905 - 1963)
@@ -1017,6 +1022,7 @@ Hindemith, Paul (1895 - 1963)
    * [BRTK-004] The Miraculous Mandarin, Hindemith: Nobilissima Visione, Varese, Arcana, Chicago Symphony Orchestra, Martinon, BMG 09026 63315 2
    * [PKFV-007] String Quartet No.2 In F, Hindemith: String Quartet No.3, Walton: String Quartet in A Minor, The Hollywood String Quartet, Slatkin, Shure, Robyn, Aller, Testament SBT 1052
    * [HNDM-001] Symphonia Serena, Symphony ‘Die Harmonie der Welt’, BBC Philharmonic, Tortelier, Chandos CHAN 9217, DDD, 1993 {R, M, P}
+   * [PKFV-022] Orchestral Works, San Francisco Symphony, Gewandhausorchester Leipzig, Herbert Blomstedt, Decca 475 264-2 (3), 2003 {P}
 Holst, Gustav (1864 - 1949)
    * [HLST-001] The Planets, Strauss: Also sprach Zarathustra, Boston Symphony Orchestra, Steinberg, Deutsche Grammophon 289 463 627-2
    * [HLST-002] The planets, Britten: The Young Person’s Guide to the Orchestra, Cincinnati Symphony Orchestra, Jarvi, Telarc CD-80743
@@ -1223,6 +1229,8 @@ Mahler, Gustav (1860 - 1911)
    * [MHLR-100] Symphony No. 9, Wiener Philharmoniker, Bruno Walter, Dutton CDEA 5005, ADD, 1996 {P}
    * [MHLR-101] Symphonies No. 1 & No. 2 / Lieder Eines Fahrenden Gesellen, Emilia Cundari, Maureen Foster, Mildred Miller, New York Philharmonic, Columbia Symphony Orchestra, Bruno Walter, Sony Classical SM2K 64447 (2), 1995 {P}
    * [MHLR-102] Symphony No. 9 / Siegfried Idyll, New Philharmonia Orchestra, Otto Klemperer, EMI CMS 7 63277 2 (2), ADD, 1989 {P}
+   * [MHLR-103] Symphonie No. 2 "Resurrection", Otto Klemperer, Philharmonia Orchestra, Angel Records CDM 7 69662 2, ADD, 1989 {P}
+   * [MHLR-104] Das Lied Von Der Erde (The Song Of The Earth), Christa Ludwig, Fritz Wunderlich, New Philharmonia Orchestra, Philharmonia Orchestra, Otto Klemperer, Warner Classics 0825646075980, 2015 {P}
 Mascagni, Pietro (1863 - 1945)
    * [MSCN-001] Cavalleria Rusticana, Scotto, Domingo, Elvira, Jones, Kraft, Simon, Ambrosian Opera Chorus, McCarthy, National Philharmonic Orchestra, Levine, RCA 74321-39500-2
    * [MSCN-002] Cavalleria Rusticana (Highlights), Leoncavallo: I Pagliacci (Highlights), Philharmonia Orchestra, Muti, EMI Classics 7 63933 2
@@ -1515,6 +1523,7 @@ Puccini, Giacomo (1858 - 1924)
       * [PUCN-012] Madama Butterfly, Freni, Carreras, Berganza, Pons, Ambrosian Opera Chorus, Philharmonia Orchestra, Sinopoli, Deutsche Grammophon 423 567-2 [G|H3], DDD, 1988 {R, M, P}
       * [PUCN-013] Turandot, Ricciarelli, Domingo, Hendricks, Raimondi, Wiener Staatsopernchor, Wiener Sangerknaben, Wiener Philharmoniker, Karajan, Deutsche Grammophon 423 855-2 [G|H2], DDD, 1982 {R, M, P}
       * [PUCN-014] Puccini Weekend - Famous Arias From - La Bohème, Tosca, Madame Butterfly, Felicia Weathers, Giuseppe di Stefano, Wiener Opernorchester, Orchestra dell'Accademia Nazionale di Santa Cecilia, Argeo Quadri, Franco Patane, Decca 417 686-2, AAD, 1988 {P}
+      * [PUCN-015] Madama Butterfly - Highlights, Mirella Freni, Luciano Pavarotti, Christa Ludwig, Robert Kerns, Wiener Philharmoniker, Herbert von Karajan, Decca 421 247-2, 1989 {P}
 Purcell, Henry (1659 - 1695)
       * [PRCL-001] The echoing air, The Music of Henry Purcell, McNair, The Academy of Ancient Music, Hogwood, Philips D 108361
       * [PRCL-002] Glory of Purcell, Kirkby, Bott, Deller, Bowman, The Academy of Ancient Music, Hogwood, L’Oiseau-Lyre D 108786
@@ -1607,6 +1616,7 @@ Ravel, Maurice (1875 - 1937)
       * [DBSY-030] La Mer, 3 Nocturnes, Ravel: Alborada del gracioso, Daphnis et Chloe - Suite No.2, Philharmonia Orchestra, Giulini, EMI 7243 5 62759 2 8, ADD, 1960/63 {R} 1998/93 {M} 2004 {P}
       * [RAVL-013] Works for piano, four hands: Ma mere l’oye, Rapsodie espagnole, Introduction et Allegro, Bolero, La Valse, Lortie, Mercier, Chandos CHAN 8905, DDD, 1990 {R, M, P}
       * [RAVL-014] Bolero, Alborada del gracioso, Rapsodie Espagnole, La Valse, Orchestre Symphonique de Montreal, Dutoit, London D-115199 [L|H], DDD, 1982 {R} 1983 {M, P}
+      * [RAVL-015] Bolero / Rapsodie Espagnole • La Valse / Alborada Del Gracioso, Orchestre Symphonique de Montréal, Charles Dutoit, Decca 410 010-2, 1984 {P}
 Respighi, Ottorino (1879 - 1936)
       * [RSPG-001] Pini di Roma, Fontane di Roma, Feste romane, Philadelphia Orchestra, Ormandy, Sony SBK 48267, ADD, 1958/61 {R} 1992 {M, P}
 Reger, Max (1873 - 1916)
@@ -1637,6 +1647,8 @@ Rossini, Gioachino (1792 - 1868)
       * [RSSN-007] Overtures, The Chamber Orchestra of Europe, Abbado, Deutsche Grammophon 432 653-2
       * [RSSN-008] Overtures, Introduction, Theme and Variations for Clarinet and Orchestra in E flat major, Neidich, Orpheus Chamber Orchestra, Deutsche Grammophon 445 569-2
       * [RSSN-009] Overtures, Chicago Symphony Orchestra, Reiner, RCA 82876 65844 2, ADD, 1958 {R} 2005 {M, P}
+      * [RSSN-010] Heroines, Cecilia Bartoli, Orchestra Del Teatro La Fenice, Coro Del Teatro La Fenice, Ion Marin, Decca 436 075-2, DDD, 1992 {P}
+      * [RSSN-011] Overtures, National Philharmonic Orchestra, Riccardo Chailly, London Records 5272002 (2), 1995 {P}
 Rubbra, Edmund (1901 - 1986)
       * [RBBR-001] The Morning Watch Op. 55, Symphony No.9, ‘Sinfonia Sacra’, Op. 140 ‘The Resurrection’, Dawson, Jones, Roberts, BBC National Chorus of Wales, BBC National Orchestra of Wales, Hickox, Chandos CHAN 9441, DDD, 1996 {R, M, P}
 Saint-Saëns, Camille (1835 - 1921)
@@ -1656,6 +1668,7 @@ Saint-Saëns, Camille (1835 - 1921)
       * [STSN-012] Cello Sonatas, Lidstrom, Forsberg, Helios CDH55342
       * [STSN-013] Cell Concerto No.1, Piano Concerto No.2, Violin Concerto No.3, Ma, Licad, Lin, Orchestre National de France, Maazel, London Philharmoic Previn, Philharmonia, Thomas, CBS Sony MDK 46506, DDD, 1980, 1982, 1984, 1990 {R, M, P}
       * [STSN-014] The Best of Saint-Saens: Violin Concerto No. 3 in B minor, Le carnaval des amimaux, Danse macabre, Piano Concerto No.2 in G minor, Introduction et Rondo capriccioso, Le carnaval des animaux: Le cygne, Piano Concerto No. 4 in C minor, Symphony No. 3 in C minor <<Organ>>, Szeryng, Krebbers, Davidovich, Campandella, Gendron, Chorzempa, Orchestre National de I’Opera de Monte-Carlo, Pittsburgh Symphony Orchestra, Royal Concertgebouw Orchestra, Rotterdam Philharmonic Orchestra, Remoortel, Ceccato, Prvin, Haitink, Jarvi, de Waart, Philips 442 608-2 [P|M|2], ADD, 1961/63/70/77/81/82 {R} 1994 {M, P}
+      * [STSN-015] Les 5 Symphonies · The 5 Symphonies · Die 5 Sinfonien, Orchestre National De L'ORTF, Jean Martinon, Angel Records CZS 7 62643 2 (2), ADD, 1989 {P}
 Sarasate, Pablo de (1844 - 1908)
       * [WNSK-001] Violin Concertos, Nos.1 & 2, Sarasate: Zigeunerweisen op. 20, Shaham, London Symphony Orchestra, Foster, Deutsche Grammophon 431 815-2
       * [PGNN-003] Violin Concerto No.1 in D Major, Op.6, Sarasate: Carmen Fantasy, Perlman, Royal Philharmonic Orchestra, Foster, EMI CDC-7 47101 2
@@ -1672,6 +1685,12 @@ Satie, Erik (1866 - 1925)
       * [SATI-007] The 4 Handed Piano, Rogé, Collard, Decca 289 455 401-2
       * [SATI-008] Erik Satie by Michel Legrand, Legrand (Steinway), Erato 4509-02857-2
       * [SATI-009] Piano Music, including gymnopedie, gnossienne, etc., Varsano, Sony SRCR 1536, ADD, 1979, 1995
+      * [SATI-010] Piano Music Vol. 4, Musiques Intimes Et Secrètes, Steffen Schleiermacher, MDG MDG 613 1066-2, 2003 {P}
+      * [SATI-011] Piano Music Vol. 2, Sonneries De La Rose+Croix, Steffen Schleiermacher, Musikproduktion Dabringhaus Und Grimm MDG 613 1064-2, 2002 {P}
+      * [SATI-012] Piano Music Vol. 1, Le Fils Des Etoiles, Steffen Schleiermacher, MDG MDG 613 1063-2, DDD, 2001 {P}
+      * [SATI-013] Piano Music, Vol. 6, Steffen Schleiermacher, MDG 613 2124-2., 2019 {P}
+      * [SATI-014] Satie: Piano Works, Vol. 5, Steffen Schleiermacher, 1999 {P}
+      * [SATI-015] Satie: Piano Works, Vol. 3, Steffen Schleiermacher, 1999 {P}
 Scarlatti, Domenico (1685 - 1757)
       * [SCLT-001] Harpsichord Sonatas, Rousset, L’Oiseau-Lyre, 458 165-2
       * [SCLT-002] Keyboard Sonatas, Horowitz, Sony SK 90414, ADD, 2003 {M, P}
@@ -1780,6 +1799,8 @@ Schumann, Robert (1810 - 1856)
       * [SCHM-015] Cello Concerto, Piano Trio No. 1, 5 Stucke im Volkston, Casals, Prades Festival Orchestra, Ormandy, Horszowski, Schneider, Casals, Nannes, Sony SMK 58993, ADD, 1953/54 {R}
       * [SCHM-016] Symphonies Nos. 1-4, Overture, Scherzo & Finale, Staatskapelle Dresden, Sawallisch, EMI 7243 5 67771 2 5, ADD, 1973 {R} 1988 {M} 2002 {P}
       * [SCHM-017] Quintet for Two Violins, Viola, Cello and Piano in E Flat Major, Op.44, Brahms: Quintet for Two Violins, Viola, Cello and Piano in F Minor, Op.34, Kodaly Quartet, Jando, Naxos 8.550406, DDD, 1990 {R, M, P}
+      * [SCHM-018] Symphonies 1-4, Tonhalle-Orchester Zürich, David Zinman, Arte Nova Classics 82876 57743 2 (2), DDD, 2004 {P}
+      * [SCHM-019] Symphonien 1 – 4, Staatskapelle Dresden, Wolfgang Sawallisch, EMI Classics CMS 7 64815 2 4 (2), ADD, 1993 {P}
 Scriabin, Alexander (1871/1782 - 1915)
       * [SCRB-001] The Complete Etudes, Lane, Hyperion CDA66607
       * [SCRB-002] The Complete Preludes, Lane, Hyperion CDA67057/8
@@ -1834,8 +1855,10 @@ Sibelius, Jean (1865 - 1957)
       * [SBLS-014] The Seven Symphonies, The Oceanides, Night Ride and Sunrise, Scene With Cranes (Kuolema), City of Birmingham Symphony Orchestra, Rattle, EMI CMS 7 64118 2, DDD, 1991 {R, M, P}
       * [SBLS-015] Complete symphonic poems, Moscow Philharmonic Orchestra, Sinaisky, Brilliant Classics 9212, DDD, 2010 {M, P}
       * [SBLS-016] Symphonie No.2, Wiener Philharmoniker, Leonard Bernstein, Deutsche Grammophon 419 772-2, DDD, 1987 {P}
+      * [SBLS-017] Symphonies 4 & 5, San Francisco Symphony, Herbert Blomstedt, Decca 425 858-2, DDD, 1991 {P}
 Smetana, Bedrich (1824 - 1884)
       * [SMTN-001] A Cycle of Symphonic Poems, Czech Philharmonic Orchestra, Kubelik, Supraphon 11 1208-2 031
+      * [SMTN-002] String Quartet No.1 "From My Life" / String Quartet No.2, Takács Quartet, Decca 452 239-2, DDD, 1996 {P}
 Solder, Vicente Martin Y (1754 - 1806)
       * [MZRT-034] Gran Partita, Solder Divertimento para octeto de viento sobre temas, Moonwinds, LLuna, Harmonia Mundi HMI 987071
 Strauss, the Family of
@@ -1953,6 +1976,9 @@ Tchaikovsky, Peter (1840 - 1892)
       * [TCHK-044] Symphonies 4, 5 & 6 Pathétique, Philharmonia Orchestra, Otto Klemperer, EMI Classics CMS 7 63838 2 (2), ADD, 1991 {P}
       * [TCHK-045] The Nutcracker, Seiji Ozawa, Deutsche Grammophon 459 478-2 (2), ADD/DDD
       * [TCHK-046] Violin Concertos, Ruggiero Ricci, Decca 417 687-2, AAD
+      * [TCHK-047] Symphony No. 5 / Overture 1812, Chicago Symphony Orchestra, Daniel Barenboim, Teldec T2 10904, DDD, 1996 {P}
+      * [TCHK-048] Piano Concerto No. 2 / Piano Sonata In G Major, Elisabeth Leonskaja, Gewandhausorchester Leipzig, Kurt Masur, Teldec 9031-72296-2, DDD
+      * [TCHK-049] Piano Concerto No. 1 / Sonata In B Minor, Fazıl Say, St. Petersburg Philharmonic Orchestra, Yuri Temirkanov, Teldec Classics 8573-87009-2, DDD
 Telemann, Georg Philipp (1681 - 1767)
       * [TLMN-001] Chamber music, The Chandos Baroque Players, Helios CDH55108
       * [HNDL-002] Handel, Telemann Water Music, The King’s Consort, King, Hyperion CDA66967
@@ -1974,6 +2000,7 @@ Verdi, Giuseppe (1813 - 1901)
       * [VRDI-008] Quattro Pezzi Sacri (Four Sacred Pieces), Stravinsky: Symphony of Psalms, Atlanta Symphony Orchestra & Chorus, Shaw, Telarc CD-80254, 1991 {R, M, P}
       * [VRDI-009] Messa da Requiem, Gheorghiu, Barcellona, Alagna, Konstantiov, Swedish RAdio Chorus, Eric Ericson Chamber Choir, Orfeon Donostiarra, Berliner Philharmoniker, Abbado, EMI Classics 7243 5 57168 2 8, DDD, 2001 {R, M, P}
       * [VRDI-010] Requiem, Quattro Pezzi Sacri, Orgonasova, Von Otter, Canonici, Miles, Monteverdi Choir, Orchestre Revolutionnaire et Romantique, Gardiner, Philips G2 42142, DDD, 1995 {M, R, P}
+      * [VRDI-011] Rigoletto (Highlights), Luciano Pavarotti, Leo Nucci, June Anderson, Nicolai Ghiaurov, Shirley Verrett, Riccardo Chailly, Orchestra Del Teatro Comunale Di Bologna, Coro del Teatro Comunale di Bologna, Decca 436 097-2
 Victoria, Tomas Luis de (1548 - 1611)
       * [VCTR-001] O Quam Gloriosum, Ave Maris Stella, The Choir of Westminster Cathedral, Hill, Hyperion CDA66114
       * [VCTR-002] Ave Maris Stella/o Quam Gloriosum, Westminster Cathedral Choir, Hill, Hyperion GAW21114
@@ -2005,6 +2032,7 @@ Vivaldi, Antonio (1678 - 1741)
       * [VVLD-019] Le Quattro Stagioni, Concerto for violin, strings and basso continuo, Locatelli: Concerto in F major, Concerto in D major, Carmignola, Marcon, Venice Baroque Orchestra, Marcon, Sony SK 90391, 2000 {R} 2002 {M, P}
       * [VVLD-020] Guitar Concertos, Los Romeros, Corigliano, Saltarelli, Bella, San Antonio Symphony Orchestra, Alessandro, Academy of St Martin-in-the-Fields, Brown, Philips 468 146-2, ADD, DDD, 1965, 1968, 1985 {M, R, P}
       * [VVLD-021] Complete Chamber Concertos, Collegium Pro Musica {recorder: Bagliano; oboe: Fabretti; violin: Guglielmo; Bassoon: Bressan}, Brilliant Classics 94332, DDD STEMRA, 2012 {R, M, P}
+      * [VVLD-022] The Four Seasons - Les Quatre Saisons, I Musici, Philips 456 567-2, ADD, 1997 {P}
 Wagner, Richard (1813 - 1883)
       * [WGNR-001] Der Fliegende Hollander, Chicago Symphony Orchestra, Solti, Decca 470 792-2
       * [BTVN-018] Missa Solemnis, Schubert Symphony No.8, Wagner: A Faust Overture, Stich-Randall, Procter, Lewis, Borg, BBC Chorus, BBC Symphony Orchestra, BBC Northern Symphony Orchestra, Horenstein, BBC BBCL 4150-2
@@ -2034,6 +2062,7 @@ Wagner, Richard (1813 - 1883)
       * [WGNR-025] Die Meistersinger von Nurnberg, Bailey, Weikl, Kollo, Bode, Dallapozza, Hamari, Moll, Wiener Staatsopernchor, Wiener Philharmoniker, Solti, Decca 417 497-2 [D|H|4] ADD/1975
       * [WGNR-026] Overture of Tristan und Isolde, Siegfrieds Trauermarsch, Einzug der Gotter in Valhal, Walkurenritt, Waldeben, Siegfieds Rheinfahrt, Tannhauser Act III prelude, Parsifal Act I prelude, Philharmonia Orchestra, Klemperer, 7243 5 66806 2 3 EMI Classics ADD 1960/1963
       * [WGNR-027] Tannhauser, Complete Recording, Greindl, Windgassen, Waechter, Stolze, Silja, Crass, Paskuda, Chor und Orchester der Bayreuther Festspiele, Sawallisch, Austromechana CLA 10156-2
+      * [WGNR-028] Der Fliegende Holländer, Theo Adam, Anja Silja, Martti Talvela, Gerhard Unger, Ernst Kozub, Annelies Burmeister, BBC Symphony Chorus, New Philharmonia Orchestra, Warner Classics 0825646908066 (2), ADD, 2016 {P}
 Waldteufel, Emile (1837 - 1915)
       * [OFBH-003] Gaite Parisienne, Waldteufel: Waltzes, Monte Carlo Philharmonic Orchestra, Rosenthal, Boskovsky, EMI 7243 5 85066 2 4, ADD, 1976/77 {R}, 1989/2003 {M, P}
 Walton, William (1902 - 1983)

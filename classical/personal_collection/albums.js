@@ -75009,6 +75009,228 @@ window.ALBUMS = [
   "shelfName": "BTVN · Beethoven"
  },
  {
+  "id": "BTVN-142",
+  "file": "BTVN-142",
+  "shelf": "BTVN",
+  "section": "COMPOSER",
+  "title": "Symphonies Nos. 4 & 6",
+  "composers": [
+   "Ludwig van Beethoven"
+  ],
+  "performers": [
+   "Gewandhausorchester Leipzig",
+   "Kurt Masur"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Universal Classics",
+  "catalog": [
+   "B0003440-02"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2004",
+  "year": 2004,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No. 4 in B-flat Major, Op. 60",
+      "tracks": [
+       [
+        1,
+        "Adagio - Allegro Vivace"
+       ],
+       [
+        2,
+        "Adagio"
+       ],
+       [
+        3,
+        "Allegro Vivace"
+       ],
+       [
+        4,
+        "Allegro Ma Non Troppo"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No. 6 in F Major, Op. 68 \"Pastoral\"",
+      "tracks": [
+       [
+        5,
+        "Erwachen Heiterer Empfindungen Bei Der Ankunft Auf Dem Lande: Allegro Ma Non Troppo"
+       ],
+       [
+        6,
+        "Szene Em Bach: (Andante Molto Mosso)"
+       ],
+       [
+        7,
+        "Lustiges Zusammensein Der Landleute (Allegro)"
+       ],
+       [
+        8,
+        "Gewitter, Sturm (Allegro)"
+       ],
+       [
+        9,
+        "Hirtengesang. Frohe Und Dankbare Gefühle Nach Dem Sturm: Allegretto"
+       ]
+      ],
+      "range": "5–9"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Gewandhausorchester Leipzig",
+   "Kurt Masur"
+  ],
+  "tracktext": "Symphony No. 4 in B-flat Major, Op. 60 Adagio - Allegro Vivace Adagio Allegro Vivace Allegro Ma Non Troppo Symphony No. 6 in F Major, Op. 68 \"Pastoral\" Erwachen Heiterer Empfindungen Bei Der Ankunft Auf Dem Lande: Allegro Ma Non Troppo Szene Em Bach: (Andante Molto Mosso) Lustiges Zusammensein Der Landleute (Allegro) Gewitter, Sturm (Allegro) Hirtengesang. Frohe Und Dankbare Gefühle Nach Dem Sturm: Allegretto",
+  "back": false,
+  "cover": true,
+  "ocr": "Symphonies Nos. 4 & 6, Gewandhausorchester Leipzig, Kurt Masur, Universal Classics B0003440-02, DDD, 2004 {P}",
+  "raw": "Symphonies Nos. 4 & 6, Gewandhausorchester Leipzig, Kurt Masur, Universal Classics B0003440-02, DDD, 2004 {P}",
+  "lines": [
+   484
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/37794663"
+  ],
+  "country": "US",
+  "desc": "Beethoven: Symphonies Nos. 4 & 6, Gewandhausorchester Leipzig, Kurt Masur.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028947627388",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BTVN · Beethoven"
+ },
+ {
+  "id": "BTVN-143",
+  "file": "BTVN-143",
+  "shelf": "BTVN",
+  "section": "COMPOSER",
+  "title": "Symphony No.3 and No. 8",
+  "composers": [
+   "Ludwig van Beethoven"
+  ],
+  "performers": [
+   "Wiener Philharmoniker",
+   "Karl Böhm"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Universal Classics Group",
+  "catalog": [
+   "B0002174-02"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2004",
+  "year": 2004,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No. 3 In E-flat Major, Op. 55 \"Eroica\"",
+      "tracks": [
+       [
+        1,
+        "Allegro Con Brio"
+       ],
+       [
+        2,
+        "Marcia Funebre"
+       ],
+       [
+        3,
+        "Scherzo"
+       ],
+       [
+        4,
+        "Finale"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No. 8 In F Major, Op. 93",
+      "tracks": [
+       [
+        5,
+        "Allegro Vivace E Con Brio"
+       ],
+       [
+        6,
+        "Allegretto Scherzando"
+       ],
+       [
+        7,
+        "Temp Di Menuetto"
+       ],
+       [
+        8,
+        "Allegro Vivace"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Wiener Philharmoniker",
+   "Karl Böhm"
+  ],
+  "tracktext": "Symphony No. 3 In E-flat Major, Op. 55 \"Eroica\" Allegro Con Brio Marcia Funebre Scherzo Finale Symphony No. 8 In F Major, Op. 93 Allegro Vivace E Con Brio Allegretto Scherzando Temp Di Menuetto Allegro Vivace",
+  "back": false,
+  "cover": true,
+  "ocr": "Symphony No.3 and No. 8, Wiener Philharmoniker, Karl Böhm, Universal Classics Group B0002174-02, 2004 {P}",
+  "raw": "Symphony No.3 and No. 8, Wiener Philharmoniker, Karl Böhm, Universal Classics Group B0002174-02, 2004 {P}",
+  "lines": [
+   484
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/8857764"
+  ],
+  "country": "US",
+  "desc": "Beethoven: Symphony No.3 and No. 8, Wiener Philharmoniker, Karl Böhm.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028947616849",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BTVN · Beethoven"
+ },
+ {
   "id": "BERG-001",
   "file": "BERG-001",
   "shelf": "BERG",
@@ -101923,6 +102145,91 @@ window.ALBUMS = [
   "shelfName": "BRKN · Bruckner"
  },
  {
+  "id": "BRKN-027",
+  "file": "BRKN-027",
+  "shelf": "BRKN",
+  "section": "COMPOSER",
+  "title": "Symphony No. 2",
+  "composers": [
+   "Anton Bruckner"
+  ],
+  "performers": [
+   "Concertgebouworkest",
+   "Riccardo Chailly"
+  ],
+  "instruments": [],
+  "genre": "Symphony",
+  "label": "Decca",
+  "catalog": [
+   "436 154-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1994",
+  "year": 1994,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No. 2",
+      "tracks": [
+       [
+        1,
+        "Ziemlich Schnell"
+       ],
+       [
+        2,
+        "Feierlich, Etwas Bewegt"
+       ],
+       [
+        3,
+        "Scherzo: Schnell"
+       ],
+       [
+        4,
+        "Finale: Mehr Schnell"
+       ]
+      ],
+      "range": "1–4"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Concertgebouworkest",
+   "Riccardo Chailly"
+  ],
+  "tracktext": "Symphony No. 2 Ziemlich Schnell Feierlich, Etwas Bewegt Scherzo: Schnell Finale: Mehr Schnell",
+  "back": false,
+  "cover": true,
+  "ocr": "Symphony No. 2, Concertgebouworkest, Riccardo Chailly, Decca 436 154-2, DDD, 1994 {P}",
+  "raw": "Symphony No. 2, Concertgebouworkest, Riccardo Chailly, Decca 436 154-2, DDD, 1994 {P}",
+  "lines": [
+   668
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/2340994"
+  ],
+  "country": "Germany",
+  "desc": "Bruckner: Symphony No. 2, Concertgebouworkest, Riccardo Chailly.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028943615426",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BRKN · Bruckner"
+ },
+ {
   "id": "BYRD-001",
   "file": "BYRD-001",
   "shelf": "BYRD",
@@ -115071,6 +115378,162 @@ window.ALBUMS = [
   "rip": "none",
   "match": "barcode",
   "barcode": "028942136328",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "CHPN · Chopin"
+ },
+ {
+  "id": "CHPN-062",
+  "file": "CHPN-062",
+  "shelf": "CHPN",
+  "section": "COMPOSER",
+  "title": "The Chopin I Love",
+  "composers": [
+   "Frédéric Chopin"
+  ],
+  "performers": [
+   "Jean-Yves Thibaudet"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "Decca",
+  "catalog": [
+   "289 466 357-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1999",
+  "year": 1999,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Polonaise In A Flat Major, Op.53 \"Héroïque\" (La Bemol Majeur · As-Dur)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Waltz In D Flat Major Op.64 No.1 \"Minute\" (Ré Bemol Majeur \"Valse Du Petit Chien\" · Des-Dur \"Minuten-Walzer\")",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Prelude In E Minor, Op.28 No.4 (Mi Mineur · E-Moll)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Mazurka In F Minor, Op.68 No.4 (Fa Mineur · F-Moll)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Grande Valse Brillante In E Flat Major, Op.18 (Mi Bémol Majeur · Es-Dur)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Nocturne In B Flat Minor, Op.9 No.1 (Si Bémol Mineur · B-Moll)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Scherzo No.2 In B Flat Minor, Op.31 (Si Bémol Mineur · B-Moll)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Barcarolle In F Sharp Major, Op.60 (Fa Dièse Majeur · Fis-Dur)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Nocturne In E Flat Major, Op.9 No.2 (Mi Bémol Majeur · Es-Dur)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Étude In F Major, Op.25 No.3 (Fa Majeur · F-Dur)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Mazurka In B Flat Major, Op.7 No.1 (Si Bémol Majeur · B-Dur)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Ballade No.1 In G Minor, Op.23 (Sol Mineur · G-Moll)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Étude In A Flat Major, Op.25 No.1 \"Aeolian\" (La Bémol Majeur · As-Dur)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Étude In C Minor, Op.10 No.12 \"Revolutionary\" (Ut Mineur \"Révolutionnaire\" · C-Moll \"Revolutions-Etüde\")",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Prelude In D Minor, Op.28 No.24 (Ré Mineur · D-Moll)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Prelude In D Flat Major, Op.28 No.15 \"Raindrop\"* (Ré Bémol Majeur \"À Laa Goutte D'eau\" · Des-Dur \"Regentropfen-Prélude\")",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Étude In F Major, Op.25 No.3* (Fa Majeur · F-Dur)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Nocturne In C Sharp Minor, Op.Posth.* (Ut Dièse Mineur · Cis-Moll)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Prelude In D Minor, Op.28 No.24* (Ré Mineur · D-Moll)",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Jean-Yves Thibaudet"
+  ],
+  "tracktext": "Polonaise In A Flat Major, Op.53 \"Héroïque\" (La Bemol Majeur · As-Dur)  Waltz In D Flat Major Op.64 No.1 \"Minute\" (Ré Bemol Majeur \"Valse Du Petit Chien\" · Des-Dur \"Minuten-Walzer\")  Prelude In E Minor, Op.28 No.4 (Mi Mineur · E-Moll)  Mazurka In F Minor, Op.68 No.4 (Fa Mineur · F-Moll)  Grande Valse Brillante In E Flat Major, Op.18 (Mi Bémol Majeur · Es-Dur)  Nocturne In B Flat Minor, Op.9 No.1 (Si Bémol Mineur · B-Moll)  Scherzo No.2 In B Flat Minor, Op.31 (Si Bémol Mineur · B-Moll)  Barcarolle In F Sharp Major, Op.60 (Fa Dièse Majeur · Fis-Dur)  Nocturne In E Flat Major, Op.9 No.2 (Mi Bémol Majeur · Es-Dur)  Étude In F Major, Op.25 No.3 (Fa Majeur · F-Dur)  Mazurka In B Flat Major, Op.7 No.1 (Si Bémol Majeur · B-Dur)  Ballade No.1 In G Minor, Op.23 (Sol Mineur · G-Moll)  Étude In A Flat Major, Op.25 No.1 \"Aeolian\" (La Bémol Majeur · As-Dur)  Étude In C Minor, Op.10 No.12 \"Revolutionary\" (Ut Mineur \"Révolutionnaire\" · C-Moll \"Revolutions-Etüde\")  Prelude In D Minor, Op.28 No.24 (Ré Mineur · D-Moll)  Prelude In D Flat Major, Op.28 No.15 \"Raindrop\"* (Ré Bémol Majeur \"À Laa Goutte D'eau\" · Des-Dur \"Regentropfen-Prélude\")  Étude In F Major, Op.25 No.3* (Fa Majeur · F-Dur)  Nocturne In C Sharp Minor, Op.Posth.* (Ut Dièse Mineur · Cis-Moll)  Prelude In D Minor, Op.28 No.24* (Ré Mineur · D-Moll) ",
+  "back": false,
+  "cover": true,
+  "ocr": "The Chopin I Love, Jean-Yves Thibaudet, Decca 289 466 357-2, DDD, 1999 {P}",
+  "raw": "The Chopin I Love, Jean-Yves Thibaudet, Decca 289 466 357-2, DDD, 1999 {P}",
+  "lines": [
+   737
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/8656400"
+  ],
+  "country": "US",
+  "desc": "Chopin: The Chopin I Love, Jean-Yves Thibaudet.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028946635728",
   "added": {
    "on": "2026-12-28",
    "from": "Discogs",
@@ -150726,6 +151189,397 @@ window.ALBUMS = [
   "match": "text"
  },
  {
+  "id": "HNDL-036",
+  "file": "HNDL-036",
+  "shelf": "HNDL",
+  "section": "COMPOSER",
+  "title": "Concerti Grossi, Op. 6",
+  "composers": [
+   "George Frideric Handel"
+  ],
+  "performers": [
+   "The Handel & Haydn Society Of Boston",
+   "Christopher Hogwood"
+  ],
+  "instruments": [],
+  "genre": "Concerto",
+  "label": "Decca",
+  "catalog": [
+   "458 817-2"
+  ],
+  "discs": 2,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1998",
+  "year": 1998,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Concerto No. 1 In G Major",
+      "tracks": [
+       [
+        1,
+        "A Tempo Giusto"
+       ],
+       [
+        2,
+        "Allegro"
+       ],
+       [
+        3,
+        "Adagio"
+       ],
+       [
+        4,
+        "Allegro"
+       ],
+       [
+        5,
+        "Allegro"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Concerto No. 2 In F Major",
+      "tracks": [
+       [
+        6,
+        "Andante Larghetto"
+       ],
+       [
+        7,
+        "Allegro"
+       ],
+       [
+        8,
+        "Largo"
+       ],
+       [
+        9,
+        "Allegro, Ma Non Troppo"
+       ]
+      ],
+      "range": "6–9"
+     },
+     {
+      "title": "Concerto No. 3 In E Minor",
+      "tracks": [
+       [
+        10,
+        "Larghetto"
+       ],
+       [
+        11,
+        "Andante"
+       ],
+       [
+        12,
+        "Allegro"
+       ],
+       [
+        13,
+        "Polonaise"
+       ],
+       [
+        14,
+        "Allegro, Ma Non Troppo"
+       ]
+      ],
+      "range": "10–14"
+     },
+     {
+      "title": "Concerto No. 5 In D Major",
+      "tracks": [
+       [
+        15,
+        "Larghetto E Staccato"
+       ],
+       [
+        16,
+        "Allegro"
+       ],
+       [
+        17,
+        "Presto"
+       ],
+       [
+        18,
+        "Largo"
+       ],
+       [
+        19,
+        "Allegro"
+       ],
+       [
+        20,
+        "Menuet: Un Poco Larghetto"
+       ]
+      ],
+      "range": "15–20"
+     },
+     {
+      "title": "Concerto No. 6 In G Minor",
+      "tracks": [
+       [
+        21,
+        "Larghetto Affettuoso"
+       ],
+       [
+        22,
+        "A Tempo Giusto"
+       ],
+       [
+        23,
+        "Musette: Larghetto"
+       ],
+       [
+        24,
+        "Allegro"
+       ],
+       [
+        25,
+        "Allegro"
+       ]
+      ],
+      "range": "21–25"
+     },
+     {
+      "title": "Concerto No. 7 In B Flat Major",
+      "tracks": [
+       [
+        26,
+        "Largo"
+       ],
+       [
+        27,
+        "Allegro"
+       ],
+       [
+        28,
+        "Largo"
+       ],
+       [
+        29,
+        "Andante"
+       ],
+       [
+        30,
+        "Hornpipe"
+       ]
+      ],
+      "range": "26–30"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Concerto No. 4 In A Minor",
+      "tracks": [
+       [
+        1,
+        "Larghetto Affetuoso"
+       ],
+       [
+        2,
+        "Allegro"
+       ],
+       [
+        3,
+        "Largo E Piano"
+       ],
+       [
+        4,
+        "Allegro"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Concerto No. 8 In C Minor",
+      "tracks": [
+       [
+        5,
+        "Allemande"
+       ],
+       [
+        6,
+        "Grave"
+       ],
+       [
+        7,
+        "Andante Allegro"
+       ],
+       [
+        8,
+        "Adagio"
+       ],
+       [
+        9,
+        "Siciliana: Andante"
+       ],
+       [
+        10,
+        "Allegro"
+       ]
+      ],
+      "range": "5–10"
+     },
+     {
+      "title": "Concerto No. 9 In F Major",
+      "tracks": [
+       [
+        11,
+        "Lagro"
+       ],
+       [
+        12,
+        "Allegro"
+       ],
+       [
+        13,
+        "Larghetto"
+       ],
+       [
+        14,
+        "Allegro"
+       ],
+       [
+        15,
+        "Menuet"
+       ],
+       [
+        16,
+        "Gigue"
+       ]
+      ],
+      "range": "11–16"
+     },
+     {
+      "title": "Concerto No. 10 In D Minor",
+      "tracks": [
+       [
+        17,
+        "Ouverture - Allegro"
+       ],
+       [
+        18,
+        "Air: Lentement"
+       ],
+       [
+        19,
+        "Allegro"
+       ],
+       [
+        20,
+        "Allegro"
+       ],
+       [
+        21,
+        "Allegro Moderato"
+       ]
+      ],
+      "range": "17–21"
+     },
+     {
+      "title": "Concerto No. 11 In A Major",
+      "tracks": [
+       [
+        22,
+        "Andante Larghetto E Staccato"
+       ],
+       [
+        23,
+        "Allegro"
+       ],
+       [
+        24,
+        "Largo E Staccato"
+       ],
+       [
+        25,
+        "Andante"
+       ],
+       [
+        26,
+        "Allegro"
+       ]
+      ],
+      "range": "22–26"
+     },
+     {
+      "title": "Concerto No. 12 In B Minor",
+      "tracks": [
+       [
+        27,
+        "Largo"
+       ],
+       [
+        28,
+        "Allegro"
+       ],
+       [
+        29,
+        "Aria: Larghetto E Piano"
+       ],
+       [
+        30,
+        "Largo"
+       ],
+       [
+        31,
+        "Allegro"
+       ]
+      ],
+      "range": "27–31"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "The Handel & Haydn Society Of Boston",
+   "Christopher Hogwood"
+  ],
+  "tracktext": "Concerto No. 1 In G Major A Tempo Giusto Allegro Adagio Allegro Allegro Concerto No. 2 In F Major Andante Larghetto Allegro Largo Allegro, Ma Non Troppo Concerto No. 3 In E Minor Larghetto Andante Allegro Polonaise Allegro, Ma Non Troppo Concerto No. 5 In D Major Larghetto E Staccato Allegro Presto Largo Allegro Menuet: Un Poco Larghetto Concerto No. 6 In G Minor Larghetto Affettuoso A Tempo Giusto Musette: Larghetto Allegro Allegro Concerto No. 7 In B Flat Major Largo Allegro Largo Andante Hornpipe Concerto No. 4 In A Minor Larghetto Affetuoso Allegro Largo E Piano Allegro Concerto No. 8 In C Minor Allemande Grave Andante Allegro Adagio Siciliana: Andante Allegro Concerto No. 9 In F Major Lagro Allegro Larghetto Allegro Menuet Gigue Concerto No. 10 In D Minor Ouverture - Allegro Air: Lentement Allegro Allegro Allegro Moderato Concerto No. 11 In A Major Andante Larghetto E Staccato Allegro Largo E Staccato Andante Allegro Concerto No. 12 In B Minor Largo Allegro Aria: Larghetto E Piano Largo Allegro",
+  "back": true,
+  "cover": true,
+  "ocr": "Concerti Grossi, Op. 6, The Handel & Haydn Society Of Boston, Christopher Hogwood, Decca 458 817-2 (2), DDD, 1998 {P}",
+  "raw": "Concerti Grossi, Op. 6, The Handel & Haydn Society Of Boston, Christopher Hogwood, Decca 458 817-2 (2), DDD, 1998 {P}",
+  "lines": [
+   949
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/5396654"
+  ],
+  "country": "Europe",
+  "desc": "Handel: Concerti Grossi, Op. 6, The Handel & Haydn Society Of Boston, Christopher Hogwood.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028945881720",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "series": {
+   "dir": "double_decca_series",
+   "name": "Double Decca",
+   "id": "458 817-2",
+   "file": "458817-2",
+   "back": true
+  },
+  "shelfName": "HNDL · Handel"
+ },
+ {
   "id": "MHLR-047",
   "file": "MHLR-047",
   "shelf": "MHLR",
@@ -159925,6 +160779,242 @@ window.ALBUMS = [
   "shelfName": "HNDM · Hindemith",
   "match": "catno",
   "barcode": "095115921722"
+ },
+ {
+  "id": "PKFV-022",
+  "file": "PKFV-022",
+  "shelf": "PKFV",
+  "section": "COMPOSER",
+  "title": "Orchestral Works",
+  "composers": [
+   "Paul Hindemith"
+  ],
+  "performers": [
+   "San Francisco Symphony",
+   "Gewandhausorchester Leipzig",
+   "Herbert Blomstedt"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Decca",
+  "catalog": [
+   "475 264-2"
+  ],
+  "discs": 3,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2003",
+  "year": 2003,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Symphonie \"Mathis Der Maler\"",
+      "tracks": [
+       [
+        1,
+        "1. Engelskonzert"
+       ],
+       [
+        2,
+        "2. Grablegung"
+       ],
+       [
+        3,
+        "3. Versuchung Des Heiligen Antonius"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Trauermusik For Viola And Strings",
+      "tracks": [
+       [
+        4,
+        "1. Langsam –"
+       ],
+       [
+        4,
+        "2. Ruhig Bewegt –"
+       ],
+       [
+        4,
+        "3. Lebhaft –"
+       ],
+       [
+        4,
+        "4. Sehr Langsam"
+       ]
+      ],
+      "range": "4–4"
+     },
+     {
+      "title": "Symphonic Metamorphosis Of Themes By Carl Maria Von Weber",
+      "tracks": [
+       [
+        5,
+        "1. Allegro"
+       ],
+       [
+        6,
+        "2. Turandot, Scherzo: Moderato"
+       ],
+       [
+        7,
+        "3. Andantino"
+       ],
+       [
+        8,
+        "4. Marsch"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Konzertmusik Für Streichorchester Und Blechbläser",
+      "tracks": [
+       [
+        1,
+        "1. Mäßig Schnell, Mit Kraft - Sehr Breit, Aber Stets Fließend"
+       ],
+       [
+        2,
+        "2. Lebhaft - Langsam - Im Ersten Zeitmaß"
+       ]
+      ],
+      "range": "1–2"
+     },
+     {
+      "title": "Der Schwanendreher",
+      "tracks": [
+       [
+        3,
+        "1. \"Zwischen Berg Und Tiefem Tal\""
+       ],
+       [
+        4,
+        "2. \"Nun Laube, Lindlein, Laubel\""
+       ],
+       [
+        5,
+        "3. Variations: \"Seid Ihr Nicht Der Schwanendreher?\""
+       ]
+      ],
+      "range": "3–5"
+     },
+     {
+      "title": "Nobilissima Visione - Suite",
+      "tracks": [
+       [
+        6,
+        "1. Einleitung Und Rondo"
+       ],
+       [
+        7,
+        "2. Marsch Und Pastorale"
+       ],
+       [
+        8,
+        "3. Passacaglia"
+       ]
+      ],
+      "range": "6–8"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Symphonia Serena",
+      "tracks": [
+       [
+        1,
+        "1. Moderately Fast"
+       ],
+       [
+        2,
+        "2. Geschwindmarsch By Beethoven, Paraphrase"
+       ],
+       [
+        3,
+        "3. Colloquy"
+       ],
+       [
+        4,
+        "4. Finale"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphonie \"Die Harmonie Der Welt\"",
+      "tracks": [
+       [
+        5,
+        "1. Musica Instrumentalis"
+       ],
+       [
+        6,
+        "2. Musica Humana"
+       ],
+       [
+        7,
+        "3. Musica Mundana"
+       ]
+      ],
+      "range": "5–7"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "San Francisco Symphony",
+   "Gewandhausorchester Leipzig",
+   "Herbert Blomstedt"
+  ],
+  "tracktext": "Symphonie \"Mathis Der Maler\" 1. Engelskonzert 2. Grablegung 3. Versuchung Des Heiligen Antonius Trauermusik For Viola And Strings 1. Langsam – 2. Ruhig Bewegt – 3. Lebhaft – 4. Sehr Langsam Symphonic Metamorphosis Of Themes By Carl Maria Von Weber 1. Allegro 2. Turandot, Scherzo: Moderato 3. Andantino 4. Marsch Konzertmusik Für Streichorchester Und Blechbläser 1. Mäßig Schnell, Mit Kraft - Sehr Breit, Aber Stets Fließend 2. Lebhaft - Langsam - Im Ersten Zeitmaß Der Schwanendreher 1. \"Zwischen Berg Und Tiefem Tal\" 2. \"Nun Laube, Lindlein, Laubel\" 3. Variations: \"Seid Ihr Nicht Der Schwanendreher?\" Nobilissima Visione - Suite 1. Einleitung Und Rondo 2. Marsch Und Pastorale 3. Passacaglia Symphonia Serena 1. Moderately Fast 2. Geschwindmarsch By Beethoven, Paraphrase 3. Colloquy 4. Finale Symphonie \"Die Harmonie Der Welt\" 1. Musica Instrumentalis 2. Musica Humana 3. Musica Mundana",
+  "back": true,
+  "cover": true,
+  "ocr": "Orchestral Works, San Francisco Symphony, Gewandhausorchester Leipzig, Herbert Blomstedt, Decca 475 264-2 (3), 2003 {P}",
+  "raw": "Orchestral Works, San Francisco Symphony, Gewandhausorchester Leipzig, Herbert Blomstedt, Decca 475 264-2 (3), 2003 {P}",
+  "lines": [
+   999
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/4558025"
+  ],
+  "country": "Europe",
+  "desc": "Hindemith: Orchestral Works, San Francisco Symphony, Gewandhausorchester Leipzig, Herbert Blomstedt.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028947526421",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "series": {
+   "dir": "universal_trio_series",
+   "name": "Universal Trio",
+   "id": "475 264-2",
+   "file": "475264-2",
+   "back": false
+  },
+  "shelfName": "PKFV · Prokofiev"
  },
  {
   "id": "HLST-001",
@@ -198631,6 +199721,198 @@ window.ALBUMS = [
   "rip": "none",
   "match": "barcode",
   "barcode": "077776327723",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MHLR · Mahler"
+ },
+ {
+  "id": "MHLR-103",
+  "file": "MHLR-103",
+  "shelf": "MHLR",
+  "section": "COMPOSER",
+  "title": "Symphonie No. 2 \"Resurrection\"",
+  "composers": [
+   "Gustav Mahler"
+  ],
+  "performers": [
+   "Otto Klemperer",
+   "Philharmonia Orchestra"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Angel Records",
+  "catalog": [
+   "CDM 7 69662 2"
+  ],
+  "discs": 1,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1989",
+  "year": 1989,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphonie No. 2 \"Resurrection\"",
+      "tracks": [
+       [
+        1,
+        "I: Allegro Maestoso"
+       ],
+       [
+        2,
+        "II: Andante Moderato"
+       ],
+       [
+        3,
+        "III: In Ruhig Fliessender Bewegung"
+       ],
+       [
+        4,
+        "IV: Urlicht (Sehr Feierlich Aber Schlicht)"
+       ],
+       [
+        5,
+        "V: In Tempo Des Scherzos (Wild Herausfahrend) - Langsam - Allegro Energico - Langsam"
+       ]
+      ],
+      "range": "1–5"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Otto Klemperer",
+   "Philharmonia Orchestra"
+  ],
+  "tracktext": "Symphonie No. 2 \"Resurrection\" I: Allegro Maestoso II: Andante Moderato III: In Ruhig Fliessender Bewegung IV: Urlicht (Sehr Feierlich Aber Schlicht) V: In Tempo Des Scherzos (Wild Herausfahrend) - Langsam - Allegro Energico - Langsam",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphonie No. 2 \"Resurrection\", Otto Klemperer, Philharmonia Orchestra, Angel Records CDM 7 69662 2, ADD, 1989 {P}",
+  "raw": "Symphonie No. 2 \"Resurrection\", Otto Klemperer, Philharmonia Orchestra, Angel Records CDM 7 69662 2, ADD, 1989 {P}",
+  "lines": [
+   1200
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/4469119"
+  ],
+  "country": "Germany",
+  "desc": "Mahler: Symphonie No. 2 \"Resurrection\", Otto Klemperer, Philharmonia Orchestra.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "077776966229",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MHLR · Mahler"
+ },
+ {
+  "id": "MHLR-104",
+  "file": "MHLR-104",
+  "shelf": "MHLR",
+  "section": "COMPOSER",
+  "title": "Das Lied Von Der Erde (The Song Of The Earth)",
+  "composers": [
+   "Gustav Mahler"
+  ],
+  "performers": [
+   "Christa Ludwig",
+   "Fritz Wunderlich",
+   "New Philharmonia Orchestra",
+   "Philharmonia Orchestra",
+   "Otto Klemperer"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Song",
+  "label": "Warner Classics",
+  "catalog": [
+   "0825646075980"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2015",
+  "year": 2015,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Das Lied Von Der Erde (The Song Of The Earth / Le Chant de la Terre)",
+      "tracks": [
+       [
+        1,
+        "Das Trinklied Vom Jammer Der Erde"
+       ],
+       [
+        2,
+        "Der Einsame Im Herbst"
+       ],
+       [
+        3,
+        "Von Der Jugend"
+       ],
+       [
+        4,
+        "Von Der Schönheit"
+       ],
+       [
+        5,
+        "Der Trunkene Im Frühling"
+       ],
+       [
+        6,
+        "Der Abschied"
+       ]
+      ],
+      "range": "1–6"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Christa Ludwig",
+   "Fritz Wunderlich",
+   "New Philharmonia Orchestra",
+   "Philharmonia Orchestra",
+   "Otto Klemperer"
+  ],
+  "tracktext": "Das Lied Von Der Erde (The Song Of The Earth / Le Chant de la Terre) Das Trinklied Vom Jammer Der Erde Der Einsame Im Herbst Von Der Jugend Von Der Schönheit Der Trunkene Im Frühling Der Abschied",
+  "back": true,
+  "cover": true,
+  "ocr": "Das Lied Von Der Erde (The Song Of The Earth), Christa Ludwig, Fritz Wunderlich, New Philharmonia Orchestra, Philharmonia Orchestra, Otto Klemperer, Warner Classics 0825646075980, 2015 {P}",
+  "raw": "Das Lied Von Der Erde (The Song Of The Earth), Christa Ludwig, Fritz Wunderlich, New Philharmonia Orchestra, Philharmonia Orchestra, Otto Klemperer, Warner Classics 0825646075980, 2015 {P}",
+  "lines": [
+   1200
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/8224497"
+  ],
+  "country": "Europe",
+  "desc": "Mahler: Das Lied Von Der Erde (The Song Of The Earth), Christa Ludwig, Fritz Wunderlich, New Philharmonia Orchestra.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "825646075980",
   "added": {
    "on": "2026-12-28",
    "from": "Discogs",
@@ -250539,6 +251821,129 @@ window.ALBUMS = [
   "shelfName": "PUCN · Puccini"
  },
  {
+  "id": "PUCN-015",
+  "file": "PUCN-015",
+  "shelf": "PUCN",
+  "section": "COMPOSER",
+  "title": "Madama Butterfly - Highlights",
+  "composers": [
+   "Giacomo Puccini"
+  ],
+  "performers": [
+   "Mirella Freni",
+   "Luciano Pavarotti",
+   "Christa Ludwig",
+   "Robert Kerns",
+   "Wiener Philharmoniker",
+   "Herbert von Karajan"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Opera",
+  "label": "Decca",
+  "catalog": [
+   "421 247-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1989",
+  "year": 1989,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Act One",
+      "tracks": [
+       [
+        1,
+        "\"Dovunque Al Mondo... Ah! Quanto Cielo!\""
+       ],
+       [
+        2,
+        "\"Viene La Sera\""
+       ]
+      ],
+      "range": "1–2"
+     },
+     {
+      "title": "Act Two - Part 1",
+      "tracks": [
+       [
+        3,
+        "\"Un Bel Dì\""
+       ],
+       [
+        4,
+        "\"Ah! M'ha Scordata?... Che Tua Madre\""
+       ],
+       [
+        5,
+        "\"Una Nave Da Guerra... Scouti Quella Fronda\""
+       ],
+       [
+        6,
+        "\"Humming Chorus - Summchor - Cora A Bocca Chiusa\""
+       ]
+      ],
+      "range": "3–6"
+     },
+     {
+      "title": "Act Two - Part 2",
+      "tracks": [
+       [
+        7,
+        "\"Io So Che Alle Sue Pene... Addio Fiorito Asil\""
+       ],
+       [
+        8,
+        "\"Con Onor Muore... Tu? Piccolo Iddio\""
+       ]
+      ],
+      "range": "7–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Mirella Freni",
+   "Luciano Pavarotti",
+   "Christa Ludwig",
+   "Robert Kerns",
+   "Wiener Philharmoniker",
+   "Herbert von Karajan"
+  ],
+  "tracktext": "Act One \"Dovunque Al Mondo... Ah! Quanto Cielo!\" \"Viene La Sera\" Act Two - Part 1 \"Un Bel Dì\" \"Ah! M'ha Scordata?... Che Tua Madre\" \"Una Nave Da Guerra... Scouti Quella Fronda\" \"Humming Chorus - Summchor - Cora A Bocca Chiusa\" Act Two - Part 2 \"Io So Che Alle Sue Pene... Addio Fiorito Asil\" \"Con Onor Muore... Tu? Piccolo Iddio\"",
+  "back": false,
+  "cover": true,
+  "ocr": "Madama Butterfly - Highlights, Mirella Freni, Luciano Pavarotti, Christa Ludwig, Robert Kerns, Wiener Philharmoniker, Herbert von Karajan, Decca 421 247-2, 1989 {P}",
+  "raw": "Madama Butterfly - Highlights, Mirella Freni, Luciano Pavarotti, Christa Ludwig, Robert Kerns, Wiener Philharmoniker, Herbert von Karajan, Decca 421 247-2, 1989 {P}",
+  "lines": [
+   1488
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/6946435"
+  ],
+  "country": "Europe",
+  "desc": "Puccini: Madama Butterfly - Highlights, Mirella Freni, Luciano Pavarotti, Christa Ludwig.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028942124721",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "PUCN · Puccini"
+ },
+ {
   "id": "PRCL-001",
   "file": "PRCL-001",
   "shelf": "PRCL",
@@ -263456,6 +264861,91 @@ window.ALBUMS = [
   "match": "catno"
  },
  {
+  "id": "RAVL-015",
+  "file": "RAVL-015",
+  "shelf": "RAVL",
+  "section": "COMPOSER",
+  "title": "Bolero / Rapsodie Espagnole • La Valse / Alborada Del Gracioso",
+  "composers": [
+   "Maurice Ravel"
+  ],
+  "performers": [
+   "Orchestre Symphonique de Montréal",
+   "Charles Dutoit"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Decca",
+  "catalog": [
+   "410 010-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1984",
+  "year": 1984,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Bolero",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Alborada Del Gracioso",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Rapsodie Espagnole",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "La Valse",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Orchestre Symphonique de Montréal",
+   "Charles Dutoit"
+  ],
+  "tracktext": "Bolero  Alborada Del Gracioso  Rapsodie Espagnole  La Valse ",
+  "back": true,
+  "cover": true,
+  "ocr": "Bolero / Rapsodie Espagnole • La Valse / Alborada Del Gracioso, Orchestre Symphonique de Montréal, Charles Dutoit, Decca 410 010-2, 1984 {P}",
+  "raw": "Bolero / Rapsodie Espagnole • La Valse / Alborada Del Gracioso, Orchestre Symphonique de Montréal, Charles Dutoit, Decca 410 010-2, 1984 {P}",
+  "lines": [
+   1580
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/2691495"
+  ],
+  "country": "Europe",
+  "desc": "Ravel: Bolero / Rapsodie Espagnole • La Valse / Alborada Del Gracioso, Orchestre Symphonique de Montréal, Charles Dutoit.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028941001023",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "RAVL · Ravel"
+ },
+ {
   "id": "RSPG-001",
   "file": "RSPG-001",
   "shelf": "RSPG",
@@ -266270,6 +267760,262 @@ window.ALBUMS = [
   "barcode": "828766584424"
  },
  {
+  "id": "RSSN-010",
+  "file": "RSSN-010",
+  "shelf": "RSSN",
+  "section": "COMPOSER",
+  "title": "Heroines",
+  "composers": [
+   "Gioachino Rossini"
+  ],
+  "performers": [
+   "Cecilia Bartoli",
+   "Orchestra Del Teatro La Fenice",
+   "Coro Del Teatro La Fenice",
+   "Ion Marin"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Decca",
+  "catalog": [
+   "436 075-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1992",
+  "year": 1992,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Riedi Al Soglio (Zelmira)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Ah, Non Potrian Resistere (Le Nozze Di Teti E Di Peleo)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Giusto Ciel, In Tal Periglio (Maometto II)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Tanti Affetti In Tal Momento (La Donna Del Lago)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Quant'è Grato All'Alma Mia (Elisabetta, Regina D'Inghilterra)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fellon, La Pena Avrai (Elisabetta, Regina D'Inghilterra)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Ah! Che Invan Su Questo Ciglio (Maometto II)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Serena I Vaghi Rai... Bel Raggio Lusinghier (Semiramide)",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Cecilia Bartoli",
+   "Orchestra Del Teatro La Fenice",
+   "Coro Del Teatro La Fenice",
+   "Ion Marin"
+  ],
+  "tracktext": "Riedi Al Soglio (Zelmira)  Ah, Non Potrian Resistere (Le Nozze Di Teti E Di Peleo)  Giusto Ciel, In Tal Periglio (Maometto II)  Tanti Affetti In Tal Momento (La Donna Del Lago)  Quant'è Grato All'Alma Mia (Elisabetta, Regina D'Inghilterra)  Fellon, La Pena Avrai (Elisabetta, Regina D'Inghilterra)  Ah! Che Invan Su Questo Ciglio (Maometto II)  Serena I Vaghi Rai... Bel Raggio Lusinghier (Semiramide) ",
+  "back": true,
+  "cover": true,
+  "ocr": "Heroines, Cecilia Bartoli, Orchestra Del Teatro La Fenice, Coro Del Teatro La Fenice, Ion Marin, Decca 436 075-2, DDD, 1992 {P}",
+  "raw": "Heroines, Cecilia Bartoli, Orchestra Del Teatro La Fenice, Coro Del Teatro La Fenice, Ion Marin, Decca 436 075-2, DDD, 1992 {P}",
+  "lines": [
+   1608
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/5057475"
+  ],
+  "country": "Europe",
+  "desc": "Rossini: Heroines, Cecilia Bartoli, Orchestra Del Teatro La Fenice, Coro Del Teatro La Fenice.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028943607520",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "RSSN · Rossini"
+ },
+ {
+  "id": "RSSN-011",
+  "file": "RSSN-011",
+  "shelf": "RSSN",
+  "section": "COMPOSER",
+  "title": "Overtures",
+  "composers": [
+   "Gioachino Rossini"
+  ],
+  "performers": [
+   "National Philharmonic Orchestra",
+   "Riccardo Chailly"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "London Records",
+  "catalog": [
+   "5272002"
+  ],
+  "discs": 2,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1995",
+  "year": 1995,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Guillaume Tell",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Il Signor Bruschino",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Il Viaggio A Reims",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "La Scala Di Seta",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "La Gazza Ladra",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Il Turco In Italia",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "L'italiana In Algeri",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Il Barbiere Di Siviglia",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Torvaldo E Dorliska",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "La Cambiale Di Matrimonio",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Otello",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Semiramide",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "La Siège De Corinthe",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Tancredi",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "National Philharmonic Orchestra",
+   "Riccardo Chailly"
+  ],
+  "tracktext": "Guillaume Tell  Il Signor Bruschino  Il Viaggio A Reims  La Scala Di Seta  La Gazza Ladra  Il Turco In Italia  L'italiana In Algeri  Il Barbiere Di Siviglia  Torvaldo E Dorliska  La Cambiale Di Matrimonio  Otello  Semiramide  La Siège De Corinthe  Tancredi ",
+  "back": true,
+  "cover": true,
+  "ocr": "Overtures, National Philharmonic Orchestra, Riccardo Chailly, London Records 5272002 (2), 1995 {P}",
+  "raw": "Overtures, National Philharmonic Orchestra, Riccardo Chailly, London Records 5272002 (2), 1995 {P}",
+  "lines": [
+   1608
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/13718640"
+  ],
+  "country": "US",
+  "desc": "Rossini: Overtures, National Philharmonic Orchestra, Riccardo Chailly.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "717794720020",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "series": {
+   "dir": "double_decca_series",
+   "name": "Double Decca",
+   "id": "443 850-2",
+   "file": "443850-2",
+   "back": true
+  },
+  "shelfName": "RSSN · Rossini"
+ },
+ {
   "id": "RBBR-001",
   "file": "RBBR-001",
   "shelf": "RBBR",
@@ -268605,6 +270351,178 @@ window.ALBUMS = [
   "shelfName": "STSN · Saint-Saëns"
  },
  {
+  "id": "STSN-015",
+  "file": "STSN-015",
+  "shelf": "STSN",
+  "section": "COMPOSER",
+  "title": "Les 5 Symphonies · The 5 Symphonies · Die 5 Sinfonien",
+  "composers": [
+   "Camille Saint-Saëns"
+  ],
+  "performers": [
+   "Orchestre National De L'ORTF",
+   "Jean Martinon"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Angel Records",
+  "catalog": [
+   "CZS 7 62643 2"
+  ],
+  "discs": 2,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1989",
+  "year": 1989,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Symphonie En La Majeur",
+      "tracks": [
+       [
+        1,
+        "I. Poco Adagio - Allegro Vivace"
+       ],
+       [
+        2,
+        "II. Andantino"
+       ],
+       [
+        3,
+        "III. Scherzo Vivace"
+       ],
+       [
+        4,
+        "IV. Finale: Allegro Molto - Presto"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphonie No 1 En Mi Bémol Majeur, Op. 2",
+      "tracks": [
+       [
+        5,
+        "I. Adagio - Allegro"
+       ],
+       [
+        6,
+        "II. Marche - Scherzo: Allegretto Scherzando"
+       ],
+       [
+        7,
+        "III. Adagio"
+       ],
+       [
+        8,
+        "IV. Finale: Allegro Maestoso"
+       ]
+      ],
+      "range": "5–8"
+     },
+     {
+      "title": "Symphonie No 2 En La Mineur, Op. 55",
+      "tracks": [
+       [
+        9,
+        "I. Allegro Marcato - Allegro Appassionato"
+       ],
+       [
+        10,
+        "II. Adagio"
+       ],
+       [
+        11,
+        "III. Scherzo: Presto"
+       ],
+       [
+        12,
+        "IV. Prestissimo"
+       ]
+      ],
+      "range": "9–12"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Symphonie En Fa Majeur \"Urbs Roma\"",
+      "tracks": [
+       [
+        1,
+        "I. Largo - Allegro"
+       ],
+       [
+        2,
+        "II. Molto Vivace"
+       ],
+       [
+        3,
+        "III. Moderato Assai Serioso"
+       ],
+       [
+        4,
+        "IV. Poco Allegretto - Andante Con Moto"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphonie No 3 En Ut Mineur \"Avec Orgue\", Op. 78",
+      "tracks": [
+       [
+        5,
+        "I. Adagio - Allegro Maestoso - Poco Adagio"
+       ],
+       [
+        6,
+        "II. Allegro Moderato - Presto - Maestoso - Più Allegro"
+       ]
+      ],
+      "range": "5–6"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Orchestre National De L'ORTF",
+   "Jean Martinon"
+  ],
+  "tracktext": "Symphonie En La Majeur I. Poco Adagio - Allegro Vivace II. Andantino III. Scherzo Vivace IV. Finale: Allegro Molto - Presto Symphonie No 1 En Mi Bémol Majeur, Op. 2 I. Adagio - Allegro II. Marche - Scherzo: Allegretto Scherzando III. Adagio IV. Finale: Allegro Maestoso Symphonie No 2 En La Mineur, Op. 55 I. Allegro Marcato - Allegro Appassionato II. Adagio III. Scherzo: Presto IV. Prestissimo Symphonie En Fa Majeur \"Urbs Roma\" I. Largo - Allegro II. Molto Vivace III. Moderato Assai Serioso IV. Poco Allegretto - Andante Con Moto Symphonie No 3 En Ut Mineur \"Avec Orgue\", Op. 78 I. Adagio - Allegro Maestoso - Poco Adagio II. Allegro Moderato - Presto - Maestoso - Più Allegro",
+  "back": true,
+  "cover": true,
+  "ocr": "Les 5 Symphonies · The 5 Symphonies · Die 5 Sinfonien, Orchestre National De L'ORTF, Jean Martinon, Angel Records CZS 7 62643 2 (2), ADD, 1989 {P}",
+  "raw": "Les 5 Symphonies · The 5 Symphonies · Die 5 Sinfonien, Orchestre National De L'ORTF, Jean Martinon, Angel Records CZS 7 62643 2 (2), ADD, 1989 {P}",
+  "lines": [
+   1627
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/11679850"
+  ],
+  "country": "Europe",
+  "desc": "Saint-Saëns: Les 5 Symphonies · The 5 Symphonies · Die 5 Sinfonien, Orchestre National De L'ORTF, Jean Martinon.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "077776264325",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "STSN · Saint-Saëns"
+ },
+ {
   "id": "WNSK-001",
   "file": "WNSK-001",
   "shelf": "WNSK",
@@ -270618,6 +272536,814 @@ window.ALBUMS = [
   "shelfName": "SATI · Satie",
   "match": "catno",
   "barcode": "4988009153636"
+ },
+ {
+  "id": "SATI-010",
+  "file": "SATI-010",
+  "shelf": "SATI",
+  "section": "COMPOSER",
+  "title": "Piano Music Vol. 4, Musiques Intimes Et Secrètes",
+  "composers": [
+   "Erik Satie"
+  ],
+  "performers": [
+   "Steffen Schleiermacher"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Instrumental",
+  "label": "MDG",
+  "catalog": [
+   "MDG 613 1066-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2003",
+  "year": 2003,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Vexations (Cont.)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Carnet D'esquisses Et De Croquis",
+      "tracks": [
+       [
+        2,
+        "Air"
+       ],
+       [
+        3,
+        "Essais"
+       ],
+       [
+        4,
+        "Harmonies 1"
+       ],
+       [
+        5,
+        "Notes"
+       ],
+       [
+        6,
+        "Notes. Mouvement De Polka"
+       ],
+       [
+        7,
+        "Le Prisonnier Maussade"
+       ],
+       [
+        8,
+        "Esquisses. «Le Grand Singe»"
+       ],
+       [
+        9,
+        "Exercises. Choral"
+       ],
+       [
+        10,
+        "Notes"
+       ],
+       [
+        11,
+        "Harmonies 2"
+       ],
+       [
+        12,
+        "Songerie Vers „Jack” Près Des «Airs À Faire Fuir»"
+       ],
+       [
+        13,
+        "Bribes."
+       ],
+       [
+        14,
+        "Choral"
+       ],
+       [
+        15,
+        "Exercises. Doucement Modéré Sans Lenteur"
+       ],
+       [
+        16,
+        "Exercises. Modérément"
+       ],
+       [
+        17,
+        "Exercises. Soigneusement Modéré"
+       ],
+       [
+        18,
+        "Exercises. Allegretto"
+       ],
+       [
+        19,
+        "Petit Prélude De «La Mort De Monsieur Mouche»"
+       ],
+       [
+        20,
+        "Gambades"
+       ],
+       [
+        21,
+        "Essais. Arrière-propos"
+       ],
+       [
+        22,
+        "Petite Danse"
+       ],
+       [
+        23,
+        "Harmonies 3"
+       ]
+      ],
+      "range": "2–23"
+     },
+     {
+      "title": "-",
+      "tracks": [
+       [
+        24,
+        "Vexations (Cont.)"
+       ]
+      ],
+      "range": "24"
+     },
+     {
+      "title": "Six Pièces",
+      "tracks": [
+       [
+        25,
+        "Désespoir Agréable"
+       ],
+       [
+        26,
+        "Effronterie"
+       ],
+       [
+        27,
+        "Poésie"
+       ],
+       [
+        28,
+        "Prélude Canin"
+       ],
+       [
+        29,
+        "Profondeur"
+       ],
+       [
+        30,
+        "Songe Creux"
+       ]
+      ],
+      "range": "25–30"
+     },
+     {
+      "title": "-",
+      "tracks": [
+       [
+        31,
+        "Vexations (Cont.)"
+       ]
+      ],
+      "range": "31"
+     },
+     {
+      "title": "Musiques Intimes Et Secrètes",
+      "tracks": [
+       [
+        32,
+        "Nostalgie"
+       ],
+       [
+        33,
+        "Froide Songerie"
+       ],
+       [
+        34,
+        "Fâcheux Exemple"
+       ]
+      ],
+      "range": "32–34"
+     },
+     {
+      "title": "-",
+      "tracks": [
+       [
+        35,
+        "Vexations (Cont.)"
+       ]
+      ],
+      "range": "35"
+     },
+     {
+      "title": "Le Piège De Méduse",
+      "tracks": [
+       [
+        36,
+        "Quadrille"
+       ],
+       [
+        37,
+        "Valse"
+       ],
+       [
+        38,
+        "Pas Vite"
+       ],
+       [
+        39,
+        "Mazurka"
+       ],
+       [
+        40,
+        "Un Peu Vif"
+       ],
+       [
+        41,
+        "Polka"
+       ],
+       [
+        42,
+        "Quadrille"
+       ]
+      ],
+      "range": "36–42"
+     },
+     {
+      "title": "-",
+      "tracks": [
+       [
+        43,
+        "Vexations (Cont.)"
+       ]
+      ],
+      "range": "43"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Steffen Schleiermacher"
+  ],
+  "tracktext": "Vexations (Cont.)  Carnet D'esquisses Et De Croquis Air Essais Harmonies 1 Notes Notes. Mouvement De Polka Le Prisonnier Maussade Esquisses. «Le Grand Singe» Exercises. Choral Notes Harmonies 2 Songerie Vers „Jack” Près Des «Airs À Faire Fuir» Bribes. Choral Exercises. Doucement Modéré Sans Lenteur Exercises. Modérément Exercises. Soigneusement Modéré Exercises. Allegretto Petit Prélude De «La Mort De Monsieur Mouche» Gambades Essais. Arrière-propos Petite Danse Harmonies 3 - Vexations (Cont.) Six Pièces Désespoir Agréable Effronterie Poésie Prélude Canin Profondeur Songe Creux - Vexations (Cont.) Musiques Intimes Et Secrètes Nostalgie Froide Songerie Fâcheux Exemple - Vexations (Cont.) Le Piège De Méduse Quadrille Valse Pas Vite Mazurka Un Peu Vif Polka Quadrille - Vexations (Cont.)",
+  "back": false,
+  "cover": true,
+  "ocr": "Piano Music Vol. 4, Musiques Intimes Et Secrètes, Steffen Schleiermacher, MDG MDG 613 1066-2, 2003 {P}",
+  "raw": "Piano Music Vol. 4, Musiques Intimes Et Secrètes, Steffen Schleiermacher, MDG MDG 613 1066-2, 2003 {P}",
+  "lines": [
+   1643
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/2300102"
+  ],
+  "country": "Germany",
+  "desc": "Satie: Piano Music Vol. 4, Musiques Intimes Et Secrètes, Steffen Schleiermacher.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "760623106625",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SATI · Satie"
+ },
+ {
+  "id": "SATI-011",
+  "file": "SATI-011",
+  "shelf": "SATI",
+  "section": "COMPOSER",
+  "title": "Piano Music Vol. 2, Sonneries De La Rose+Croix",
+  "composers": [
+   "Erik Satie"
+  ],
+  "performers": [
+   "Steffen Schleiermacher"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Instrumental",
+  "label": "Musikproduktion Dabringhaus Und Grimm",
+  "catalog": [
+   "MDG 613 1064-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2002",
+  "year": 2002,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "1ère Ogive - À J. P. Contamine De Latour",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "2ème Ogive - À Charles Levadé",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "3ème Ogive - À Madame Clément Le Breton",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "4ème Ogive - À Conrad Satie",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Première Pensée Rose Croix",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Air De L'Ordre",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Air Du Grand Maître - Le Sar Joséphin Péladan",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Air Du Grand Prieur - Le Comte Antoine De La Rochefoucauld",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Prière",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fête Donnée Par Des Chevaliers Normands En L'Honneur D'Une Jeune Demoiselle (Xle Siecle)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Prélude D'Eginhard",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "1er Prélude Du Nazaréen",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "2e Prélude Du Nazaréen",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "A L'Occasion D'Une Grande Peine",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Dans Laquelle Les Pères De La Très Veritable Et Très Sainte Église Sont Invequés",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "En Faveur D'Un Malheureux",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "A Propos De Saint Bernard Et De Sainte Lucie",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Pour Les Pauvres Trépassés",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Ou Il Est Question Du Pardon Des Injures Reçues",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Par Pitié Pour Les Ivrognes, Honteux, Débauchés, Imparfaits, Desagreables, Et Faussaires En Tous Genres",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "En Le Haut Honneur Du Vénéré Saint Michel, Le Gracieux Archange",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Après Avoir Obtenu La Remise De Ses Fautes",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Drame Ésotérique De Jules Bois Je Me Dédie Cette Oeuvre. E.S.",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Steffen Schleiermacher"
+  ],
+  "tracktext": "1ère Ogive - À J. P. Contamine De Latour  2ème Ogive - À Charles Levadé  3ème Ogive - À Madame Clément Le Breton  4ème Ogive - À Conrad Satie  Première Pensée Rose Croix  Air De L'Ordre  Air Du Grand Maître - Le Sar Joséphin Péladan  Air Du Grand Prieur - Le Comte Antoine De La Rochefoucauld  Prière  Fête Donnée Par Des Chevaliers Normands En L'Honneur D'Une Jeune Demoiselle (Xle Siecle)  Prélude D'Eginhard  1er Prélude Du Nazaréen  2e Prélude Du Nazaréen  A L'Occasion D'Une Grande Peine  Dans Laquelle Les Pères De La Très Veritable Et Très Sainte Église Sont Invequés  En Faveur D'Un Malheureux  A Propos De Saint Bernard Et De Sainte Lucie  Pour Les Pauvres Trépassés  Ou Il Est Question Du Pardon Des Injures Reçues  Par Pitié Pour Les Ivrognes, Honteux, Débauchés, Imparfaits, Desagreables, Et Faussaires En Tous Genres  En Le Haut Honneur Du Vénéré Saint Michel, Le Gracieux Archange  Après Avoir Obtenu La Remise De Ses Fautes  Drame Ésotérique De Jules Bois Je Me Dédie Cette Oeuvre. E.S. ",
+  "back": false,
+  "cover": true,
+  "ocr": "Piano Music Vol. 2, Sonneries De La Rose+Croix, Steffen Schleiermacher, Musikproduktion Dabringhaus Und Grimm MDG 613 1064-2, 2002 {P}",
+  "raw": "Piano Music Vol. 2, Sonneries De La Rose+Croix, Steffen Schleiermacher, Musikproduktion Dabringhaus Und Grimm MDG 613 1064-2, 2002 {P}",
+  "lines": [
+   1643
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/4239619"
+  ],
+  "country": "Germany",
+  "desc": "Satie: Piano Music Vol. 2, Sonneries De La Rose+Croix, Steffen Schleiermacher.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "760623106427",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SATI · Satie"
+ },
+ {
+  "id": "SATI-012",
+  "file": "SATI-012",
+  "shelf": "SATI",
+  "section": "COMPOSER",
+  "title": "Piano Music Vol. 1, Le Fils Des Etoiles",
+  "composers": [
+   "Erik Satie"
+  ],
+  "performers": [
+   "Steffen Schleiermacher"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Instrumental",
+  "label": "MDG",
+  "catalog": [
+   "MDG 613 1063-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2001",
+  "year": 2001,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Le Fils Des Etoiles",
+      "tracks": [
+       [
+        1,
+        "Prelude Du 1er Acte - La Vocation, Theme Decoratif: La Nuit De Kaldee"
+       ],
+       [
+        2,
+        "1er Acte - La Vocation"
+       ],
+       [
+        3,
+        "Prelude Du 2e Acte - L'Initiation, Theme Decoratif: La Salle Basse Du Grande Temple"
+       ],
+       [
+        4,
+        "2e Acte - L'Initation"
+       ],
+       [
+        5,
+        "Prelude Du 3e Acte - L'Incantation, Theme Decoratif: La Terrasse Du Palais Du Patesi GOUDEA"
+       ],
+       [
+        6,
+        "3e Acte - L'Incantation"
+       ]
+      ],
+      "range": "1–6"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Steffen Schleiermacher"
+  ],
+  "tracktext": "Le Fils Des Etoiles Prelude Du 1er Acte - La Vocation, Theme Decoratif: La Nuit De Kaldee 1er Acte - La Vocation Prelude Du 2e Acte - L'Initiation, Theme Decoratif: La Salle Basse Du Grande Temple 2e Acte - L'Initation Prelude Du 3e Acte - L'Incantation, Theme Decoratif: La Terrasse Du Palais Du Patesi GOUDEA 3e Acte - L'Incantation",
+  "back": true,
+  "cover": true,
+  "ocr": "Piano Music Vol. 1, Le Fils Des Etoiles, Steffen Schleiermacher, MDG MDG 613 1063-2, DDD, 2001 {P}",
+  "raw": "Piano Music Vol. 1, Le Fils Des Etoiles, Steffen Schleiermacher, MDG MDG 613 1063-2, DDD, 2001 {P}",
+  "lines": [
+   1643
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/1378952"
+  ],
+  "country": "Germany",
+  "desc": "Satie: Piano Music Vol. 1, Le Fils Des Etoiles, Steffen Schleiermacher.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "760623106328",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SATI · Satie"
+ },
+ {
+  "id": "SATI-013",
+  "file": "SATI-013",
+  "shelf": "SATI",
+  "section": "COMPOSER",
+  "title": "Piano Music, Vol. 6",
+  "composers": [
+   "Erik Satie"
+  ],
+  "performers": [
+   "Steffen Schleiermacher"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Instrumental",
+  "label": "MDG",
+  "catalog": [
+   "613 2124-2."
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2019",
+  "year": 2019,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Cinq Grimaces Pour \"Le Songe D'Une Nuit D'Eté",
+      "tracks": [
+       [
+        1,
+        "No.1, Préambule"
+       ],
+       [
+        2,
+        "No.2, Coquecigrue"
+       ],
+       [
+        3,
+        "No.3, Chasse"
+       ],
+       [
+        4,
+        "No.4, Fanfaronnade"
+       ],
+       [
+        5,
+        "No.5, Pour Sortir"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Parade",
+      "tracks": [
+       [
+        6,
+        "No.1, Choral"
+       ],
+       [
+        7,
+        "No. 2, Prélude du Rideau Rouge, Prestigitateur Chinois"
+       ],
+       [
+        8,
+        "No. 3, Petite Fille Américaine"
+       ],
+       [
+        9,
+        "No. 4, Rag-time Du Paquebot"
+       ],
+       [
+        10,
+        "No. 5, Acrobates"
+       ],
+       [
+        11,
+        "No. 6, Final"
+       ]
+      ],
+      "range": "6–11"
+     },
+     {
+      "title": "Divertissement (La Statue Retrouvée)",
+      "tracks": [
+       [
+        12,
+        "Divertissement (La Statue Retrouvée)"
+       ]
+      ],
+      "range": "12"
+     },
+     {
+      "title": "Uspud - Ballet Chrétien En Trois Actes",
+      "tracks": [
+       [
+        13,
+        "Acte Premier: Une Plage Déserte"
+       ],
+       [
+        14,
+        "Deuxième Acte: La Maison D'Uspud"
+       ],
+       [
+        15,
+        "Troisième Acte: Le Sommet D'Une Montagne"
+       ]
+      ],
+      "range": "13–15"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Steffen Schleiermacher"
+  ],
+  "tracktext": "Cinq Grimaces Pour \"Le Songe D'Une Nuit D'Eté No.1, Préambule No.2, Coquecigrue No.3, Chasse No.4, Fanfaronnade No.5, Pour Sortir Parade No.1, Choral No. 2, Prélude du Rideau Rouge, Prestigitateur Chinois No. 3, Petite Fille Américaine No. 4, Rag-time Du Paquebot No. 5, Acrobates No. 6, Final Divertissement (La Statue Retrouvée) Divertissement (La Statue Retrouvée) Uspud - Ballet Chrétien En Trois Actes Acte Premier: Une Plage Déserte Deuxième Acte: La Maison D'Uspud Troisième Acte: Le Sommet D'Une Montagne",
+  "back": false,
+  "cover": true,
+  "ocr": "Piano Music, Vol. 6, Steffen Schleiermacher, MDG 613 2124-2., 2019 {P}",
+  "raw": "Piano Music, Vol. 6, Steffen Schleiermacher, MDG 613 2124-2., 2019 {P}",
+  "lines": [
+   1643
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/16039725"
+  ],
+  "country": "Germany",
+  "desc": "Satie: Piano Music, Vol. 6, Steffen Schleiermacher.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "760623212425",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SATI · Satie"
+ },
+ {
+  "id": "SATI-014",
+  "file": "SATI-014",
+  "shelf": "SATI",
+  "section": "COMPOSER",
+  "title": "Satie: Piano Works, Vol. 5",
+  "composers": [
+   "Erik Satie"
+  ],
+  "performers": [
+   "Steffen Schleiermacher"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Instrumental",
+  "label": "",
+  "catalog": [],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1999",
+  "year": 1999,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [],
+  "credits": [
+   "Steffen Schleiermacher"
+  ],
+  "tracktext": "",
+  "back": false,
+  "cover": true,
+  "ocr": "Satie: Piano Works, Vol. 5, Steffen Schleiermacher, 1999 {P}",
+  "raw": "Satie: Piano Works, Vol. 5, Steffen Schleiermacher, 1999 {P}",
+  "lines": [
+   1643
+  ],
+  "discogs": [],
+  "country": "",
+  "desc": "Satie: Satie: Piano Works, Vol. 5, Steffen Schleiermacher.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "760623106724",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Apple Music",
+   "n": 1
+  },
+  "shelfName": "SATI · Satie"
+ },
+ {
+  "id": "SATI-015",
+  "file": "SATI-015",
+  "shelf": "SATI",
+  "section": "COMPOSER",
+  "title": "Satie: Piano Works, Vol. 3",
+  "composers": [
+   "Erik Satie"
+  ],
+  "performers": [
+   "Steffen Schleiermacher"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Instrumental",
+  "label": "",
+  "catalog": [],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1999",
+  "year": 1999,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [],
+  "credits": [
+   "Steffen Schleiermacher"
+  ],
+  "tracktext": "",
+  "back": false,
+  "cover": true,
+  "ocr": "Satie: Piano Works, Vol. 3, Steffen Schleiermacher, 1999 {P}",
+  "raw": "Satie: Piano Works, Vol. 3, Steffen Schleiermacher, 1999 {P}",
+  "lines": [
+   1643
+  ],
+  "discogs": [],
+  "country": "",
+  "desc": "Satie: Satie: Piano Works, Vol. 3, Steffen Schleiermacher.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "760623106526",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Apple Music",
+   "n": 1
+  },
+  "shelfName": "SATI · Satie"
  },
  {
   "id": "SCLT-001",
@@ -287183,6 +289909,348 @@ window.ALBUMS = [
   "barcode": "724356777125"
  },
  {
+  "id": "SCHM-018",
+  "file": "SCHM-018",
+  "shelf": "SCHM",
+  "section": "COMPOSER",
+  "title": "Symphonies 1-4",
+  "composers": [
+   "Robert Schumann"
+  ],
+  "performers": [
+   "Tonhalle-Orchester Zürich",
+   "David Zinman"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Arte Nova Classics",
+  "catalog": [
+   "82876 57743 2"
+  ],
+  "discs": 2,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2004",
+  "year": 2004,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Symphony No.1 In B Flat Major Op. 38",
+      "tracks": [
+       [
+        1,
+        "Andante Un Poco Maestoso"
+       ],
+       [
+        2,
+        "Larghetto"
+       ],
+       [
+        3,
+        "Scherzo. Molto Vivace"
+       ],
+       [
+        4,
+        "Allegro Animato E Grazioso"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No.2 In C Minor Op. 61",
+      "tracks": [
+       [
+        5,
+        "Sostenuto Assai"
+       ],
+       [
+        6,
+        "Scherzo. Allegro Vivace"
+       ],
+       [
+        7,
+        "Adagio Espressivo"
+       ],
+       [
+        8,
+        "Allegro Molto Vivace"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Symphony No. 3 In E Flat \"Rheinische\" Op.97",
+      "tracks": [
+       [
+        1,
+        "Lebhaft"
+       ],
+       [
+        2,
+        "Scherzo. Sehr Mäßig"
+       ],
+       [
+        3,
+        "Nicht Schnell"
+       ],
+       [
+        4,
+        "Feierlich"
+       ],
+       [
+        5,
+        "Finale. Lebhaft"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Symphony No. 4 In D Minor Op.120",
+      "tracks": [
+       [
+        6,
+        "Ziemlich Langsam"
+       ],
+       [
+        7,
+        "Romanze. Ziemlich Langsam"
+       ],
+       [
+        8,
+        "Scherzo. Lebhaft"
+       ],
+       [
+        9,
+        "Langsam - Finale. Lebhaft"
+       ]
+      ],
+      "range": "6–9"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Tonhalle-Orchester Zürich",
+   "David Zinman"
+  ],
+  "tracktext": "Symphony No.1 In B Flat Major Op. 38 Andante Un Poco Maestoso Larghetto Scherzo. Molto Vivace Allegro Animato E Grazioso Symphony No.2 In C Minor Op. 61 Sostenuto Assai Scherzo. Allegro Vivace Adagio Espressivo Allegro Molto Vivace Symphony No. 3 In E Flat \"Rheinische\" Op.97 Lebhaft Scherzo. Sehr Mäßig Nicht Schnell Feierlich Finale. Lebhaft Symphony No. 4 In D Minor Op.120 Ziemlich Langsam Romanze. Ziemlich Langsam Scherzo. Lebhaft Langsam - Finale. Lebhaft",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphonies 1-4, Tonhalle-Orchester Zürich, David Zinman, Arte Nova Classics 82876 57743 2 (2), DDD, 2004 {P}",
+  "raw": "Symphonies 1-4, Tonhalle-Orchester Zürich, David Zinman, Arte Nova Classics 82876 57743 2 (2), DDD, 2004 {P}",
+  "lines": [
+   1751
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/8306644"
+  ],
+  "country": "Europe",
+  "desc": "Schumann: Symphonies 1-4, Tonhalle-Orchester Zürich, David Zinman.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "828765774321",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SCHM · Schumann"
+ },
+ {
+  "id": "SCHM-019",
+  "file": "SCHM-019",
+  "shelf": "SCHM",
+  "section": "COMPOSER",
+  "title": "Symphonien 1 – 4",
+  "composers": [
+   "Robert Schumann"
+  ],
+  "performers": [
+   "Staatskapelle Dresden",
+   "Wolfgang Sawallisch"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "EMI Classics",
+  "catalog": [
+   "CMS 7 64815 2 4"
+  ],
+  "discs": 2,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1993",
+  "year": 1993,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Symphony No. 1 In B Flat, Op. 38 ‘Spring’",
+      "tracks": [
+       [
+        1,
+        "I: Andante Un Poco Maestoso – Allegro Molto Vivace"
+       ],
+       [
+        2,
+        "II: Larghetto –"
+       ],
+       [
+        3,
+        "III: Scherzo (Molto Vivace) And Trios I & II"
+       ],
+       [
+        4,
+        "IV: Allegro Animato E Grazioso"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No. 4 In D Minor, Op. 120",
+      "tracks": [
+       [
+        5,
+        "I: Ziemlich Langsam – Lebhaft –"
+       ],
+       [
+        6,
+        "II: Romanze (Ziemlich Langsam) –"
+       ],
+       [
+        7,
+        "III: Scherzo (Lebhaft) & Trio –"
+       ],
+       [
+        8,
+        "IV: Langsam – Lebhaft – Schneller – Presto"
+       ]
+      ],
+      "range": "5–8"
+     },
+     {
+      "title": "Overture, Scherzo And Finale, Op. 52",
+      "tracks": [
+       [
+        9,
+        "Overture (Andante Con Moto – Allegro)"
+       ],
+       [
+        10,
+        "Scherzo (Vivo) & Trio"
+       ],
+       [
+        11,
+        "Finale (Allegro Molto Vivace)"
+       ]
+      ],
+      "range": "9–11"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Symphony No. 2 In C, Op. 61",
+      "tracks": [
+       [
+        1,
+        "I: Sostenuto Assai – Allegro Ma Non Troppo"
+       ],
+       [
+        2,
+        "II: Scherzo (Allegro Vivace) And Trios I & II"
+       ],
+       [
+        3,
+        "III: Adagio Espressivo"
+       ],
+       [
+        4,
+        "IV: Allegro Molto Vivace"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No. 3 In E Flat, Op. 97 ‘Rhenish’",
+      "tracks": [
+       [
+        5,
+        "I: Lebhaft"
+       ],
+       [
+        6,
+        "II: Scherzo (Sehr Mäßig)"
+       ],
+       [
+        7,
+        "III: Nicht Schnell"
+       ],
+       [
+        8,
+        "IV: Feierlich"
+       ],
+       [
+        9,
+        "V: Lebhaft"
+       ]
+      ],
+      "range": "5–9"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Staatskapelle Dresden",
+   "Wolfgang Sawallisch"
+  ],
+  "tracktext": "Symphony No. 1 In B Flat, Op. 38 ‘Spring’ I: Andante Un Poco Maestoso – Allegro Molto Vivace II: Larghetto – III: Scherzo (Molto Vivace) And Trios I & II IV: Allegro Animato E Grazioso Symphony No. 4 In D Minor, Op. 120 I: Ziemlich Langsam – Lebhaft – II: Romanze (Ziemlich Langsam) – III: Scherzo (Lebhaft) & Trio – IV: Langsam – Lebhaft – Schneller – Presto Overture, Scherzo And Finale, Op. 52 Overture (Andante Con Moto – Allegro) Scherzo (Vivo) & Trio Finale (Allegro Molto Vivace) Symphony No. 2 In C, Op. 61 I: Sostenuto Assai – Allegro Ma Non Troppo II: Scherzo (Allegro Vivace) And Trios I & II III: Adagio Espressivo IV: Allegro Molto Vivace Symphony No. 3 In E Flat, Op. 97 ‘Rhenish’ I: Lebhaft II: Scherzo (Sehr Mäßig) III: Nicht Schnell IV: Feierlich V: Lebhaft",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphonien 1 – 4, Staatskapelle Dresden, Wolfgang Sawallisch, EMI Classics CMS 7 64815 2 4 (2), ADD, 1993 {P}",
+  "raw": "Symphonien 1 – 4, Staatskapelle Dresden, Wolfgang Sawallisch, EMI Classics CMS 7 64815 2 4 (2), ADD, 1993 {P}",
+  "lines": [
+   1751
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/20922622"
+  ],
+  "country": "Europe",
+  "desc": "Schumann: Symphonien 1 – 4, Staatskapelle Dresden, Wolfgang Sawallisch.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "077776481524",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SCHM · Schumann"
+ },
+ {
   "id": "SCRB-001",
   "file": "SCRB-001",
   "shelf": "SCRB",
@@ -299016,6 +302084,109 @@ window.ALBUMS = [
   "shelfName": "SBLS · Sibelius"
  },
  {
+  "id": "SBLS-017",
+  "file": "SBLS-017",
+  "shelf": "SBLS",
+  "section": "COMPOSER",
+  "title": "Symphonies 4 & 5",
+  "composers": [
+   "Jean Sibelius"
+  ],
+  "performers": [
+   "San Francisco Symphony",
+   "Herbert Blomstedt"
+  ],
+  "instruments": [],
+  "genre": "Symphony",
+  "label": "Decca",
+  "catalog": [
+   "425 858-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1991",
+  "year": 1991,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No. 4 In A Minor Op. 63",
+      "tracks": [
+       [
+        1,
+        "I Tempo Molto Moderato, Quasi Adagio"
+       ],
+       [
+        2,
+        "II Allegro Molto Vivace"
+       ],
+       [
+        3,
+        "IlI Il Tempo Largo"
+       ],
+       [
+        4,
+        "IV Allegro"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No. 5 In E Flat Major Op. 82",
+      "tracks": [
+       [
+        5,
+        "I Tempo Molto Moderato - Allegro Moderato"
+       ],
+       [
+        6,
+        "II Andante Mosso, Quasi Allegretto"
+       ],
+       [
+        7,
+        "III Allegro Molto"
+       ]
+      ],
+      "range": "5–7"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "San Francisco Symphony",
+   "Herbert Blomstedt"
+  ],
+  "tracktext": "Symphony No. 4 In A Minor Op. 63 I Tempo Molto Moderato, Quasi Adagio II Allegro Molto Vivace IlI Il Tempo Largo IV Allegro Symphony No. 5 In E Flat Major Op. 82 I Tempo Molto Moderato - Allegro Moderato II Andante Mosso, Quasi Allegretto III Allegro Molto",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphonies 4 & 5, San Francisco Symphony, Herbert Blomstedt, Decca 425 858-2, DDD, 1991 {P}",
+  "raw": "Symphonies 4 & 5, San Francisco Symphony, Herbert Blomstedt, Decca 425 858-2, DDD, 1991 {P}",
+  "lines": [
+   1804
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/5587459"
+  ],
+  "country": "Europe",
+  "desc": "Sibelius: Symphonies 4 & 5, San Francisco Symphony, Herbert Blomstedt.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028942585829",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SBLS · Sibelius"
+ },
+ {
   "id": "SMTN-001",
   "file": "SMTN-001",
   "shelf": "SMTN",
@@ -299103,6 +302274,114 @@ window.ALBUMS = [
   "rip": "none",
   "shelfName": "SMTN · Smetana",
   "match": "catno"
+ },
+ {
+  "id": "SMTN-002",
+  "file": "SMTN-002",
+  "shelf": "SMTN",
+  "section": "COMPOSER",
+  "title": "String Quartet No.1 \"From My Life\" / String Quartet No.2",
+  "composers": [
+   "Bedřich Smetana",
+   "Alexander Borodin"
+  ],
+  "performers": [
+   "Takács Quartet"
+  ],
+  "instruments": [
+   "String quartet"
+  ],
+  "genre": "Chamber",
+  "label": "Decca",
+  "catalog": [
+   "452 239-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1996",
+  "year": 1996,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "String Quartet No. 1 In E Minor \"Z Mého Života\"",
+      "tracks": [
+       [
+        1,
+        "I Allegro Vivo Apassionato"
+       ],
+       [
+        2,
+        "II Allegro Moderato À La Polka"
+       ],
+       [
+        3,
+        "III Largo Sostenuto"
+       ],
+       [
+        4,
+        "IV Vivace"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "String Quartet No.2 In D Major",
+      "tracks": [
+       [
+        5,
+        "I Allegro Moderato"
+       ],
+       [
+        6,
+        "II Scherzo: Allegro"
+       ],
+       [
+        7,
+        "III Notturno: Andante"
+       ],
+       [
+        8,
+        "IV Finale: Andante - VIvace"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Takács Quartet"
+  ],
+  "tracktext": "String Quartet No. 1 In E Minor \"Z Mého Života\" I Allegro Vivo Apassionato II Allegro Moderato À La Polka III Largo Sostenuto IV Vivace String Quartet No.2 In D Major I Allegro Moderato II Scherzo: Allegro III Notturno: Andante IV Finale: Andante - VIvace",
+  "back": true,
+  "cover": true,
+  "ocr": "String Quartet No.1 \"From My Life\" / String Quartet No.2, Takács Quartet, Decca 452 239-2, DDD, 1996 {P}",
+  "raw": "String Quartet No.1 \"From My Life\" / String Quartet No.2, Takács Quartet, Decca 452 239-2, DDD, 1996 {P}",
+  "lines": [
+   1806
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/3964269"
+  ],
+  "country": "Europe",
+  "desc": "Smetana / Borodin: String Quartet No.1 \"From My Life\" / String Quartet No.2, Takács Quartet.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028945223926",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SMTN · Smetana"
  },
  {
   "id": "STRF-001",
@@ -314384,6 +317663,311 @@ window.ALBUMS = [
   "shelfName": "TCHK · Tchaikovsky"
  },
  {
+  "id": "TCHK-047",
+  "file": "TCHK-047",
+  "shelf": "TCHK",
+  "section": "COMPOSER",
+  "title": "Symphony No. 5 / Overture 1812",
+  "composers": [
+   "Pyotr Ilyich Tchaikovsky"
+  ],
+  "performers": [
+   "Chicago Symphony Orchestra",
+   "Daniel Barenboim"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Teldec",
+  "catalog": [
+   "T2 10904"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1996",
+  "year": 1996,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No. 5 In E Minor, Op. 64",
+      "tracks": [
+       [
+        1,
+        "I. Andante - Allegro Con Anima"
+       ],
+       [
+        2,
+        "II. Andante Cantabile, Con Alcuna Licenza"
+       ],
+       [
+        3,
+        "III. Valse: Allegro Moderato"
+       ],
+       [
+        4,
+        "IV. Finale: Andante Maestoso - Allegro Vivace"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Overture \"1812,\" Op. 49",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Chicago Symphony Orchestra",
+   "Daniel Barenboim"
+  ],
+  "tracktext": "Symphony No. 5 In E Minor, Op. 64 I. Andante - Allegro Con Anima II. Andante Cantabile, Con Alcuna Licenza III. Valse: Allegro Moderato IV. Finale: Andante Maestoso - Allegro Vivace Overture \"1812,\" Op. 49 ",
+  "back": false,
+  "cover": true,
+  "ocr": "Symphony No. 5 / Overture 1812, Chicago Symphony Orchestra, Daniel Barenboim, Teldec T2 10904, DDD, 1996 {P}",
+  "raw": "Symphony No. 5 / Overture 1812, Chicago Symphony Orchestra, Daniel Barenboim, Teldec T2 10904, DDD, 1996 {P}",
+  "lines": [
+   1918
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/2559146"
+  ],
+  "country": "US",
+  "desc": "Tchaikovsky: Symphony No. 5 / Overture 1812, Chicago Symphony Orchestra, Daniel Barenboim.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "020831154826",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "TCHK · Tchaikovsky"
+ },
+ {
+  "id": "TCHK-048",
+  "file": "TCHK-048",
+  "shelf": "TCHK",
+  "section": "COMPOSER",
+  "title": "Piano Concerto No. 2 / Piano Sonata In G Major",
+  "composers": [
+   "Pyotr Ilyich Tchaikovsky"
+  ],
+  "performers": [
+   "Elisabeth Leonskaja",
+   "Gewandhausorchester Leipzig",
+   "Kurt Masur"
+  ],
+  "instruments": [
+   "Piano",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "label": "Teldec",
+  "catalog": [
+   "9031-72296-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Piano Concerto No. 2 In G Major, Op. 44",
+      "tracks": [
+       [
+        1,
+        "Adagio Brillante E Molto Vivace"
+       ],
+       [
+        2,
+        "Andante Non Troppo"
+       ],
+       [
+        3,
+        "Allegro Con Fuoco"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Piano Sonata In G Major, Op. 37 \"Grande Sonate\"",
+      "tracks": [
+       [
+        4,
+        "Moderato E Risoluto"
+       ],
+       [
+        5,
+        "Andante Non Troppo Quasi Moderato"
+       ],
+       [
+        6,
+        "Scherzo: Allegro Giocoso"
+       ],
+       [
+        7,
+        "Finale: Allegro Vivace"
+       ]
+      ],
+      "range": "4–7"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Elisabeth Leonskaja",
+   "Gewandhausorchester Leipzig",
+   "Kurt Masur"
+  ],
+  "tracktext": "Piano Concerto No. 2 In G Major, Op. 44 Adagio Brillante E Molto Vivace Andante Non Troppo Allegro Con Fuoco Piano Sonata In G Major, Op. 37 \"Grande Sonate\" Moderato E Risoluto Andante Non Troppo Quasi Moderato Scherzo: Allegro Giocoso Finale: Allegro Vivace",
+  "back": true,
+  "cover": true,
+  "ocr": "Piano Concerto No. 2 / Piano Sonata In G Major, Elisabeth Leonskaja, Gewandhausorchester Leipzig, Kurt Masur, Teldec 9031-72296-2, DDD",
+  "raw": "Piano Concerto No. 2 / Piano Sonata In G Major, Elisabeth Leonskaja, Gewandhausorchester Leipzig, Kurt Masur, Teldec 9031-72296-2, DDD",
+  "lines": [
+   1918
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/5136444"
+  ],
+  "country": "Europe",
+  "desc": "Tchaikovsky: Piano Concerto No. 2 / Piano Sonata In G Major, Elisabeth Leonskaja, Gewandhausorchester Leipzig, Kurt Masur.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "090317229621",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "TCHK · Tchaikovsky"
+ },
+ {
+  "id": "TCHK-049",
+  "file": "TCHK-049",
+  "shelf": "TCHK",
+  "section": "COMPOSER",
+  "title": "Piano Concerto No. 1 / Sonata In B Minor",
+  "composers": [
+   "Pyotr Ilyich Tchaikovsky",
+   "Franz Liszt"
+  ],
+  "performers": [
+   "Fazıl Say",
+   "St. Petersburg Philharmonic Orchestra",
+   "Yuri Temirkanov"
+  ],
+  "instruments": [
+   "Piano",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "label": "Teldec Classics",
+  "catalog": [
+   "8573-87009-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Piano Concerto No. 1 In B Flat Minor = B-Moll = Si Bémol Mineur, Op. 23",
+      "tracks": [
+       [
+        1,
+        "Allegro Non Troppo E Molto Maestoso · Allegro Con Spirito"
+       ],
+       [
+        2,
+        "Andantino Semplice"
+       ],
+       [
+        3,
+        "Allegro Con Fuoco"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Piano Sonata In B Minor = H-Moll = Si Mineur, S. 178",
+      "tracks": [
+       [
+        4,
+        "Lento Assai"
+       ],
+       [
+        5,
+        "Andante Sostenuto"
+       ],
+       [
+        6,
+        "Allegro Energico"
+       ]
+      ],
+      "range": "4–6"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Fazıl Say",
+   "St. Petersburg Philharmonic Orchestra",
+   "Yuri Temirkanov"
+  ],
+  "tracktext": "Piano Concerto No. 1 In B Flat Minor = B-Moll = Si Bémol Mineur, Op. 23 Allegro Non Troppo E Molto Maestoso · Allegro Con Spirito Andantino Semplice Allegro Con Fuoco Piano Sonata In B Minor = H-Moll = Si Mineur, S. 178 Lento Assai Andante Sostenuto Allegro Energico",
+  "back": true,
+  "cover": true,
+  "ocr": "Piano Concerto No. 1 / Sonata In B Minor, Fazıl Say, St. Petersburg Philharmonic Orchestra, Yuri Temirkanov, Teldec Classics 8573-87009-2, DDD",
+  "raw": "Piano Concerto No. 1 / Sonata In B Minor, Fazıl Say, St. Petersburg Philharmonic Orchestra, Yuri Temirkanov, Teldec Classics 8573-87009-2, DDD",
+  "lines": [
+   1918
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/36748861"
+  ],
+  "country": "Turkey",
+  "desc": "Tchaikovsky / Liszt: Piano Concerto No. 1 / Sonata In B Minor, Fazıl Say, St. Petersburg Philharmonic Orchestra, Yuri Temirkanov.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "685738700929",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "TCHK · Tchaikovsky"
+ },
+ {
   "id": "TLMN-001",
   "file": "TLMN-001",
   "shelf": "TLMN",
@@ -316738,6 +320322,163 @@ window.ALBUMS = [
   "shelfName": "VRDI · Verdi",
   "match": "catno",
   "barcode": "0208311230259"
+ },
+ {
+  "id": "VRDI-011",
+  "file": "VRDI-011",
+  "shelf": "VRDI",
+  "section": "COMPOSER",
+  "title": "Rigoletto (Highlights)",
+  "composers": [
+   "Giuseppe Verdi"
+  ],
+  "performers": [
+   "Luciano Pavarotti",
+   "Leo Nucci",
+   "June Anderson",
+   "Nicolai Ghiaurov",
+   "Shirley Verrett",
+   "Riccardo Chailly",
+   "Orchestra Del Teatro Comunale Di Bologna",
+   "Coro del Teatro Comunale di Bologna"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Opera",
+  "label": "Decca",
+  "catalog": [
+   "436 097-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Questa O Quella",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Pan Siamo!",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Figlia!...Mio Padre!",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Ah! Veglia, O Donna",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "E'il Sol Dell'anima",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Gualtier Malde...Caro Nome",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Ella Mi Fu Rapita!...Parmi Veder Le Lagrime",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Duca, Duca!",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Possente Amor Mi Chiama",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Povero Rigoletto!",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Cortigiani, Vil Razza Dannata",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Parla...Siam Soli...Tutte Le Feste Al Tempio",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "La Donna E Mobile",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Un Di, Se Bel Rammentomi",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Bella Figlia Dell'amore",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "V'ho Ingannato, Colpevole Fui",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Luciano Pavarotti",
+   "Leo Nucci",
+   "June Anderson",
+   "Nicolai Ghiaurov",
+   "Shirley Verrett",
+   "Riccardo Chailly",
+   "Orchestra Del Teatro Comunale Di Bologna",
+   "Coro del Teatro Comunale di Bologna"
+  ],
+  "tracktext": "Questa O Quella  Pan Siamo!  Figlia!...Mio Padre!  Ah! Veglia, O Donna  E'il Sol Dell'anima  Gualtier Malde...Caro Nome  Ella Mi Fu Rapita!...Parmi Veder Le Lagrime  Duca, Duca!  Possente Amor Mi Chiama  Povero Rigoletto!  Cortigiani, Vil Razza Dannata  Parla...Siam Soli...Tutte Le Feste Al Tempio  La Donna E Mobile  Un Di, Se Bel Rammentomi  Bella Figlia Dell'amore  V'ho Ingannato, Colpevole Fui ",
+  "back": false,
+  "cover": true,
+  "ocr": "Rigoletto (Highlights), Luciano Pavarotti, Leo Nucci, June Anderson, Nicolai Ghiaurov, Shirley Verrett, Riccardo Chailly, Orchestra Del Teatro Comunale Di Bologna, Coro del Teatro Comunale di Bologna, Decca 436 097-2",
+  "raw": "Rigoletto (Highlights), Luciano Pavarotti, Leo Nucci, June Anderson, Nicolai Ghiaurov, Shirley Verrett, Riccardo Chailly, Orchestra Del Teatro Comunale Di Bologna, Coro del Teatro Comunale di Bologna, Decca 436 097-2",
+  "lines": [
+   1939
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/12592471"
+  ],
+  "country": "Germany",
+  "desc": "Verdi: Rigoletto (Highlights), Luciano Pavarotti, Leo Nucci, June Anderson.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028943609722",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "VRDI · Verdi"
  },
  {
   "id": "VCTR-001",
@@ -322566,6 +326307,177 @@ window.ALBUMS = [
   "shelfName": "VVLD · Vivaldi",
   "match": "catno",
   "barcode": "028421943329"
+ },
+ {
+  "id": "VVLD-022",
+  "file": "VVLD-022",
+  "shelf": "VVLD",
+  "section": "COMPOSER",
+  "title": "The Four Seasons - Les Quatre Saisons",
+  "composers": [
+   "Antonio Vivaldi"
+  ],
+  "performers": [
+   "I Musici"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Philips",
+  "catalog": [
+   "456 567-2"
+  ],
+  "discs": 1,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1997",
+  "year": 1997,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Concerto No.1 In E, RV 269 \"La Primavera\" / Concerto N°1 En Mi Majeur \"Le Printemps\"",
+      "tracks": [
+       [
+        1,
+        "Allegro"
+       ],
+       [
+        2,
+        "Largo"
+       ],
+       [
+        3,
+        "Allegro (Danza Pastorale)"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Concerto No. 2 In G Minor, RV 315 \"L'Estate\" / Concerto N°2 En Sol Mineur \"L'Été\"",
+      "tracks": [
+       [
+        4,
+        "Allegro Non Molto - Allegro"
+       ],
+       [
+        5,
+        "Adagio - Presto - Adagio"
+       ],
+       [
+        6,
+        "Presto (Tempo Impetuoso D'Estate)"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Concerto No. 3 In F, RV 293 \"L'autunno\" / Concerto N°3 En Fa Majeur \"L'Automne\"",
+      "tracks": [
+       [
+        7,
+        "Allegro (Ballo, E Canto De'Villanelli)"
+       ],
+       [
+        8,
+        "Adagio Molto (Ubriachi Dormienti)"
+       ],
+       [
+        9,
+        "Allegro (La Caccia)"
+       ]
+      ],
+      "range": "7–9"
+     },
+     {
+      "title": "Concerto No. 4 In F Minor, RV 297 \"L'inverno\" / Concerto N°4 En Fa Mineur \"L'Hiver\"",
+      "tracks": [
+       [
+        10,
+        "Allegro Non Molto"
+       ],
+       [
+        11,
+        "Largo"
+       ],
+       [
+        12,
+        "Allegro"
+       ]
+      ],
+      "range": "10–12"
+     },
+     {
+      "title": "Concerto No. 10 In B Flat, Op. 8 RV 362 \"La Caccia\" / Concerto N°10 En Si Bémol Majeur \"La Chasse\" - From \"Il Cimento Dell'Armonia E Dell'Invenzione\" Op.8",
+      "tracks": [
+       [
+        13,
+        "Allegro"
+       ],
+       [
+        14,
+        "Adagio"
+       ],
+       [
+        15,
+        "Allegro"
+       ]
+      ],
+      "range": "13–15"
+     },
+     {
+      "title": "Concerto In A, RV 552 \"Per Eco In Lontanto\" / Concerto En La Majeur",
+      "tracks": [
+       [
+        16,
+        "Allegro"
+       ],
+       [
+        17,
+        "Larghetto"
+       ],
+       [
+        18,
+        "Allegro"
+       ]
+      ],
+      "range": "16–18"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "I Musici"
+  ],
+  "tracktext": "Concerto No.1 In E, RV 269 \"La Primavera\" / Concerto N°1 En Mi Majeur \"Le Printemps\" Allegro Largo Allegro (Danza Pastorale) Concerto No. 2 In G Minor, RV 315 \"L'Estate\" / Concerto N°2 En Sol Mineur \"L'Été\" Allegro Non Molto - Allegro Adagio - Presto - Adagio Presto (Tempo Impetuoso D'Estate) Concerto No. 3 In F, RV 293 \"L'autunno\" / Concerto N°3 En Fa Majeur \"L'Automne\" Allegro (Ballo, E Canto De'Villanelli) Adagio Molto (Ubriachi Dormienti) Allegro (La Caccia) Concerto No. 4 In F Minor, RV 297 \"L'inverno\" / Concerto N°4 En Fa Mineur \"L'Hiver\" Allegro Non Molto Largo Allegro Concerto No. 10 In B Flat, Op. 8 RV 362 \"La Caccia\" / Concerto N°10 En Si Bémol Majeur \"La Chasse\" - From \"Il Cimento Dell'Armonia E Dell'Invenzione\" Op.8 Allegro Adagio Allegro Concerto In A, RV 552 \"Per Eco In Lontanto\" / Concerto En La Majeur Allegro Larghetto Allegro",
+  "back": true,
+  "cover": true,
+  "ocr": "The Four Seasons - Les Quatre Saisons, I Musici, Philips 456 567-2, ADD, 1997 {P}",
+  "raw": "The Four Seasons - Les Quatre Saisons, I Musici, Philips 456 567-2, ADD, 1997 {P}",
+  "lines": [
+   1970
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/7984684"
+  ],
+  "country": "France",
+  "desc": "Vivaldi: The Four Seasons - Les Quatre Saisons, I Musici.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028945656724",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "VVLD · Vivaldi"
  },
  {
   "id": "WGNR-001",
@@ -329568,6 +333480,302 @@ window.ALBUMS = [
   "country": "",
   "desc": "Wagner: Tannhauser, Complete Recording, Greindl, Windgassen, Waechter.",
   "rip": "none",
+  "shelfName": "WGNR · Wagner"
+ },
+ {
+  "id": "WGNR-028",
+  "file": "WGNR-028",
+  "shelf": "WGNR",
+  "section": "COMPOSER",
+  "title": "Der Fliegende Holländer",
+  "composers": [
+   "Richard Wagner"
+  ],
+  "performers": [
+   "Theo Adam",
+   "Anja Silja",
+   "Martti Talvela",
+   "Gerhard Unger",
+   "Ernst Kozub",
+   "Annelies Burmeister",
+   "BBC Symphony Chorus",
+   "New Philharmonia Orchestra"
+  ],
+  "instruments": [
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Warner Classics",
+  "catalog": [
+   "0825646908066"
+  ],
+  "discs": 2,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2016",
+  "year": 2016,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Ouvertüre",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Erster Act",
+      "tracks": [
+       [
+        2,
+        "Hojohe! Hojohe!"
+       ],
+       [
+        3,
+        "Mite Gewitter Und Dturm Aus Fernem Meer"
+       ],
+       [
+        4,
+        "Die Frist Ist Um"
+       ],
+       [
+        5,
+        "Wie Oft In Meeres Tiefsten Schlund"
+       ],
+       [
+        6,
+        "Dich Frage Ich..."
+       ],
+       [
+        7,
+        "Nur Win Hoffnung Soll Mir Bleiben"
+       ],
+       [
+        8,
+        "He! Holla! Steuermann"
+       ],
+       [
+        9,
+        "Weit Komm' Ich Her"
+       ],
+       [
+        10,
+        "Durch Sturm Und Bösen Wind Vershlagen"
+       ],
+       [
+        11,
+        "Wie Wunderbar!"
+       ],
+       [
+        12,
+        "Was Muss Ich Hören?"
+       ],
+       [
+        13,
+        "Wohl, Fremding, Hab' Ich Eine Schöne Tochter?"
+       ],
+       [
+        14,
+        "Wenn Aud Der Qualen Schreckewalten"
+       ],
+       [
+        15,
+        "Südwind! Süudwind"
+       ],
+       [
+        16,
+        "Mit Gewitter Und Strum Aus Fernem Meer"
+       ]
+      ],
+      "range": "2–16"
+     },
+     {
+      "title": "Zweiter Akt",
+      "tracks": [
+       [
+        17,
+        "Introduktion"
+       ],
+       [
+        18,
+        "Summ Und Brumm"
+       ],
+       [
+        19,
+        "Du Böses Kind, Wenn Du Nicht Spinnst"
+       ],
+       [
+        20,
+        "O Macht Dem Dummen Lied Ein Ende"
+       ],
+       [
+        21,
+        "Johoho!"
+       ],
+       [
+        22,
+        "Bei Bösem Wind Und Strumes Wut"
+       ],
+       [
+        23,
+        "Vor Anker Alle Sieben Jahr"
+       ]
+      ],
+      "range": "17–23"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Zweiter Akt",
+      "tracks": [
+       [
+        1,
+        "Ach! Wo Weit Sie"
+       ],
+       [
+        2,
+        "Bleib, Sental!"
+       ],
+       [
+        3,
+        "Mein Herz, Voll Treue Bis Zum Sterben"
+       ],
+       [
+        4,
+        "Wie? Zweifest Du An Meinem Herzen?"
+       ],
+       [
+        5,
+        "Fühlst Du Den Schmerz"
+       ],
+       [
+        6,
+        "Auf Hohem Felsen Lag Ich Träumend"
+       ],
+       [
+        7,
+        "Ach Möchtest Du, Bleicher Seemann"
+       ],
+       [
+        8,
+        "Mein Kind, Du Siehst Mich Auf Der Schwelle"
+       ],
+       [
+        9,
+        "Mögst Du, Mein Kind"
+       ],
+       [
+        19,
+        "Doch Keines Spricht"
+       ],
+       [
+        11,
+        "Wie Aus Der Ferne Längst Vergangner Zeiten"
+       ],
+       [
+        12,
+        "Versank Ich Jetzt In Wunderbares Träumen"
+       ],
+       [
+        13,
+        "Wirst Du Des Vaters Wahl Nicht Schelten"
+       ],
+       [
+        14,
+        "Du Bist Ein Engel!"
+       ],
+       [
+        15,
+        "Ein Heil'ger Balsam Meinen Wunden"
+       ],
+       [
+        16,
+        "Verzeiht! Mein Volk Hält Draussen Sich Nicht Mehr"
+       ]
+      ],
+      "range": "1–16"
+     },
+     {
+      "title": "Dritter Akt",
+      "tracks": [
+       [
+        17,
+        "Zwischenspiel"
+       ],
+       [
+        18,
+        "Mein! Seht Doch An!"
+       ],
+       [
+        19,
+        "Juchhe! Juchhe!"
+       ],
+       [
+        20,
+        "Johohoe! Johohoe!"
+       ],
+       [
+        21,
+        "Was Muss Ich Hören!"
+       ],
+       [
+        22,
+        "Willst Jenes Tags Du Nicht Dich Mehr Entsinnen"
+       ],
+       [
+        24,
+        "Erfahre Das Geschick, Vor Dem Ich Dich Bewhr'!"
+       ],
+       [
+        25,
+        "Zu Hilfe! Rettet, Rettet Sie!"
+       ]
+      ],
+      "range": "17–25"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Theo Adam",
+   "Anja Silja",
+   "Martti Talvela",
+   "Gerhard Unger",
+   "Ernst Kozub",
+   "Annelies Burmeister",
+   "BBC Symphony Chorus",
+   "New Philharmonia Orchestra"
+  ],
+  "tracktext": "Ouvertüre  Erster Act Hojohe! Hojohe! Mite Gewitter Und Dturm Aus Fernem Meer Die Frist Ist Um Wie Oft In Meeres Tiefsten Schlund Dich Frage Ich... Nur Win Hoffnung Soll Mir Bleiben He! Holla! Steuermann Weit Komm' Ich Her Durch Sturm Und Bösen Wind Vershlagen Wie Wunderbar! Was Muss Ich Hören? Wohl, Fremding, Hab' Ich Eine Schöne Tochter? Wenn Aud Der Qualen Schreckewalten Südwind! Süudwind Mit Gewitter Und Strum Aus Fernem Meer Zweiter Akt Introduktion Summ Und Brumm Du Böses Kind, Wenn Du Nicht Spinnst O Macht Dem Dummen Lied Ein Ende Johoho! Bei Bösem Wind Und Strumes Wut Vor Anker Alle Sieben Jahr Zweiter Akt Ach! Wo Weit Sie Bleib, Sental! Mein Herz, Voll Treue Bis Zum Sterben Wie? Zweifest Du An Meinem Herzen? Fühlst Du Den Schmerz Auf Hohem Felsen Lag Ich Träumend Ach Möchtest Du, Bleicher Seemann Mein Kind, Du Siehst Mich Auf Der Schwelle Mögst Du, Mein Kind Doch Keines Spricht Wie Aus Der Ferne Längst Vergangner Zeiten Versank Ich Jetzt In Wunderbares Träumen Wirst Du Des Vaters Wahl Nicht Schelten Du Bist Ein Engel! Ein Heil'ger Balsam Meinen Wunden Verzeiht! Mein Volk Hält Draussen Sich Nicht Mehr Dritter Akt Zwischenspiel Mein! Seht Doch An! Juchhe! Juchhe! Johohoe! Johohoe! Was Muss Ich Hören! Willst Jenes Tags Du Nicht Dich Mehr Entsinnen Erfahre Das Geschick, Vor Dem Ich Dich Bewhr'! Zu Hilfe! Rettet, Rettet Sie!",
+  "back": true,
+  "cover": true,
+  "ocr": "Der Fliegende Holländer, Theo Adam, Anja Silja, Martti Talvela, Gerhard Unger, Ernst Kozub, Annelies Burmeister, BBC Symphony Chorus, New Philharmonia Orchestra, Warner Classics 0825646908066 (2), ADD, 2016 {P}",
+  "raw": "Der Fliegende Holländer, Theo Adam, Anja Silja, Martti Talvela, Gerhard Unger, Ernst Kozub, Annelies Burmeister, BBC Symphony Chorus, New Philharmonia Orchestra, Warner Classics 0825646908066 (2), ADD, 2016 {P}",
+  "lines": [
+   1999
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/12916540"
+  ],
+  "country": "Europe",
+  "desc": "Wagner: Der Fliegende Holländer, Theo Adam, Anja Silja, Martti Talvela.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "825646908066",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
   "shelfName": "WGNR · Wagner"
  },
  {
