@@ -106786,6 +106786,111 @@ window.ALBUMS = [
   "shelfName": "BRMS · Brahms"
  },
  {
+  "id": "BRMS-107",
+  "file": "BRMS-107",
+  "shelf": "BRMS",
+  "section": "COMPOSER",
+  "title": "Ein Deutsches Requiem",
+  "composers": [
+   "Johannes Brahms"
+  ],
+  "performers": [
+   "Andreas Schmidt",
+   "Rudolf Scholz",
+   "Barbara Bonney",
+   "Wiener Philharmoniker",
+   "Carlo Maria Giulini"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Sacred choral",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "445 546-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1995",
+  "year": 1995,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Ein Deutsches Requiem",
+      "tracks": [
+       [
+        1,
+        "Selig Sind, Die Da Lied Tragen"
+       ],
+       [
+        2,
+        "Denn Alles Fleisch, Es Ist Wie Gras"
+       ],
+       [
+        3,
+        "Herr, Lehre Doch Mich"
+       ],
+       [
+        4,
+        "Wie Lieblich Sind Deine Wohnungen"
+       ],
+       [
+        5,
+        "Ihr Habt Nun Traurigkeit"
+       ],
+       [
+        6,
+        "Denn Wir Haben Hie Keine Bleibende Statt"
+       ],
+       [
+        7,
+        "Selig Sind Die Toten, Die In Dem Herrn Sterben"
+       ]
+      ],
+      "range": "1–7"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Andreas Schmidt",
+   "Rudolf Scholz",
+   "Barbara Bonney",
+   "Wiener Philharmoniker",
+   "Carlo Maria Giulini"
+  ],
+  "tracktext": "Ein Deutsches Requiem Selig Sind, Die Da Lied Tragen Denn Alles Fleisch, Es Ist Wie Gras Herr, Lehre Doch Mich Wie Lieblich Sind Deine Wohnungen Ihr Habt Nun Traurigkeit Denn Wir Haben Hie Keine Bleibende Statt Selig Sind Die Toten, Die In Dem Herrn Sterben",
+  "back": false,
+  "cover": true,
+  "ocr": "Ein Deutsches Requiem, Andreas Schmidt, Rudolf Scholz, Barbara Bonney, Wiener Philharmoniker, Carlo Maria Giulini, Deutsche Grammophon 445 546-2, 1995 {P}",
+  "raw": "Ein Deutsches Requiem, Andreas Schmidt, Rudolf Scholz, Barbara Bonney, Wiener Philharmoniker, Carlo Maria Giulini, Deutsche Grammophon 445 546-2, 1995 {P}",
+  "lines": [
+   628
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/1731251"
+  ],
+  "country": "Europe",
+  "desc": "Brahms: Ein Deutsches Requiem, Andreas Schmidt, Rudolf Scholz, Barbara Bonney.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028944554625",
+  "added": {
+   "on": "2026-12-29",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BRMS · Brahms"
+ },
+ {
   "id": "BRTN-001",
   "file": "BRTN-001",
   "shelf": "BRTN",
@@ -142063,6 +142168,125 @@ window.ALBUMS = [
   "shelfName": "DVRK · Dvořák"
  },
  {
+  "id": "DVRK-022",
+  "file": "DVRK-022",
+  "shelf": "DVRK",
+  "section": "COMPOSER",
+  "title": "Cello Concerto In B Minor / Sinfonietta / Romeo And Juliet",
+  "composers": [
+   "Antonín Dvořák",
+   "Leoš Janáček",
+   "Pyotr Ilyich Tchaikovsky"
+  ],
+  "performers": [
+   "Pierre Fournier",
+   "Wiener Philharmoniker",
+   "Rafael Kubelik"
+  ],
+  "instruments": [
+   "Cello",
+   "Orchestra"
+  ],
+  "genre": "Ballet",
+  "label": "Decca",
+  "catalog": [
+   "480 0955"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2009",
+  "year": 2009,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Cello Concerto In B Minor, Op.104",
+      "tracks": [
+       [
+        1,
+        "1. Allegro"
+       ],
+       [
+        2,
+        "2. Adagio Ma Non Troppo"
+       ],
+       [
+        3,
+        "3. Finale; Allegro Moderato"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Sinfonietta",
+      "tracks": [
+       [
+        4,
+        "I. Allegretto"
+       ],
+       [
+        5,
+        "II. Andante"
+       ],
+       [
+        6,
+        "III. Moderato"
+       ],
+       [
+        7,
+        "IV. Allegretto"
+       ],
+       [
+        8,
+        "V. Allegro"
+       ]
+      ],
+      "range": "4–8"
+     },
+     {
+      "title": "Fantasy Overture 'Romeo And Juliet'",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Pierre Fournier",
+   "Wiener Philharmoniker",
+   "Rafael Kubelik"
+  ],
+  "tracktext": "Cello Concerto In B Minor, Op.104 1. Allegro 2. Adagio Ma Non Troppo 3. Finale; Allegro Moderato Sinfonietta I. Allegretto II. Andante III. Moderato IV. Allegretto V. Allegro Fantasy Overture 'Romeo And Juliet' ",
+  "back": false,
+  "cover": true,
+  "ocr": "Cello Concerto In B Minor / Sinfonietta / Romeo And Juliet, Pierre Fournier, Wiener Philharmoniker, Rafael Kubelik, Decca 480 0955, 2009 {P}",
+  "raw": "Cello Concerto In B Minor / Sinfonietta / Romeo And Juliet, Pierre Fournier, Wiener Philharmoniker, Rafael Kubelik, Decca 480 0955, 2009 {P}",
+  "lines": [
+   820
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/25610533"
+  ],
+  "country": "Australia",
+  "desc": "Dvořák / Janáček / Tchaikovsky: Cello Concerto In B Minor / Sinfonietta / Romeo And Juliet, Pierre Fournier, Wiener Philharmoniker, Rafael Kubelik.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028948009558",
+  "added": {
+   "on": "2026-12-29",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "DVRK · Dvořák"
+ },
+ {
   "id": "DYSN-001",
   "file": "DYSN-001",
   "shelf": "DYSN",
@@ -150623,6 +150847,125 @@ window.ALBUMS = [
    "name": "Philips Duo",
    "id": "442296-2",
    "file": "442296-2",
+   "back": false
+  },
+  "shelfName": "FRNK · Franck"
+ },
+ {
+  "id": "FRNK-004",
+  "file": "FRNK-004",
+  "shelf": "FRNK",
+  "section": "COMPOSER",
+  "title": "String Quartet - Violin Sonata",
+  "composers": [
+   "César Franck"
+  ],
+  "performers": [
+   "Pierre Amoyal",
+   "Pascal Rogé",
+   "Fitzwilliam String Quartet"
+  ],
+  "instruments": [
+   "Violin",
+   "String quartet"
+  ],
+  "genre": "Chamber",
+  "label": "Decca",
+  "catalog": [
+   "476 8463"
+  ],
+  "discs": 1,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2006",
+  "year": 2006,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "String Quartet in D Major",
+      "tracks": [
+       [
+        1,
+        "Poco Lento - Allegro - Tempo I"
+       ],
+       [
+        2,
+        "Scherzo: Vivace"
+       ],
+       [
+        3,
+        "Larghetto"
+       ],
+       [
+        4,
+        "Finale: Allegro Molto"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Sonata For Violin And Piano In A Major",
+      "tracks": [
+       [
+        5,
+        "Allegretto Ben Moderato"
+       ],
+       [
+        6,
+        "Allegro - Quasi Lento - Tempo I (Allegro)"
+       ],
+       [
+        7,
+        "Recitativo - Fantasia (Ben Moderato - Largamente - Molto Vivace)"
+       ],
+       [
+        8,
+        "Allegretto Poco Mosso"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Pierre Amoyal",
+   "Pascal Rogé",
+   "Fitzwilliam String Quartet"
+  ],
+  "tracktext": "String Quartet in D Major Poco Lento - Allegro - Tempo I Scherzo: Vivace Larghetto Finale: Allegro Molto Sonata For Violin And Piano In A Major Allegretto Ben Moderato Allegro - Quasi Lento - Tempo I (Allegro) Recitativo - Fantasia (Ben Moderato - Largamente - Molto Vivace) Allegretto Poco Mosso",
+  "back": false,
+  "cover": true,
+  "ocr": "String Quartet - Violin Sonata, Pierre Amoyal, Pascal Rogé, Fitzwilliam String Quartet, Decca 476 8463, ADD, 2006 {P}",
+  "raw": "String Quartet - Violin Sonata, Pierre Amoyal, Pascal Rogé, Fitzwilliam String Quartet, Decca 476 8463, ADD, 2006 {P}",
+  "lines": [
+   858
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/13771988"
+  ],
+  "country": "Australia",
+  "desc": "Franck: String Quartet - Violin Sonata, Pierre Amoyal, Pascal Rogé, Fitzwilliam String Quartet.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028947684633",
+  "added": {
+   "on": "2026-12-29",
+   "from": "Discogs",
+   "n": 1
+  },
+  "series": {
+   "dir": "eloquence_series",
+   "name": "Eloquence",
+   "id": "476 8463",
+   "file": "4768463",
    "back": false
   },
   "shelfName": "FRNK · Franck"
@@ -168804,6 +169147,522 @@ window.ALBUMS = [
   "shelfName": "HNDL · Handel"
  },
  {
+  "id": "HNDL-038",
+  "file": "HNDL-038",
+  "shelf": "HNDL",
+  "section": "COMPOSER",
+  "title": "Athalia",
+  "composers": [
+   "George Frideric Handel"
+  ],
+  "performers": [
+   "Joan Sutherland",
+   "Emma Kirkby",
+   "James Bowman",
+   "Aled Jones",
+   "Anthony Rolfe Johnson",
+   "David Thomas",
+   "The Academy Of Ancient Music",
+   "Christopher Hogwood"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "L'Oiseau-Lyre",
+  "catalog": [
+   "417 126-2"
+  ],
+  "discs": 2,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1986",
+  "year": 1986,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Scene 1 = Scène 1 = 1. Szene",
+      "tracks": [
+       [
+        1,
+        "Sinfonia"
+       ],
+       [
+        2,
+        "Aria: \"Blooming Virgins, Spotless Train\" (Josabeth)"
+       ],
+       [
+        3,
+        "Chorus: \"The Rising World Jehovah Crown'd\" (Young Virgins)"
+       ],
+       [
+        4,
+        "Solo & Chorus: \"Tyrants Would In Impious Throngs\" (Josabeth And Israelites)"
+       ],
+       [
+        5,
+        "Recitative: \"When He Is In His Wrath Reveal'd\" (Abner)"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Scene 2 = Scène 2 = 2. Szene",
+      "tracks": [
+       [
+        6,
+        "Recitative: \"Your Sacred Songs Awhile Forbear\" (Joad)"
+       ]
+      ],
+      "range": "6"
+     },
+     {
+      "title": "Scene 3 = Scène 3 = 3. Szene",
+      "tracks": [
+       [
+        7,
+        "Recitative: \"What Scenes Of Horror Round Me Rise!\" (Athalia)"
+       ],
+       [
+        8,
+        "Chorus: \"The Gods, Who Chosen Blessings Shed\" (Attendants)"
+       ],
+       [
+        9,
+        "Chorus: \"Cheer Her, O Baal\" (Attendants)"
+       ],
+       [
+        10,
+        "Aria: \"Gentle Airs, Melodious Strains!\" (Mathan)"
+       ],
+       [
+        11,
+        "Chorus: \"Softest Sound No More Can Ease Me\" (Attendants)"
+       ],
+       [
+        12,
+        "Chorus: \"The Traitor If You There Descry\" (Attendants)"
+       ]
+      ],
+      "range": "7–12"
+     },
+     {
+      "title": "Scene 4 = Scène 4 = 4. Szene",
+      "tracks": [
+       [
+        13,
+        "Recitative: \"My Josabeth! The Grateful Time Appears\" (Joad)"
+       ],
+       [
+        13,
+        "Aria: \"Faithful Cares In Vain Extended\" (Josabeth)"
+       ],
+       [
+        14,
+        "Aria: \"Gloomy Tyrants, We Disdain\" (Joad)"
+       ]
+      ],
+      "range": "13–14"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Scene 1 = Scène 1 = 1. Szene",
+      "tracks": [
+       [
+        1,
+        "Chorus: \"The Mighty Pow'r\" (Priests, Levites And Israelites)"
+       ],
+       [
+        2,
+        "Aria: \"Through The Land So Lovely Blooming\" (Josabeth)"
+       ],
+       [
+        3,
+        "Aria: \"Ah, Canst Thou But Prove Me! \" (Abner)"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Scene 2 = Scène 2 = 2. Szene",
+      "tracks": [
+       [
+        4,
+        "Recitative: \"Confusion To My Thoughts!\" (Athalia)"
+       ],
+       [
+        4,
+        "Aria: \"Will God, Whose Mercies Ever Flow\" (Joas)"
+       ],
+       [
+        5,
+        "Aria: \"My Vengeance Awakes Me\" (Athalia)"
+       ],
+       [
+        6,
+        "Duet: \"My Spirits Fail, I Faint, I Die!\" (Josabeth and Joas)"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Scene 3 = Scène 3 = 3. Szene",
+      "tracks": [
+       [
+        7,
+        "Recitative: \"Dear Josabeth\" (Joad)"
+       ],
+       [
+        7,
+        "Duet: \"Cease Thy Anguish, Smile Once More\" (Joad And Josabeth)"
+       ],
+       [
+        8,
+        "Chorus: \"The Clouded Scene Begins To Clear\" (Trio Of Young Virgins)"
+       ]
+      ],
+      "range": "7–8"
+     },
+     {
+      "title": "Scene 1 = Scène 1 = 1. Szene",
+      "tracks": [
+       [
+        9,
+        "Recitative: \"What Sacred Horrors Shake My Breast!\" (Joad)"
+       ],
+       [
+        10,
+        "Chorus: \"Unfold, Great Seer, What Heav'n Imparts\" (Virgins, Priets And Levites)"
+       ],
+       [
+        11,
+        "Recitative: \"Let Harmony Breathe Soft Around\" (Joad)"
+       ],
+       [
+        12,
+        "Chorus: \"With Firm United Hearts\" (Virgins, Priets And Levites)"
+       ]
+      ],
+      "range": "9–12"
+     },
+     {
+      "title": "Scene 2 = Scène 2 = 2. Szene",
+      "tracks": [
+       [
+        13,
+        "Recitative: \"O Princess, I Approach Thee\" (Mathan)"
+       ],
+       [
+        13,
+        "Aria: \"Soothing Tyrant, Falsely Smiling!\" (Josabeth)"
+       ]
+      ],
+      "range": "13–13"
+     },
+     {
+      "title": "Scene 3 = Scène 3 = 3. Szene",
+      "tracks": [
+       [
+        14,
+        "Recitative: \"Apostate Priest! How Canst Thou Dare\""
+       ]
+      ],
+      "range": "14"
+     },
+     {
+      "title": "Scene 4 = Scène 4 = 4. Szene",
+      "tracks": [
+       [
+        14,
+        "Recitative: \"Apostate Priest! How Canst Thou Dare\" (Joad)"
+       ],
+       [
+        14,
+        "Chorus: \"Around Let Acclamations Ring\""
+       ],
+       [
+        15,
+        "Aria: \"Oppression, No Longer I Dread Thee \" (Abner)"
+       ],
+       [
+        16,
+        "Aria: \"Hark! His Thunders Round Me Roll\" (Mathan)"
+       ],
+       [
+        17,
+        "Aria: \"To Darkness Eternal\" (Athalia)"
+       ]
+      ],
+      "range": "14–17"
+     },
+     {
+      "title": "Scene The Last = Scène Dernière = Letzte Szene",
+      "tracks": [
+       [
+        18,
+        "Recitative: \"Now, Josabeth, Thy Fears Are O'er!\" (Joad)"
+       ],
+       [
+        19,
+        "Chorus: \"Give Glory To His Awful Name\" (Virgins, Priests, Levites and Israelites)"
+       ]
+      ],
+      "range": "18–19"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Joan Sutherland",
+   "Emma Kirkby",
+   "James Bowman",
+   "Aled Jones",
+   "Anthony Rolfe Johnson",
+   "David Thomas",
+   "The Academy Of Ancient Music",
+   "Christopher Hogwood"
+  ],
+  "tracktext": "Scene 1 = Scène 1 = 1. Szene Sinfonia Aria: \"Blooming Virgins, Spotless Train\" (Josabeth) Chorus: \"The Rising World Jehovah Crown'd\" (Young Virgins) Solo & Chorus: \"Tyrants Would In Impious Throngs\" (Josabeth And Israelites) Recitative: \"When He Is In His Wrath Reveal'd\" (Abner) Scene 2 = Scène 2 = 2. Szene Recitative: \"Your Sacred Songs Awhile Forbear\" (Joad) Scene 3 = Scène 3 = 3. Szene Recitative: \"What Scenes Of Horror Round Me Rise!\" (Athalia) Chorus: \"The Gods, Who Chosen Blessings Shed\" (Attendants) Chorus: \"Cheer Her, O Baal\" (Attendants) Aria: \"Gentle Airs, Melodious Strains!\" (Mathan) Chorus: \"Softest Sound No More Can Ease Me\" (Attendants) Chorus: \"The Traitor If You There Descry\" (Attendants) Scene 4 = Scène 4 = 4. Szene Recitative: \"My Josabeth! The Grateful Time Appears\" (Joad) Aria: \"Faithful Cares In Vain Extended\" (Josabeth) Aria: \"Gloomy Tyrants, We Disdain\" (Joad) Scene 1 = Scène 1 = 1. Szene Chorus: \"The Mighty Pow'r\" (Priests, Levites And Israelites) Aria: \"Through The Land So Lovely Blooming\" (Josabeth) Aria: \"Ah, Canst Thou But Prove Me! \" (Abner) Scene 2 = Scène 2 = 2. Szene Recitative: \"Confusion To My Thoughts!\" (Athalia) Aria: \"Will God, Whose Mercies Ever Flow\" (Joas) Aria: \"My Vengeance Awakes Me\" (Athalia) Duet: \"My Spirits Fail, I Faint, I Die!\" (Josabeth and Joas) Scene 3 = Scène 3 = 3. Szene Recitative: \"Dear Josabeth\" (Joad) Duet: \"Cease Thy Anguish, Smile Once More\" (Joad And Josabeth) Chorus: \"The Clouded Scene Begins To Clear\" (Trio Of Young Virgins) Scene 1 = Scène 1 = 1. Szene Recitative: \"What Sacred Horrors Shake My Breast!\" (Joad) Chorus: \"Unfold, Great Seer, What Heav'n Imparts\" (Virgins, Priets And Levites) Recitative: \"Let Harmony Breathe Soft Around\" (Joad) Chorus: \"With Firm United Hearts\" (Virgins, Priets And Levites) Scene 2 = Scène 2 = 2. Szene Recitative: \"O Princess, I Approach Thee\" (Mathan) Aria: \"Soothing Tyrant, Falsely Smiling!\" (Josabeth) Scene 3 = Scène 3 = 3. Szene Recitative: \"Apostate Priest! How Canst Thou Dare\" Scene 4 = Scène 4 = 4. Szene Recitative: \"Apostate Priest! How Canst Thou Dare\" (Joad) Chorus: \"Around Let Acclamations Ring\" Aria: \"Oppression, No Longer I Dread Thee \" (Abner) Aria: \"Hark! His Thunders Round Me Roll\" (Mathan) Aria: \"To Darkness Eternal\" (Athalia) Scene The Last = Scène Dernière = Letzte Szene Recitative: \"Now, Josabeth, Thy Fears Are O'er!\" (Joad) Chorus: \"Give Glory To His Awful Name\" (Virgins, Priests, Levites and Israelites)",
+  "back": true,
+  "cover": true,
+  "ocr": "Athalia, Joan Sutherland, Emma Kirkby, James Bowman, Aled Jones, Anthony Rolfe Johnson, David Thomas, The Academy Of Ancient Music, Christopher Hogwood, L'Oiseau-Lyre 417 126-2 (2), DDD, 1986 {P}",
+  "raw": "Athalia, Joan Sutherland, Emma Kirkby, James Bowman, Aled Jones, Anthony Rolfe Johnson, David Thomas, The Academy Of Ancient Music, Christopher Hogwood, L'Oiseau-Lyre 417 126-2 (2), DDD, 1986 {P}",
+  "lines": [
+   949
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/7475422"
+  ],
+  "country": "Europe",
+  "desc": "Handel: Athalia, Joan Sutherland, Emma Kirkby, James Bowman.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028941712622",
+  "added": {
+   "on": "2026-12-29",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "HNDL · Handel"
+ },
+ {
+  "id": "HNDL-039",
+  "file": "HNDL-039",
+  "shelf": "HNDL",
+  "section": "COMPOSER",
+  "title": "Esther",
+  "composers": [
+   "George Frideric Handel"
+  ],
+  "performers": [
+   "Emma Kirkby",
+   "Patrizia Kwella",
+   "Drew Minter",
+   "Anthony Rolfe Johnson",
+   "Paul Elliott",
+   "Andrew King",
+   "Ian Partridge",
+   "David Thomas",
+   "Christopher Hogwood"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "L'Oiseau-Lyre",
+  "catalog": [
+   "414 423-2"
+  ],
+  "discs": 2,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1985",
+  "year": 1985,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Scene 1",
+      "tracks": [
+       [
+        1,
+        "Ouverture No. 1 Recitative - \"Tis Greater Far To Spare\""
+       ],
+       [
+        2,
+        "No. 2 Aria - \"Pluck Root And Branch From Out The Land\" / No. 3 Recitative - \"Our Souls With Ardour Glow\""
+       ],
+       [
+        3,
+        "No. 4 Chorus - \"Shall We The God Of Israel Fear?\" / Scene 2 No. 5 Recitative - \"Now Persecution\""
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Scene 2",
+      "tracks": [
+       [
+        4,
+        "No. 6 Aria - \"Tune Your Harps To Cheerful Strains\""
+       ],
+       [
+        5,
+        "No. 7 Chorus - \"Shall We Of Servitude Complain\""
+       ],
+       [
+        6,
+        "No. 8 Aria - \"Praise The Lord With Cheerful Noise\" / No. 9 Recitative - O God, Who From The Suckling's Mouth\""
+       ],
+       [
+        7,
+        "No. 10 Aria - \"Sing Songs Of Praise, Bow Down The Knee\" / No. 11 Chorus - \"Shall We Of Servitude Complain\""
+       ]
+      ],
+      "range": "4–7"
+     },
+     {
+      "title": "Scene 3",
+      "tracks": [
+       [
+        8,
+        "No. 12 Recitative - \"How Have Our Sins Provoked The Lord!\" / No. 13 Chorus - \"Ye Sons Of Israel Mourn\""
+       ],
+       [
+        9,
+        "No. 14 Aria- O Jordan, Jordan, Sacred Tide / No. 15 Chorus - \"Ye Sons Of Israel Mourn\" / Scene 4 No. 16 Recitative - \"Why Sits That Sorrow On Thy Brow?\""
+       ]
+      ],
+      "range": "8–9"
+     },
+     {
+      "title": "Scene 4",
+      "tracks": [
+       [
+        10,
+        "No. 17 Aria - \"Dread Not, Righteous Queen, The Danger\" / No.18 Recitative - \"I Go Before The King\""
+       ],
+       [
+        11,
+        "No. 19 Aria - \"Tears Assist Me, Pity Moving\""
+       ],
+       [
+        12,
+        "No. 20 Chorus - \"Save Us, O Lord\""
+       ]
+      ],
+      "range": "10–12"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Scene 5",
+      "tracks": [
+       [
+        1,
+        "No. 21 Recitative - \"Who Dares Intrude Into Our Presence\""
+       ],
+       [
+        2,
+        "No. 22 Duet - \"Who Calls My Parting Soul From Death?\" / \"Awake, My Soul, My Life, My Breath!\""
+       ],
+       [
+        3,
+        "No. 23 Aria - \"O Beauteous Queen\" / No. 24 Recitative - \"If I Find Favour In Thy Sight\""
+       ],
+       [
+        4,
+        "No. 25 Aria - \"How Can I Stay When Love Invites\" / No. 26 Recitative - \"With Inward Joy\""
+       ],
+       [
+        5,
+        "No. 27 Chorus - \"Virtue, Truth And Innocence\""
+       ],
+       [
+        6,
+        "No. 28 Arioso - \"Jehovah, Crown'd With Glory\" / No. 29 Chorus - \"He Comes, He Comes To End Our Woes\" / Scene 6 No. 30 Recitative - \"Now, O Queen, Thy Suit Declare\""
+       ]
+      ],
+      "range": "1–6"
+     },
+     {
+      "title": "Scene 6",
+      "tracks": [
+       [
+        7,
+        "No. 31 Arioso - \"Turn Not, O Queen, Thy Face Away\""
+       ],
+       [
+        8,
+        "No. 32 Aria - \"Flatt'ring Tongue, No More I Hear Thee!\" / No. 33 Recitative - \"Guards, Seize The Traitor\""
+       ],
+       [
+        9,
+        "No. 34 Aria - \"How Art Thou Fall'n From Thy Height!\""
+       ],
+       [
+        10,
+        "No. 35a Chorus - \"The Lord Our Enemy Has Slain\" / No. 35b Solo - \"Let Israel Songs Of Joy Repeat\" / No. 35c Chorus - \"For Ever Blessed Be Thy Holy Name\" / No. 35d Duet - \"The Lord His People Shall Restore\" / No. 35b Solo - \"Let Israel Songs Of Joy Repeat\" / No. 35c Chorus - \"For Ever Blessed Be Thy Holy Name\" / No. 35d Duet - \"The Lord His People Shall Restore\" / No. 35e Chorus - \"For Ever Blessed Be Thy Holy Name\" / No. 35f Duet - \"Mount Lebanon His First Resigns\" / No. 35g Chorus - \"For Ever Blessed Be Thy Holy Name\""
+       ]
+      ],
+      "range": "7–10"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Emma Kirkby",
+   "Patrizia Kwella",
+   "Drew Minter",
+   "Anthony Rolfe Johnson",
+   "Paul Elliott",
+   "Andrew King",
+   "Ian Partridge",
+   "David Thomas",
+   "Christopher Hogwood"
+  ],
+  "tracktext": "Scene 1 Ouverture No. 1 Recitative - \"Tis Greater Far To Spare\" No. 2 Aria - \"Pluck Root And Branch From Out The Land\" / No. 3 Recitative - \"Our Souls With Ardour Glow\" No. 4 Chorus - \"Shall We The God Of Israel Fear?\" / Scene 2 No. 5 Recitative - \"Now Persecution\" Scene 2 No. 6 Aria - \"Tune Your Harps To Cheerful Strains\" No. 7 Chorus - \"Shall We Of Servitude Complain\" No. 8 Aria - \"Praise The Lord With Cheerful Noise\" / No. 9 Recitative - O God, Who From The Suckling's Mouth\" No. 10 Aria - \"Sing Songs Of Praise, Bow Down The Knee\" / No. 11 Chorus - \"Shall We Of Servitude Complain\" Scene 3 No. 12 Recitative - \"How Have Our Sins Provoked The Lord!\" / No. 13 Chorus - \"Ye Sons Of Israel Mourn\" No. 14 Aria- O Jordan, Jordan, Sacred Tide / No. 15 Chorus - \"Ye Sons Of Israel Mourn\" / Scene 4 No. 16 Recitative - \"Why Sits That Sorrow On Thy Brow?\" Scene 4 No. 17 Aria - \"Dread Not, Righteous Queen, The Danger\" / No.18 Recitative - \"I Go Before The King\" No. 19 Aria - \"Tears Assist Me, Pity Moving\" No. 20 Chorus - \"Save Us, O Lord\" Scene 5 No. 21 Recitative - \"Who Dares Intrude Into Our Presence\" No. 22 Duet - \"Who Calls My Parting Soul From Death?\" / \"Awake, My Soul, My Life, My Breath!\" No. 23 Aria - \"O Beauteous Queen\" / No. 24 Recitative - \"If I Find Favour In Thy Sight\" No. 25 Aria - \"How Can I Stay When Love Invites\" / No. 26 Recitative - \"With Inward Joy\" No. 27 Chorus - \"Virtue, Truth And Innocence\" No. 28 Arioso - \"Jehovah, Crown'd With Glory\" / No. 29 Chorus - \"He Comes, He Comes To End Our Woes\" / Scene 6 No. 30 Recitative - \"Now, O Queen, Thy Suit Declare\" Scene 6 No. 31 Arioso - \"Turn Not, O Queen, Thy Face Away\" No. 32 Aria - \"Flatt'ring Tongue, No More I Hear Thee!\" / No. 33 Recitative - \"Guards, Seize The Traitor\" No. 34 Aria - \"How Art Thou Fall'n From Thy Height!\" No. 35a Chorus - \"The Lord Our Enemy Has Slain\" / No. 35b Solo - \"Let Israel Songs Of Joy Repeat\" / No. 35c Chorus - \"For Ever Blessed Be Thy Holy Name\" / No. 35d Duet - \"The Lord His People Shall Restore\" / No. 35b Solo - \"Let Israel Songs Of Joy Repeat\" / No. 35c Chorus - \"For Ever Blessed Be Thy Holy Name\" / No. 35d Duet - \"The Lord His People Shall Restore\" / No. 35e Chorus - \"For Ever Blessed Be Thy Holy Name\" / No. 35f Duet - \"Mount Lebanon His First Resigns\" / No. 35g Chorus - \"For Ever Blessed Be Thy Holy Name\"",
+  "back": true,
+  "cover": true,
+  "ocr": "Esther, Emma Kirkby, Patrizia Kwella, Drew Minter, Anthony Rolfe Johnson, Paul Elliott, Andrew King, Ian Partridge, David Thomas, Christopher Hogwood, L'Oiseau-Lyre 414 423-2 (2), DDD, 1985 {P}",
+  "raw": "Esther, Emma Kirkby, Patrizia Kwella, Drew Minter, Anthony Rolfe Johnson, Paul Elliott, Andrew King, Ian Partridge, David Thomas, Christopher Hogwood, L'Oiseau-Lyre 414 423-2 (2), DDD, 1985 {P}",
+  "lines": [
+   949
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/14007772"
+  ],
+  "country": "Europe",
+  "desc": "Handel: Esther, Emma Kirkby, Patrizia Kwella, Drew Minter.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028941442321",
+  "added": {
+   "on": "2026-12-29",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "HNDL · Handel"
+ },
+ {
   "id": "MHLR-047",
   "file": "MHLR-047",
   "shelf": "MHLR",
@@ -179894,6 +180753,129 @@ window.ALBUMS = [
    "id": "475 264-2",
    "file": "475264-2",
    "back": false
+  },
+  "shelfName": "HNDM · Hindemith"
+ },
+ {
+  "id": "HNDM-003",
+  "file": "HNDM-003",
+  "shelf": "HNDM",
+  "section": "COMPOSER",
+  "title": "Symphonic Metamorphosis / Mathis Der Maler / Nobilissima Visione",
+  "composers": [
+   "Paul Hindemith"
+  ],
+  "performers": [
+   "Atlanta Symphony Orchestra",
+   "Yoel Levi"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Telarc",
+  "catalog": [
+   "CD-80195"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1989",
+  "year": 1989,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Mathis Der Maler",
+      "tracks": [
+       [
+        1,
+        "Engelkonzert"
+       ],
+       [
+        2,
+        "Grablegung"
+       ],
+       [
+        3,
+        "Versuchung Des Heiligen Antonius"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Nobilissima Visione",
+      "tracks": [
+       [
+        4,
+        "Einleitung Und Rondo"
+       ],
+       [
+        5,
+        "Marsch Und Pastorale"
+       ],
+       [
+        6,
+        "Passacaglia"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Symphonic Metamorphosis Of Themes By Carl Maria Von Weber",
+      "tracks": [
+       [
+        7,
+        "Allegro"
+       ],
+       [
+        8,
+        "Scherzo"
+       ],
+       [
+        9,
+        "Andantino"
+       ],
+       [
+        10,
+        "Marsch"
+       ]
+      ],
+      "range": "7–10"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Atlanta Symphony Orchestra",
+   "Yoel Levi"
+  ],
+  "tracktext": "Mathis Der Maler Engelkonzert Grablegung Versuchung Des Heiligen Antonius Nobilissima Visione Einleitung Und Rondo Marsch Und Pastorale Passacaglia Symphonic Metamorphosis Of Themes By Carl Maria Von Weber Allegro Scherzo Andantino Marsch",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphonic Metamorphosis / Mathis Der Maler / Nobilissima Visione, Atlanta Symphony Orchestra, Yoel Levi, Telarc CD-80195, DDD, 1989 {P}",
+  "raw": "Symphonic Metamorphosis / Mathis Der Maler / Nobilissima Visione, Atlanta Symphony Orchestra, Yoel Levi, Telarc CD-80195, DDD, 1989 {P}",
+  "lines": [
+   999
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/4014148"
+  ],
+  "country": "US",
+  "desc": "Hindemith: Symphonic Metamorphosis / Mathis Der Maler / Nobilissima Visione, Atlanta Symphony Orchestra, Yoel Levi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "089408019524",
+  "added": {
+   "on": "2026-12-29",
+   "from": "Discogs",
+   "n": 1
   },
   "shelfName": "HNDM · Hindemith"
  },
@@ -289165,6 +290147,253 @@ window.ALBUMS = [
   "shelfName": "RAVL · Ravel"
  },
  {
+  "id": "RAVL-017",
+  "file": "RAVL-017",
+  "shelf": "RAVL",
+  "section": "COMPOSER",
+  "title": "Ernest Ansermet And The Ballets Russes",
+  "composers": [
+   "Maurice Ravel",
+   "Claude Debussy",
+   "Igor Stravinsky"
+  ],
+  "performers": [
+   "Boris Carmeli",
+   "Marilyn Tyler",
+   "Carlo Franzini",
+   "L'Orchestre De La Suisse Romande",
+   "Ernest Ansermet"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Ballet",
+  "label": "Decca",
+  "catalog": [
+   "482 4989"
+  ],
+  "discs": 2,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2018",
+  "year": 2018,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Daphnis Et Chloë, M. 57",
+      "tracks": [
+       [
+        1,
+        "Première Partie: Introduction Et Danse Religieuse"
+       ],
+       [
+        2,
+        "Première Partie: Scène - Danse Générale"
+       ],
+       [
+        3,
+        "Première Partie: Danse Grotesque De Dorcon"
+       ],
+       [
+        4,
+        "Première Partie: Danse Légère Et Gracieuse De Daphnis"
+       ],
+       [
+        5,
+        "Première Partie: Scène - Danse De Lyceion - Scène (Les Pirates)"
+       ],
+       [
+        6,
+        "Première Partie: Danse Lente Et Mystérieuse"
+       ],
+       [
+        7,
+        "Deuxième Partie: Introduction"
+       ],
+       [
+        8,
+        "Deuxième Partie: Danse Guerrière"
+       ],
+       [
+        9,
+        "Deuxième Partie: Scène - Danse Suppliante De Chloé"
+       ],
+       [
+        10,
+        "Troisième Partie: Lever Du Jour - Scène"
+       ],
+       [
+        11,
+        "Troisième Partie: Daphnis Et Chloé Miment L'Aventure De Pan Et Syrinx"
+       ],
+       [
+        12,
+        "Troisième Partie: Danse Générale"
+       ]
+      ],
+      "range": "1–12"
+     },
+     {
+      "title": "Prélude à L'après-midi D'un Faune, L.86",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Jeux (Poème Dansé)), L. 126",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Pulcinella",
+      "tracks": [
+       [
+        1,
+        "Ouverture: Allegro Moderato"
+       ],
+       [
+        2,
+        "Serenata: Larghetto \"Mentre L'Erbetta\""
+       ],
+       [
+        3,
+        "Scherzino: Allegro"
+       ],
+       [
+        4,
+        "Allegro"
+       ],
+       [
+        5,
+        "Andantino"
+       ],
+       [
+        6,
+        "Allegro"
+       ],
+       [
+        7,
+        "Ancora Poco Meno: \"Contento Forse Vivere\""
+       ],
+       [
+        8,
+        "Allegro Assai"
+       ],
+       [
+        9,
+        "Allegro - Alla Breve: \"Con Queste Paroline\""
+       ],
+       [
+        10,
+        "\"Sento Dire No'ncè Pace\" - \"Una Te Fa la Zembrece\""
+       ],
+       [
+        11,
+        "Allegro - Alla Breve"
+       ],
+       [
+        12,
+        "Tarentella"
+       ],
+       [
+        13,
+        "Andantino: \"Se Tu M'ami\""
+       ],
+       [
+        14,
+        "Allegro"
+       ],
+       [
+        15,
+        "Gavotta Con Due Variazioni"
+       ],
+       [
+        16,
+        "Vivo"
+       ],
+       [
+        17,
+        "Tempo di Minuetto: \"Pupillette, Fiammette D'amore\""
+       ],
+       [
+        18,
+        "Allegro Assai"
+       ]
+      ],
+      "range": "1–18"
+     },
+     {
+      "title": "Les Noces",
+      "tracks": [
+       [
+        19,
+        "Première Partie: 1. Premier Tableau: \"La Tresse\""
+       ],
+       [
+        20,
+        "Première Partie: 2. Deuxième Tableau: Chez Le Marié"
+       ],
+       [
+        21,
+        "Première Partie: 3. Troisième Tableau: Le Départ de la Mariée"
+       ],
+       [
+        22,
+        "Deuxième Partie: 4. Quatrième Tableau: Le Repas de Noces"
+       ]
+      ],
+      "range": "19–22"
+     },
+     {
+      "title": "La Valse, M. 72",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Boris Carmeli",
+   "Marilyn Tyler",
+   "Carlo Franzini",
+   "L'Orchestre De La Suisse Romande",
+   "Ernest Ansermet"
+  ],
+  "tracktext": "Daphnis Et Chloë, M. 57 Première Partie: Introduction Et Danse Religieuse Première Partie: Scène - Danse Générale Première Partie: Danse Grotesque De Dorcon Première Partie: Danse Légère Et Gracieuse De Daphnis Première Partie: Scène - Danse De Lyceion - Scène (Les Pirates) Première Partie: Danse Lente Et Mystérieuse Deuxième Partie: Introduction Deuxième Partie: Danse Guerrière Deuxième Partie: Scène - Danse Suppliante De Chloé Troisième Partie: Lever Du Jour - Scène Troisième Partie: Daphnis Et Chloé Miment L'Aventure De Pan Et Syrinx Troisième Partie: Danse Générale Prélude à L'après-midi D'un Faune, L.86  Jeux (Poème Dansé)), L. 126  Pulcinella Ouverture: Allegro Moderato Serenata: Larghetto \"Mentre L'Erbetta\" Scherzino: Allegro Allegro Andantino Allegro Ancora Poco Meno: \"Contento Forse Vivere\" Allegro Assai Allegro - Alla Breve: \"Con Queste Paroline\" \"Sento Dire No'ncè Pace\" - \"Una Te Fa la Zembrece\" Allegro - Alla Breve Tarentella Andantino: \"Se Tu M'ami\" Allegro Gavotta Con Due Variazioni Vivo Tempo di Minuetto: \"Pupillette, Fiammette D'amore\" Allegro Assai Les Noces Première Partie: 1. Premier Tableau: \"La Tresse\" Première Partie: 2. Deuxième Tableau: Chez Le Marié Première Partie: 3. Troisième Tableau: Le Départ de la Mariée Deuxième Partie: 4. Quatrième Tableau: Le Repas de Noces La Valse, M. 72 ",
+  "back": true,
+  "cover": true,
+  "ocr": "Ernest Ansermet And The Ballets Russes, Boris Carmeli, Marilyn Tyler, Carlo Franzini, L'Orchestre De La Suisse Romande, Ernest Ansermet, Decca 482 4989 (2), ADD, 2018 {P}",
+  "raw": "Ernest Ansermet And The Ballets Russes, Boris Carmeli, Marilyn Tyler, Carlo Franzini, L'Orchestre De La Suisse Romande, Ernest Ansermet, Decca 482 4989 (2), ADD, 2018 {P}",
+  "lines": [
+   1580
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/14572549"
+  ],
+  "country": "Australia",
+  "desc": "Ravel / Debussy / Stravinsky: Ernest Ansermet And The Ballets Russes, Boris Carmeli, Marilyn Tyler, Carlo Franzini.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028948249893",
+  "added": {
+   "on": "2026-12-29",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "RAVL · Ravel"
+ },
+ {
   "id": "RSPG-001",
   "file": "RSPG-001",
   "shelf": "RSPG",
@@ -291024,6 +292253,488 @@ window.ALBUMS = [
    "id": "442605-2",
    "file": "442605-2",
    "back": true
+  },
+  "shelfName": "RMKS · Rimsky-Korsakov"
+ },
+ {
+  "id": "RMKS-014",
+  "file": "RMKS-014",
+  "shelf": "RMKS",
+  "section": "COMPOSER",
+  "title": "Scheherazade / Le Coq d'Or - Suite",
+  "composers": [
+   "Nikolai Rimsky-Korsakov"
+  ],
+  "performers": [
+   "Pierre Nerini",
+   "Orchestre De La Société Des Concerts Du Conservatoire",
+   "L'Orchestre De La Suisse Romande",
+   "Ernest Ansermet"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Decca",
+  "catalog": [
+   "480 0081"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2008",
+  "year": 2008,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Scheherazade, Op. 35",
+      "tracks": [
+       [
+        1,
+        "I. The Sea And Sinbad's Ship"
+       ],
+       [
+        2,
+        "II. The Story Of The Kalandar Prince"
+       ],
+       [
+        3,
+        "III. The Young Prince And The Young Princess"
+       ],
+       [
+        4,
+        "IV. Festival At Baghdad - The Sea - The Shipwreck Against A Rock  Surmounted By A Bronze Warrior"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Le Coq d'Or - Suite",
+      "tracks": [
+       [
+        5,
+        "I. King Dodon In His Palace"
+       ],
+       [
+        6,
+        "II. King Dodon On The Battlefield"
+       ],
+       [
+        7,
+        "III. King Dodon With The Queen Shemakha"
+       ],
+       [
+        8,
+        "IV. Marriage Feast And Lamentable End Of King Dodon"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Pierre Nerini",
+   "Orchestre De La Société Des Concerts Du Conservatoire",
+   "L'Orchestre De La Suisse Romande",
+   "Ernest Ansermet"
+  ],
+  "tracktext": "Scheherazade, Op. 35 I. The Sea And Sinbad's Ship II. The Story Of The Kalandar Prince III. The Young Prince And The Young Princess IV. Festival At Baghdad - The Sea - The Shipwreck Against A Rock  Surmounted By A Bronze Warrior Le Coq d'Or - Suite I. King Dodon In His Palace II. King Dodon On The Battlefield III. King Dodon With The Queen Shemakha IV. Marriage Feast And Lamentable End Of King Dodon",
+  "back": true,
+  "cover": true,
+  "ocr": "Scheherazade / Le Coq d'Or - Suite, Pierre Nerini, Orchestre De La Société Des Concerts Du Conservatoire, L'Orchestre De La Suisse Romande, Ernest Ansermet, Decca 480 0081, 2008 {P}",
+  "raw": "Scheherazade / Le Coq d'Or - Suite, Pierre Nerini, Orchestre De La Société Des Concerts Du Conservatoire, L'Orchestre De La Suisse Romande, Ernest Ansermet, Decca 480 0081, 2008 {P}",
+  "lines": [
+   1596
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/16335270"
+  ],
+  "country": "Australia",
+  "desc": "Rimsky-Korsakov: Scheherazade / Le Coq d'Or - Suite, Pierre Nerini, Orchestre De La Société Des Concerts Du Conservatoire, L'Orchestre De La Suisse Romande.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028948000814",
+  "added": {
+   "on": "2026-12-29",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "RMKS · Rimsky-Korsakov"
+ },
+ {
+  "id": "RMKS-015",
+  "file": "RMKS-015",
+  "shelf": "RMKS",
+  "section": "COMPOSER",
+  "title": "Scheherazade / Russian Easter Festival Overture",
+  "composers": [
+   "Nikolai Rimsky-Korsakov"
+  ],
+  "performers": [
+   "London Philharmonic Orchestra",
+   "London Symphony Orchestra",
+   "Pierre Monteux",
+   "Sir Adrian Boult"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Decca",
+  "catalog": [
+   "480 8889"
+  ],
+  "discs": 1,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2015",
+  "year": 2015,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Scheherazade, Op. 35",
+      "tracks": [
+       [
+        1,
+        "I. The Sea And Sinbad's Ship"
+       ],
+       [
+        2,
+        "II. The Story Of The Calender Prince"
+       ],
+       [
+        3,
+        "III. The Young Prince And The Young Princess"
+       ],
+       [
+        4,
+        "IV. Festival At Bagdad - The Sea - The Shipwreck Against A Rock Surmounted By A Bronze Warrior (The Shipwreck)"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Russian Easter Festival Overture, Op. 36",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "London Philharmonic Orchestra",
+   "London Symphony Orchestra",
+   "Pierre Monteux",
+   "Sir Adrian Boult"
+  ],
+  "tracktext": "Scheherazade, Op. 35 I. The Sea And Sinbad's Ship II. The Story Of The Calender Prince III. The Young Prince And The Young Princess IV. Festival At Bagdad - The Sea - The Shipwreck Against A Rock Surmounted By A Bronze Warrior (The Shipwreck) Russian Easter Festival Overture, Op. 36 ",
+  "back": true,
+  "cover": true,
+  "ocr": "Scheherazade / Russian Easter Festival Overture, London Philharmonic Orchestra, London Symphony Orchestra, Pierre Monteux, Sir Adrian Boult, Decca 480 8889, ADD, 2015 {P}",
+  "raw": "Scheherazade / Russian Easter Festival Overture, London Philharmonic Orchestra, London Symphony Orchestra, Pierre Monteux, Sir Adrian Boult, Decca 480 8889, ADD, 2015 {P}",
+  "lines": [
+   1596
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/10462060"
+  ],
+  "country": "Australasia",
+  "desc": "Rimsky-Korsakov: Scheherazade / Russian Easter Festival Overture, London Philharmonic Orchestra, London Symphony Orchestra, Pierre Monteux.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028948088898",
+  "added": {
+   "on": "2026-12-29",
+   "from": "Discogs",
+   "n": 1
+  },
+  "series": {
+   "dir": "eloquence_series",
+   "name": "Eloquence",
+   "id": "480 8889",
+   "file": "4808889",
+   "back": false
+  },
+  "shelfName": "RMKS · Rimsky-Korsakov"
+ },
+ {
+  "id": "RMKS-016",
+  "file": "RMKS-016",
+  "shelf": "RMKS",
+  "section": "COMPOSER",
+  "title": "Scheherazade / Polovtsian Dances (Prince Igor)",
+  "composers": [
+   "Nikolai Rimsky-Korsakov",
+   "Alexander Borodin"
+  ],
+  "performers": [
+   "Concertgebouworkest",
+   "London Philharmonic Orchestra",
+   "Eduard van Beinum"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Decca",
+  "catalog": [
+   "482 5511"
+  ],
+  "discs": 1,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2017",
+  "year": 2017,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Scheherazade, Op. 35",
+      "tracks": [
+       [
+        1,
+        "The Sea And Sinbad's Ship"
+       ],
+       [
+        2,
+        "The Story Of The Kalender Prince"
+       ],
+       [
+        3,
+        "The Young Prince And The Young Princess"
+       ],
+       [
+        4,
+        "Festival At Bagdad - The Sea - The Shipwreck Against A Rock Surmounted By A Bronze Warrior"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Polovtsian Dances",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Concertgebouworkest",
+   "London Philharmonic Orchestra",
+   "Eduard van Beinum"
+  ],
+  "tracktext": "Scheherazade, Op. 35 The Sea And Sinbad's Ship The Story Of The Kalender Prince The Young Prince And The Young Princess Festival At Bagdad - The Sea - The Shipwreck Against A Rock Surmounted By A Bronze Warrior Polovtsian Dances ",
+  "back": true,
+  "cover": true,
+  "ocr": "Scheherazade / Polovtsian Dances (Prince Igor), Concertgebouworkest, London Philharmonic Orchestra, Eduard van Beinum, Decca 482 5511, ADD, 2017 {P}",
+  "raw": "Scheherazade / Polovtsian Dances (Prince Igor), Concertgebouworkest, London Philharmonic Orchestra, Eduard van Beinum, Decca 482 5511, ADD, 2017 {P}",
+  "lines": [
+   1596
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/10483458"
+  ],
+  "country": "Australasia",
+  "desc": "Rimsky-Korsakov / Borodin: Scheherazade / Polovtsian Dances (Prince Igor), Concertgebouworkest, London Philharmonic Orchestra, Eduard van Beinum.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028948255115",
+  "added": {
+   "on": "2026-12-29",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "RMKS · Rimsky-Korsakov"
+ },
+ {
+  "id": "RMKS-017",
+  "file": "RMKS-017",
+  "shelf": "RMKS",
+  "section": "COMPOSER",
+  "title": "Orchestral Works",
+  "composers": [
+   "Nikolai Rimsky-Korsakov"
+  ],
+  "performers": [
+   "Ernest Ansermet",
+   "L'Orchestre De La Suisse Romande"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Decca",
+  "catalog": [
+   "480 0827"
+  ],
+  "discs": 2,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2008",
+  "year": 2008,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Antar - Symphonic Suite",
+      "tracks": [
+       [
+        1,
+        "Largo - Allegro Giocoso - Adagio - Largo - (Tempo I) - Allegretto Vivace - Largo (Tempo II)"
+       ],
+       [
+        2,
+        "Allegro - Molto Allegro - Meno Mosso, Allargando - Allegro (Tempo I)"
+       ],
+       [
+        3,
+        "Allegro Risoluto Alla Marcia"
+       ],
+       [
+        4,
+        "Allegretto Vivace - Andante Amoroso - Animato Assai - Tempo I"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "May Night - Overture",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "The Tale of Tsar Saltan - Suite, Op. 57",
+      "tracks": [
+       [
+        6,
+        "The Tsar's Departure And Farewell"
+       ],
+       [
+        7,
+        "The Tsarina And Her Son Afloat In The Cask"
+       ],
+       [
+        8,
+        "The Three Wonders"
+       ]
+      ],
+      "range": "6–8"
+     },
+     {
+      "title": "The Flight Of The Bumblebee",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Capriccio Espagnol, Op. 34",
+      "tracks": [
+       [
+        10,
+        "Alborada"
+       ],
+       [
+        11,
+        "Variazioni"
+       ],
+       [
+        12,
+        "Alborada"
+       ],
+       [
+        13,
+        "Scena E Canto Gitano"
+       ],
+       [
+        14,
+        "Fandango Asturiano"
+       ]
+      ],
+      "range": "10–14"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Russian Easter Festival Overture, Op. 36",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Christmas Eve - Suite",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Dubinushka, Op. 62",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Sadko - A Musical Picture, Op. 5",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "The Snow Maiden - Suite (Introduction - Danses Des Oiseaux - Cortége - Danses Des Bouffons)",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Ernest Ansermet",
+   "L'Orchestre De La Suisse Romande"
+  ],
+  "tracktext": "Antar - Symphonic Suite Largo - Allegro Giocoso - Adagio - Largo - (Tempo I) - Allegretto Vivace - Largo (Tempo II) Allegro - Molto Allegro - Meno Mosso, Allargando - Allegro (Tempo I) Allegro Risoluto Alla Marcia Allegretto Vivace - Andante Amoroso - Animato Assai - Tempo I May Night - Overture  The Tale of Tsar Saltan - Suite, Op. 57 The Tsar's Departure And Farewell The Tsarina And Her Son Afloat In The Cask The Three Wonders The Flight Of The Bumblebee  Capriccio Espagnol, Op. 34 Alborada Variazioni Alborada Scena E Canto Gitano Fandango Asturiano Russian Easter Festival Overture, Op. 36  Christmas Eve - Suite  Dubinushka, Op. 62  Sadko - A Musical Picture, Op. 5  The Snow Maiden - Suite (Introduction - Danses Des Oiseaux - Cortége - Danses Des Bouffons) ",
+  "back": true,
+  "cover": true,
+  "ocr": "Orchestral Works, Ernest Ansermet, L'Orchestre De La Suisse Romande, Decca 480 0827 (2), ADD, 2008 {P}",
+  "raw": "Orchestral Works, Ernest Ansermet, L'Orchestre De La Suisse Romande, Decca 480 0827 (2), ADD, 2008 {P}",
+  "lines": [
+   1596
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/16228867"
+  ],
+  "country": "Australia",
+  "desc": "Rimsky-Korsakov: Orchestral Works, Ernest Ansermet, L'Orchestre De La Suisse Romande.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028948008278",
+  "added": {
+   "on": "2026-12-29",
+   "from": "Discogs",
+   "n": 1
   },
   "shelfName": "RMKS · Rimsky-Korsakov"
  },
@@ -336719,6 +338430,146 @@ window.ALBUMS = [
   "shelfName": "STRS · Strauss"
  },
  {
+  "id": "STRS-089",
+  "file": "STRS-089",
+  "shelf": "STRS",
+  "section": "COMPOSER",
+  "title": "Complete Music for Winds",
+  "composers": [
+   "Richard Strauss"
+  ],
+  "performers": [
+   "London Winds",
+   "Michael Collins"
+  ],
+  "instruments": [],
+  "genre": "Orchestral",
+  "label": "Hyperion",
+  "catalog": [
+   "CDA66731/2"
+  ],
+  "discs": 2,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1993",
+  "year": 1993,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Sonatina No.1 In F Major (Aus Der Werkstatt Eines Invaliden - 'From An Invalid's Workshop')",
+      "tracks": [
+       [
+        1,
+        "Allegro Moderato"
+       ],
+       [
+        2,
+        "Romanze Und Menuetto: Andante - Tempo Di Menuetto"
+       ],
+       [
+        3,
+        "Finale: Molto Allegro"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Suite In B Flat Major Op.4",
+      "tracks": [
+       [
+        4,
+        "Praeludium: Allegretto"
+       ],
+       [
+        5,
+        "Romanze: Andante"
+       ],
+       [
+        6,
+        "Gavotte: Allegro"
+       ],
+       [
+        7,
+        "Introduction And Fugue: Andante Cantabile - Allegro Con Brio"
+       ]
+      ],
+      "range": "4–7"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Serenade In E Flat Major Op.7",
+      "tracks": [
+       [
+        1,
+        "Andante"
+       ]
+      ],
+      "range": "1"
+     },
+     {
+      "title": "Sonatina No.2 (Symphony) In E Flat Major (Fröhliche Werkstatt - 'Happy Workshop')",
+      "tracks": [
+       [
+        2,
+        "Allegro Con Brio - Etwas Bewegter"
+       ],
+       [
+        3,
+        "Andantino, Sehr Gemächlich"
+       ],
+       [
+        4,
+        "Menuet"
+       ],
+       [
+        5,
+        "Einleitung Und Allegro (Andante - Allegro)"
+       ]
+      ],
+      "range": "2–5"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "London Winds",
+   "Michael Collins"
+  ],
+  "tracktext": "Sonatina No.1 In F Major (Aus Der Werkstatt Eines Invaliden - 'From An Invalid's Workshop') Allegro Moderato Romanze Und Menuetto: Andante - Tempo Di Menuetto Finale: Molto Allegro Suite In B Flat Major Op.4 Praeludium: Allegretto Romanze: Andante Gavotte: Allegro Introduction And Fugue: Andante Cantabile - Allegro Con Brio Serenade In E Flat Major Op.7 Andante Sonatina No.2 (Symphony) In E Flat Major (Fröhliche Werkstatt - 'Happy Workshop') Allegro Con Brio - Etwas Bewegter Andantino, Sehr Gemächlich Menuet Einleitung Und Allegro (Andante - Allegro)",
+  "back": true,
+  "cover": true,
+  "ocr": "Complete Music for Winds, London Winds, Michael Collins, Hyperion CDA66731/2 (2), 1993 {P}",
+  "raw": "Complete Music for Winds, London Winds, Michael Collins, Hyperion CDA66731/2 (2), 1993 {P}",
+  "lines": [
+   1835
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/19897546"
+  ],
+  "country": "UK",
+  "desc": "Strauss: Complete Music for Winds, London Winds, Michael Collins.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "034571167312",
+  "added": {
+   "on": "2026-12-29",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "STRS · Strauss"
+ },
+ {
   "id": "STRV-001",
   "file": "STRV-001",
   "shelf": "STRV",
@@ -341501,6 +343352,94 @@ window.ALBUMS = [
    "id": "438350-2",
    "file": "438350-2",
    "back": true
+  },
+  "shelfName": "STRV · Stravinsky"
+ },
+ {
+  "id": "STRV-022",
+  "file": "STRV-022",
+  "shelf": "STRV",
+  "section": "COMPOSER",
+  "title": "Igor Stravinsky-Le Sacre Du Printemps-Jeu De Cartes",
+  "composers": [
+   "Igor Stravinsky"
+  ],
+  "performers": [
+   "Rundfunk-Sinfonie-Orchester Leipzig"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Edel Company",
+  "catalog": [
+   "BC 3035-2"
+  ],
+  "discs": 1,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1994",
+  "year": 1994,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Die Anbetung Der Erde",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Das Opfer",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Première Donne",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Deuxième Donne",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Troisième Donne",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Rundfunk-Sinfonie-Orchester Leipzig"
+  ],
+  "tracktext": "Die Anbetung Der Erde  Das Opfer  Première Donne  Deuxième Donne  Troisième Donne ",
+  "back": false,
+  "cover": true,
+  "ocr": "Igor Stravinsky-Le Sacre Du Printemps-Jeu De Cartes, Rundfunk-Sinfonie-Orchester Leipzig, Edel Company BC 3035-2, ADD, 1994 {P}",
+  "raw": "Igor Stravinsky-Le Sacre Du Printemps-Jeu De Cartes, Rundfunk-Sinfonie-Orchester Leipzig, Edel Company BC 3035-2, ADD, 1994 {P}",
+  "lines": [
+   1857
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/30423263"
+  ],
+  "country": "Germany",
+  "desc": "Stravinsky: Igor Stravinsky-Le Sacre Du Printemps-Jeu De Cartes, Rundfunk-Sinfonie-Orchester Leipzig.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "782124303525",
+  "added": {
+   "on": "2026-12-29",
+   "from": "Discogs",
+   "n": 1
   },
   "shelfName": "STRV · Stravinsky"
  },
@@ -368237,6 +370176,222 @@ window.ALBUMS = [
   "shelfName": "WGNR · Wagner"
  },
  {
+  "id": "WGNR-035",
+  "file": "WGNR-035",
+  "shelf": "WGNR",
+  "section": "COMPOSER",
+  "title": "Great Recordings",
+  "composers": [
+   "Richard Wagner"
+  ],
+  "performers": [
+   "The Metropolitan Opera House Orchestra",
+   "Boston Symphony Orchestra",
+   "Bayerisches Staatsorchester",
+   "James Levine",
+   "Erich Leinsdorf",
+   "Joseph Keilberth"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Sony Classical",
+  "catalog": [
+   "88765435042"
+  ],
+  "discs": 40,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2012",
+  "year": 2012,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Complete Operas",
+      "tracks": [
+       [
+        2,
+        "Der Fliegende Holländer"
+       ]
+      ],
+      "range": "2"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Complete Operas",
+      "tracks": [
+       [
+        5,
+        "Lohengrin"
+       ]
+      ],
+      "range": "5"
+     }
+    ]
+   },
+   {
+    "disc": 6,
+    "items": [
+     {
+      "title": "Complete Operas",
+      "tracks": [
+       [
+        9,
+        "Die Meistersinger Von Nürnberg"
+       ]
+      ],
+      "range": "9"
+     }
+    ]
+   },
+   {
+    "disc": 10,
+    "items": [
+     {
+      "title": "Complete Operas",
+      "tracks": [
+       [
+        23,
+        "Der Ring Des Nibelungen"
+       ]
+      ],
+      "range": "23"
+     }
+    ]
+   },
+   {
+    "disc": 24,
+    "items": [
+     {
+      "title": "Complete Operas",
+      "tracks": [
+       [
+        27,
+        "Parsifal"
+       ]
+      ],
+      "range": "27"
+     }
+    ]
+   },
+   {
+    "disc": 32,
+    "items": [
+     {
+      "title": "Opera Excerpts & Arias",
+      "tracks": [
+       [
+        33,
+        "Excerpts From Lohengrin, Rienzi, Tristan Und Isolde"
+       ]
+      ],
+      "range": "33"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "The Metropolitan Opera House Orchestra",
+   "Boston Symphony Orchestra",
+   "Bayerisches Staatsorchester",
+   "James Levine",
+   "Erich Leinsdorf",
+   "Joseph Keilberth"
+  ],
+  "tracktext": "Complete Operas Der Fliegende Holländer Complete Operas Lohengrin Complete Operas Die Meistersinger Von Nürnberg Complete Operas Der Ring Des Nibelungen Complete Operas Parsifal Opera Excerpts & Arias Excerpts From Lohengrin, Rienzi, Tristan Und Isolde",
+  "back": false,
+  "cover": true,
+  "ocr": "Great Recordings, The Metropolitan Opera House Orchestra, Boston Symphony Orchestra, Bayerisches Staatsorchester, James Levine, Erich Leinsdorf, Joseph Keilberth, Sony Classical 88765435042 (40), 2012 {P}",
+  "raw": "Great Recordings, The Metropolitan Opera House Orchestra, Boston Symphony Orchestra, Bayerisches Staatsorchester, James Levine, Erich Leinsdorf, Joseph Keilberth, Sony Classical 88765435042 (40), 2012 {P}",
+  "lines": [
+   1999
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/24495479"
+  ],
+  "country": "USA & Europe",
+  "desc": "Wagner: Great Recordings, The Metropolitan Opera House Orchestra, Boston Symphony Orchestra, Bayerisches Staatsorchester.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "887654350428",
+  "added": {
+   "on": "2026-12-29",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "WGNR · Wagner"
+ },
+ {
+  "id": "WGNR-036",
+  "file": "WGNR-036",
+  "shelf": "WGNR",
+  "section": "COMPOSER",
+  "title": "Richard Wagner: Lohengrin (Highlights)",
+  "composers": [
+   "Richard Wagner"
+  ],
+  "performers": [
+   "Rafael Kubelik",
+   "Bavarian Radio Chorus",
+   "Bavarian Radio Symphony Orchestra"
+  ],
+  "instruments": [
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Opera",
+  "label": "",
+  "catalog": [],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2000",
+  "year": 2000,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [],
+  "credits": [
+   "Rafael Kubelik",
+   "Bavarian Radio Chorus",
+   "Bavarian Radio Symphony Orchestra"
+  ],
+  "tracktext": "",
+  "back": false,
+  "cover": true,
+  "ocr": "Richard Wagner: Lohengrin (Highlights), Rafael Kubelik, Bavarian Radio Chorus, Bavarian Radio Symphony Orchestra, 2000 {P}",
+  "raw": "Richard Wagner: Lohengrin (Highlights), Rafael Kubelik, Bavarian Radio Chorus, Bavarian Radio Symphony Orchestra, 2000 {P}",
+  "lines": [
+   1999
+  ],
+  "discogs": [],
+  "country": "",
+  "desc": "Wagner: Richard Wagner: Lohengrin (Highlights), Rafael Kubelik, Bavarian Radio Chorus, Bavarian Radio Symphony Orchestra.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028946968222",
+  "added": {
+   "on": "2026-12-29",
+   "from": "Apple Music",
+   "n": 1
+  },
+  "shelfName": "WGNR · Wagner"
+ },
+ {
   "id": "WLTN-001",
   "file": "WLTN-001",
   "shelf": "WLTN",
@@ -368956,6 +371111,202 @@ window.ALBUMS = [
   "rip": "none",
   "shelfName": "WEBR · Weber",
   "match": "catno"
+ },
+ {
+  "id": "WEBR-004",
+  "file": "WEBR-004",
+  "shelf": "WEBR",
+  "section": "COMPOSER",
+  "title": "Der Freischütz",
+  "composers": [
+   "Carl Maria von Weber"
+  ],
+  "performers": [
+   "René Kollo",
+   "Hildegard Behrens",
+   "Peter Meven",
+   "Helen Donath",
+   "Symphonie-Orchester Des Bayerischen Rundfunks",
+   "Chor Des Bayerischen Rundfunks",
+   "Rafael Kubelik"
+  ],
+  "instruments": [
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "London Records",
+  "catalog": [
+   "417 119-2"
+  ],
+  "discs": 2,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1990",
+  "year": 1990,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Overture",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act 1 - Victoria, Victoria",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act 1 - O diese Sonne",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act 1 - Walzer",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act 1 - Nein, Länger Trag' Ich Nicht Die Qualen",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act 1 - Hier Im Irdschen Jammertal",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act 1 - Schweig, Schweig - Damit Dich Niemand Warnt!",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act 2 - Schelm! Halt Fest!",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act 2 - Kommt Ein Schlanker Bursch Gegangen",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act 2 - Wie Nahte Mir Der Schlummer",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act 2 - Wie? Was? Entsetzen!",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Act 2 - Milch Des Mondes Fiel Aufs Kraut",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act 2 - Du Weißt, Daß Meine Frist",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act 2 - Ha! Furchtbar Gähnt Der Düstre Abgrund!",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act 2 - Schütze, Der Im Dunkeln Wacht",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act 3 - Entr'acte",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act 3 - Und Ob Die Wolke Sie Verhülle",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act 3 - Einst Träumte Meiner Sel'gen Base",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act 3 - Wir Winden Dir Den Jungfernkranz",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act 3 - Was Gleicht Wohl Auf Erden Dem Jägervergnügen?",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act 3 - Schaut, O Schaut!",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act 3 - Nur Du Kannst Dieses Rätsel Lösen",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act 3 - Wer Legt Auf Ihn So Strengen Bann?",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "René Kollo",
+   "Hildegard Behrens",
+   "Peter Meven",
+   "Helen Donath",
+   "Symphonie-Orchester Des Bayerischen Rundfunks",
+   "Chor Des Bayerischen Rundfunks",
+   "Rafael Kubelik"
+  ],
+  "tracktext": "Overture  Act 1 - Victoria, Victoria  Act 1 - O diese Sonne  Act 1 - Walzer  Act 1 - Nein, Länger Trag' Ich Nicht Die Qualen  Act 1 - Hier Im Irdschen Jammertal  Act 1 - Schweig, Schweig - Damit Dich Niemand Warnt!  Act 2 - Schelm! Halt Fest!  Act 2 - Kommt Ein Schlanker Bursch Gegangen  Act 2 - Wie Nahte Mir Der Schlummer  Act 2 - Wie? Was? Entsetzen!  Act 2 - Milch Des Mondes Fiel Aufs Kraut  Act 2 - Du Weißt, Daß Meine Frist  Act 2 - Ha! Furchtbar Gähnt Der Düstre Abgrund!  Act 2 - Schütze, Der Im Dunkeln Wacht  Act 3 - Entr'acte  Act 3 - Und Ob Die Wolke Sie Verhülle  Act 3 - Einst Träumte Meiner Sel'gen Base  Act 3 - Wir Winden Dir Den Jungfernkranz  Act 3 - Was Gleicht Wohl Auf Erden Dem Jägervergnügen?  Act 3 - Schaut, O Schaut!  Act 3 - Nur Du Kannst Dieses Rätsel Lösen  Act 3 - Wer Legt Auf Ihn So Strengen Bann? ",
+  "back": true,
+  "cover": true,
+  "ocr": "Der Freischütz, René Kollo, Hildegard Behrens, Peter Meven, Helen Donath, Symphonie-Orchester Des Bayerischen Rundfunks, Chor Des Bayerischen Rundfunks, Rafael Kubelik, London Records 417 119-2 (2), ADD, 1990 {P}",
+  "raw": "Der Freischütz, René Kollo, Hildegard Behrens, Peter Meven, Helen Donath, Symphonie-Orchester Des Bayerischen Rundfunks, Chor Des Bayerischen Rundfunks, Rafael Kubelik, London Records 417 119-2 (2), ADD, 1990 {P}",
+  "lines": [
+   2009
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/12950003"
+  ],
+  "country": "US",
+  "desc": "Weber: Der Freischütz, René Kollo, Hildegard Behrens, Peter Meven.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028941711922",
+  "added": {
+   "on": "2026-12-29",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "WEBR · Weber"
  },
  {
   "id": "WLMS-001",
@@ -442109,6 +444460,2160 @@ window.ALBUMS = [
    "id": "446560-2",
    "file": "446560-2",
    "back": true
+  }
+ },
+ {
+  "id": "MISC-177",
+  "file": "MISC-177",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "A Lifetime On Chandos",
+  "composers": [
+   "Johann Strauss Jr.",
+   "Julius Fučík",
+   "Franz von Suppé",
+   "Carl Maria von Weber",
+   "Camille Saint-Saëns",
+   "Emmanuel Chabrier",
+   "Jacques Ibert",
+   "Charles Hubert Hastings Parry",
+   "Joseph Joachim Raff",
+   "Richard Strauss",
+   "Johan Halvorsen",
+   "Samuel Barber",
+   "Kurt Atterberg",
+   "Igor Stravinsky",
+   "Zoltán Kodály",
+   "Eugen Suchoň",
+   "Sergei Prokofiev",
+   "Antonín Dvořák",
+   "Sergei Rachmaninoff",
+   "Dmitri Shostakovich",
+   "Pyotr Ilyich Tchaikovsky",
+   "Richard Wagner",
+   "Johannes Brahms",
+   "Bedřich Smetana",
+   "Josef Strauß",
+   "Olga Smirnitskaya"
+  ],
+  "performers": [
+   "Neeme Järvi"
+  ],
+  "instruments": [],
+  "genre": "Anthology",
+  "label": "Chandos",
+  "catalog": [
+   "CHAN 2008(25)"
+  ],
+  "discs": 25,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2018",
+  "year": 2018,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Symphony No. 6, Op. 111",
+      "tracks": [
+       [
+        1,
+        "Allegro Moderato"
+       ],
+       [
+        2,
+        "Largo"
+       ],
+       [
+        3,
+        "Vivace"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Waltz Suite, Op. 110",
+      "tracks": [
+       [
+        4,
+        "'In The Palace' From Cinderella"
+       ],
+       [
+        5,
+        "'New Year's Eve Ball' From War And Peace"
+       ],
+       [
+        6,
+        "'Happiness' From Cinderella"
+       ]
+      ],
+      "range": "4–6"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Jeu De Cartes (The Card Game)",
+      "tracks": [
+       [
+        1,
+        "Introduction. Alla Breve"
+       ],
+       [
+        2,
+        "Pas D'Action. Meno Mosso"
+       ],
+       [
+        3,
+        "Dance Variation. Moderato Assai"
+       ],
+       [
+        4,
+        "Dance Of The Joker. Stringendo"
+       ],
+       [
+        5,
+        "Waltz-Coda. Tranquillo"
+       ],
+       [
+        6,
+        "Introduction. Alla Breve"
+       ],
+       [
+        7,
+        "March. Marcia"
+       ],
+       [
+        8,
+        "Variations I-IV. Allegretto"
+       ],
+       [
+        9,
+        "Variation V. Pas De Quatre. Sostenuto E Pesante"
+       ],
+       [
+        10,
+        "Coda. Piu Mosso"
+       ],
+       [
+        11,
+        "Reprise Of March. Marcia"
+       ],
+       [
+        12,
+        "Ensemble. Con Moto"
+       ],
+       [
+        13,
+        "Introduction. Alla Breve"
+       ],
+       [
+        14,
+        "Waltz"
+       ],
+       [
+        15,
+        "Battle Between Spades And Hearts. Presto"
+       ],
+       [
+        16,
+        "Final Dance - Coda. Tempo Del Principio"
+       ]
+      ],
+      "range": "1–16"
+     },
+     {
+      "title": "Orpheus",
+      "tracks": [
+       [
+        17,
+        "Orpheus Weeps For Eurydice. Lento Sostenuto"
+       ],
+       [
+        18,
+        "Air De Danse. Andante Con Moto"
+       ],
+       [
+        19,
+        "Dance Of The Angel Of Death. L'istesso Tempo"
+       ],
+       [
+        20,
+        "Interlude"
+       ],
+       [
+        21,
+        "Pas De Furies. Agitato In Piano - Sempre Alla Breve Ma Meno Mosso"
+       ],
+       [
+        22,
+        "Air De Danse. Grave - Un Poco Meno Mosso"
+       ],
+       [
+        23,
+        "Interlude. L'istesso Tempo"
+       ],
+       [
+        24,
+        "Air De Danse (Concluscion). L'istesso Tempo"
+       ],
+       [
+        25,
+        "Pas D'action. Andantino Leggiadro"
+       ],
+       [
+        26,
+        "Pas De Deux. Andante Sostenuto"
+       ],
+       [
+        27,
+        "Interlude. Moderato Assai"
+       ],
+       [
+        28,
+        "Pas D'Action. Vivace"
+       ],
+       [
+        29,
+        "Orpheus's Apotheosis. Lento Sostenuto"
+       ]
+      ],
+      "range": "17–29"
+     },
+     {
+      "title": "Histoire Du Soldat (The Soldier's Tale)",
+      "tracks": [
+       [
+        30,
+        "The Soldier's March"
+       ],
+       [
+        31,
+        "Music From Scene 1"
+       ],
+       [
+        32,
+        "Music From Scene 2"
+       ],
+       [
+        33,
+        "The Royal March"
+       ],
+       [
+        34,
+        "The Little Concert"
+       ],
+       [
+        35,
+        "Three Dances: Tango"
+       ],
+       [
+        36,
+        "Three Dances: Valse"
+       ],
+       [
+        37,
+        "Three Dances: Ragtime"
+       ],
+       [
+        38,
+        "The Devil's Dance"
+       ],
+       [
+        39,
+        "Great Chorale"
+       ],
+       [
+        40,
+        "Triumphal March Of The Devil"
+       ]
+      ],
+      "range": "30–40"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Symphony No. 9, Op. 95 'From The New World'",
+      "tracks": [
+       [
+        1,
+        "Adagio - Allegro Molto"
+       ],
+       [
+        2,
+        "Largo - Un Poco Piu Mosso - Largo"
+       ],
+       [
+        3,
+        "Scherzo. Molto Vivace"
+       ],
+       [
+        4,
+        "Allegro Con Fuoco"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "My Home, Op. 62",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 4,
+    "items": [
+     {
+      "title": "An Alpine Symphony, Op. 64",
+      "tracks": [
+       [
+        1,
+        "Nacht"
+       ],
+       [
+        2,
+        "Sonnenaufgang"
+       ],
+       [
+        3,
+        "Der Anstieg"
+       ],
+       [
+        4,
+        "Eintritt In Den Wald"
+       ],
+       [
+        5,
+        "Am Wasserfall"
+       ],
+       [
+        6,
+        "Erscheinung"
+       ],
+       [
+        7,
+        "Auf Blumige Wiesen"
+       ],
+       [
+        8,
+        "Auf Der Alm"
+       ],
+       [
+        9,
+        "Durch Dickicht Und Gestrüpp Auf Irrwegen"
+       ],
+       [
+        10,
+        "Amf Dem Gletscher"
+       ],
+       [
+        11,
+        "Gefahrvolle Augenblicke"
+       ],
+       [
+        12,
+        "Auf Dem Gipfel"
+       ],
+       [
+        13,
+        "Vision"
+       ],
+       [
+        14,
+        "Nebel Steigen Auf"
+       ],
+       [
+        15,
+        "Die Sonne Verdüstert Sich Allmählich"
+       ],
+       [
+        16,
+        "Elegie"
+       ],
+       [
+        17,
+        "Stille Vor Der Sturm"
+       ],
+       [
+        18,
+        "Gewitter Und Sturm, Abstieg"
+       ],
+       [
+        19,
+        "Sonnenuntergang"
+       ],
+       [
+        20,
+        "Ausklang"
+       ],
+       [
+        21,
+        "Nacht"
+       ]
+      ],
+      "range": "1–21"
+     },
+     {
+      "title": "Four Songs",
+      "tracks": [
+       [
+        22,
+        "Freundliche Vision, Op. 48 No. 1"
+       ],
+       [
+        23,
+        "Meinem Kinde, Op. 37 No. 3"
+       ],
+       [
+        24,
+        "Das Bächlein, Op. 88 No. 1"
+       ],
+       [
+        25,
+        "Morgen!, Op. 27 No. 4"
+       ]
+      ],
+      "range": "22–25"
+     }
+    ]
+   },
+   {
+    "disc": 5,
+    "items": [
+     {
+      "title": "Symphony No. 3, Op. 44",
+      "tracks": [
+       [
+        1,
+        "Lento - Allegro Moderato"
+       ],
+       [
+        2,
+        "Adagio Ma Non Troppo - Allegro Vivace - Tempo Come Prima"
+       ],
+       [
+        3,
+        "Allegro"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Symphonic Dances, Op. 45",
+      "tracks": [
+       [
+        4,
+        "Non Allegro"
+       ],
+       [
+        5,
+        "Andante Con Moto (Tempo Di Valse)"
+       ],
+       [
+        6,
+        "Lento Assai - Allegro Vivace - Lento Assai. Come Prima - Allegro Vivace"
+       ]
+      ],
+      "range": "4–6"
+     }
+    ]
+   },
+   {
+    "disc": 6,
+    "items": [
+     {
+      "title": "Symphony No. 10, Op. 93",
+      "tracks": [
+       [
+        1,
+        "Moderato"
+       ],
+       [
+        2,
+        "Allegro"
+       ],
+       [
+        3,
+        "Allegretto"
+       ],
+       [
+        4,
+        "Andante"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Ballet Suite No. 4",
+      "tracks": [
+       [
+        5,
+        "Introduction (Variation)"
+       ],
+       [
+        6,
+        "Waltz"
+       ],
+       [
+        7,
+        "Scherzo"
+       ]
+      ],
+      "range": "5–7"
+     }
+    ]
+   },
+   {
+    "disc": 7,
+    "items": [
+     {
+      "title": "Complete Hungarian Dances",
+      "tracks": [
+       [
+        1,
+        "Allegro Molto"
+       ],
+       [
+        2,
+        "Allegro Non Assai"
+       ],
+       [
+        3,
+        "Allegretto"
+       ],
+       [
+        4,
+        "Poco Sostenuto"
+       ],
+       [
+        5,
+        "Allegro"
+       ],
+       [
+        6,
+        "Vivace"
+       ],
+       [
+        7,
+        "Allegretto"
+       ],
+       [
+        8,
+        "Presto"
+       ],
+       [
+        9,
+        "Allegro Ma Non Troppo"
+       ],
+       [
+        10,
+        "Presto"
+       ],
+       [
+        11,
+        "Poco Andante"
+       ],
+       [
+        12,
+        "Presto"
+       ],
+       [
+        13,
+        "Andantino Grazioso"
+       ],
+       [
+        14,
+        "Un Poco Andante"
+       ],
+       [
+        15,
+        "Allegretto Grazioso"
+       ],
+       [
+        16,
+        "Con Moto"
+       ],
+       [
+        17,
+        "Andantino"
+       ],
+       [
+        18,
+        "Molto Vivace"
+       ],
+       [
+        19,
+        "Allegretto"
+       ],
+       [
+        20,
+        "Poco Allegretto"
+       ],
+       [
+        21,
+        "Vivace"
+       ]
+      ],
+      "range": "1–21"
+     }
+    ]
+   },
+   {
+    "disc": 8,
+    "items": [
+     {
+      "title": "Four Songs",
+      "tracks": [
+       [
+        1,
+        "Overture To 'Peter Schmoll', J8"
+       ]
+      ],
+      "range": "1"
+     },
+     {
+      "title": "Overture And March From 'Turandot', Op. 37, J75",
+      "tracks": [
+       [
+        2,
+        "Overture"
+       ],
+       [
+        3,
+        "March"
+       ]
+      ],
+      "range": "2–3"
+     },
+     {
+      "title": "Four Songs",
+      "tracks": [
+       [
+        4,
+        "Overture To 'Silvana', J87"
+       ],
+       [
+        5,
+        "Overture To 'Abu Hassan', J106"
+       ],
+       [
+        6,
+        "Der Beherrscher Der Geister, Op. 27, J122"
+       ],
+       [
+        7,
+        "Jubel-Overtüre, Op. 59, J245"
+       ],
+       [
+        8,
+        "Overture To 'Der Freischütz', Op. 77, J277"
+       ],
+       [
+        9,
+        "Overture To 'Preciosa', Op. 78, J279"
+       ],
+       [
+        10,
+        "Overture To 'Euryanthe', Op. 81, J291"
+       ],
+       [
+        11,
+        "Overture To 'Oberon', J306"
+       ]
+      ],
+      "range": "4–11"
+     }
+    ]
+   },
+   {
+    "disc": 9,
+    "items": [
+     {
+      "title": "Four Songs",
+      "tracks": [
+       [
+        1,
+        "Dances Of Galánta"
+       ]
+      ],
+      "range": "1"
+     },
+     {
+      "title": "Háry János Suite",
+      "tracks": [
+       [
+        2,
+        "Prelude. The Fairy Tale Begins"
+       ],
+       [
+        3,
+        "Viennese Musical Clock"
+       ],
+       [
+        4,
+        "Song"
+       ],
+       [
+        5,
+        "The Battle And Defeat Of Napoleon"
+       ],
+       [
+        6,
+        "Intermezzo"
+       ],
+       [
+        7,
+        "Entrance Of The Emperor And His Court"
+       ]
+      ],
+      "range": "2–7"
+     },
+     {
+      "title": "Variations On A Hungarian Folksong (The Peacock)",
+      "tracks": [
+       [
+        8,
+        "Moderato"
+       ],
+       [
+        9,
+        "Con Brio"
+       ],
+       [
+        10,
+        "[ ]"
+       ],
+       [
+        11,
+        "Piu Mosso"
+       ],
+       [
+        12,
+        "Poco Calmato"
+       ],
+       [
+        13,
+        "Appassionato"
+       ],
+       [
+        14,
+        "Calmato"
+       ],
+       [
+        15,
+        "Vivo"
+       ],
+       [
+        16,
+        "Piu Vivo"
+       ],
+       [
+        17,
+        "[ ]"
+       ],
+       [
+        18,
+        "Molto Vivo"
+       ],
+       [
+        19,
+        "Andante Espressivo"
+       ],
+       [
+        20,
+        "Adagio"
+       ],
+       [
+        21,
+        "Tempo Di Marcia Funebre"
+       ],
+       [
+        22,
+        "Andante, Poco Rubato"
+       ],
+       [
+        23,
+        "Allegro Giocoso"
+       ],
+       [
+        24,
+        "Maestoso"
+       ],
+       [
+        25,
+        "Finale. Vivace"
+       ]
+      ],
+      "range": "8–25"
+     }
+    ]
+   },
+   {
+    "disc": 10,
+    "items": [
+     {
+      "title": "Four Songs",
+      "tracks": [
+       [
+        1,
+        "Symphony No. 1, Op. 9"
+       ]
+      ],
+      "range": "1"
+     },
+     {
+      "title": "Symphony No. 2, Op. 19",
+      "tracks": [
+       [
+        2,
+        "Allegro Ma Non Troppo"
+       ],
+       [
+        3,
+        "Andante, Un Poco Mosso"
+       ],
+       [
+        4,
+        "Presto, Senza Battuta"
+       ]
+      ],
+      "range": "2–4"
+     },
+     {
+      "title": "Four Songs",
+      "tracks": [
+       [
+        5,
+        "The School For Scandal, Op. 5"
+       ],
+       [
+        6,
+        "Adagio For Strings, Op. 11"
+       ]
+      ],
+      "range": "5–6"
+     }
+    ]
+   },
+   {
+    "disc": 11,
+    "items": [
+     {
+      "title": "Incidental Music To 'The Snow Maiden', Op. 12",
+      "tracks": [
+       [
+        1,
+        "Introduction. Moderato Assai"
+       ],
+       [
+        2,
+        "Dance And Birds' Chorus"
+       ],
+       [
+        3,
+        "Monologue Of Frost"
+       ],
+       [
+        4,
+        "Chorus For The Shrove Tuesday Procession"
+       ],
+       [
+        5,
+        "Melodrama. Allegro Vivo - Allegro Moderato"
+       ],
+       [
+        6,
+        "Entr'acte. Moderato Assai"
+       ],
+       [
+        7,
+        "First Song Of Lel"
+       ],
+       [
+        8,
+        "Second Song Of Lel"
+       ],
+       [
+        9,
+        "Entr'acte. Andantino, Quasi Allegretto - Allegro"
+       ],
+       [
+        10,
+        "Chorus Of The Blind Fiddlers"
+       ],
+       [
+        11,
+        "Melodrama. Andantino, Quasi Allegretto"
+       ],
+       [
+        12,
+        "Chorus Of The People And Courtiers Of The Tsar"
+       ],
+       [
+        13,
+        "Girls' Round Dance"
+       ],
+       [
+        14,
+        "Jester's Dance. Allegro Vivace"
+       ],
+       [
+        15,
+        "Third Song Of Lel. First Version"
+       ],
+       [
+        16,
+        "Third Song Of Lel. Second Version"
+       ],
+       [
+        17,
+        "Song Of Brussilo"
+       ],
+       [
+        18,
+        "Appearance Of The Wood Bird. Allegro Vivace"
+       ],
+       [
+        19,
+        "Entr'acte. Andantino"
+       ],
+       [
+        20,
+        "Monologue Of Spring And Chorus"
+       ],
+       [
+        21,
+        "March Of Tsar Berendey And Chorus"
+       ],
+       [
+        22,
+        "Finale"
+       ]
+      ],
+      "range": "1–22"
+     }
+    ]
+   },
+   {
+    "disc": 12,
+    "items": [
+     {
+      "title": "Má Vlast (My Fatherland)",
+      "tracks": [
+       [
+        1,
+        "Vyšehrad. Lento"
+       ],
+       [
+        2,
+        "Vltava (Moldau). Allegro Commodo Non Agitato"
+       ],
+       [
+        3,
+        "Šárka. Allegro Con Fuoco, Ma Non Agitato"
+       ],
+       [
+        4,
+        "Z Českých Luhů A Hájů (From Bohemian Fields And Groves). Molto Moderato"
+       ],
+       [
+        5,
+        "Tábor. Lento"
+       ],
+       [
+        6,
+        "Blaník. Allegro Moderato"
+       ]
+      ],
+      "range": "1–6"
+     }
+    ]
+   },
+   {
+    "disc": 13,
+    "items": [
+     {
+      "title": "The Ring, An Orchestral Adventure",
+      "tracks": [
+       [
+        1,
+        "Vorspiel. Ruhig Heitere Bewegung"
+       ],
+       [
+        2,
+        "Das Rheingold. [ ] - Beschleunigend"
+       ],
+       [
+        3,
+        "Nibelheim. Sehr Schnell"
+       ],
+       [
+        4,
+        "Walhall. Mäßig Bewegt - Lebhaft"
+       ],
+       [
+        5,
+        "Die Walküren"
+       ],
+       [
+        6,
+        "Feuerzauber"
+       ],
+       [
+        7,
+        "Waldweben"
+       ],
+       [
+        8,
+        "Siergfrieds Heldentat. Mäßig Bewegt - Mäßig - Lebhaft - Langsam - Noch Langsamer - Sehr Mäßig - Etwas Bewegter - In Das Mäßigere Zeitmaaß Zurückkehrend"
+       ],
+       [
+        9,
+        "Brünnhildes Erwachen - Sehr Mäßig - Immer Langsamer - Sehr Langsam"
+       ],
+       [
+        10,
+        "Siegfried Und Brünnhilde. Sehr Ruhig - Ziemlich Rasch - Sehr Aufgeregt"
+       ],
+       [
+        11,
+        "Siegfrieds Rheinfahrt. Schnell - Rasch - Sehr Zurückhaltend Im Zeitmaaß"
+       ],
+       [
+        12,
+        "Siegfrieds Tod. Sehr Mäßig - Allmählich Belebter - Wild - Mäßig Langsam - Sehr Langsam"
+       ],
+       [
+        13,
+        "Trauermusik. Feierlich - Sehr Ruhig"
+       ],
+       [
+        14,
+        "Brünnhildes Opfertat. Lebhaft - Noch Etwas Lebhafter - Noch Etwas Gedrängter - Schneller - Wieder Das Vorangehende Zeitmaaß, Nur Etwas Gedrängter - Allmählich Im Zeitmaaß Zurückhaltend - Etwas Zurückhaltend - Im Zeitmaaß"
+       ]
+      ],
+      "range": "1–14"
+     },
+     {
+      "title": "Siegfried Idyll",
+      "tracks": [
+       [
+        15,
+        "Ruhig Bewegt"
+       ],
+       [
+        16,
+        "Leicht Bewegt"
+       ],
+       [
+        17,
+        "Lebhaft - Rallentando"
+       ]
+      ],
+      "range": "15–17"
+     }
+    ]
+   },
+   {
+    "disc": 14,
+    "items": [
+     {
+      "title": "Four Songs",
+      "tracks": [
+       [
+        1,
+        "Bojarernes Indtogsmarch (Entry March Of The Boyars)"
+       ],
+       [
+        2,
+        "Andante Religioso"
+       ]
+      ],
+      "range": "1–2"
+     },
+     {
+      "title": "Suite From 'Mascarade'",
+      "tracks": [
+       [
+        3,
+        "Holberg-Ouverture. Allegro Moderato - Poco Meno Mosso - [Tempo I] - Piu Mosso (Un Poco)"
+       ],
+       [
+        4,
+        "Cotillon. Introduktion Allegro - Allegro - Un Poco Meno Mosso - Coda"
+       ],
+       [
+        5,
+        "Menuetto. Introduktion Ad Lib. - [ ] - Piu Mosso"
+       ],
+       [
+        6,
+        "Hanedansen. Allegretto Moderato - Con Grandezza - Un Poco Animato - Coda"
+       ],
+       [
+        7,
+        "Gavotte. [ ] - Musette. [ ]"
+       ],
+       [
+        8,
+        "Molinasque (Grotesk Dans). Allegro Moderato - Coda. Piu Mosso"
+       ],
+       [
+        9,
+        "Kehraus (Bachanal). Vivace Molto"
+       ],
+       [
+        10,
+        "Arietta. Andante Con Moto - Piu Mosso - Poco Meno - Piu Mosso - Meno - Largamente - A Tempo I - Adagio"
+       ],
+       [
+        11,
+        "Passepied. Allegretto Grazioso - Meno Mosso"
+       ]
+      ],
+      "range": "3–11"
+     },
+     {
+      "title": "Four Songs",
+      "tracks": [
+       [
+        12,
+        "La Mélancolie"
+       ]
+      ],
+      "range": "12"
+     },
+     {
+      "title": "Symphony No. 1",
+      "tracks": [
+       [
+        13,
+        "Allegro Non Troppo - Un Poco Piu Mosso - Poco Meno Mosso - Agitato - Tempo I - Animato - Meno Mosso - Largamente - Piu Mosso"
+       ],
+       [
+        14,
+        "Andante - Piu Mosso - Tempo I - Molto Piu Mosso - Tempo I - Tranquillo - Piu Mosso - Pesante - Tranquillo - Adagio"
+       ],
+       [
+        15,
+        "Scherzo. Lento - Allegro Con Spirito - Allegretto - Piu Mosso - Meno Mosso - Tempo I (Allegro Con Spirito) - Lento - Allegro Molto"
+       ],
+       [
+        16,
+        "Finale (Rondo). Introduction Andante - Allegro Deciso - Un Poco Meno Mosso - Tranquillo - Molto Tranquillo - Tempo I (Allegro Deciso) - Poco Meno Mosso - Un Poco Meno Mosso - Allegro Molto"
+       ]
+      ],
+      "range": "13–16"
+     }
+    ]
+   },
+   {
+    "disc": 15,
+    "items": [
+     {
+      "title": "Four Songs",
+      "tracks": [
+       [
+        1,
+        "Danse Bacchanale"
+       ],
+       [
+        2,
+        "Le Rouet D'omphale, Op. 31"
+       ],
+       [
+        3,
+        "Phaëton, Op. 39"
+       ],
+       [
+        4,
+        "Danse Macabre, Op. 40"
+       ],
+       [
+        5,
+        "La Jeunesse D'hercule, Op. 50"
+       ],
+       [
+        6,
+        "Marche Militaire Française"
+       ],
+       [
+        7,
+        "Overture To 'La Princesse Jaune', Op. 30 (The Yellow Princess)"
+       ],
+       [
+        8,
+        "Une Nuit À Lisbonne, Op. 63"
+       ],
+       [
+        9,
+        "Spartacus"
+       ],
+       [
+        10,
+        "Marche Du Couronnement, Op. 117"
+       ]
+      ],
+      "range": "1–10"
+     }
+    ]
+   },
+   {
+    "disc": 16,
+    "items": [
+     {
+      "title": "Four Songs",
+      "tracks": [
+       [
+        1,
+        "Overture To 'Leichte Kavallerie' (Light Cavalry)"
+       ],
+       [
+        2,
+        "Overture To 'Boccaccio'"
+       ],
+       [
+        3,
+        "Boccaccio-Marsch"
+       ],
+       [
+        4,
+        "Overture To 'Pique Dame' (The Queen Of Spades)"
+       ],
+       [
+        5,
+        "Humoristische Variationen"
+       ],
+       [
+        6,
+        "Overture To 'Dichter Und Bauer' (Poet And Peasant)"
+       ],
+       [
+        7,
+        "Marziale Nach Motiven Aus Der Operette 'Fatinitza'"
+       ],
+       [
+        8,
+        "Overture To 'Das Modell' (The Model)"
+       ],
+       [
+        9,
+        "Über Berg, Über Thal (Up Hill And Down Dale)"
+       ],
+       [
+        10,
+        "Overture To 'Isabella'"
+       ],
+       [
+        11,
+        "Overture To 'Die Schöne Galathée' (The Beautiful Galatea)"
+       ],
+       [
+        12,
+        "Juanita-Marsch"
+       ],
+       [
+        13,
+        "Overture To 'Ein Morgen, Ein Mittag Und Ein Abend In Wien' (Morning, Noon And Night In Vienna)"
+       ]
+      ],
+      "range": "1–13"
+     }
+    ]
+   },
+   {
+    "disc": 17,
+    "items": [
+     {
+      "title": "Te Deum",
+      "tracks": [
+       [
+        1,
+        "'We Praise Thee, O God'. Allegro"
+       ],
+       [
+        2,
+        "'Holy, Holy, Holy: Lord God Of Sabaoth'. Slow - Poco Animato - Allegro Spiritoso"
+       ],
+       [
+        3,
+        "'The Glorious Company Of The Apostles: Praise Thee'. Allegro"
+       ],
+       [
+        4,
+        "'When Thou Tookest Upon Thee To Deliver Man' Lento - 'We Believe That Thou Shalt Come: To Be Our Judge'. Andante"
+       ],
+       [
+        5,
+        "'Vouchsafe, O Lord: To Keep Us This Day Without Sin'. Lento - 'O Lord, Let Thy Mercy Lighten Upon Us'. Lento"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Four Songs",
+      "tracks": [
+       [
+        6,
+        "England"
+       ]
+      ],
+      "range": "6"
+     },
+     {
+      "title": "The Birds Of Aristophanes",
+      "tracks": [
+       [
+        7,
+        "Introduction. Allegro - Poco Meno Mosso - Poco A Poco Meno Mosso"
+       ],
+       [
+        8,
+        "Entry Of The Birds. Allegretto - Accelerando - Con Fuoco"
+       ],
+       [
+        9,
+        "Entr'acte. Lento Sostenuto"
+       ],
+       [
+        10,
+        "Waltz. Moderato - Accelerando Poco A Poco - Piu Mosso"
+       ],
+       [
+        11,
+        "Intermezzo. Andantino Sostenuto"
+       ],
+       [
+        12,
+        "Bridal March Of The Birds. Allegro Moderato - Piu Moto - Tempo I - Allargando - Piu Mosso - Animando - Allargando - Animato"
+       ]
+      ],
+      "range": "7–12"
+     },
+     {
+      "title": "Four Songs",
+      "tracks": [
+       [
+        13,
+        "Jerusalem (And Did Those Feet In Ancient Time)"
+       ]
+      ],
+      "range": "13"
+     },
+     {
+      "title": "The Glories Of Our Blood And State",
+      "tracks": [
+       [
+        14,
+        "'The Glories Of Our Blood And State'. Maestoso - 'And In The Dust Be Equal Made'. Tranquillo"
+       ],
+       [
+        15,
+        "'Some Men With Swords May Reap The Field'. Allegro Molto"
+       ],
+       [
+        16,
+        "'The Garlands Wither On Your Brow'. Maestoso Come Prima - 'Your Heads Must Come'. Molto Piu Lento - 'Only The Actions Of The Just'. Piu Mosso, Tranquillo - Meno Mosso"
+       ]
+      ],
+      "range": "14–16"
+     },
+     {
+      "title": "Magnificat",
+      "tracks": [
+       [
+        17,
+        "Magnificat Anima Mea Dominum, Allegro Molto - Animato - Poco Allargando - Allargando"
+       ],
+       [
+        18,
+        "Quia Respexit Humilitatem. Moderato"
+       ],
+       [
+        19,
+        "Et Misericordia. Andantino Espressivo"
+       ],
+       [
+        20,
+        "Fecit Potentiam. Allegro - Allargando"
+       ],
+       [
+        21,
+        "Suscepit Israel Puerum Suum. Allegro Moderato"
+       ],
+       [
+        22,
+        "Sicut Locutus Est. Vivace - Allargando - Meno Mosso"
+       ]
+      ],
+      "range": "17–22"
+     }
+    ]
+   },
+   {
+    "disc": 18,
+    "items": [
+     {
+      "title": "Symphony No. 6, Op. 31 'Dollar Symphony'",
+      "tracks": [
+       [
+        1,
+        "Moderato - Poco Piu Vivo - Tranquillo - Tempo I - Piu Vivo - Tempo I, Marcatissimo - Poco Piu Vivo - Tranquillo - Tempo I - Con Moto - Subito Largamente"
+       ],
+       [
+        2,
+        "Adagio - Tranquillo - Un Pochettino Animando - Tempo Tranquillo"
+       ],
+       [
+        3,
+        "Vivace - Poco Meno Mosso - Tempo I - Poco Stretto - Molto Sostenuto - Presto"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Four Songs",
+      "tracks": [
+       [
+        4,
+        "En Värmlandrapsodi, Op.36"
+       ]
+      ],
+      "range": "4"
+     },
+     {
+      "title": "Suite No. 3, Op. 19 No. 1",
+      "tracks": [
+       [
+        5,
+        "Prelude. Adagio"
+       ],
+       [
+        6,
+        "Pantomim. Moderato"
+       ],
+       [
+        7,
+        "Vision. Allegro Moderato - Con Moto - Con Moto - Tranquillo - Vivo - Adagio - Lento"
+       ]
+      ],
+      "range": "5–7"
+     },
+     {
+      "title": "Symphony No. 4, Op. 14 'Sinfonia Piccola'",
+      "tracks": [
+       [
+        8,
+        "Con Forza - Tempo Commodo - Tempo I - Vivo - Poco Tranquillo - Vivo - Sempre Quasi Agitato - Commodo - Stretto Poco"
+       ],
+       [
+        9,
+        "Andante - Tranquillo"
+       ],
+       [
+        10,
+        "Scherzo. Allegro Molto - Meno Mosso - Molto Allegro"
+       ],
+       [
+        11,
+        "Finale. Rondo. Allegro Molto - Poco Meno Mosso - Piu Mosso - Tempo I - Poco Tranquillo - A Tempo I - Poco Meno Mosso - Piu Mosso - A Tempo I - Molto Stringendo - Piu Stringendo - Doppio Movimento"
+       ]
+      ],
+      "range": "8–11"
+     }
+    ]
+   },
+   {
+    "disc": 19,
+    "items": [
+     {
+      "title": "Four Songs",
+      "tracks": [
+       [
+        1,
+        "Joyeuse Marche"
+       ],
+       [
+        2,
+        "Overture To 'Gwendoline'"
+       ],
+       [
+        3,
+        "Habanera"
+       ],
+       [
+        4,
+        "España"
+       ],
+       [
+        5,
+        "Lamento"
+       ],
+       [
+        6,
+        "Bourrée Fantasque"
+       ]
+      ],
+      "range": "1–6"
+     },
+     {
+      "title": "Suite Pastorale",
+      "tracks": [
+       [
+        7,
+        "Idylle. Andantino, Poco Con Moto - Doux"
+       ],
+       [
+        8,
+        "Danse Villageoise. Allegro Risoluto"
+       ],
+       [
+        9,
+        "Sous-Bois. Andantino - Meno Mosso"
+       ],
+       [
+        10,
+        "Scherzo-Valse. Allegro Vivo - Piu Mosso - Tempo I. Allegro Vivo"
+       ]
+      ],
+      "range": "7–10"
+     },
+     {
+      "title": "Three Movements From 'L'etoile'",
+      "tracks": [
+       [
+        11,
+        "Overture. Moderato - Andantino - Allegro - Presto"
+       ],
+       [
+        12,
+        "Entr'acte Before Act II. Allegro Franco"
+       ],
+       [
+        13,
+        "Entr'acte Before Act III. Mouvement De Valse"
+       ]
+      ],
+      "range": "11–13"
+     },
+     {
+      "title": "Two Movements From 'Le Roi Malgre Lui'",
+      "tracks": [
+       [
+        14,
+        "Fȇte Polonaise. Allegro Molto Animato - Piu Moderato E Molto Rubato - Vivo - Poco Meno Mosso - Tempo I Moderato - Vivo - Stringendo - Sempre Molto Vivo - Molto Vivo"
+       ],
+       [
+        15,
+        "Danse Slave. Allegro Con Brio"
+       ]
+      ],
+      "range": "14–15"
+     }
+    ]
+   },
+   {
+    "disc": 20,
+    "items": [
+     {
+      "title": "Four Songs",
+      "tracks": [
+       [
+        1,
+        "Overture To 'Dame Kobold', Op. 154"
+       ],
+       [
+        2,
+        "Abends, Op. 163b"
+       ],
+       [
+        3,
+        "Overture To 'König Alfred', WoO 14"
+       ],
+       [
+        4,
+        "Prelude To 'Dornröschen', WoO 19"
+       ],
+       [
+        5,
+        "Overture To 'Die Eifersüchtigen', WoO 54"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Symphony No. 5, Op. 177 'Lenore'",
+      "tracks": [
+       [
+        6,
+        "Allegro"
+       ],
+       [
+        7,
+        "Andante Quasi Larghetto"
+       ],
+       [
+        8,
+        "Marsch-Tempo - Agitato"
+       ],
+       [
+        9,
+        "Allegro - Un Poco Piu Mosso (Quaso Stretto)"
+       ]
+      ],
+      "range": "6–9"
+     }
+    ]
+   },
+   {
+    "disc": 21,
+    "items": [
+     {
+      "title": "The Nutcracker, Op. 71",
+      "tracks": [
+       [
+        1,
+        "Ouverture. Allegro Giusto"
+       ],
+       [
+        2,
+        "Scene. Allegro Non Troppo - Poco Piu Sostenuto - Tempo I - Piu Moderato - Allegro Vivace - Meno"
+       ],
+       [
+        3,
+        "Marche. Tempo Di Marcia Viva"
+       ],
+       [
+        4,
+        "Petit Galop Des Enfants Et Entree Des Parents. Presto - Andante - Allegro"
+       ],
+       [
+        5,
+        "Scene Dansante. Andantino - Stringendo - Allegro Vivo - Andantino Sostenuto - Piu Andante - Allegro Molto Vivace - Molto Piu Presto - Tempo Di Valse (Pas De Deux) - Presto"
+       ],
+       [
+        6,
+        "Scene Et Danse Du Gross-Vater. Andante (Tempo Di Valse) - Poco Animando - Tempo I - Andantino - Tempo I - Piu Allegro - Tempo I - Piu Mosso - Moderato Assai - Andante - L'istesso Tempo (La Berceuse) - Piu Mosso - Tempo I - Piu Mosso - L'istesso Tempo - Tempo Di Gross-Vater - Allegro Vivacissimo - Tempo I"
+       ],
+       [
+        7,
+        "Scene. Allegro Semplice - Moderato Con Moto - Allegro Giusto - Piu Allegro - Moderato Assai"
+       ],
+       [
+        8,
+        "Scene. Allegro Vivo - Pochissimo Piu Mosso - La Bataille - La Seconde Bataille"
+       ],
+       [
+        9,
+        "Scene. Andante"
+       ],
+       [
+        10,
+        "Valse Des Flocons De Neige. Tempo Di Valse, Ma Con Moto - Presto - Poco Meno"
+       ],
+       [
+        11,
+        "Scene. Andante"
+       ],
+       [
+        12,
+        "Scene. Andante Con Moto - Un Poco Animando - Moderato - Allegro Agitato - Poco Piu Allegro - Tempo Precedente [Allegro Agitato]"
+       ],
+       [
+        13,
+        "Le Chocolat. Allegro Brillante - Piu Mosso"
+       ],
+       [
+        14,
+        "Le Cafe. Commodo"
+       ],
+       [
+        15,
+        "Le The. Allegro Moderato"
+       ],
+       [
+        16,
+        "Trepak. Tempo Di Trepak, Molto Vivace - Stringendo - Prestissimo"
+       ],
+       [
+        17,
+        "Les Mirlitons. Moderato Assai"
+       ],
+       [
+        18,
+        "La Mere Gigogne Et Les Polichinelles. Allegro Giocoso - Allegro Vivo - Poco Piu"
+       ],
+       [
+        19,
+        "Valse Des Fleurs. Tempo Di Valse"
+       ],
+       [
+        20,
+        "Pas De Deux. Andante Maestoso - Poco Stringendo - Poco Piu Mosso - Incalzando - Animando - Ritenuto - Tempo I - Poco Stringendo - Tempo I"
+       ],
+       [
+        21,
+        "Variation I (Pour Le Danseur). Tempo Di Tarantella"
+       ],
+       [
+        22,
+        "Variation II (Pour La Danseuse). Danse De La Fee-Dragee. Andante Non Troppo - Presto"
+       ],
+       [
+        23,
+        "Coda. Vivace Assai"
+       ],
+       [
+        24,
+        "Valse Finale Et Apotheose. Tempo Di Valse - Molto Meno - L'Apotheose"
+       ]
+      ],
+      "range": "1–24"
+     }
+    ]
+   },
+   {
+    "disc": 22,
+    "items": [
+     {
+      "title": "Metamorfózy (Metamorphoses)",
+      "tracks": [
+       [
+        1,
+        "Andante Con Moto - [ ] - Tempo I - [ ] - Tempo I - [ ]"
+       ],
+       [
+        2,
+        "L'istesso Tempo - Tempo I - [ ] - Tempo I - Poco Meno"
+       ],
+       [
+        3,
+        "Allegro Moderato - Allegro Agitato - [ ] - Allegro Agitato - Grandioso - [ ] - Grandioso - Molto Moderato - Allegro Agitato - Allegro Furioso"
+       ],
+       [
+        4,
+        "Larghetto - Appassionato - Grandioso - Larghetto"
+       ],
+       [
+        5,
+        "Allegro Feroce - Furioso - Poco Meno - Allegro Moderato - Maestoso, Con Molta Espressione - Grandioso - Allegro Moderato - Allegro Molto"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Baldická Suita, Op. 9 (Balladic Suite)",
+      "tracks": [
+       [
+        6,
+        "Allegro Modrato Ma Energico - Iratamente - Con Grandezza - Frenetico (Meno Mosso) - Con Rabbia - Maestoso"
+       ],
+       [
+        7,
+        "Adagio - Animato - Poco Piu Mosso - Grandioso - Come Prima (Adagio)"
+       ],
+       [
+        8,
+        "Allegro Molto - Furioso - Maestoso - Quasi Adagio - Allegro Molto - Adagio - Sosenuto - Animato - Allegro Molto - Appassionato - Giubiloso"
+       ],
+       [
+        9,
+        "Largo, Con Malinconia - Piu Mosso - Poco A Poco Animato - Tempo I - Grandioso"
+       ]
+      ],
+      "range": "6–9"
+     },
+     {
+      "title": "Symfonietta Rustica",
+      "tracks": [
+       [
+        10,
+        "Moderato E Sostenuto - Poco Meno - Allegro Vivo - Moderato - Poco Meno - Allegro Vivo - Moderato - Poco Meno"
+       ],
+       [
+        11,
+        "Adagio - Poco Animato - Poco A Poco Animato - Con Moto - Meno Mosso - Maestoso - Adagio"
+       ],
+       [
+        12,
+        "Allegro Assai"
+       ]
+      ],
+      "range": "10–12"
+     }
+    ]
+   },
+   {
+    "disc": 23,
+    "items": [
+     {
+      "title": "Four Songs",
+      "tracks": [
+       [
+        1,
+        "Marinarella, Op. 215"
+       ],
+       [
+        2,
+        "Onkel Teddy (Uncle Teddy), Op. 239"
+       ]
+      ],
+      "range": "1–2"
+     },
+     {
+      "title": "Donausagen (Danube Legends), Op. 233",
+      "tracks": [
+       [
+        3,
+        "Andantino - Allegretto Con Leggierezza - Tempo I - Piu Mosso - Tempo I - Tempo Di Valse Risoluto"
+       ],
+       [
+        4,
+        "Tempo Di Valse"
+       ],
+       [
+        5,
+        "Con Dolcezza"
+       ],
+       [
+        6,
+        "[ ]"
+       ],
+       [
+        7,
+        "Coda. [ ] - Allegretto Con Leggierezza - Tempo Di Valse"
+       ]
+      ],
+      "range": "3–7"
+     },
+     {
+      "title": "Four Songs",
+      "tracks": [
+       [
+        8,
+        "Die Lustigen Dorfschmiede (The Merry Blacksmiths), Op. 218"
+       ],
+       [
+        9,
+        "Der Alte Brummbär (The Old Grumbler), Op. 210"
+       ],
+       [
+        10,
+        "Einzug Der Gladiatoren (Entry Of The Gladiators), Op. 68"
+       ],
+       [
+        11,
+        "Miramare, Op 247"
+       ],
+       [
+        12,
+        "Florentiner, Op. 214"
+       ],
+       [
+        13,
+        "Winterstürme (Winter Storms), Op. 184"
+       ],
+       [
+        14,
+        "Hercegovac, Op. 235"
+       ],
+       [
+        15,
+        "Die Regimentskinder (Children Of The Regiment), Op. 169"
+       ]
+      ],
+      "range": "8–15"
+     },
+     {
+      "title": "Ballettratten (Little Ballerinas), Op. 226",
+      "tracks": [
+       [
+        16,
+        "Allegretto - Tempo Di Valse Risoluto - Piu Vivo"
+       ],
+       [
+        17,
+        "Tempo Di Valse"
+       ],
+       [
+        18,
+        "Meno Con Delicatezza"
+       ],
+       [
+        19,
+        "Meno Mosso"
+       ],
+       [
+        20,
+        "Coda. [ ] - Meno Con Delicatezza"
+       ]
+      ],
+      "range": "16–20"
+     },
+     {
+      "title": "Four Songs",
+      "tracks": [
+       [
+        21,
+        "The Mississippi River, Op. 160 (161)"
+       ],
+       [
+        22,
+        "Unter Der Admiralsflagge (Under The Admiral's Flag), Op. 82"
+       ]
+      ],
+      "range": "21–22"
+     }
+    ]
+   },
+   {
+    "disc": 24,
+    "items": [
+     {
+      "title": "Escales...",
+      "tracks": [
+       [
+        1,
+        "Rome-Palerme. Calme - Assez Anime - Premier Mouvement"
+       ],
+       [
+        2,
+        "Tunis Nefta. Modere Tres Rythme - Tres Librement - Mouvement"
+       ],
+       [
+        3,
+        "Valence. Anime - Legerement Moins Anime - Augmentez - Modere - Meme Mouvement - Augmentez - Mouvement Du Debut - Un Peu Plus Anime"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Four Songs",
+      "tracks": [
+       [
+        4,
+        "Sarabande Pour Dulcinée"
+       ],
+       [
+        5,
+        "Ouverture De Fête"
+       ],
+       [
+        6,
+        "Féerique"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Divertissement",
+      "tracks": [
+       [
+        7,
+        "Introduction. Allegro Vivo"
+       ],
+       [
+        8,
+        "Cortege. Moderato Molto - Animato Subito - Allegro Moderato - Animato Subito"
+       ],
+       [
+        9,
+        "Nocturne. Lento"
+       ],
+       [
+        10,
+        "Valse. Animato Assai - Tempo Di Valze - Poco Piu Animato - Vivo Molto"
+       ],
+       [
+        11,
+        "Parade. Tempo Di Marcia"
+       ],
+       [
+        12,
+        "Finale. Quasi Cadenza - Vivo (Tempo Di Galop)"
+       ]
+      ],
+      "range": "7–12"
+     },
+     {
+      "title": "Four Songs",
+      "tracks": [
+       [
+        13,
+        "Hommage À Mozart"
+       ]
+      ],
+      "range": "13"
+     },
+     {
+      "title": "Suite Symphonique 'Paris'",
+      "tracks": [
+       [
+        14,
+        "Le Metro. Moderato Assai - Allegro"
+       ],
+       [
+        15,
+        "Faubourgs. Moderato - Allegro Vivo - Meno Mosso - Tempo I - Meno Mosso - Tempo I"
+       ],
+       [
+        16,
+        "La Mosquee De Paris. Moderato - Tempo Giusto"
+       ],
+       [
+        17,
+        "Restaurant Au Bois De Boulogne. Tempo Di Valse - Allegro Energico - Presto"
+       ],
+       [
+        18,
+        "Le Paquebot 'Ile-De-France'. Moderato - Quasi Lento"
+       ],
+       [
+        19,
+        "Parade Foraine. Tempo Giusto - Presto"
+       ]
+      ],
+      "range": "14–19"
+     },
+     {
+      "title": "Four Songs",
+      "tracks": [
+       [
+        20,
+        "Bacchanale"
+       ]
+      ],
+      "range": "20"
+     }
+    ]
+   },
+   {
+    "disc": 25,
+    "items": [
+     {
+      "title": "Four Songs",
+      "tracks": [
+       [
+        1,
+        "Newa-Polka, Op. 288"
+       ],
+       [
+        2,
+        "Persischer Marsch, Op. 289"
+       ],
+       [
+        3,
+        "Russischer Marsch, Op. 426"
+       ],
+       [
+        4,
+        "Grossfürstin Alexandra-Walzer, Op. 181"
+       ],
+       [
+        5,
+        "Olga-Polka, Op. 196"
+       ],
+       [
+        6,
+        "Alexandrinen-Polka, Op. 198"
+       ],
+       [
+        7,
+        "Abschied Von St. Petersburg, Op. 210"
+       ],
+       [
+        8,
+        "Bauern-Polka, Op. 276"
+       ],
+       [
+        9,
+        "Pizzicato-Polka, O. Op."
+       ],
+       [
+        10,
+        "Grossfürsten-Marsch, Op. 107"
+       ],
+       [
+        11,
+        "Erste Liebe, Op. 14"
+       ],
+       [
+        12,
+        "Vergnügungszug, Op. 281"
+       ],
+       [
+        13,
+        "Wein, Weib Und Gesang!, Op. 333"
+       ],
+       [
+        14,
+        "Krönungs-Marsch, Op. 183"
+       ],
+       [
+        15,
+        "Hofball-Quadrille, Op. 116"
+       ],
+       [
+        16,
+        "An Der Wolga, Op. 425"
+       ],
+       [
+        17,
+        "St. Petersburg, Op. 255"
+       ],
+       [
+        18,
+        "Auf Zum Tanze!, Op. 436"
+       ],
+       [
+        19,
+        "Russische Marsch-Fantasie, Op. 353"
+       ],
+       [
+        20,
+        "Alexander-Quadrille, Op. 33"
+       ]
+      ],
+      "range": "1–20"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Neeme Järvi"
+  ],
+  "tracktext": "Symphony No. 6, Op. 111 Allegro Moderato Largo Vivace Waltz Suite, Op. 110 'In The Palace' From Cinderella 'New Year's Eve Ball' From War And Peace 'Happiness' From Cinderella Jeu De Cartes (The Card Game) Introduction. Alla Breve Pas D'Action. Meno Mosso Dance Variation. Moderato Assai Dance Of The Joker. Stringendo Waltz-Coda. Tranquillo Introduction. Alla Breve March. Marcia Variations I-IV. Allegretto Variation V. Pas De Quatre. Sostenuto E Pesante Coda. Piu Mosso Reprise Of March. Marcia Ensemble. Con Moto Introduction. Alla Breve Waltz Battle Between Spades And Hearts. Presto Final Dance - Coda. Tempo Del Principio Orpheus Orpheus Weeps For Eurydice. Lento Sostenuto Air De Danse. Andante Con Moto Dance Of The Angel Of Death. L'istesso Tempo Interlude Pas De Furies. Agitato In Piano - Sempre Alla Breve Ma Meno Mosso Air De Danse. Grave - Un Poco Meno Mosso Interlude. L'istesso Tempo Air De Danse (Concluscion). L'istesso Tempo Pas D'action. Andantino Leggiadro Pas De Deux. Andante Sostenuto Interlude. Moderato Assai Pas D'Action. Vivace Orpheus's Apotheosis. Lento Sostenuto Histoire Du Soldat (The Soldier's Tale) The Soldier's March Music From Scene 1 Music From Scene 2 The Royal March The Little Concert Three Dances: Tango Three Dances: Valse Three Dances: Ragtime The Devil's Dance Great Chorale Triumphal March Of The Devil Symphony No. 9, Op. 95 'From The New World' Adagio - Allegro Molto Largo - Un Poco Piu Mosso - Largo Scherzo. Molto Vivace Allegro Con Fuoco My Home, Op. 62  An Alpine Symphony, Op. 64 Nacht Sonnenaufgang Der Anstieg Eintritt In Den Wald Am Wasserfall Erscheinung Auf Blumige Wiesen Auf Der Alm Durch Dickicht Und Gestrüpp Auf Irrwegen Amf Dem Gletscher Gefahrvolle Augenblicke Auf Dem Gipfel Vision Nebel Steigen Auf Die Sonne Verdüstert Sich Allmählich Elegie Stille Vor Der Sturm Gewitter Und Sturm, Abstieg Sonnenuntergang Ausklang Nacht Four Songs Freundliche Vision, Op. 48 No. 1 Meinem Kinde, Op. 37 No. 3 Das Bächlein, Op. 88 No. 1 Morgen!, Op. 27 No. 4 Symphony No. 3, Op. 44 Lento - Allegro Moderato Adagio Ma Non Troppo - Allegro Vivace - Tempo Come Prima Allegro Symphonic Dances, Op. 45 Non Allegro Andante Con Moto (Tempo Di Valse) Lento Assai - Allegro Vivace - Lento Assai. Come Prima - Allegro Vivace Symphony No. 10, Op. 93 Moderato Allegro Allegretto Andante Ballet Suite No. 4 Introduction (Variation) Waltz Scherzo Complete Hungarian Dances Allegro Molto Allegro Non Assai Allegretto Poco Sostenuto Allegro Vivace Allegretto Presto Allegro Ma Non Troppo Presto Poco Andante Presto Andantino Grazioso Un Poco Andante Allegretto Grazioso Con Moto Andantino Molto Vivace Allegretto Poco Allegretto Vivace Four Songs Overture To 'Peter Schmoll', J8 Overture And March From 'Turandot', Op. 37, J75 Overture March Four Songs Overture To 'Silvana', J87 Overture To 'Abu Hassan', J106 Der Beherrscher Der Geister, Op. 27, J122 Jubel-Overtüre, Op. 59, J245 Overture To 'Der Freischütz', Op. 77, J277 Overture To 'Preciosa', Op. 78, J279 Overture To 'Euryanthe', Op. 81, J291 Overture To 'Oberon', J306 Four Songs Dances Of Galánta Háry János Suite Prelude. The Fairy Tale Begins Viennese Musical Clock Song The Battle And Defeat Of Napoleon Intermezzo Entrance Of The Emperor And His Court Variations On A Hungarian Folksong (The Peacock) Moderato Con Brio [ ] Piu Mosso Poco Calmato Appassionato Calmato Vivo Piu Vivo [ ] Molto Vivo Andante Espressivo Adagio Tempo Di Marcia Funebre Andante, Poco Rubato Allegro Giocoso Maestoso Finale. Vivace Four Songs Symphony No. 1, Op. 9 Symphony No. 2, Op. 19 Allegro Ma Non Troppo Andante, Un Poco Mosso Presto, Senza Battuta Four Songs The School For Scandal, Op. 5 Adagio For Strings, Op. 11 Incidental Music To 'The Snow Maiden', Op. 12 Introduction. Moderato Assai Dance And Birds' Chorus Monologue Of Frost Chorus For The Shrove Tuesday Procession Melodrama. Allegro Vivo - Allegro Moderato Entr'acte. Moderato Assai First Song Of Lel Second Song Of Lel Entr'acte. Andantino, Quasi Allegretto - Allegro Chorus Of The Blind Fiddlers Melodrama. Andantino, Quasi Allegretto Chorus Of The People And Courtiers Of The Tsar Girls' Round Dance Jester's Dance. Allegro Vivace Third Song Of Lel. First Version Third Song Of Lel. Second Version Song Of Brussilo Appearance Of The Wood Bird. Allegro Vivace Entr'acte. Andantino Monologue Of Spring And Chorus March Of Tsar Berendey And Chorus Finale Má Vlast (My Fatherland) Vyšehrad. Lento Vltava (Moldau). Allegro Commodo Non Agitato Šárka. Allegro Con Fuoco, Ma Non Agitato Z Českých Luhů A Hájů (From Bohemian Fields And Groves). Molto Moderato Tábor. Lento Blaník. Allegro Moderato The Ring, An Orchestral Adventure Vorspiel. Ruhig Heitere Bewegung Das Rheingold. [ ] - Beschleunigend Nibelheim. Sehr Schnell Walhall. Mäßig Bewegt - Lebhaft Die Walküren Feuerzauber Waldweben Siergfrieds Heldentat. Mäßig Bewegt - Mäßig - Lebhaft - Langsam - Noch Langsamer - Sehr Mäßig - Etwas Bewegter - In Das Mäßigere Zeitmaaß Zurückkehrend Brünnhildes Erwachen - Sehr Mäßig - Immer Langsamer - Sehr Langsam Siegfried Und Brünnhilde. Sehr Ruhig - Ziemlich Rasch - Sehr Aufgeregt Siegfrieds Rheinfahrt. Schnell - Rasch - Sehr Zurückhaltend Im Zeitmaaß Siegfrieds Tod. Sehr Mäßig - Allmählich Belebter - Wild - Mäßig Langsam - Sehr Langsam Trauermusik. Feierlich - Sehr Ruhig Brünnhildes Opfertat. Lebhaft - Noch Etwas Lebhafter - Noch Etwas Gedrängter - Schneller - Wieder Das Vorangehende Zeitmaaß, Nur Etwas Gedrängter - Allmählich Im Zeitmaaß Zurückhaltend - Etwas Zurückhaltend - Im Zeitmaaß Siegfried Idyll Ruhig Bewegt Leicht Bewegt Lebhaft - Rallentando Four Songs Bojarernes Indtogsmarch (Entry March Of The Boyars) Andante Religioso Suite From 'Mascarade' Holberg-Ouverture. Allegro Moderato - Poco Meno Mosso - [Tempo I] - Piu Mosso (Un Poco) Cotillon. Introduktion Allegro - Allegro - Un Poco Meno Mosso - Coda Menuetto. Introduktion Ad Lib. - [ ] - Piu Mosso Hanedansen. Allegretto Moderato - Con Grandezza - Un Poco Animato - Coda Gavotte. [ ] - Musette. [ ] Molinasque (Grotesk Dans). Allegro Moderato - Coda. Piu Mosso Kehraus (Bachanal). Vivace Molto Arietta. Andante Con Moto - Piu Mosso - Poco Meno - Piu Mosso - Meno - Largamente - A Tempo I - Adagio Passepied. Allegretto Grazioso - Meno Mosso Four Songs La Mélancolie Symphony No. 1 Allegro Non Troppo - Un Poco Piu Mosso - Poco Meno Mosso - Agitato - Tempo I - Animato - Meno Mosso - Largamente - Piu Mosso Andante - Piu Mosso - Tempo I - Molto Piu Mosso - Tempo I - Tranquillo - Piu Mosso - Pesante - Tranquillo - Adagio Scherzo. Lento - Allegro Con Spirito - Allegretto - Piu Mosso - Meno Mosso - Tempo I (Allegro Con Spirito) - Lento - Allegro Molto Finale (Rondo). Introduction Andante - Allegro Deciso - Un Poco Meno Mosso - Tranquillo - Molto Tranquillo - Tempo I (Allegro Deciso) - Poco Meno Mosso - Un Poco Meno Mosso - Allegro Molto Four Songs Danse Bacchanale Le Rouet D'omphale, Op. 31 Phaëton, Op. 39 Danse Macabre, Op. 40 La Jeunesse D'hercule, Op. 50 Marche Militaire Française Overture To 'La Princesse Jaune', Op. 30 (The Yellow Princess) Une Nuit À Lisbonne, Op. 63 Spartacus Marche Du Couronnement, Op. 117 Four Songs Overture To 'Leichte Kavallerie' (Light Cavalry) Overture To 'Boccaccio' Boccaccio-Marsch Overture To 'Pique Dame' (The Queen Of Spades) Humoristische Variationen Overture To 'Dichter Und Bauer' (Poet And Peasant) Marziale Nach Motiven Aus Der Operette 'Fatinitza' Overture To 'Das Modell' (The Model) Über Berg, Über Thal (Up Hill And Down Dale) Overture To 'Isabella' Overture To 'Die Schöne Galathée' (The Beautiful Galatea) Juanita-Marsch Overture To 'Ein Morgen, Ein Mittag Und Ein Abend In Wien' (Morning, Noon And Night In Vienna) Te Deum 'We Praise Thee, O God'. Allegro 'Holy, Holy, Holy: Lord God Of Sabaoth'. Slow - Poco Animato - Allegro Spiritoso 'The Glorious Company Of The Apostles: Praise Thee'. Allegro 'When Thou Tookest Upon Thee To Deliver Man' Lento - 'We Believe That Thou Shalt Come: To Be Our Judge'. Andante 'Vouchsafe, O Lord: To Keep Us This Day Without Sin'. Lento - 'O Lord, Let Thy Mercy Lighten Upon Us'. Lento Four Songs England The Birds Of Aristophanes Introduction. Allegro - Poco Meno Mosso - Poco A Poco Meno Mosso Entry Of The Birds. Allegretto - Accelerando - Con Fuoco Entr'acte. Lento Sostenuto Waltz. Moderato - Accelerando Poco A Poco - Piu Mosso Intermezzo. Andantino Sostenuto Bridal March Of The Birds. Allegro Moderato - Piu Moto - Tempo I - Allargando - Piu Mosso - Animando - Allargando - Animato Four Songs Jerusalem (And Did Those Feet In Ancient Time) The Glories Of Our Blood And State 'The Glories Of Our Blood And State'. Maestoso - 'And In The Dust Be Equal Made'. Tranquillo 'Some Men With Swords May Reap The Field'. Allegro Molto 'The Garlands Wither On Your Brow'. Maestoso Come Prima - 'Your Heads Must Come'. Molto Piu Lento - 'Only The Actions Of The Just'. Piu Mosso, Tranquillo - Meno Mosso Magnificat Magnificat Anima Mea Dominum, Allegro Molto - Animato - Poco Allargando - Allargando Quia Respexit Humilitatem. Moderato Et Misericordia. Andantino Espressivo Fecit Potentiam. Allegro - Allargando Suscepit Israel Puerum Suum. Allegro Moderato Sicut Locutus Est. Vivace - Allargando - Meno Mosso Symphony No. 6, Op. 31 'Dollar Symphony' Moderato - Poco Piu Vivo - Tranquillo - Tempo I - Piu Vivo - Tempo I, Marcatissimo - Poco Piu Vivo - Tranquillo - Tempo I - Con Moto - Subito Largamente Adagio - Tranquillo - Un Pochettino Animando - Tempo Tranquillo Vivace - Poco Meno Mosso - Tempo I - Poco Stretto - Molto Sostenuto - Presto Four Songs En Värmlandrapsodi, Op.36 Suite No. 3, Op. 19 No. 1 Prelude. Adagio Pantomim. Moderato Vision. Allegro Moderato - Con Moto - Con Moto - Tranquillo - Vivo - Adagio - Lento Symphony No. 4, Op. 14 'Sinfonia Piccola' Con Forza - Tempo Commodo - Tempo I - Vivo - Poco Tranquillo - Vivo - Sempre Quasi Agitato - Commodo - Stretto Poco Andante - Tranquillo Scherzo. Allegro Molto - Meno Mosso - Molto Allegro Finale. Rondo. Allegro Molto - Poco Meno Mosso - Piu Mosso - Tempo I - Poco Tranquillo - A Tempo I - Poco Meno Mosso - Piu Mosso - A Tempo I - Molto Stringendo - Piu Stringendo - Doppio Movimento Four Songs Joyeuse Marche Overture To 'Gwendoline' Habanera España Lamento Bourrée Fantasque Suite Pastorale Idylle. Andantino, Poco Con Moto - Doux Danse Villageoise. Allegro Risoluto Sous-Bois. Andantino - Meno Mosso Scherzo-Valse. Allegro Vivo - Piu Mosso - Tempo I. Allegro Vivo Three Movements From 'L'etoile' Overture. Moderato - Andantino - Allegro - Presto Entr'acte Before Act II. Allegro Franco Entr'acte Before Act III. Mouvement De Valse Two Movements From 'Le Roi Malgre Lui' Fȇte Polonaise. Allegro Molto Animato - Piu Moderato E Molto Rubato - Vivo - Poco Meno Mosso - Tempo I Moderato - Vivo - Stringendo - Sempre Molto Vivo - Molto Vivo Danse Slave. Allegro Con Brio Four Songs Overture To 'Dame Kobold', Op. 154 Abends, Op. 163b Overture To 'König Alfred', WoO 14 Prelude To 'Dornröschen', WoO 19 Overture To 'Die Eifersüchtigen', WoO 54 Symphony No. 5, Op. 177 'Lenore' Allegro Andante Quasi Larghetto Marsch-Tempo - Agitato Allegro - Un Poco Piu Mosso (Quaso Stretto) The Nutcracker, Op. 71 Ouverture. Allegro Giusto Scene. Allegro Non Troppo - Poco Piu Sostenuto - Tempo I - Piu Moderato - Allegro Vivace - Meno Marche. Tempo Di Marcia Viva Petit Galop Des Enfants Et Entree Des Parents. Presto - Andante - Allegro Scene Dansante. Andantino - Stringendo - Allegro Vivo - Andantino Sostenuto - Piu Andante - Allegro Molto Vivace - Molto Piu Presto - Tempo Di Valse (Pas De Deux) - Presto Scene Et Danse Du Gross-Vater. Andante (Tempo Di Valse) - Poco Animando - Tempo I - Andantino - Tempo I - Piu Allegro - Tempo I - Piu Mosso - Moderato Assai - Andante - L'istesso Tempo (La Berceuse) - Piu Mosso - Tempo I - Piu Mosso - L'istesso Tempo - Tempo Di Gross-Vater - Allegro Vivacissimo - Tempo I Scene. Allegro Semplice - Moderato Con Moto - Allegro Giusto - Piu Allegro - Moderato Assai Scene. Allegro Vivo - Pochissimo Piu Mosso - La Bataille - La Seconde Bataille Scene. Andante Valse Des Flocons De Neige. Tempo Di Valse, Ma Con Moto - Presto - Poco Meno Scene. Andante Scene. Andante Con Moto - Un Poco Animando - Moderato - Allegro Agitato - Poco Piu Allegro - Tempo Precedente [Allegro Agitato] Le Chocolat. Allegro Brillante - Piu Mosso Le Cafe. Commodo Le The. Allegro Moderato Trepak. Tempo Di Trepak, Molto Vivace - Stringendo - Prestissimo Les Mirlitons. Moderato Assai La Mere Gigogne Et Les Polichinelles. Allegro Giocoso - Allegro Vivo - Poco Piu Valse Des Fleurs. Tempo Di Valse Pas De Deux. Andante Maestoso - Poco Stringendo - Poco Piu Mosso - Incalzando - Animando - Ritenuto - Tempo I - Poco Stringendo - Tempo I Variation I (Pour Le Danseur). Tempo Di Tarantella Variation II (Pour La Danseuse). Danse De La Fee-Dragee. Andante Non Troppo - Presto Coda. Vivace Assai Valse Finale Et Apotheose. Tempo Di Valse - Molto Meno - L'Apotheose Metamorfózy (Metamorphoses) Andante Con Moto - [ ] - Tempo I - [ ] - Tempo I - [ ] L'istesso Tempo - Tempo I - [ ] - Tempo I - Poco Meno Allegro Moderato - Allegro Agitato - [ ] - Allegro Agitato - Grandioso - [ ] - Grandioso - Molto Moderato - Allegro Agitato - Allegro Furioso Larghetto - Appassionato - Grandioso - Larghetto Allegro Feroce - Furioso - Poco Meno - Allegro Moderato - Maestoso, Con Molta Espressione - Grandioso - Allegro Moderato - Allegro Molto Baldická Suita, Op. 9 (Balladic Suite) Allegro Modrato Ma Energico - Iratamente - Con Grandezza - Frenetico (Meno Mosso) - Con Rabbia - Maestoso Adagio - Animato - Poco Piu Mosso - Grandioso - Come Prima (Adagio) Allegro Molto - Furioso - Maestoso - Quasi Adagio - Allegro Molto - Adagio - Sosenuto - Animato - Allegro Molto - Appassionato - Giubiloso Largo, Con Malinconia - Piu Mosso - Poco A Poco Animato - Tempo I - Grandioso Symfonietta Rustica Moderato E Sostenuto - Poco Meno - Allegro Vivo - Moderato - Poco Meno - Allegro Vivo - Moderato - Poco Meno Adagio - Poco Animato - Poco A Poco Animato - Con Moto - Meno Mosso - Maestoso - Adagio Allegro Assai Four Songs Marinarella, Op. 215 Onkel Teddy (Uncle Teddy), Op. 239 Donausagen (Danube Legends), Op. 233 Andantino - Allegretto Con Leggierezza - Tempo I - Piu Mosso - Tempo I - Tempo Di Valse Risoluto Tempo Di Valse Con Dolcezza [ ] Coda. [ ] - Allegretto Con Leggierezza - Tempo Di Valse Four Songs Die Lustigen Dorfschmiede (The Merry Blacksmiths), Op. 218 Der Alte Brummbär (The Old Grumbler), Op. 210 Einzug Der Gladiatoren (Entry Of The Gladiators), Op. 68 Miramare, Op 247 Florentiner, Op. 214 Winterstürme (Winter Storms), Op. 184 Hercegovac, Op. 235 Die Regimentskinder (Children Of The Regiment), Op. 169 Ballettratten (Little Ballerinas), Op. 226 Allegretto - Tempo Di Valse Risoluto - Piu Vivo Tempo Di Valse Meno Con Delicatezza Meno Mosso Coda. [ ] - Meno Con Delicatezza Four Songs The Mississippi River, Op. 160 (161) Unter Der Admiralsflagge (Under The Admiral's Flag), Op. 82 Escales... Rome-Palerme. Calme - Assez Anime - Premier Mouvement Tunis Nefta. Modere Tres Rythme - Tres Librement - Mouvement Valence. Anime - Legerement Moins Anime - Augmentez - Modere - Meme Mouvement - Augmentez - Mouvement Du Debut - Un Peu Plus Anime Four Songs Sarabande Pour Dulcinée Ouverture De Fête Féerique Divertissement Introduction. Allegro Vivo Cortege. Moderato Molto - Animato Subito - Allegro Moderato - Animato Subito Nocturne. Lento Valse. Animato Assai - Tempo Di Valze - Poco Piu Animato - Vivo Molto Parade. Tempo Di Marcia Finale. Quasi Cadenza - Vivo (Tempo Di Galop) Four Songs Hommage À Mozart Suite Symphonique 'Paris' Le Metro. Moderato Assai - Allegro Faubourgs. Moderato - Allegro Vivo - Meno Mosso - Tempo I - Meno Mosso - Tempo I La Mosquee De Paris. Moderato - Tempo Giusto Restaurant Au Bois De Boulogne. Tempo Di Valse - Allegro Energico - Presto Le Paquebot 'Ile-De-France'. Moderato - Quasi Lento Parade Foraine. Tempo Giusto - Presto Four Songs Bacchanale Four Songs Newa-Polka, Op. 288 Persischer Marsch, Op. 289 Russischer Marsch, Op. 426 Grossfürstin Alexandra-Walzer, Op. 181 Olga-Polka, Op. 196 Alexandrinen-Polka, Op. 198 Abschied Von St. Petersburg, Op. 210 Bauern-Polka, Op. 276 Pizzicato-Polka, O. Op. Grossfürsten-Marsch, Op. 107 Erste Liebe, Op. 14 Vergnügungszug, Op. 281 Wein, Weib Und Gesang!, Op. 333 Krönungs-Marsch, Op. 183 Hofball-Quadrille, Op. 116 An Der Wolga, Op. 425 St. Petersburg, Op. 255 Auf Zum Tanze!, Op. 436 Russische Marsch-Fantasie, Op. 353 Alexander-Quadrille, Op. 33",
+  "back": false,
+  "cover": true,
+  "ocr": "A Lifetime On Chandos, Neeme Järvi, Chandos CHAN 2008(25) (25), 2018 {P}",
+  "raw": "A Lifetime On Chandos, Neeme Järvi, Chandos CHAN 2008(25) (25), 2018 {P}",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/24068885"
+  ],
+  "country": "Europe",
+  "desc": "Jr. / Fučík / Suppé: A Lifetime On Chandos, Neeme Järvi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "095115208823",
+  "added": {
+   "on": "2026-12-29",
+   "from": "Discogs",
+   "n": 1
   }
  },
  {
