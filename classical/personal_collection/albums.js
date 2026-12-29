@@ -42785,6 +42785,788 @@ window.ALBUMS = [
   "shelfName": "BACH · Bach"
  },
  {
+  "id": "BACH-121",
+  "file": "BACH-121",
+  "shelf": "BACH",
+  "section": "COMPOSER",
+  "title": "Toccata & Fugue: Famous Organ Works",
+  "composers": [
+   "J. S. Bach"
+  ],
+  "performers": [
+   "Karl Richter"
+  ],
+  "instruments": [
+   "Organ"
+  ],
+  "genre": "Instrumental",
+  "label": "Decca",
+  "catalog": [
+   "417 679-2"
+  ],
+  "discs": 1,
+  "sound": "AAD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1989",
+  "year": 1989,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Toccata And Fugue In D Minor (Bwv 565)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fantasia And Fugue In G Minor - \"The Great\" (Bwv 542)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Prelude And Fugue In E Minor (Bwv 548)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Passacaglia And Fugue In C Minor (Bwv 582)",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Karl Richter"
+  ],
+  "tracktext": "Toccata And Fugue In D Minor (Bwv 565)  Fantasia And Fugue In G Minor - \"The Great\" (Bwv 542)  Prelude And Fugue In E Minor (Bwv 548)  Passacaglia And Fugue In C Minor (Bwv 582) ",
+  "back": true,
+  "cover": true,
+  "ocr": "Toccata & Fugue: Famous Organ Works, Karl Richter, Decca 417 679-2, AAD, 1989 {P}",
+  "raw": "Toccata & Fugue: Famous Organ Works, Karl Richter, Decca 417 679-2, AAD, 1989 {P}",
+  "lines": [
+   306
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/5185225"
+  ],
+  "country": "Germany",
+  "desc": "Bach: Toccata & Fugue: Famous Organ Works, Karl Richter.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028941767929",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BACH · Bach"
+ },
+ {
+  "id": "BACH-122",
+  "file": "BACH-122",
+  "shelf": "BACH",
+  "section": "COMPOSER",
+  "title": "The Organ Works Vol 2",
+  "composers": [
+   "J. S. Bach"
+  ],
+  "performers": [
+   "Peter Hurford"
+  ],
+  "instruments": [
+   "Organ"
+  ],
+  "genre": "Instrumental",
+  "label": "London Records",
+  "catalog": [
+   "421 341-2"
+  ],
+  "discs": 3,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1988",
+  "year": 1988,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Clavier-Übung Ill",
+      "tracks": [
+       [
+        1,
+        "Prelude In E Flat Major, Mi Bemol Majeur, Es-Dur, Bwv 552a"
+       ],
+       [
+        2,
+        "Kyrie, Gott Vater In Ewigkeit, Bwv 669"
+       ],
+       [
+        3,
+        "Christe, Aller Welt Trost, Bwv 670"
+       ],
+       [
+        4,
+        "Kyrie, Gott Heiliger Geist, Bwv 671"
+       ],
+       [
+        5,
+        "Allein Gott In Der Höh’ Sei Ehr’, Bwv 676"
+       ],
+       [
+        6,
+        "Dies Sind Die Heil’gen Zehn Gebot’, Bwv 678"
+       ],
+       [
+        7,
+        "Wir Glaubenall’ An Einen Gott, Bwv 680"
+       ],
+       [
+        8,
+        "Vater Unser Im Himmelreich, Bwv 682"
+       ],
+       [
+        9,
+        "Christ, Unser Herr, Zum Jordan Kam, Bwv 684"
+       ],
+       [
+        10,
+        "Aus Tiefer Not Schrei’ Ich Zu Dir, Bwv 686"
+       ],
+       [
+        11,
+        "Jesus Christus, Unser Heiland, Der von Uns, Bwv 688"
+       ],
+       [
+        12,
+        "Fugue In E Flat Major, Mi Bemol Majeur, Es-Dur, BWV 552b"
+       ]
+      ],
+      "range": "1–12"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Clavier-Übung Ill",
+      "tracks": [
+       [
+        1,
+        "Kyrie, Gott Vater In Ewigkeit, BWV 672"
+       ],
+       [
+        2,
+        "Christe, Aller Welt Trost, BWV 673"
+       ],
+       [
+        3,
+        "Kyrie, Gott Heiliger Geist, BWV 674"
+       ],
+       [
+        4,
+        "Allein Gott In Der Höh’ Sei Ehr‘, BWV 675"
+       ],
+       [
+        5,
+        "Allein Gott In Der Höh’ Sei Ehr’, BWV 677"
+       ],
+       [
+        6,
+        "Dies Sind Die Heil’gen Zehn Gebot’, BWV 679"
+       ],
+       [
+        7,
+        "Wir Glauben All’ An Einen Gott, BWV 681"
+       ],
+       [
+        8,
+        "Vater Unser Im Himmelreich, BWV 683"
+       ],
+       [
+        9,
+        "Christ, Unser Herr, Zum Jordan Kam, BWV 685"
+       ],
+       [
+        10,
+        "Aus Tiefer Not Schrei’ Ich Zu Dir, BWV 687"
+       ],
+       [
+        11,
+        "Jesus Christus, Unser Heiland, BWV 689"
+       ]
+      ],
+      "range": "1–11"
+     },
+     {
+      "title": "Kirnberger Chorale Preludes",
+      "tracks": [
+       [
+        12,
+        "Wer Nur Den Lieben Gott Läßt Walten, BWV 690"
+       ],
+       [
+        13,
+        "Wer Nur Den Lieben Gott Läßt Walten, BWV 691"
+       ],
+       [
+        14,
+        "Ach Gott Und Herr, BWV 692"
+       ],
+       [
+        15,
+        "Ach Gott Und Herr, BWV 693"
+       ],
+       [
+        16,
+        "Wo Soll Ich Fliehen Hin, BWV 694"
+       ],
+       [
+        17,
+        "Christ Lag In Todesbanden, BWV 695"
+       ],
+       [
+        18,
+        "Christum Wir Sollen Loben Schon, BWV 696"
+       ],
+       [
+        19,
+        "Gelobet Seist Du, Jesu Christ, BWV 697"
+       ],
+       [
+        20,
+        "Herr Christ, Der Ein’ge Gottes Sohn, BWV 698"
+       ],
+       [
+        21,
+        "Nun Komm’, Der Heiden Heiland, BWV 699"
+       ],
+       [
+        22,
+        "Vom Himmel Hoch Da Komm’ Ich Her, BWV 700"
+       ],
+       [
+        23,
+        "Vom Himmel Hoch Da Komm’ Ich Her, BWV 701"
+       ],
+       [
+        24,
+        "Das Jesulein Soll Doch Mein Trost, BWV 702"
+       ],
+       [
+        25,
+        "Gottes Sohn Ist Kommen, BWV 703"
+       ],
+       [
+        26,
+        "Lob Sei Dem Allmächt’gen Gott, BWV 704"
+       ],
+       [
+        27,
+        "Durch Adams Fall Ist Ganz Verderbt, BWV 705"
+       ],
+       [
+        28,
+        "Liebster Jesu, Wir Sind Hier, BWV 706"
+       ],
+       [
+        29,
+        "Ich Hab’ Mein’ Sach’ Gott Heimgestellt, BWV 707"
+       ],
+       [
+        30,
+        "Ich Hab’ Mein’ Sach’ Gott Heimgestellt, BWV 708"
+       ],
+       [
+        31,
+        "Herr Jesu Christ, Dich Zu Uns Wend’, BWV 709"
+       ],
+       [
+        32,
+        "Wir Christenleut’, BWV 710"
+       ],
+       [
+        33,
+        "Allein Gott In Der Höh’ Sei Ehr’, BWV 711"
+       ],
+       [
+        34,
+        "In Dich Hab’ Ich Gehoffet, Herr, BWV 712"
+       ],
+       [
+        35,
+        "Jesu, Meine Freude, BWV 713"
+       ]
+      ],
+      "range": "12–35"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Sonata No.1 In E Flat Major, Mi Bémol Majeur, Es-Dur, Bwv 525",
+      "tracks": [
+       [
+        1,
+        "I Allegro Moderato"
+       ],
+       [
+        2,
+        "II Adagio"
+       ],
+       [
+        3,
+        "III Allegro"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Sonata No.2 In C Minor, Ut Mineur, C-Moll, Bwv 526",
+      "tracks": [
+       [
+        4,
+        "I Vivace"
+       ],
+       [
+        5,
+        "II Largo"
+       ],
+       [
+        6,
+        "III Allegro"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Sonata No.3 In D Minor, Ré Mineur, D-Moll, Bwv 527",
+      "tracks": [
+       [
+        7,
+        "I Andante"
+       ],
+       [
+        8,
+        "II Adagio e dolce"
+       ],
+       [
+        9,
+        "III Vivace"
+       ]
+      ],
+      "range": "7–9"
+     },
+     {
+      "title": "Sonata No.4 In E Minor, Mi Mineur, E-Moll, Bwv 528",
+      "tracks": [
+       [
+        10,
+        "I Adagio — Vivace"
+       ],
+       [
+        11,
+        "II Andante"
+       ],
+       [
+        12,
+        "III Un poco allegro"
+       ]
+      ],
+      "range": "10–12"
+     },
+     {
+      "title": "Sonata No.5 In C Major, Ut Majeur, C-Dur, Bwv 529",
+      "tracks": [
+       [
+        13,
+        "I Allegro"
+       ],
+       [
+        14,
+        "II Largo"
+       ],
+       [
+        15,
+        "III Allegro"
+       ]
+      ],
+      "range": "13–15"
+     },
+     {
+      "title": "Sonata No.6 in G major, sol majeur, G-Dur, BWV 530",
+      "tracks": [
+       [
+        16,
+        "I Vivace"
+       ],
+       [
+        17,
+        "II Lento"
+       ],
+       [
+        18,
+        "III Allegro"
+       ]
+      ],
+      "range": "16–18"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Peter Hurford"
+  ],
+  "tracktext": "Clavier-Übung Ill Prelude In E Flat Major, Mi Bemol Majeur, Es-Dur, Bwv 552a Kyrie, Gott Vater In Ewigkeit, Bwv 669 Christe, Aller Welt Trost, Bwv 670 Kyrie, Gott Heiliger Geist, Bwv 671 Allein Gott In Der Höh’ Sei Ehr’, Bwv 676 Dies Sind Die Heil’gen Zehn Gebot’, Bwv 678 Wir Glaubenall’ An Einen Gott, Bwv 680 Vater Unser Im Himmelreich, Bwv 682 Christ, Unser Herr, Zum Jordan Kam, Bwv 684 Aus Tiefer Not Schrei’ Ich Zu Dir, Bwv 686 Jesus Christus, Unser Heiland, Der von Uns, Bwv 688 Fugue In E Flat Major, Mi Bemol Majeur, Es-Dur, BWV 552b Clavier-Übung Ill Kyrie, Gott Vater In Ewigkeit, BWV 672 Christe, Aller Welt Trost, BWV 673 Kyrie, Gott Heiliger Geist, BWV 674 Allein Gott In Der Höh’ Sei Ehr‘, BWV 675 Allein Gott In Der Höh’ Sei Ehr’, BWV 677 Dies Sind Die Heil’gen Zehn Gebot’, BWV 679 Wir Glauben All’ An Einen Gott, BWV 681 Vater Unser Im Himmelreich, BWV 683 Christ, Unser Herr, Zum Jordan Kam, BWV 685 Aus Tiefer Not Schrei’ Ich Zu Dir, BWV 687 Jesus Christus, Unser Heiland, BWV 689 Kirnberger Chorale Preludes Wer Nur Den Lieben Gott Läßt Walten, BWV 690 Wer Nur Den Lieben Gott Läßt Walten, BWV 691 Ach Gott Und Herr, BWV 692 Ach Gott Und Herr, BWV 693 Wo Soll Ich Fliehen Hin, BWV 694 Christ Lag In Todesbanden, BWV 695 Christum Wir Sollen Loben Schon, BWV 696 Gelobet Seist Du, Jesu Christ, BWV 697 Herr Christ, Der Ein’ge Gottes Sohn, BWV 698 Nun Komm’, Der Heiden Heiland, BWV 699 Vom Himmel Hoch Da Komm’ Ich Her, BWV 700 Vom Himmel Hoch Da Komm’ Ich Her, BWV 701 Das Jesulein Soll Doch Mein Trost, BWV 702 Gottes Sohn Ist Kommen, BWV 703 Lob Sei Dem Allmächt’gen Gott, BWV 704 Durch Adams Fall Ist Ganz Verderbt, BWV 705 Liebster Jesu, Wir Sind Hier, BWV 706 Ich Hab’ Mein’ Sach’ Gott Heimgestellt, BWV 707 Ich Hab’ Mein’ Sach’ Gott Heimgestellt, BWV 708 Herr Jesu Christ, Dich Zu Uns Wend’, BWV 709 Wir Christenleut’, BWV 710 Allein Gott In Der Höh’ Sei Ehr’, BWV 711 In Dich Hab’ Ich Gehoffet, Herr, BWV 712 Jesu, Meine Freude, BWV 713 Sonata No.1 In E Flat Major, Mi Bémol Majeur, Es-Dur, Bwv 525 I Allegro Moderato II Adagio III Allegro Sonata No.2 In C Minor, Ut Mineur, C-Moll, Bwv 526 I Vivace II Largo III Allegro Sonata No.3 In D Minor, Ré Mineur, D-Moll, Bwv 527 I Andante II Adagio e dolce III Vivace Sonata No.4 In E Minor, Mi Mineur, E-Moll, Bwv 528 I Adagio — Vivace II Andante III Un poco allegro Sonata No.5 In C Major, Ut Majeur, C-Dur, Bwv 529 I Allegro II Largo III Allegro Sonata No.6 in G major, sol majeur, G-Dur, BWV 530 I Vivace II Lento III Allegro",
+  "back": false,
+  "cover": true,
+  "ocr": "The Organ Works Vol 2, Peter Hurford, London Records 421 341-2 (3), ADD, 1988 {P}",
+  "raw": "The Organ Works Vol 2, Peter Hurford, London Records 421 341-2 (3), ADD, 1988 {P}",
+  "lines": [
+   306
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/19762417"
+  ],
+  "country": "US",
+  "desc": "Bach: The Organ Works Vol 2, Peter Hurford.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028942134126",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "series": {
+   "dir": "erato_ultima_series",
+   "name": "Erato Ultima",
+   "id": "3984-21341-2",
+   "file": "398421341",
+   "back": true
+  },
+  "shelfName": "BACH · Bach"
+ },
+ {
+  "id": "BACH-123",
+  "file": "BACH-123",
+  "shelf": "BACH",
+  "section": "COMPOSER",
+  "title": "The Organ Works Vol 1",
+  "composers": [
+   "J. S. Bach"
+  ],
+  "performers": [
+   "Peter Hurford"
+  ],
+  "instruments": [
+   "Organ"
+  ],
+  "genre": "Instrumental",
+  "label": "London Records",
+  "catalog": [
+   "421 337-2"
+  ],
+  "discs": 3,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1989",
+  "year": 1989,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Toccata And Fugue In F Major, Fa Majeur, F-Dur BWV 540",
+      "tracks": [
+       [
+        1,
+        "Toccata"
+       ],
+       [
+        2,
+        "Fugue"
+       ]
+      ],
+      "range": "1–2"
+     },
+     {
+      "title": "Prelude And Fugue In G Major, Sol Majeur, G-Dur BWV 550",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Prelude And Fugue In E Minor, Mi Mineur, E-Moll, BWV 548",
+      "tracks": [
+       [
+        4,
+        "Prelude"
+       ],
+       [
+        5,
+        "Fugue"
+       ]
+      ],
+      "range": "4–5"
+     },
+     {
+      "title": "Prelude And Fugue In C Major, Ut Majeur, C-Dur, BWV 531",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Prelude And Fugue  In C Minor, Ut Mineur, C-Moll, BWV 549",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Prelude And Fugue In D Major, Ré Majeur, D-Dur, BWV 532",
+      "tracks": [
+       [
+        8,
+        "Prelude"
+       ],
+       [
+        9,
+        "Fugue"
+       ]
+      ],
+      "range": "8–9"
+     },
+     {
+      "title": "Toccata And Fugue In D Minor, Ré Mineur, D-Moll, BWV 565",
+      "tracks": [
+       [
+        10,
+        "Toccata"
+       ],
+       [
+        11,
+        "Fugue"
+       ]
+      ],
+      "range": "10–11"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Toccata, Adagio And Fugue In C Major, Ur Majeur, C-Dur, BWV 564",
+      "tracks": [
+       [
+        1,
+        "Toccata"
+       ],
+       [
+        2,
+        "Adagio"
+       ],
+       [
+        3,
+        "Fugue"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Fantasia And Fugue In A Minor, La Mineur, A-Moll, BWV 561",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Prelude And Fugue In E Minor, Mi Mineur, E-Moll, BWV 533",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Prelude And Fugue In A Minor, La mineur, A-Moll, BWV 551",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Kleines Harmonisches Labyrinth, BWV 591",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Toccata And Fugue In D Minor, Ré Mineur, D-Moll, BWV 538",
+      "tracks": [
+       [
+        8,
+        "Toccata"
+       ],
+       [
+        9,
+        "Fugue"
+       ]
+      ],
+      "range": "8–9"
+     },
+     {
+      "title": "Trio In C Minor, Ut Minuer, C-Moll, BWV 585",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fantasia And Fugue In G Minor, Sol Mineur, G-Moll, BWV 542 ",
+      "tracks": [
+       [
+        11,
+        "Fantasia"
+       ],
+       [
+        12,
+        "Fugue"
+       ]
+      ],
+      "range": "11–12"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Fantasia In G Major, Sol majeur, G-Dur, BWV 572",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fugue In B Minor, Si Mineur, H-Moll, BWV 579",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Trio In D Minor, Ré Mineur, D-Moll, BWV 583",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Prelude And Fugue In G Minor, Sol Mineur, G-Moll, BWV 535",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fantasia And Fugue In C Minor, Ut Mineur, C-Moll, BWV 562",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fugue In G Major, Sol Majeur, G-Dur, BWV 577",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fantasia And Fugue In C Minor, Ut Mineur, C-Moll, BWV 537",
+      "tracks": [
+       [
+        7,
+        "Fantasia"
+       ],
+       [
+        8,
+        "Fugue"
+       ]
+      ],
+      "range": "7–8"
+     },
+     {
+      "title": "Fugue In G Major, Sol Majeur, G-Dur, BWV 576",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fugue In C Minor, Ut Mineur, C-Moll, BWV 575",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fugue In G Major, Sol Majeur, G-Dur, BWV 581",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fantasia And Fugue In C Major, Ut Majeur, C-Dur, BWV 570/946",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Pedal-Exercitium, BWV 598",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Passacaglia And Fugue In C Minor, Ut Mineur, C-Moll, BWV 582",
+      "tracks": [
+       [
+        14,
+        "Passacaglia"
+       ],
+       [
+        15,
+        "Fugue"
+       ]
+      ],
+      "range": "14–15"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Peter Hurford"
+  ],
+  "tracktext": "Toccata And Fugue In F Major, Fa Majeur, F-Dur BWV 540 Toccata Fugue Prelude And Fugue In G Major, Sol Majeur, G-Dur BWV 550  Prelude And Fugue In E Minor, Mi Mineur, E-Moll, BWV 548 Prelude Fugue Prelude And Fugue In C Major, Ut Majeur, C-Dur, BWV 531  Prelude And Fugue  In C Minor, Ut Mineur, C-Moll, BWV 549  Prelude And Fugue In D Major, Ré Majeur, D-Dur, BWV 532 Prelude Fugue Toccata And Fugue In D Minor, Ré Mineur, D-Moll, BWV 565 Toccata Fugue Toccata, Adagio And Fugue In C Major, Ur Majeur, C-Dur, BWV 564 Toccata Adagio Fugue Fantasia And Fugue In A Minor, La Mineur, A-Moll, BWV 561  Prelude And Fugue In E Minor, Mi Mineur, E-Moll, BWV 533  Prelude And Fugue In A Minor, La mineur, A-Moll, BWV 551  Kleines Harmonisches Labyrinth, BWV 591  Toccata And Fugue In D Minor, Ré Mineur, D-Moll, BWV 538 Toccata Fugue Trio In C Minor, Ut Minuer, C-Moll, BWV 585  Fantasia And Fugue In G Minor, Sol Mineur, G-Moll, BWV 542  Fantasia Fugue Fantasia In G Major, Sol majeur, G-Dur, BWV 572  Fugue In B Minor, Si Mineur, H-Moll, BWV 579  Trio In D Minor, Ré Mineur, D-Moll, BWV 583  Prelude And Fugue In G Minor, Sol Mineur, G-Moll, BWV 535  Fantasia And Fugue In C Minor, Ut Mineur, C-Moll, BWV 562  Fugue In G Major, Sol Majeur, G-Dur, BWV 577  Fantasia And Fugue In C Minor, Ut Mineur, C-Moll, BWV 537 Fantasia Fugue Fugue In G Major, Sol Majeur, G-Dur, BWV 576  Fugue In C Minor, Ut Mineur, C-Moll, BWV 575  Fugue In G Major, Sol Majeur, G-Dur, BWV 581  Fantasia And Fugue In C Major, Ut Majeur, C-Dur, BWV 570/946  Pedal-Exercitium, BWV 598  Passacaglia And Fugue In C Minor, Ut Mineur, C-Moll, BWV 582 Passacaglia Fugue",
+  "back": false,
+  "cover": true,
+  "ocr": "The Organ Works Vol 1, Peter Hurford, London Records 421 337-2 (3), ADD, 1989 {P}",
+  "raw": "The Organ Works Vol 1, Peter Hurford, London Records 421 337-2 (3), ADD, 1989 {P}",
+  "lines": [
+   306
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/16004892"
+  ],
+  "country": "US",
+  "desc": "Bach: The Organ Works Vol 1, Peter Hurford.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028942133723",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "series": {
+   "dir": "erato_ultima_series",
+   "name": "Erato Ultima",
+   "id": "3984-21337-2",
+   "file": "398421337",
+   "back": true
+  },
+  "shelfName": "BACH · Bach"
+ },
+ {
   "id": "BNTK-001",
   "file": "BNTK-001",
   "shelf": "BNTK",
@@ -94899,6 +95681,430 @@ window.ALBUMS = [
   "barcode": "034571166513"
  },
  {
+  "id": "BRMS-094",
+  "file": "BRMS-094",
+  "shelf": "BRMS",
+  "section": "COMPOSER",
+  "title": "Hungarian Dances / Slavonic Dances",
+  "composers": [
+   "Johannes Brahms",
+   "Antonín Dvořák"
+  ],
+  "performers": [
+   "Fritz Reiner"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "Decca",
+  "catalog": [
+   "417 696-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1988",
+  "year": 1988,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Hungarian Dances",
+      "tracks": [
+       [
+        1,
+        "No. 5 In G Minor"
+       ],
+       [
+        2,
+        "No. 6 In D Major"
+       ],
+       [
+        3,
+        "No. 7 In A Major"
+       ],
+       [
+        4,
+        "No. 12 In D Minor"
+       ],
+       [
+        5,
+        "No. 13 In D Major"
+       ],
+       [
+        6,
+        "No. 19 In B Minor"
+       ],
+       [
+        7,
+        "No. 21 In E Minor"
+       ],
+       [
+        8,
+        "No. 1 In G Minor"
+       ]
+      ],
+      "range": "1–8"
+     },
+     {
+      "title": "Slavonic Dances",
+      "tracks": [
+       [
+        9,
+        "Opus 46, No. 1 In C Major"
+       ],
+       [
+        10,
+        "Opus 46, No. 3 In A Flat Major"
+       ],
+       [
+        11,
+        "Opus 46, No. 8 In G Minor"
+       ],
+       [
+        12,
+        "Opus 72, No. 2 In E Minor"
+       ],
+       [
+        13,
+        "Opus 72, No. 1 In B Major"
+       ]
+      ],
+      "range": "9–13"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Fritz Reiner"
+  ],
+  "tracktext": "Hungarian Dances No. 5 In G Minor No. 6 In D Major No. 7 In A Major No. 12 In D Minor No. 13 In D Major No. 19 In B Minor No. 21 In E Minor No. 1 In G Minor Slavonic Dances Opus 46, No. 1 In C Major Opus 46, No. 3 In A Flat Major Opus 46, No. 8 In G Minor Opus 72, No. 2 In E Minor Opus 72, No. 1 In B Major",
+  "back": false,
+  "cover": true,
+  "ocr": "Hungarian Dances / Slavonic Dances, Fritz Reiner, Decca 417 696-2, 1988 {P}",
+  "raw": "Hungarian Dances / Slavonic Dances, Fritz Reiner, Decca 417 696-2, 1988 {P}",
+  "lines": [
+   628
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/4899421"
+  ],
+  "country": "UK & Europe",
+  "desc": "Brahms / Dvořák: Hungarian Dances / Slavonic Dances, Fritz Reiner.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028941769626",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BRMS · Brahms"
+ },
+ {
+  "id": "BRMS-095",
+  "file": "BRMS-095",
+  "shelf": "BRMS",
+  "section": "COMPOSER",
+  "title": "The Juilliard String Quartet Plays Schubert & Brahms",
+  "composers": [
+   "Johannes Brahms",
+   "Franz Schubert"
+  ],
+  "performers": [
+   "Juilliard String Quartet"
+  ],
+  "instruments": [
+   "String quartet"
+  ],
+  "genre": "Chamber",
+  "label": "Sony Classical",
+  "catalog": [
+   "88691991732"
+  ],
+  "discs": 5,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2012",
+  "year": 2012,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "String Quartet No. 14 In D Minor, D. 810 “Death And The Maiden”",
+      "tracks": [
+       [
+        1,
+        "I. Allegro"
+       ],
+       [
+        2,
+        "II. Andante Con Moto"
+       ],
+       [
+        3,
+        "III. Scherzo. Allegro Molto – Trio"
+       ],
+       [
+        4,
+        "IV. Presto"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "String Quartet No. 12 In C Minor, D. 703 “Quartettsatz”",
+      "tracks": [
+       [
+        5,
+        "I. Allegro Assai"
+       ],
+       [
+        6,
+        "II. Andante (fragment)"
+       ]
+      ],
+      "range": "5–6"
+     },
+     {
+      "title": "String Quartet No. 13 In A Minor, D. 804 “Rosamunde”",
+      "tracks": [
+       [
+        7,
+        "I. Allegro Ma Non Troppo"
+       ]
+      ],
+      "range": "7"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "String Quartet No. 13 In A Minor, D. 804 “Rosamunde”",
+      "tracks": [
+       [
+        1,
+        "II. Andante"
+       ],
+       [
+        2,
+        "III. Menuetto. Allegretto – Trio"
+       ],
+       [
+        3,
+        "IV. Allegro Moderato"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "String Quartet No. 15 In G Major, D. 887",
+      "tracks": [
+       [
+        4,
+        "I. Allegro Molto Moderato"
+       ],
+       [
+        5,
+        "II. Andante Un Poco Mosso"
+       ],
+       [
+        6,
+        "III. Scherzo. Allegro Vivace – Trio. Allegretto"
+       ],
+       [
+        7,
+        "IV. Allegro Assai"
+       ]
+      ],
+      "range": "4–7"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "String Quartet No. 1 In C Minor, Op. 51 No. 1",
+      "tracks": [
+       [
+        1,
+        "I. Allegro"
+       ],
+       [
+        2,
+        "II. Romanze. Poco Adagio"
+       ],
+       [
+        3,
+        "III. Allegretto Molto Moderato E Comodo – (Trio) Un Poco Più Animato"
+       ],
+       [
+        4,
+        "IV. Allegro"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "String Quartet No. 3 In B-flat Major, Op. 67",
+      "tracks": [
+       [
+        5,
+        "I. Vivace"
+       ],
+       [
+        6,
+        "II. Andante"
+       ],
+       [
+        7,
+        "III. Agitato (Allegretto Non Troppo) – Trio"
+       ],
+       [
+        8,
+        "IV. Poco Allegretto Con Variazioni – Doppio Movimento"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   },
+   {
+    "disc": 4,
+    "items": [
+     {
+      "title": "String Quartet No. 2 In A Minor, Op. 51 No. 2",
+      "tracks": [
+       [
+        1,
+        "I. Allegro Non Troppo"
+       ],
+       [
+        2,
+        "II. Andante Moderato"
+       ],
+       [
+        3,
+        "III. Quasi Minuetto, Moderato – Allegretto Vivace"
+       ],
+       [
+        4,
+        "IV. Finale. Allegro Non Assai"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Quintet For Clarinet And String Quartet In B Minor, Op. 115",
+      "tracks": [
+       [
+        5,
+        "I. Allegro"
+       ],
+       [
+        6,
+        "II. Adagio"
+       ],
+       [
+        7,
+        "III. Andantino – Presto Non Assai, Ma Con Sentimento"
+       ],
+       [
+        8,
+        "IV. Con Moto"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   },
+   {
+    "disc": 5,
+    "items": [
+     {
+      "title": "String Quintet No. 1 In F Major, Op. 88",
+      "tracks": [
+       [
+        1,
+        "I. Allegro Non Troppo Ma Con Brio"
+       ],
+       [
+        2,
+        "II. Grave Ed Appassionato – Allegretto Vivace – Tempo I – Presto – Tempo I"
+       ],
+       [
+        3,
+        "III. Allegro Energico"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "String Quintet No. 2 In G Major, Op. 111",
+      "tracks": [
+       [
+        4,
+        "I. Allegro Non Troppo, Ma Con Brio"
+       ],
+       [
+        5,
+        "II. Adagio"
+       ],
+       [
+        6,
+        "III. Un Poco Allegretto (– Trio)"
+       ],
+       [
+        7,
+        "IV. Vivace Ma Non Troppo Presto"
+       ]
+      ],
+      "range": "4–7"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Juilliard String Quartet"
+  ],
+  "tracktext": "String Quartet No. 14 In D Minor, D. 810 “Death And The Maiden” I. Allegro II. Andante Con Moto III. Scherzo. Allegro Molto – Trio IV. Presto String Quartet No. 12 In C Minor, D. 703 “Quartettsatz” I. Allegro Assai II. Andante (fragment) String Quartet No. 13 In A Minor, D. 804 “Rosamunde” I. Allegro Ma Non Troppo String Quartet No. 13 In A Minor, D. 804 “Rosamunde” II. Andante III. Menuetto. Allegretto – Trio IV. Allegro Moderato String Quartet No. 15 In G Major, D. 887 I. Allegro Molto Moderato II. Andante Un Poco Mosso III. Scherzo. Allegro Vivace – Trio. Allegretto IV. Allegro Assai String Quartet No. 1 In C Minor, Op. 51 No. 1 I. Allegro II. Romanze. Poco Adagio III. Allegretto Molto Moderato E Comodo – (Trio) Un Poco Più Animato IV. Allegro String Quartet No. 3 In B-flat Major, Op. 67 I. Vivace II. Andante III. Agitato (Allegretto Non Troppo) – Trio IV. Poco Allegretto Con Variazioni – Doppio Movimento String Quartet No. 2 In A Minor, Op. 51 No. 2 I. Allegro Non Troppo II. Andante Moderato III. Quasi Minuetto, Moderato – Allegretto Vivace IV. Finale. Allegro Non Assai Quintet For Clarinet And String Quartet In B Minor, Op. 115 I. Allegro II. Adagio III. Andantino – Presto Non Assai, Ma Con Sentimento IV. Con Moto String Quintet No. 1 In F Major, Op. 88 I. Allegro Non Troppo Ma Con Brio II. Grave Ed Appassionato – Allegretto Vivace – Tempo I – Presto – Tempo I III. Allegro Energico String Quintet No. 2 In G Major, Op. 111 I. Allegro Non Troppo, Ma Con Brio II. Adagio III. Un Poco Allegretto (– Trio) IV. Vivace Ma Non Troppo Presto",
+  "back": false,
+  "cover": true,
+  "ocr": "The Juilliard String Quartet Plays Schubert & Brahms, Juilliard String Quartet, Sony Classical 88691991732 (5), 2012 {P}",
+  "raw": "The Juilliard String Quartet Plays Schubert & Brahms, Juilliard String Quartet, Sony Classical 88691991732 (5), 2012 {P}",
+  "lines": [
+   628
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/26559950"
+  ],
+  "country": "Europe",
+  "desc": "Brahms / Schubert: The Juilliard String Quartet Plays Schubert & Brahms, Juilliard String Quartet.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "886919917321",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BRMS · Brahms"
+ },
+ {
   "id": "BRTN-001",
   "file": "BRTN-001",
   "shelf": "BRTN",
@@ -100241,6 +101447,482 @@ window.ALBUMS = [
   "rip": "none",
   "shelfName": "BRKN · Bruckner",
   "match": "catno"
+ },
+ {
+  "id": "BRKN-022",
+  "file": "BRKN-022",
+  "shelf": "BRKN",
+  "section": "COMPOSER",
+  "title": "Symphony No. 5",
+  "composers": [
+   "Anton Bruckner"
+  ],
+  "performers": [
+   "The Cleveland Orchestra",
+   "Christoph von Dohnányi"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Decca",
+  "catalog": [
+   "433 318-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1993",
+  "year": 1993,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No. 5 In B Flat Major = Si Bémol Majeur = B-Dur = Si Bemolle Maggiore",
+      "tracks": [
+       [
+        1,
+        "I Introduction: Adagio - Allegro"
+       ],
+       [
+        2,
+        "II Sehr Langsam"
+       ],
+       [
+        3,
+        "III Scherzo: Molto Vivace - Trio"
+       ],
+       [
+        4,
+        "IV Finale: Adagio - Allegro Molto"
+       ]
+      ],
+      "range": "1–4"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "The Cleveland Orchestra",
+   "Christoph von Dohnányi"
+  ],
+  "tracktext": "Symphony No. 5 In B Flat Major = Si Bémol Majeur = B-Dur = Si Bemolle Maggiore I Introduction: Adagio - Allegro II Sehr Langsam III Scherzo: Molto Vivace - Trio IV Finale: Adagio - Allegro Molto",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphony No. 5, The Cleveland Orchestra, Christoph von Dohnányi, Decca 433 318-2, DDD, 1993 {P}",
+  "raw": "Symphony No. 5, The Cleveland Orchestra, Christoph von Dohnányi, Decca 433 318-2, DDD, 1993 {P}",
+  "lines": [
+   668
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/4308844"
+  ],
+  "country": "UK",
+  "desc": "Bruckner: Symphony No. 5, The Cleveland Orchestra, Christoph von Dohnányi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028943331821",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BRKN · Bruckner"
+ },
+ {
+  "id": "BRKN-023",
+  "file": "BRKN-023",
+  "shelf": "BRKN",
+  "section": "COMPOSER",
+  "title": "Symphony No. 6 - Ricercare",
+  "composers": [
+   "Anton Bruckner",
+   "J. S. Bach"
+  ],
+  "performers": [
+   "Anton Webern",
+   "The Cleveland Orchestra",
+   "Christoph von Dohnányi"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Decca",
+  "catalog": [
+   "436 153-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1994",
+  "year": 1994,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No. 6 In A Major",
+      "tracks": [
+       [
+        1,
+        "I Maestoso"
+       ],
+       [
+        2,
+        "II Adagio; Sehr Feierlich"
+       ],
+       [
+        3,
+        "III Scherzo: Nicht Schnell - Trio"
+       ],
+       [
+        4,
+        "IV Finale: Bewegt, Doch Nicht Zu Schnell"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Fuga Ricercata A 6 Voci (Das Musikalische Opfer)",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Anton Webern",
+   "The Cleveland Orchestra",
+   "Christoph von Dohnányi"
+  ],
+  "tracktext": "Symphony No. 6 In A Major I Maestoso II Adagio; Sehr Feierlich III Scherzo: Nicht Schnell - Trio IV Finale: Bewegt, Doch Nicht Zu Schnell Fuga Ricercata A 6 Voci (Das Musikalische Opfer) ",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphony No. 6 - Ricercare, Anton Webern, The Cleveland Orchestra, Christoph von Dohnányi, Decca 436 153-2, DDD, 1994 {P}",
+  "raw": "Symphony No. 6 - Ricercare, Anton Webern, The Cleveland Orchestra, Christoph von Dohnányi, Decca 436 153-2, DDD, 1994 {P}",
+  "lines": [
+   668
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/14947211"
+  ],
+  "country": "Europe",
+  "desc": "Bruckner / Bach: Symphony No. 6 - Ricercare, Anton Webern, The Cleveland Orchestra, Christoph von Dohnányi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028943615327",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BRKN · Bruckner"
+ },
+ {
+  "id": "BRKN-024",
+  "file": "BRKN-024",
+  "shelf": "BRKN",
+  "section": "COMPOSER",
+  "title": "Symphony No. 7",
+  "composers": [
+   "Anton Bruckner"
+  ],
+  "performers": [
+   "Christoph von Dohnányi",
+   "The Cleveland Orchestra"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "London Records",
+  "catalog": [
+   "430 841-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1992",
+  "year": 1992,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No. 7 in E Major",
+      "tracks": [
+       [
+        1,
+        "I Allegro Moderato"
+       ],
+       [
+        2,
+        "II Adagio: Sehr Feierlich Und Sehr Langsam"
+       ],
+       [
+        3,
+        "III Scherzo: Sehr Schnell - Trio: Etwas Langsamer"
+       ],
+       [
+        4,
+        "IV Finale: Bewegt, Doch Nicht Zu Schnell"
+       ]
+      ],
+      "range": "1–4"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Christoph von Dohnányi",
+   "The Cleveland Orchestra"
+  ],
+  "tracktext": "Symphony No. 7 in E Major I Allegro Moderato II Adagio: Sehr Feierlich Und Sehr Langsam III Scherzo: Sehr Schnell - Trio: Etwas Langsamer IV Finale: Bewegt, Doch Nicht Zu Schnell",
+  "back": false,
+  "cover": true,
+  "ocr": "Symphony No. 7, Christoph von Dohnányi, The Cleveland Orchestra, London Records 430 841-2, DDD, 1992 {P}",
+  "raw": "Symphony No. 7, Christoph von Dohnányi, The Cleveland Orchestra, London Records 430 841-2, DDD, 1992 {P}",
+  "lines": [
+   668
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/16688586"
+  ],
+  "country": "US",
+  "desc": "Bruckner: Symphony No. 7, Christoph von Dohnányi, The Cleveland Orchestra.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028943084123",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BRKN · Bruckner"
+ },
+ {
+  "id": "BRKN-025",
+  "file": "BRKN-025",
+  "shelf": "BRKN",
+  "section": "COMPOSER",
+  "title": "Symphonies 3 & 8",
+  "composers": [
+   "Anton Bruckner"
+  ],
+  "performers": [
+   "The Cleveland Orchestra",
+   "Christoph von Dohnányi"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Decca",
+  "catalog": [
+   "466 333-2"
+  ],
+  "discs": 2,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1999",
+  "year": 1999,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Symphony No.3 In D Minor (1877 Version)",
+      "tracks": [
+       [
+        1,
+        "I Gemäßigt, Mehr Bewegt, Misterioso"
+       ],
+       [
+        2,
+        "II Andante. Bewegt, Feierlich, Quasi Adagio"
+       ],
+       [
+        3,
+        "III Scherzo: Ziemlich Schnell"
+       ],
+       [
+        4,
+        "IV Finale: Allegro"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No.8 In C Minor (1889 Version)",
+      "tracks": [
+       [
+        5,
+        "I Allegro Moderato"
+       ]
+      ],
+      "range": "5"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Symphony No.8 In C Minor (1889 Version)",
+      "tracks": [
+       [
+        1,
+        "II Scherzo: Allegro Moderato – Trio: Langsam"
+       ],
+       [
+        2,
+        "III Adagio. Feierlich Langsam, Doch Nicht Schleppend"
+       ],
+       [
+        3,
+        "IV Finale: Feierlich, Nicht Schnell"
+       ]
+      ],
+      "range": "1–3"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "The Cleveland Orchestra",
+   "Christoph von Dohnányi"
+  ],
+  "tracktext": "Symphony No.3 In D Minor (1877 Version) I Gemäßigt, Mehr Bewegt, Misterioso II Andante. Bewegt, Feierlich, Quasi Adagio III Scherzo: Ziemlich Schnell IV Finale: Allegro Symphony No.8 In C Minor (1889 Version) I Allegro Moderato Symphony No.8 In C Minor (1889 Version) II Scherzo: Allegro Moderato – Trio: Langsam III Adagio. Feierlich Langsam, Doch Nicht Schleppend IV Finale: Feierlich, Nicht Schnell",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphonies 3 & 8, The Cleveland Orchestra, Christoph von Dohnányi, Decca 466 333-2 (2), DDD, 1999 {P}",
+  "raw": "Symphonies 3 & 8, The Cleveland Orchestra, Christoph von Dohnányi, Decca 466 333-2 (2), DDD, 1999 {P}",
+  "lines": [
+   668
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/14745598"
+  ],
+  "country": "Europe",
+  "desc": "Bruckner: Symphonies 3 & 8, The Cleveland Orchestra, Christoph von Dohnányi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028946633328",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BRKN · Bruckner"
+ },
+ {
+  "id": "BRKN-026",
+  "file": "BRKN-026",
+  "shelf": "BRKN",
+  "section": "COMPOSER",
+  "title": "Symphony No. 4",
+  "composers": [
+   "Anton Bruckner"
+  ],
+  "performers": [
+   "The Cleveland Orchestra",
+   "Christoph von Dohnányi"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "London Records",
+  "catalog": [
+   "430 099-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No. 4 In E Flat Major, Ed. Haas",
+      "tracks": [
+       [
+        1,
+        "I Bewegt, Nicht Zu Schnell"
+       ],
+       [
+        2,
+        "II Andante, Quasi Allegretto"
+       ],
+       [
+        3,
+        "III Scherzo: Bewegt - Trio: Nicht Zu Schnell"
+       ],
+       [
+        4,
+        "IV Finale: Bewegt, Doch Nicht Zu Schnell"
+       ]
+      ],
+      "range": "1–4"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "The Cleveland Orchestra",
+   "Christoph von Dohnányi"
+  ],
+  "tracktext": "Symphony No. 4 In E Flat Major, Ed. Haas I Bewegt, Nicht Zu Schnell II Andante, Quasi Allegretto III Scherzo: Bewegt - Trio: Nicht Zu Schnell IV Finale: Bewegt, Doch Nicht Zu Schnell",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphony No. 4, The Cleveland Orchestra, Christoph von Dohnányi, London Records 430 099-2, DDD",
+  "raw": "Symphony No. 4, The Cleveland Orchestra, Christoph von Dohnányi, London Records 430 099-2, DDD",
+  "lines": [
+   668
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/1445644"
+  ],
+  "country": "US",
+  "desc": "Bruckner: Symphony No. 4, The Cleveland Orchestra, Christoph von Dohnányi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028943009928",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BRKN · Bruckner"
  },
  {
   "id": "BYRD-001",
@@ -113214,6 +114896,191 @@ window.ALBUMS = [
   "shelfName": "CHPN · Chopin"
  },
  {
+  "id": "CHPN-061",
+  "file": "CHPN-061",
+  "shelf": "CHPN",
+  "section": "COMPOSER",
+  "title": "24 Préludes Op.28 / 4 Nocturnes",
+  "composers": [
+   "Frédéric Chopin"
+  ],
+  "performers": [
+   "Jorge Bolet"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "London Records",
+  "catalog": [
+   "421 363-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1988",
+  "year": 1988,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "24 Préludes, Op.28",
+      "tracks": [
+       [
+        1,
+        "No. 1 In C Major"
+       ],
+       [
+        2,
+        "No. 2 In A Minor"
+       ],
+       [
+        3,
+        "No. 3 In G Major"
+       ],
+       [
+        4,
+        "No. 4In E Minor"
+       ],
+       [
+        5,
+        "No. 5 In D Major"
+       ],
+       [
+        6,
+        "No. 6 In B Minor"
+       ],
+       [
+        7,
+        "No. 7 In A Major"
+       ],
+       [
+        8,
+        "No. 8 In F Sharp Minor"
+       ],
+       [
+        9,
+        "No. 9 In E Major"
+       ],
+       [
+        10,
+        "No. 10 In C Sharp Minor"
+       ],
+       [
+        11,
+        "No. 11 In B Major"
+       ],
+       [
+        12,
+        "No. 12 In G Sharp Minor"
+       ],
+       [
+        13,
+        "No. 13 In F Sharp Major"
+       ],
+       [
+        14,
+        "No. 14 In E Flat Minor"
+       ],
+       [
+        15,
+        "No. 15 In D Flat Major 'Raindrops'"
+       ],
+       [
+        16,
+        "No. 16 In B Flat Minor"
+       ],
+       [
+        17,
+        "No. 17 In A Flat Major"
+       ],
+       [
+        18,
+        "No. 18 In F Minor"
+       ],
+       [
+        19,
+        "No. 19 In E Flat Major"
+       ],
+       [
+        20,
+        "No. 20 In C Minor"
+       ],
+       [
+        21,
+        "No. 21 In B Flat Major"
+       ],
+       [
+        22,
+        "No. 22 In G Minor"
+       ],
+       [
+        23,
+        "No. 23 In F Major"
+       ],
+       [
+        24,
+        "No. 24 In D Minor"
+       ]
+      ],
+      "range": "1–24"
+     },
+     {
+      "title": "Nocturnes",
+      "tracks": [
+       [
+        25,
+        "Op. 27 No.1 In C Sharp Minor"
+       ],
+       [
+        26,
+        "Op. 55 No.1 In F Minor"
+       ],
+       [
+        27,
+        "Op. 27 No. 2 In D Flat Major"
+       ],
+       [
+        28,
+        "Op. 62 No. 2 In E Major"
+       ]
+      ],
+      "range": "25–28"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Jorge Bolet"
+  ],
+  "tracktext": "24 Préludes, Op.28 No. 1 In C Major No. 2 In A Minor No. 3 In G Major No. 4In E Minor No. 5 In D Major No. 6 In B Minor No. 7 In A Major No. 8 In F Sharp Minor No. 9 In E Major No. 10 In C Sharp Minor No. 11 In B Major No. 12 In G Sharp Minor No. 13 In F Sharp Major No. 14 In E Flat Minor No. 15 In D Flat Major 'Raindrops' No. 16 In B Flat Minor No. 17 In A Flat Major No. 18 In F Minor No. 19 In E Flat Major No. 20 In C Minor No. 21 In B Flat Major No. 22 In G Minor No. 23 In F Major No. 24 In D Minor Nocturnes Op. 27 No.1 In C Sharp Minor Op. 55 No.1 In F Minor Op. 27 No. 2 In D Flat Major Op. 62 No. 2 In E Major",
+  "back": true,
+  "cover": true,
+  "ocr": "24 Préludes Op.28 / 4 Nocturnes, Jorge Bolet, London Records 421 363-2, DDD, 1988 {P}",
+  "raw": "24 Préludes Op.28 / 4 Nocturnes, Jorge Bolet, London Records 421 363-2, DDD, 1988 {P}",
+  "lines": [
+   737
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/14790325"
+  ],
+  "country": "US",
+  "desc": "Chopin: 24 Préludes Op.28 / 4 Nocturnes, Jorge Bolet.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028942136328",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "CHPN · Chopin"
+ },
+ {
   "id": "CORL-001",
   "file": "CORL-001",
   "shelf": "CORL",
@@ -121983,6 +123850,256 @@ window.ALBUMS = [
   "shelfName": "DLBS · Delibes"
  },
  {
+  "id": "DLBS-002",
+  "file": "DLBS-002",
+  "shelf": "DLBS",
+  "section": "COMPOSER",
+  "title": "Lakmé",
+  "composers": [
+   "Léo Delibes"
+  ],
+  "performers": [
+   "Joan Sutherland",
+   "Alain Vanzo",
+   "Gabriel Bacquier",
+   "Richard Bonynge",
+   "Orchestre National De L'Opéra De Monte-Carlo"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Decca",
+  "catalog": [
+   "425 485-2"
+  ],
+  "discs": 2,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Lakmé",
+      "tracks": [
+       [
+        1,
+        "Prélude"
+       ]
+      ],
+      "range": "1"
+     },
+     {
+      "title": "Act I",
+      "tracks": [
+       [
+        2,
+        "A L'Heure Accoutumée"
+       ],
+       [
+        3,
+        "Blanche Dourga"
+       ],
+       [
+        4,
+        "Lakmé, C'est Toi Qui Nous Protèges"
+       ],
+       [
+        5,
+        "Viens, Mallika... Dôme Epais Le Jasmin"
+       ],
+       [
+        6,
+        "Miss Rose, Miss Ellen"
+       ],
+       [
+        7,
+        "Quand Une Femme Est Si Jolie"
+       ],
+       [
+        8,
+        "Leur Vertu Bizarre Manque D'Apparat"
+       ],
+       [
+        9,
+        "Prendre Le Dessin D'Un Bijou... Fantaisie Aux Divins Mensonges"
+       ],
+       [
+        10,
+        "C'est Elle... C'est Lakmé"
+       ],
+       [
+        11,
+        "Les Fleurs Me Paraissent Plus Belles... Pourquoi Dans Les Grands Bois"
+       ],
+       [
+        12,
+        "D'où Viens-Tu? Que Veux-Tu?"
+       ],
+       [
+        13,
+        "C'est Le Dieu De La Jeunesse"
+       ],
+       [
+        14,
+        "Entr'Acte"
+       ]
+      ],
+      "range": "2–14"
+     },
+     {
+      "title": "Act II",
+      "tracks": [
+       [
+        15,
+        "Allons, Avant Que Midi Sonne"
+       ],
+       [
+        16,
+        "Ils Sont Assourdissants"
+       ],
+       [
+        17,
+        "Dances (Terana • Rektah • Persian)"
+       ],
+       [
+        18,
+        "Voyez Donc Ce Vieillard Et Cette Jeune Fille"
+       ],
+       [
+        19,
+        "Lakmé, Ton Doux Regard Se Voile"
+       ]
+      ],
+      "range": "15–19"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Act II",
+      "tracks": [
+       [
+        1,
+        "Ah, C'est De Ta Douleur"
+       ],
+       [
+        2,
+        "Où Va La Jeune Indoue (Air Des Clochettes • Bell Song)"
+       ],
+       [
+        3,
+        "La Rage Me Dévore"
+       ],
+       [
+        4,
+        "Au Milieu Des Chants D'allégresse"
+       ],
+       [
+        5,
+        "Le Maître Ne Pense Qu'à Sa Vengeance"
+       ],
+       [
+        6,
+        "Lakmé! Lakmé! C'est Toi!"
+       ],
+       [
+        7,
+        "Dans La Forêt Près De Nous"
+       ],
+       [
+        8,
+        "O Dourga, Toi Qui Renais"
+       ],
+       [
+        9,
+        "Voyez Cette Ville En Fête"
+       ],
+       [
+        10,
+        "Entr'Acte"
+       ]
+      ],
+      "range": "1–10"
+     },
+     {
+      "title": "Act III",
+      "tracks": [
+       [
+        11,
+        "\"Sous Le Ciel Tout Etoilé\""
+       ],
+       [
+        12,
+        "Quel Vague Souvenir Alourdit Ma Pensée... Ah! Viens, Dans La Forêt Profonde"
+       ],
+       [
+        13,
+        "Là, Je Pourrai T'entendre"
+       ],
+       [
+        14,
+        "Vivant! - Ah! Frédéric!"
+       ],
+       [
+        15,
+        "Ils Allaient Deux A Deux"
+       ],
+       [
+        16,
+        "Tu M'as Donné Le Plus Doux Rêve"
+       ],
+       [
+        17,
+        "C'est Lui! C'est Lui!"
+       ]
+      ],
+      "range": "11–17"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Joan Sutherland",
+   "Alain Vanzo",
+   "Gabriel Bacquier",
+   "Richard Bonynge",
+   "Orchestre National De L'Opéra De Monte-Carlo"
+  ],
+  "tracktext": "Lakmé Prélude Act I A L'Heure Accoutumée Blanche Dourga Lakmé, C'est Toi Qui Nous Protèges Viens, Mallika... Dôme Epais Le Jasmin Miss Rose, Miss Ellen Quand Une Femme Est Si Jolie Leur Vertu Bizarre Manque D'Apparat Prendre Le Dessin D'Un Bijou... Fantaisie Aux Divins Mensonges C'est Elle... C'est Lakmé Les Fleurs Me Paraissent Plus Belles... Pourquoi Dans Les Grands Bois D'où Viens-Tu? Que Veux-Tu? C'est Le Dieu De La Jeunesse Entr'Acte Act II Allons, Avant Que Midi Sonne Ils Sont Assourdissants Dances (Terana • Rektah • Persian) Voyez Donc Ce Vieillard Et Cette Jeune Fille Lakmé, Ton Doux Regard Se Voile Act II Ah, C'est De Ta Douleur Où Va La Jeune Indoue (Air Des Clochettes • Bell Song) La Rage Me Dévore Au Milieu Des Chants D'allégresse Le Maître Ne Pense Qu'à Sa Vengeance Lakmé! Lakmé! C'est Toi! Dans La Forêt Près De Nous O Dourga, Toi Qui Renais Voyez Cette Ville En Fête Entr'Acte Act III \"Sous Le Ciel Tout Etoilé\" Quel Vague Souvenir Alourdit Ma Pensée... Ah! Viens, Dans La Forêt Profonde Là, Je Pourrai T'entendre Vivant! - Ah! Frédéric! Ils Allaient Deux A Deux Tu M'as Donné Le Plus Doux Rêve C'est Lui! C'est Lui!",
+  "back": true,
+  "cover": true,
+  "ocr": "Lakmé, Joan Sutherland, Alain Vanzo, Gabriel Bacquier, Richard Bonynge, Orchestre National De L'Opéra De Monte-Carlo, Decca 425 485-2 (2), ADD",
+  "raw": "Lakmé, Joan Sutherland, Alain Vanzo, Gabriel Bacquier, Richard Bonynge, Orchestre National De L'Opéra De Monte-Carlo, Decca 425 485-2 (2), ADD",
+  "lines": [
+   783
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/12345827"
+  ],
+  "country": "Europe",
+  "desc": "Delibes: Lakmé, Joan Sutherland, Alain Vanzo, Gabriel Bacquier.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028942548527",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "DLBS · Delibes"
+ },
+ {
   "id": "DHNN-001",
   "file": "DHNN-001",
   "shelf": "DHNN",
@@ -125711,6 +127828,138 @@ window.ALBUMS = [
   "shelfName": "DVRK · Dvořák",
   "match": "catno",
   "barcode": "034571162874"
+ },
+ {
+  "id": "DVRK-020",
+  "file": "DVRK-020",
+  "shelf": "DVRK",
+  "section": "COMPOSER",
+  "title": "Stabat Mater / Psalm 149",
+  "composers": [
+   "Antonín Dvořák"
+  ],
+  "performers": [
+   "The Czech Philharmonic Orchestra",
+   "Jiří Bělohlávek"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Sacred choral",
+  "label": "Chandos",
+  "catalog": [
+   "CHAN 8985/6"
+  ],
+  "discs": 2,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1991",
+  "year": 1991,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Stabat Mater Op. 58 (B. 71)",
+      "tracks": [
+       [
+        1,
+        "I Quartetto E Coro. Andante Con Moto 'Stabat Mater Dolorosa'"
+       ],
+       [
+        2,
+        "II Quartetto. Andante Sostenuto 'Quis Est Homo, Qui Non Fleret'"
+       ],
+       [
+        3,
+        "III Coro. Andante Con Moto 'Eja, Mater, Fons Amoris'"
+       ],
+       [
+        4,
+        "IV Basso Solo E Coro. Largo 'Fac, Ut Ardeat Cor Meum'"
+       ]
+      ],
+      "range": "1–4"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Stabat Mater Op. 58 (B. 71)",
+      "tracks": [
+       [
+        1,
+        "V Coro. Andante Con Moto, Quasi Allegretto 'Tui Nati Vulnerati'"
+       ],
+       [
+        2,
+        "VI Tenore Solo E Coro. Andante Con Moto 'Fac Me Vere Tecum Flere'"
+       ],
+       [
+        3,
+        "VII Coro. Largo 'Virgo Virginum Praeclara'"
+       ],
+       [
+        4,
+        "VIII Duo (Soprano / Tenore). Larghetto 'Fac, Ut Portem Christi Mortem'"
+       ],
+       [
+        5,
+        "IX Contralto Solo. Andante Maestoso 'Inflammatus Et Accensus'"
+       ],
+       [
+        6,
+        "X Quartetto E Coro. Andante Con Moto 'Quando Corpus Morietur'"
+       ]
+      ],
+      "range": "1–6"
+     },
+     {
+      "title": "Žalm 149 - Psalm 149 Op. 79 (B. 154)",
+      "tracks": [
+       [
+        7,
+        "Zaplesejte Bohu V Novém Pění = Sing Unto The Lord A New Song"
+       ]
+      ],
+      "range": "7"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "The Czech Philharmonic Orchestra",
+   "Jiří Bělohlávek"
+  ],
+  "tracktext": "Stabat Mater Op. 58 (B. 71) I Quartetto E Coro. Andante Con Moto 'Stabat Mater Dolorosa' II Quartetto. Andante Sostenuto 'Quis Est Homo, Qui Non Fleret' III Coro. Andante Con Moto 'Eja, Mater, Fons Amoris' IV Basso Solo E Coro. Largo 'Fac, Ut Ardeat Cor Meum' Stabat Mater Op. 58 (B. 71) V Coro. Andante Con Moto, Quasi Allegretto 'Tui Nati Vulnerati' VI Tenore Solo E Coro. Andante Con Moto 'Fac Me Vere Tecum Flere' VII Coro. Largo 'Virgo Virginum Praeclara' VIII Duo (Soprano / Tenore). Larghetto 'Fac, Ut Portem Christi Mortem' IX Contralto Solo. Andante Maestoso 'Inflammatus Et Accensus' X Quartetto E Coro. Andante Con Moto 'Quando Corpus Morietur' Žalm 149 - Psalm 149 Op. 79 (B. 154) Zaplesejte Bohu V Novém Pění = Sing Unto The Lord A New Song",
+  "back": true,
+  "cover": true,
+  "ocr": "Stabat Mater / Psalm 149, The Czech Philharmonic Orchestra, Jiří Bělohlávek, Chandos CHAN 8985/6 (2), DDD, 1991 {P}",
+  "raw": "Stabat Mater / Psalm 149, The Czech Philharmonic Orchestra, Jiří Bělohlávek, Chandos CHAN 8985/6 (2), DDD, 1991 {P}",
+  "lines": [
+   820
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/7963638"
+  ],
+  "country": "UK",
+  "desc": "Dvořák: Stabat Mater / Psalm 149, The Czech Philharmonic Orchestra, Jiří Bělohlávek.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "095115898529",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "DVRK · Dvořák"
  },
  {
   "id": "DYSN-001",
@@ -131026,6 +133275,190 @@ window.ALBUMS = [
   "shelfName": "FRNK · Franck",
   "match": "catno",
   "barcode": "749677107727"
+ },
+ {
+  "id": "FRNK-002",
+  "file": "FRNK-002",
+  "shelf": "FRNK",
+  "section": "COMPOSER",
+  "title": "Complete Masterworks For Organ",
+  "composers": [
+   "César Franck"
+  ],
+  "performers": [
+   "Michael Murray"
+  ],
+  "instruments": [
+   "Organ"
+  ],
+  "genre": "Instrumental",
+  "label": "Telarc",
+  "catalog": [
+   "CD-80234"
+  ],
+  "discs": 2,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1990",
+  "year": 1990,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Trois Pièces",
+      "tracks": [
+       [
+        1,
+        "Fantasy In A"
+       ],
+       [
+        2,
+        "Cantabile"
+       ],
+       [
+        3,
+        "Pièce Héroïque"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Fantasy In C Major, Op. 16",
+      "tracks": [
+       [
+        4,
+        "Poco Lento"
+       ],
+       [
+        4,
+        "Allegretto Cantando"
+       ],
+       [
+        4,
+        "Quasi Lento"
+       ],
+       [
+        4,
+        "Adagio"
+       ]
+      ],
+      "range": "4–4"
+     },
+     {
+      "title": "Six Pièces",
+      "tracks": [
+       [
+        5,
+        "Prelude, Fugue And Variation, Op. 18"
+       ],
+       [
+        6,
+        "Prière, Op. 20"
+       ],
+       [
+        7,
+        "Final In B-flat Major, Op. 21"
+       ]
+      ],
+      "range": "5–7"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Six Pièces (Continued)",
+      "tracks": [
+       [
+        1,
+        "Pastorale, Op. 19"
+       ]
+      ],
+      "range": "1"
+     },
+     {
+      "title": "Grande Pièce Symphonique, Op. 17",
+      "tracks": [
+       [
+        2,
+        "Andantino Serioso; Allegro Non Troppo E Maestoso"
+       ],
+       [
+        2,
+        "Andante"
+       ],
+       [
+        2,
+        "Allegro"
+       ],
+       [
+        2,
+        "Andante"
+       ],
+       [
+        2,
+        "Allegro Non Troppo E Maestoso"
+       ],
+       [
+        2,
+        "Beaucoup Plus Largement"
+       ]
+      ],
+      "range": "2–2"
+     },
+     {
+      "title": "Trois Chorals",
+      "tracks": [
+       [
+        3,
+        "Chorale No. 1 In E Minor"
+       ],
+       [
+        4,
+        "Chorale No. 2 In B Minor"
+       ],
+       [
+        5,
+        "Chorale No. 3 In A Minor"
+       ]
+      ],
+      "range": "3–5"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Michael Murray"
+  ],
+  "tracktext": "Trois Pièces Fantasy In A Cantabile Pièce Héroïque Fantasy In C Major, Op. 16 Poco Lento Allegretto Cantando Quasi Lento Adagio Six Pièces Prelude, Fugue And Variation, Op. 18 Prière, Op. 20 Final In B-flat Major, Op. 21 Six Pièces (Continued) Pastorale, Op. 19 Grande Pièce Symphonique, Op. 17 Andantino Serioso; Allegro Non Troppo E Maestoso Andante Allegro Andante Allegro Non Troppo E Maestoso Beaucoup Plus Largement Trois Chorals Chorale No. 1 In E Minor Chorale No. 2 In B Minor Chorale No. 3 In A Minor",
+  "back": false,
+  "cover": true,
+  "ocr": "Complete Masterworks For Organ, Michael Murray, Telarc CD-80234 (2), DDD, 1990 {P}",
+  "raw": "Complete Masterworks For Organ, Michael Murray, Telarc CD-80234 (2), DDD, 1990 {P}",
+  "lines": [
+   858
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/3218217"
+  ],
+  "country": "US",
+  "desc": "Franck: Complete Masterworks For Organ, Michael Murray.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "089408023422",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "FRNK · Franck"
  },
  {
   "id": "GSWN-001",
@@ -156360,6 +158793,257 @@ window.ALBUMS = [
   "match": "catno"
  },
  {
+  "id": "HYDN-035",
+  "file": "HYDN-035",
+  "shelf": "HYDN",
+  "section": "COMPOSER",
+  "title": "Die Schöpfung",
+  "composers": [
+   "Joseph Haydn"
+  ],
+  "performers": [
+   "Agnes Giebel",
+   "Waldemar Kmentt",
+   "Gottlob Frick",
+   "Chor Des Bayerischen Rundfunks",
+   "Symphonie-Orchester Des Bayerischen Rundfunks",
+   "Eugen Jochum"
+  ],
+  "instruments": [
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Philips",
+  "catalog": [
+   "426 651-2"
+  ],
+  "discs": 2,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1990",
+  "year": 1990,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Erster Teil • Part One • Première Partie • Prima Parte",
+      "tracks": [
+       [
+        1,
+        "Nr. 1 Einleitung • Ouverture"
+       ],
+       [
+        1,
+        "Rezitativ Und Chor »Im Anfange Schuf Gott Himmel Und Erde« (Raphael, Chor, Uriel)"
+       ],
+       [
+        2,
+        "Nr. 2 Arie Und Chor »Nun Schwanden Vor Dem Heiligen Strahle« (Uriel, Chor)"
+       ],
+       [
+        3,
+        "Nr. 3 Rezitativ »Und Gott Machte Das Firmament« (Raphael)"
+       ],
+       [
+        4,
+        "Nr. 4 Chor Mit Solo »Mit Staunen Sieht Das Wunderwerk« (Gabriel, Chor)"
+       ],
+       [
+        5,
+        "Nr. 5 Rezitativ »Und Gott Sprach: Es Sammle Sich Das Wasser« (Raphael)"
+       ],
+       [
+        5,
+        "Nr. 6 Arie »Rollend In Schäumenden Wellen« (Raphael)"
+       ],
+       [
+        6,
+        "Nr. 7 Rezitativ »Und Gott Sprach: Es Bringe Die Erde« (Gabriel)"
+       ],
+       [
+        6,
+        "Nr. 8 Arie »Nun Beut Die Flur Das Frische Grün« (Gabriel)"
+       ],
+       [
+        7,
+        "Nr. 9 Rezitativ »Und Die Himmlischen Heerscharen« (Uriel)"
+       ],
+       [
+        7,
+        "Nr. 10 Chor »Stimmt An Die Saiten«"
+       ],
+       [
+        8,
+        "Nr. 11 Rezitativ »Und Gott Sprach: Es Sei'n Lichter« (Uriel)"
+       ],
+       [
+        8,
+        "Nr. 12 Rezitativ »In Vollen Glanzr Steiget Jetzt« (Uriel)"
+       ],
+       [
+        9,
+        "Nr. 13 Chor Mit Soli »Die Himmel Erzählen Die Erde Gottes« (Chor, Gabriel, Uriel, Raphael)"
+       ]
+      ],
+      "range": "1–9"
+     },
+     {
+      "title": "Zweiter  Teil • Part Two • Deuxième Partie • Seconda Parte",
+      "tracks": [
+       [
+        10,
+        "Nr. 14 Rezitativ »Und Gott Sprach: Es Bringe Das Wasser« (Gabriel)"
+       ],
+       [
+        10,
+        "Nr. 15 Arie »Auf Starkem Fittiege Schwinget Sich« (Gabriel)"
+       ],
+       [
+        11,
+        "Nr. 16 Rezitativ »Und Gott Schuf Große Walfische« (Raphael)"
+       ],
+       [
+        11,
+        "Nr. 17 Rezitativ »Und Die Engel Rührten« (Raphael)"
+       ],
+       [
+        12,
+        "Nr. 18 Terzett »In Holder Anmut Stehn« (Gabriel, Uriel, Raphae)"
+       ],
+       [
+        13,
+        "Nr. 19 Chor Mit Soli »Der Herr Ist Groß« (Gabriel, Uriel, Raphae, Chor)"
+       ]
+      ],
+      "range": "10–13"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Zweiter  Teil • Part Two • Deuxième Partie • Seconda Parte",
+      "tracks": [
+       [
+        1,
+        "Nr. 20 Rezitativ »Und Gott Sprach: Es Bringe Die Erde Hervor« (Raphael)"
+       ],
+       [
+        1,
+        "Nr. 21 Rezitativ »Gelich Öffnet Sich Der Erde Schoß« (Raphael)"
+       ],
+       [
+        2,
+        "Nr. 22 Arie »Nun Scheint In Vollem Glanz« (Raphael)"
+       ],
+       [
+        3,
+        "Nr. 23 Rezitativ »Und Gott Schuf Den Menschen« (Uriel)"
+       ],
+       [
+        4,
+        "Nr. 24 Arie »Mit Würd' Und Hoheit Angetan« (Uriel)"
+       ],
+       [
+        5,
+        "Nr. 25 Rezitativ »Und Gott Sah Jedes Ding« (Raphael)"
+       ],
+       [
+        6,
+        "Nr. 26 Chor »Vollendet Ist Das Große Werk«"
+       ],
+       [
+        7,
+        "Nr. 27 Terzett »Zu Dir, O Herr, Blickt Alles Auf« (Gabriel, Uriel, Raphael)"
+       ],
+       [
+        8,
+        "Nr. 28 Chor »Vollendet Ist Das Große Werk«"
+       ]
+      ],
+      "range": "1–8"
+     },
+     {
+      "title": "Dritter  Teil • Part Three • Troisème Partie • Terza Parte",
+      "tracks": [
+       [
+        9,
+        "Nr. 29 Rezitativ »Aus Rosenwolken Bricht« (Uriel)"
+       ],
+       [
+        10,
+        "Nr. 20 Duett Und Chor »Von Deiner Güt, O Herr Und Gott« (Adam,Chor,  Eva)"
+       ],
+       [
+        10,
+        "»Der Sterne Hellster« (Adam, Chor, Eva)"
+       ],
+       [
+        11,
+        "Nr. 31 Rezitativ Nun Ist Die Erste Pflicht Erfüllt»« (Adam,Chor,  Eva)"
+       ],
+       [
+        12,
+        "Nr. 32 Duett  »Holde Gattin, Dir Zur Seite« (Adam, Eva)"
+       ],
+       [
+        12,
+        "»Der Tauende Morgen« (Adam, Eva)"
+       ],
+       [
+        13,
+        "Nr. 33 Rezitativ »O Glücklich Paar« (Uriel)"
+       ],
+       [
+        14,
+        "Nr. 34 Schlußchor Mit Soli »Singt Dem Herren Alle Stimmen«"
+       ]
+      ],
+      "range": "9–14"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Agnes Giebel",
+   "Waldemar Kmentt",
+   "Gottlob Frick",
+   "Chor Des Bayerischen Rundfunks",
+   "Symphonie-Orchester Des Bayerischen Rundfunks",
+   "Eugen Jochum"
+  ],
+  "tracktext": "Erster Teil • Part One • Première Partie • Prima Parte Nr. 1 Einleitung • Ouverture Rezitativ Und Chor »Im Anfange Schuf Gott Himmel Und Erde« (Raphael, Chor, Uriel) Nr. 2 Arie Und Chor »Nun Schwanden Vor Dem Heiligen Strahle« (Uriel, Chor) Nr. 3 Rezitativ »Und Gott Machte Das Firmament« (Raphael) Nr. 4 Chor Mit Solo »Mit Staunen Sieht Das Wunderwerk« (Gabriel, Chor) Nr. 5 Rezitativ »Und Gott Sprach: Es Sammle Sich Das Wasser« (Raphael) Nr. 6 Arie »Rollend In Schäumenden Wellen« (Raphael) Nr. 7 Rezitativ »Und Gott Sprach: Es Bringe Die Erde« (Gabriel) Nr. 8 Arie »Nun Beut Die Flur Das Frische Grün« (Gabriel) Nr. 9 Rezitativ »Und Die Himmlischen Heerscharen« (Uriel) Nr. 10 Chor »Stimmt An Die Saiten« Nr. 11 Rezitativ »Und Gott Sprach: Es Sei'n Lichter« (Uriel) Nr. 12 Rezitativ »In Vollen Glanzr Steiget Jetzt« (Uriel) Nr. 13 Chor Mit Soli »Die Himmel Erzählen Die Erde Gottes« (Chor, Gabriel, Uriel, Raphael) Zweiter  Teil • Part Two • Deuxième Partie • Seconda Parte Nr. 14 Rezitativ »Und Gott Sprach: Es Bringe Das Wasser« (Gabriel) Nr. 15 Arie »Auf Starkem Fittiege Schwinget Sich« (Gabriel) Nr. 16 Rezitativ »Und Gott Schuf Große Walfische« (Raphael) Nr. 17 Rezitativ »Und Die Engel Rührten« (Raphael) Nr. 18 Terzett »In Holder Anmut Stehn« (Gabriel, Uriel, Raphae) Nr. 19 Chor Mit Soli »Der Herr Ist Groß« (Gabriel, Uriel, Raphae, Chor) Zweiter  Teil • Part Two • Deuxième Partie • Seconda Parte Nr. 20 Rezitativ »Und Gott Sprach: Es Bringe Die Erde Hervor« (Raphael) Nr. 21 Rezitativ »Gelich Öffnet Sich Der Erde Schoß« (Raphael) Nr. 22 Arie »Nun Scheint In Vollem Glanz« (Raphael) Nr. 23 Rezitativ »Und Gott Schuf Den Menschen« (Uriel) Nr. 24 Arie »Mit Würd' Und Hoheit Angetan« (Uriel) Nr. 25 Rezitativ »Und Gott Sah Jedes Ding« (Raphael) Nr. 26 Chor »Vollendet Ist Das Große Werk« Nr. 27 Terzett »Zu Dir, O Herr, Blickt Alles Auf« (Gabriel, Uriel, Raphael) Nr. 28 Chor »Vollendet Ist Das Große Werk« Dritter  Teil • Part Three • Troisème Partie • Terza Parte Nr. 29 Rezitativ »Aus Rosenwolken Bricht« (Uriel) Nr. 20 Duett Und Chor »Von Deiner Güt, O Herr Und Gott« (Adam,Chor,  Eva) »Der Sterne Hellster« (Adam, Chor, Eva) Nr. 31 Rezitativ Nun Ist Die Erste Pflicht Erfüllt»« (Adam,Chor,  Eva) Nr. 32 Duett  »Holde Gattin, Dir Zur Seite« (Adam, Eva) »Der Tauende Morgen« (Adam, Eva) Nr. 33 Rezitativ »O Glücklich Paar« (Uriel) Nr. 34 Schlußchor Mit Soli »Singt Dem Herren Alle Stimmen«",
+  "back": true,
+  "cover": true,
+  "ocr": "Die Schöpfung, Agnes Giebel, Waldemar Kmentt, Gottlob Frick, Chor Des Bayerischen Rundfunks, Symphonie-Orchester Des Bayerischen Rundfunks, Eugen Jochum, Philips 426 651-2 (2), 1990 {P}",
+  "raw": "Die Schöpfung, Agnes Giebel, Waldemar Kmentt, Gottlob Frick, Chor Des Bayerischen Rundfunks, Symphonie-Orchester Des Bayerischen Rundfunks, Eugen Jochum, Philips 426 651-2 (2), 1990 {P}",
+  "lines": [
+   990
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/22664321"
+  ],
+  "country": "Germany",
+  "desc": "Haydn: Die Schöpfung, Agnes Giebel, Waldemar Kmentt, Gottlob Frick.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028942665125",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "HYDN · Haydn"
+ },
+ {
   "id": "HENZ-001",
   "file": "HENZ-001",
   "shelf": "HENZ",
@@ -157336,6 +160020,174 @@ window.ALBUMS = [
   "rip": "none",
   "shelfName": "HLST · Holst",
   "match": "catno"
+ },
+ {
+  "id": "HLST-004",
+  "file": "HLST-004",
+  "shelf": "HLST",
+  "section": "COMPOSER",
+  "title": "The Planets / 'Enigma' Variations",
+  "composers": [
+   "Gustav Holst",
+   "Edward Elgar"
+  ],
+  "performers": [
+   "London Philharmonic Orchestra",
+   "London Symphony Orchestra",
+   "Sir Adrian Boult"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "EMI Classics",
+  "catalog": [
+   "5099962307727"
+  ],
+  "discs": 1,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2012",
+  "year": 2012,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Variations On An Original Theme ('Enigma'), Op.36",
+      "tracks": [
+       [
+        1,
+        "Theme"
+       ],
+       [
+        2,
+        "C.A.E."
+       ],
+       [
+        3,
+        "H.D.S.P."
+       ],
+       [
+        4,
+        "R.B.T."
+       ],
+       [
+        5,
+        "W.M.B."
+       ],
+       [
+        6,
+        "R.P.A."
+       ],
+       [
+        7,
+        "Ysobel"
+       ],
+       [
+        8,
+        "Troyte"
+       ],
+       [
+        9,
+        "W.N."
+       ],
+       [
+        10,
+        "Nimrod"
+       ],
+       [
+        11,
+        "Intermezzo: Dorabella"
+       ],
+       [
+        12,
+        "G.R.S."
+       ],
+       [
+        13,
+        "B.G.N."
+       ],
+       [
+        14,
+        "Romanza"
+       ],
+       [
+        15,
+        "Finale: E.D.U."
+       ]
+      ],
+      "range": "1–15"
+     },
+     {
+      "title": "The Planets, Op.32",
+      "tracks": [
+       [
+        16,
+        "Mars, The Bringer Of War"
+       ],
+       [
+        17,
+        "Venus, The Bringer Of Peace"
+       ],
+       [
+        18,
+        "Mercury, The Winged Messenger"
+       ],
+       [
+        19,
+        "Jupiter, The Bringer Of Jollity"
+       ],
+       [
+        20,
+        "Saturn, The Bringer Of Old Age"
+       ],
+       [
+        21,
+        "Uranus, The Magician"
+       ],
+       [
+        22,
+        "Neptune, The Mystic"
+       ]
+      ],
+      "range": "16–22"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "London Philharmonic Orchestra",
+   "London Symphony Orchestra",
+   "Sir Adrian Boult"
+  ],
+  "tracktext": "Variations On An Original Theme ('Enigma'), Op.36 Theme C.A.E. H.D.S.P. R.B.T. W.M.B. R.P.A. Ysobel Troyte W.N. Nimrod Intermezzo: Dorabella G.R.S. B.G.N. Romanza Finale: E.D.U. The Planets, Op.32 Mars, The Bringer Of War Venus, The Bringer Of Peace Mercury, The Winged Messenger Jupiter, The Bringer Of Jollity Saturn, The Bringer Of Old Age Uranus, The Magician Neptune, The Mystic",
+  "back": true,
+  "cover": true,
+  "ocr": "The Planets / 'Enigma' Variations, London Philharmonic Orchestra, London Symphony Orchestra, Sir Adrian Boult, EMI Classics 5099962307727, ADD, 2012 {P}",
+  "raw": "The Planets / 'Enigma' Variations, London Philharmonic Orchestra, London Symphony Orchestra, Sir Adrian Boult, EMI Classics 5099962307727, ADD, 2012 {P}",
+  "lines": [
+   1003
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/13346185"
+  ],
+  "country": "Europe",
+  "desc": "Holst / Elgar: The Planets / 'Enigma' Variations, London Philharmonic Orchestra, London Symphony Orchestra, Sir Adrian Boult.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "5099962307727",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "HLST · Holst"
  },
  {
   "id": "HNGR-001",
@@ -160120,6 +162972,145 @@ window.ALBUMS = [
   "country": "",
   "desc": "Khachaturian: Concerto for Violin and Orchestra in D minor, Concert for Cello and Orchestra, Agaronyan, Armenian TV and Radio Symphony Orchestra.",
   "rip": "none",
+  "shelfName": "KTRN · Khachaturian"
+ },
+ {
+  "id": "KTRN-002",
+  "file": "KTRN-002",
+  "shelf": "KTRN",
+  "section": "COMPOSER",
+  "title": "Spartacus (Ballet Suites 1–3)",
+  "composers": [
+   "Aram Khachaturian"
+  ],
+  "performers": [
+   "Royal Scottish National Orchestra",
+   "Neeme Järvi"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Ballet",
+  "label": "Chandos",
+  "catalog": [
+   "CHAN 8927"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1991",
+  "year": 1991,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Ballet Suite No. 1",
+      "tracks": [
+       [
+        1,
+        "1. Introduction And Dance Of Nymphs"
+       ],
+       [
+        2,
+        "2. Introduction, Adagio Of Aegina And Harmodius"
+       ],
+       [
+        3,
+        "3. Variations Of Aegina And Bacchanalia"
+       ],
+       [
+        4,
+        "4. Scene And Dance With Crotalums"
+       ],
+       [
+        5,
+        "5. Dance Of The Gaditanian Maidens And Victory Of Spartacus"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Ballet Suite No. 2",
+      "tracks": [
+       [
+        6,
+        "1. Adagio Of Spartacus And Phrygia"
+       ],
+       [
+        7,
+        "2. Entrance Of The Merchants, Dance Of A Roman Courtesan, General Dance"
+       ],
+       [
+        8,
+        "3. Entrance Of Spartacus, Quarrel, Harmodius’ Treachery"
+       ],
+       [
+        9,
+        "4. Dance Of The Pirates"
+       ]
+      ],
+      "range": "6–9"
+     },
+     {
+      "title": "Ballet Suite No. 3",
+      "tracks": [
+       [
+        10,
+        "1. The Market"
+       ],
+       [
+        11,
+        "2. Dance Of A Greek Slave"
+       ],
+       [
+        12,
+        "3. Dance Of An Egyptian Girl"
+       ],
+       [
+        13,
+        "4. Dance Of Phrygia And The Parting Scene"
+       ],
+       [
+        14,
+        "5. Sword Dance Of The Young Thracians"
+       ]
+      ],
+      "range": "10–14"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Royal Scottish National Orchestra",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Ballet Suite No. 1 1. Introduction And Dance Of Nymphs 2. Introduction, Adagio Of Aegina And Harmodius 3. Variations Of Aegina And Bacchanalia 4. Scene And Dance With Crotalums 5. Dance Of The Gaditanian Maidens And Victory Of Spartacus Ballet Suite No. 2 1. Adagio Of Spartacus And Phrygia 2. Entrance Of The Merchants, Dance Of A Roman Courtesan, General Dance 3. Entrance Of Spartacus, Quarrel, Harmodius’ Treachery 4. Dance Of The Pirates Ballet Suite No. 3 1. The Market 2. Dance Of A Greek Slave 3. Dance Of An Egyptian Girl 4. Dance Of Phrygia And The Parting Scene 5. Sword Dance Of The Young Thracians",
+  "back": true,
+  "cover": true,
+  "ocr": "Spartacus (Ballet Suites 1–3), Royal Scottish National Orchestra, Neeme Järvi, Chandos CHAN 8927, 1991 {P}",
+  "raw": "Spartacus (Ballet Suites 1–3), Royal Scottish National Orchestra, Neeme Järvi, Chandos CHAN 8927, 1991 {P}",
+  "lines": [
+   1024
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/9108953"
+  ],
+  "country": "Europe",
+  "desc": "Khachaturian: Spartacus (Ballet Suites 1–3), Royal Scottish National Orchestra, Neeme Järvi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "095115892725",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
   "shelfName": "KTRN · Khachaturian"
  },
  {
@@ -195700,6 +198691,147 @@ window.ALBUMS = [
   "shelfName": "MSCN · Mascagni",
   "match": "catno",
   "barcode": "028943210522"
+ },
+ {
+  "id": "MSCN-004",
+  "file": "MSCN-004",
+  "shelf": "MSCN",
+  "section": "COMPOSER",
+  "title": "Cavalleria Rusticana",
+  "composers": [
+   "Pietro Mascagni"
+  ],
+  "performers": [
+   "Jussi Björling",
+   "Renata Tebaldi",
+   "Ettore Bastianini",
+   "Orchestra Del Maggio Musicale Fiorentino",
+   "Alberto Erede"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "London Records",
+  "catalog": [
+   "425 985-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1994",
+  "year": 1994,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Cavalleria Rusticana",
+      "tracks": [
+       [
+        1,
+        "Preludio"
+       ],
+       [
+        2,
+        "O Lola Ch'ai Di Latti La Cammisa ... Ah!"
+       ],
+       [
+        3,
+        "Gli Aranci Olezzano"
+       ],
+       [
+        4,
+        "Dite, Mamma Lucia"
+       ],
+       [
+        5,
+        "Il Cavallo Scalpita"
+       ],
+       [
+        6,
+        "Beato Voi, Compar Alfio ... Regina Coeli"
+       ],
+       [
+        7,
+        "Voi Lo Sapate, O Mamma"
+       ],
+       [
+        8,
+        "Tu Qui, Santuzza?"
+       ],
+       [
+        9,
+        "Fior Di Giaggiolo"
+       ],
+       [
+        10,
+        "Ah! Lo Vedi, Che Hai Tu Detto?"
+       ],
+       [
+        11,
+        "Oh! Il Signore Vi Manda, Compar Alfio!"
+       ],
+       [
+        12,
+        "Intermezzo"
+       ],
+       [
+        13,
+        "A Casa, A Casa, Amici"
+       ],
+       [
+        14,
+        "Viva Il Vino Spumeggiante"
+       ],
+       [
+        15,
+        "A Voi Tutti, Salute"
+       ],
+       [
+        16,
+        "Mamma, Quel Vino E Generoso"
+       ]
+      ],
+      "range": "1–16"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Jussi Björling",
+   "Renata Tebaldi",
+   "Ettore Bastianini",
+   "Orchestra Del Maggio Musicale Fiorentino",
+   "Alberto Erede"
+  ],
+  "tracktext": "Cavalleria Rusticana Preludio O Lola Ch'ai Di Latti La Cammisa ... Ah! Gli Aranci Olezzano Dite, Mamma Lucia Il Cavallo Scalpita Beato Voi, Compar Alfio ... Regina Coeli Voi Lo Sapate, O Mamma Tu Qui, Santuzza? Fior Di Giaggiolo Ah! Lo Vedi, Che Hai Tu Detto? Oh! Il Signore Vi Manda, Compar Alfio! Intermezzo A Casa, A Casa, Amici Viva Il Vino Spumeggiante A Voi Tutti, Salute Mamma, Quel Vino E Generoso",
+  "back": false,
+  "cover": true,
+  "ocr": "Cavalleria Rusticana, Jussi Björling, Renata Tebaldi, Ettore Bastianini, Orchestra Del Maggio Musicale Fiorentino, Alberto Erede, London Records 425 985-2, 1994 {P}",
+  "raw": "Cavalleria Rusticana, Jussi Björling, Renata Tebaldi, Ettore Bastianini, Orchestra Del Maggio Musicale Fiorentino, Alberto Erede, London Records 425 985-2, 1994 {P}",
+  "lines": [
+   1204
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/14649904"
+  ],
+  "country": "US",
+  "desc": "Mascagni: Cavalleria Rusticana, Jussi Björling, Renata Tebaldi, Ettore Bastianini.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028942598522",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MSCN · Mascagni"
  },
  {
   "id": "MSNT-001",
@@ -246947,6 +250079,139 @@ window.ALBUMS = [
   "barcode": "028942385528"
  },
  {
+  "id": "PUCN-014",
+  "file": "PUCN-014",
+  "shelf": "PUCN",
+  "section": "COMPOSER",
+  "title": "Puccini Weekend - Famous Arias From - La Bohème, Tosca, Madame Butterfly",
+  "composers": [
+   "Giacomo Puccini"
+  ],
+  "performers": [
+   "Felicia Weathers",
+   "Giuseppe di Stefano",
+   "Wiener Opernorchester",
+   "Orchestra dell'Accademia Nazionale di Santa Cecilia",
+   "Argeo Quadri",
+   "Franco Patane"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Opera",
+  "label": "Decca",
+  "catalog": [
+   "417 686-2"
+  ],
+  "discs": 1,
+  "sound": "AAD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1988",
+  "year": 1988,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Un Bel Dì (One Fine Day) (Madama Butterfly)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Recondita Armonia (Tosca)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Vissi D'Arte (Tosca)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "E Lucevan Le Stelle (Tosca)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "In Questa Reggia (Turandot)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Nessun Dorma (None Shall Sleep) (Turandot)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Che Gelida Manina (Your Tiny Hand Is Frozen) (La Bohème)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Sí, Mi Chiamano Mimí (They Call Me Mimi) (La Bohème)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Quando Men Vo (Musetta's Waltz Song) (La Bohème)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Ch'Ella Mi Creda (La Fanciulla Del West)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "O Mio Babbino Caro (O My Beloved Father) (Gianni Schicchi)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Donna Non Vidi Mai (Manon Lescaut)",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Felicia Weathers",
+   "Giuseppe di Stefano",
+   "Wiener Opernorchester",
+   "Orchestra dell'Accademia Nazionale di Santa Cecilia",
+   "Argeo Quadri",
+   "Franco Patane"
+  ],
+  "tracktext": "Un Bel Dì (One Fine Day) (Madama Butterfly)  Recondita Armonia (Tosca)  Vissi D'Arte (Tosca)  E Lucevan Le Stelle (Tosca)  In Questa Reggia (Turandot)  Nessun Dorma (None Shall Sleep) (Turandot)  Che Gelida Manina (Your Tiny Hand Is Frozen) (La Bohème)  Sí, Mi Chiamano Mimí (They Call Me Mimi) (La Bohème)  Quando Men Vo (Musetta's Waltz Song) (La Bohème)  Ch'Ella Mi Creda (La Fanciulla Del West)  O Mio Babbino Caro (O My Beloved Father) (Gianni Schicchi)  Donna Non Vidi Mai (Manon Lescaut) ",
+  "back": false,
+  "cover": true,
+  "ocr": "Puccini Weekend - Famous Arias From - La Bohème, Tosca, Madame Butterfly, Felicia Weathers, Giuseppe di Stefano, Wiener Opernorchester, Orchestra dell'Accademia Nazionale di Santa Cecilia, Argeo Quadri, Franco Patane, Decca 417 686-2, AAD, 1988 {P}",
+  "raw": "Puccini Weekend - Famous Arias From - La Bohème, Tosca, Madame Butterfly, Felicia Weathers, Giuseppe di Stefano, Wiener Opernorchester, Orchestra dell'Accademia Nazionale di Santa Cecilia, Argeo Quadri, Franco Patane, Decca 417 686-2, AAD, 1988 {P}",
+  "lines": [
+   1488
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/11485462"
+  ],
+  "country": "Germany",
+  "desc": "Puccini: Puccini Weekend - Famous Arias From - La Bohème, Tosca, Madame Butterfly, Felicia Weathers, Giuseppe di Stefano, Wiener Opernorchester.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028941768629",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "PUCN · Puccini"
+ },
+ {
   "id": "PRCL-001",
   "file": "PRCL-001",
   "shelf": "PRCL",
@@ -261073,6 +264338,126 @@ window.ALBUMS = [
   "rip": "none",
   "match": "barcode",
   "barcode": "028946965924",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "RMKS · Rimsky-Korsakov"
+ },
+ {
+  "id": "RMKS-010",
+  "file": "RMKS-010",
+  "shelf": "RMKS",
+  "section": "COMPOSER",
+  "title": "Scheherazade Etc.",
+  "composers": [
+   "Nikolai Rimsky-Korsakov",
+   "Alexander Borodin"
+  ],
+  "performers": [
+   "Leopold Stokowski"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "Decca",
+  "catalog": [
+   "417 753-2"
+  ],
+  "discs": 1,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1988",
+  "year": 1988,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Scheherazade, Op. 35",
+      "tracks": [
+       [
+        1,
+        "The Sea & Sinbad's Ship"
+       ],
+       [
+        2,
+        "The Story Of The Calendar Prince"
+       ],
+       [
+        3,
+        "The Young Prince & The Young Princess"
+       ],
+       [
+        4,
+        "Festival In Baghdad, The Sea, Shipwreck"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Capriccio Espagnol, Op. 34",
+      "tracks": [
+       [
+        5,
+        "Alborada, Vivo E Strepitoso"
+       ],
+       [
+        6,
+        "Variazioni, Andante Con Moto"
+       ],
+       [
+        7,
+        "Alborada, Vivo E Strepitoso"
+       ],
+       [
+        8,
+        "Scena E Canto Gitano, Allegretto"
+       ],
+       [
+        9,
+        "Fandango Asturiano"
+       ]
+      ],
+      "range": "5–9"
+     },
+     {
+      "title": "Prince Igor",
+      "tracks": [
+       [
+        10,
+        "Polovtsian Dances"
+       ]
+      ],
+      "range": "10"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Leopold Stokowski"
+  ],
+  "tracktext": "Scheherazade, Op. 35 The Sea & Sinbad's Ship The Story Of The Calendar Prince The Young Prince & The Young Princess Festival In Baghdad, The Sea, Shipwreck Capriccio Espagnol, Op. 34 Alborada, Vivo E Strepitoso Variazioni, Andante Con Moto Alborada, Vivo E Strepitoso Scena E Canto Gitano, Allegretto Fandango Asturiano Prince Igor Polovtsian Dances",
+  "back": false,
+  "cover": true,
+  "ocr": "Scheherazade Etc., Leopold Stokowski, Decca 417 753-2, ADD, 1988 {P}",
+  "raw": "Scheherazade Etc., Leopold Stokowski, Decca 417 753-2, ADD, 1988 {P}",
+  "lines": [
+   1596
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/12460395"
+  ],
+  "country": "Germany",
+  "desc": "Rimsky-Korsakov / Borodin: Scheherazade Etc., Leopold Stokowski.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028941775320",
   "added": {
    "on": "2026-12-28",
    "from": "Discogs",
@@ -299226,6 +302611,123 @@ window.ALBUMS = [
   "barcode": "724355775207"
  },
  {
+  "id": "STRS-083",
+  "file": "STRS-083",
+  "shelf": "STRS",
+  "section": "COMPOSER",
+  "title": "Also Sprach Zarathustra / Till Eulenspiegel / Don Juan",
+  "composers": [
+   "Richard Strauss"
+  ],
+  "performers": [
+   "Chicago Symphony Orchestra",
+   "Georg Solti"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Decca",
+  "catalog": [
+   "414 043-2"
+  ],
+  "discs": 1,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1984",
+  "year": 1984,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Also Sprach Zarathustra",
+      "tracks": [
+       [
+        1,
+        "Einleitung"
+       ],
+       [
+        2,
+        "Von Den Hinterweltlern"
+       ],
+       [
+        3,
+        "Von Der Großen Sehnsucht"
+       ],
+       [
+        4,
+        "Von Den Freuden- Und Leidenschaften"
+       ],
+       [
+        5,
+        "Das Grablied"
+       ],
+       [
+        6,
+        "Von Der Wissenschaft"
+       ],
+       [
+        7,
+        "Der Genesende"
+       ],
+       [
+        8,
+        "Das Tanzlied"
+       ],
+       [
+        9,
+        "Nachtwandlerlied"
+       ]
+      ],
+      "range": "1–9"
+     },
+     {
+      "title": "Till Eulenspiegel  Lustige Streiche",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Don Juan",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Chicago Symphony Orchestra",
+   "Georg Solti"
+  ],
+  "tracktext": "Also Sprach Zarathustra Einleitung Von Den Hinterweltlern Von Der Großen Sehnsucht Von Den Freuden- Und Leidenschaften Das Grablied Von Der Wissenschaft Der Genesende Das Tanzlied Nachtwandlerlied Till Eulenspiegel  Lustige Streiche  Don Juan ",
+  "back": true,
+  "cover": true,
+  "ocr": "Also Sprach Zarathustra / Till Eulenspiegel / Don Juan, Chicago Symphony Orchestra, Georg Solti, Decca 414 043-2, ADD, 1984 {P}",
+  "raw": "Also Sprach Zarathustra / Till Eulenspiegel / Don Juan, Chicago Symphony Orchestra, Georg Solti, Decca 414 043-2, ADD, 1984 {P}",
+  "lines": [
+   1835
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/11306777"
+  ],
+  "country": "Europe",
+  "desc": "Strauss: Also Sprach Zarathustra / Till Eulenspiegel / Don Juan, Chicago Symphony Orchestra, Georg Solti.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028941404329",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "STRS · Strauss"
+ },
+ {
   "id": "STRV-001",
   "file": "STRV-001",
   "shelf": "STRV",
@@ -303132,6 +306634,335 @@ window.ALBUMS = [
   "rip": "none",
   "shelfName": "VRDI · Verdi",
   "match": "catno"
+ },
+ {
+  "id": "GLBT-002",
+  "file": "GLBT-002",
+  "shelf": "GLBT",
+  "section": "COMPOSER",
+  "title": "Gilbert & Sullivan Weekend",
+  "composers": [
+   "Gilbert & Sullivan"
+  ],
+  "performers": [
+   "D'Oyly Carte Opera Company"
+  ],
+  "instruments": [],
+  "genre": "Orchestral",
+  "label": "London Records",
+  "catalog": [
+   "430 144-2"
+  ],
+  "discs": 1,
+  "sound": "AAD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "H.M.S Pinafore",
+      "tracks": [
+       [
+        1,
+        "Now Give Three Cheers / I Am A Monarch Of The Sea / When I Was A Lad"
+       ],
+       [
+        2,
+        "I'm Called Little Buttercup"
+       ],
+       [
+        3,
+        "Never Mind The Why And Wherefore"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "The Mikado",
+      "tracks": [
+       [
+        4,
+        "A Wand'ring Minstrel I"
+       ],
+       [
+        5,
+        "Three Little Maids From School Are We"
+       ],
+       [
+        6,
+        "As Someday It May Happen"
+       ],
+       [
+        7,
+        "The Flowers That Bloom In The Spring"
+       ],
+       [
+        8,
+        "On A Tree By A River A Little Tom-Tit"
+       ]
+      ],
+      "range": "4–8"
+     },
+     {
+      "title": "The Yeomen Of The Guard",
+      "tracks": [
+       [
+        9,
+        "When Our Gallant Norman Foes"
+       ],
+       [
+        10,
+        "I Have A Song To Sing, O!"
+       ]
+      ],
+      "range": "9–10"
+     },
+     {
+      "title": "The Pirates Of Penzance",
+      "tracks": [
+       [
+        11,
+        "I Am The Very Model Of A Modern Major-General"
+       ],
+       [
+        12,
+        "When The Foeman Bares His Steel"
+       ],
+       [
+        13,
+        "Poor Wand'Ring One"
+       ],
+       [
+        14,
+        "When A Felon's Not Engaged In His Employment"
+       ]
+      ],
+      "range": "11–14"
+     },
+     {
+      "title": "Iolanthe",
+      "tracks": [
+       [
+        15,
+        "Loudly Let The Trumpet Bray"
+       ],
+       [
+        16,
+        "If You Go In You're Sure To Win"
+       ]
+      ],
+      "range": "15–16"
+     },
+     {
+      "title": "The Gondoliers",
+      "tracks": [
+       [
+        17,
+        "We're Called Condolieri"
+       ],
+       [
+        18,
+        "In Enterprise Of Martial Kind"
+       ],
+       [
+        19,
+        "Take A Pair Of Sparkling Eyes"
+       ],
+       [
+        20,
+        "Dance A Cachucha, Fandango, Bolero"
+       ]
+      ],
+      "range": "17–20"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "D'Oyly Carte Opera Company"
+  ],
+  "tracktext": "H.M.S Pinafore Now Give Three Cheers / I Am A Monarch Of The Sea / When I Was A Lad I'm Called Little Buttercup Never Mind The Why And Wherefore The Mikado A Wand'ring Minstrel I Three Little Maids From School Are We As Someday It May Happen The Flowers That Bloom In The Spring On A Tree By A River A Little Tom-Tit The Yeomen Of The Guard When Our Gallant Norman Foes I Have A Song To Sing, O! The Pirates Of Penzance I Am The Very Model Of A Modern Major-General When The Foeman Bares His Steel Poor Wand'Ring One When A Felon's Not Engaged In His Employment Iolanthe Loudly Let The Trumpet Bray If You Go In You're Sure To Win The Gondoliers We're Called Condolieri In Enterprise Of Martial Kind Take A Pair Of Sparkling Eyes Dance A Cachucha, Fandango, Bolero",
+  "back": false,
+  "cover": true,
+  "ocr": "Gilbert & Sullivan Weekend, D'Oyly Carte Opera Company, London Records 430 144-2, AAD",
+  "raw": "Gilbert & Sullivan Weekend, D'Oyly Carte Opera Company, London Records 430 144-2, AAD",
+  "lines": [
+   1857
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/9382916"
+  ],
+  "country": "US",
+  "desc": "Sullivan: Gilbert & Sullivan Weekend, D'Oyly Carte Opera Company.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028943014427",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 2
+  },
+  "shelfName": "GLBT · Gilbert & Sullivan"
+ },
+ {
+  "id": "GLBT-003",
+  "file": "GLBT-003",
+  "shelf": "GLBT",
+  "section": "COMPOSER",
+  "title": "HMS Pinafore Highlights",
+  "composers": [
+   "Gilbert & Sullivan"
+  ],
+  "performers": [
+   "D'Oyly Carte Opera Company",
+   "Isidore Godfrey"
+  ],
+  "instruments": [],
+  "genre": "Orchestral",
+  "label": "London Records",
+  "catalog": [
+   "433 881-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1992",
+  "year": 1992,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Overture",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act One",
+      "tracks": [
+       [
+        2,
+        "We Sail The Ocean Blue"
+       ],
+       [
+        3,
+        "Hail, Men O'War's Men...I'm Called Little Buttercup"
+       ],
+       [
+        4,
+        "A Maiden Fair To See"
+       ],
+       [
+        5,
+        "My Gallant Crew...I Am The Captain Of The Pinafore"
+       ],
+       [
+        6,
+        "Sorry Her Lot Who Loves Too Well"
+       ],
+       [
+        7,
+        "Over The Bright Blue Sea"
+       ],
+       [
+        8,
+        "Sir Joseph's Barge Is Seen"
+       ],
+       [
+        9,
+        "Now Give Three Cheers"
+       ],
+       [
+        10,
+        "When I Was A Lad I Served A Term"
+       ],
+       [
+        11,
+        "Refrain, Audacious Tar"
+       ]
+      ],
+      "range": "2–11"
+     },
+     {
+      "title": "Act Two",
+      "tracks": [
+       [
+        12,
+        "Fair Moon, To Thee I Sing"
+       ],
+       [
+        13,
+        "Things Are Seldom What They Seem"
+       ],
+       [
+        14,
+        "The Hours Creep On Apace"
+       ],
+       [
+        15,
+        "Never Mind The Why And Wherefore"
+       ],
+       [
+        16,
+        "Kind Captain, I've Important Information"
+       ],
+       [
+        17,
+        "Farewell, My Own"
+       ],
+       [
+        18,
+        "A Many Years Ago"
+       ],
+       [
+        19,
+        "Oh Joy, Oh Rapture Unforeseen"
+       ]
+      ],
+      "range": "12–19"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "D'Oyly Carte Opera Company",
+   "Isidore Godfrey"
+  ],
+  "tracktext": "Overture  Act One We Sail The Ocean Blue Hail, Men O'War's Men...I'm Called Little Buttercup A Maiden Fair To See My Gallant Crew...I Am The Captain Of The Pinafore Sorry Her Lot Who Loves Too Well Over The Bright Blue Sea Sir Joseph's Barge Is Seen Now Give Three Cheers When I Was A Lad I Served A Term Refrain, Audacious Tar Act Two Fair Moon, To Thee I Sing Things Are Seldom What They Seem The Hours Creep On Apace Never Mind The Why And Wherefore Kind Captain, I've Important Information Farewell, My Own A Many Years Ago Oh Joy, Oh Rapture Unforeseen",
+  "back": true,
+  "cover": true,
+  "ocr": "HMS Pinafore Highlights, D'Oyly Carte Opera Company, Isidore Godfrey, London Records 433 881-2, 1992 {P}",
+  "raw": "HMS Pinafore Highlights, D'Oyly Carte Opera Company, Isidore Godfrey, London Records 433 881-2, 1992 {P}",
+  "lines": [
+   1857
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/10363250"
+  ],
+  "country": "US",
+  "desc": "Sullivan: HMS Pinafore Highlights, D'Oyly Carte Opera Company, Isidore Godfrey.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028943388122",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "GLBT · Gilbert & Sullivan"
  },
  {
   "id": "SVDN-001",
@@ -310261,6 +314092,291 @@ window.ALBUMS = [
   "rip": "none",
   "match": "barcode",
   "barcode": "077776383828",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "TCHK · Tchaikovsky"
+ },
+ {
+  "id": "TCHK-045",
+  "file": "TCHK-045",
+  "shelf": "TCHK",
+  "section": "COMPOSER",
+  "title": "The Nutcracker",
+  "composers": [
+   "Pyotr Ilyich Tchaikovsky"
+  ],
+  "performers": [
+   "Seiji Ozawa"
+  ],
+  "instruments": [],
+  "genre": "Ballet",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "459 478-2"
+  ],
+  "discs": 2,
+  "sound": "ADD/DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "The Nutcracker: Ballet Féerie In Two Acts And Three Scenes Op. 71",
+      "tracks": [
+       [
+        1,
+        "Ouverture. Allegro Giusto"
+       ],
+       [
+        2,
+        "Premier Acte Tableau I Nᵒ 1 Scène. L'Ornement Et L'Illumination De L'Arbre De Noël. Allegro Non Troppo – Più Moderato – Allegro Vivace"
+       ],
+       [
+        3,
+        "Premier Acte Tableau I Nᵒ 2 Marche. Tempo Di Marcia Viva"
+       ],
+       [
+        4,
+        "Premier Acte Tableau I Nᵒ 3 Petit Galop Des Enfants Et Entrée Des Parents. Presto – Andante – Allegro"
+       ],
+       [
+        5,
+        "Premier Acte Tableau I Nᵒ 4 Scène Dansante. Andantino – Allegro Vivo – Andantino Sostenuto – Più Andante – Allegro Molto Vivace – Tempo Di Valse – Presto"
+       ],
+       [
+        6,
+        "Premier Acte Tableau I Nᵒ 5 Scène Et Danse Gross-Vater. Andante – Andantino – Moderato Assai – Andante – L'Istesso Tempo – Tempo Di Gross-Vater – Allegro Vivacissimo"
+       ],
+       [
+        7,
+        "Premier Acte Tableau I Nᵒ 6 Scène. Allegro Semplice – Moderato Con Moto – Allegro Giusto – Più Allegro – Moderato Assai"
+       ],
+       [
+        8,
+        "Premier Acte Tableau I Nᵒ 7 Scène. Allegro Vivo"
+       ],
+       [
+        9,
+        "Premier Acte Tableau II Nᵒ 8 Scène. Andante"
+       ],
+       [
+        10,
+        "Premier Acte Tableau II Nᵒ 9 Valse Des Flocons De Neige. Tempo Di Valse, Ma Con Moto – Presto"
+       ],
+       [
+        11,
+        "Deuxième Acte Nᵒ 10 Scène. Andante"
+       ],
+       [
+        12,
+        "Deuxième Acte Nᵒ 11 Scène. Andante Con Moto – Moderato – Allegro Agitato – Poco Più Allegro – Tempo Precedente"
+       ],
+       [
+        13,
+        "Deuxième Acte Nᵒ 12 Divertissement. A) Le Chocolat (Danse Espagnole). Allegro Brillante • B) Le Café (Danse Arabe). Commodo • C) Le Thé (Danse Chinoise). Allegro Moderato • D) Trépak (Danse Russe). Tempo Di Trepak, Molto Vivace • E) Danse Des Mirlitons. Andantino • F) La Mère Gigogne Et Les Polichinelles. Allegro Giocoso – Andante – Allegro Vivo"
+       ]
+      ],
+      "range": "1–13"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "The Nutcracker: Ballet Féerie In Two Acts And Three Scenes Op. 71",
+      "tracks": [
+       [
+        1,
+        "Deuxième Acte Nᵒ 13 Valse Des Fleurs. Tempo Di Valse"
+       ],
+       [
+        2,
+        "Deuxième Acte Nᵒ 14 Pas De Deux. (La Fée Dragée Et Le Prince Orgeat). Andante Maestoso • Variation 1 (Pour Le Danseur). Tempo Di Tarantella • Variation 2 (Pour La Danseuse). [Danse De La Fée Dragée]. Andante Ma Non Troppo – Presto • Coda. Vivace Assai"
+       ],
+       [
+        3,
+        "Deuxième Acte Nᵒ 15 Valse Finale Et Apothéose. Tempo Di Valse • L'Apothéose. Molto Meno"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "The Sleeping Beauty – Suite Op. 66a",
+      "tracks": [
+       [
+        4,
+        "Nᵒ 1 Introduction. La Fée Des Lilas. Allegro Vivo – Andantino – Più Mosso – Andante Sostenuto"
+       ],
+       [
+        5,
+        "Nᵒ 2 Adagio. Pas D'Action. Andante – Adagio Maestoso – Molto Sostenuto, Quasi Più Andante – Tempo I"
+       ],
+       [
+        6,
+        "Nᵒ 3 Pas De Caractère. Le Chat Botté Et La Chatte Blanche. Allegro Moderato – Moderato"
+       ],
+       [
+        7,
+        "Nᵒ 4 Panorama. Andantino"
+       ],
+       [
+        8,
+        "Nᵒ 5 Valse. Allegro (Tempo Di Valse)"
+       ]
+      ],
+      "range": "4–8"
+     },
+     {
+      "title": "Romeo And Juliet",
+      "tracks": [
+       [
+        9,
+        "Fantasy Overture After Shakespeare. Andante Non Tanto Quasi Moderato – Allegro – Molto Meno Mosso – Allegro Giusto – Moderato Assai"
+       ]
+      ],
+      "range": "9"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Seiji Ozawa"
+  ],
+  "tracktext": "The Nutcracker: Ballet Féerie In Two Acts And Three Scenes Op. 71 Ouverture. Allegro Giusto Premier Acte Tableau I Nᵒ 1 Scène. L'Ornement Et L'Illumination De L'Arbre De Noël. Allegro Non Troppo – Più Moderato – Allegro Vivace Premier Acte Tableau I Nᵒ 2 Marche. Tempo Di Marcia Viva Premier Acte Tableau I Nᵒ 3 Petit Galop Des Enfants Et Entrée Des Parents. Presto – Andante – Allegro Premier Acte Tableau I Nᵒ 4 Scène Dansante. Andantino – Allegro Vivo – Andantino Sostenuto – Più Andante – Allegro Molto Vivace – Tempo Di Valse – Presto Premier Acte Tableau I Nᵒ 5 Scène Et Danse Gross-Vater. Andante – Andantino – Moderato Assai – Andante – L'Istesso Tempo – Tempo Di Gross-Vater – Allegro Vivacissimo Premier Acte Tableau I Nᵒ 6 Scène. Allegro Semplice – Moderato Con Moto – Allegro Giusto – Più Allegro – Moderato Assai Premier Acte Tableau I Nᵒ 7 Scène. Allegro Vivo Premier Acte Tableau II Nᵒ 8 Scène. Andante Premier Acte Tableau II Nᵒ 9 Valse Des Flocons De Neige. Tempo Di Valse, Ma Con Moto – Presto Deuxième Acte Nᵒ 10 Scène. Andante Deuxième Acte Nᵒ 11 Scène. Andante Con Moto – Moderato – Allegro Agitato – Poco Più Allegro – Tempo Precedente Deuxième Acte Nᵒ 12 Divertissement. A) Le Chocolat (Danse Espagnole). Allegro Brillante • B) Le Café (Danse Arabe). Commodo • C) Le Thé (Danse Chinoise). Allegro Moderato • D) Trépak (Danse Russe). Tempo Di Trepak, Molto Vivace • E) Danse Des Mirlitons. Andantino • F) La Mère Gigogne Et Les Polichinelles. Allegro Giocoso – Andante – Allegro Vivo The Nutcracker: Ballet Féerie In Two Acts And Three Scenes Op. 71 Deuxième Acte Nᵒ 13 Valse Des Fleurs. Tempo Di Valse Deuxième Acte Nᵒ 14 Pas De Deux. (La Fée Dragée Et Le Prince Orgeat). Andante Maestoso • Variation 1 (Pour Le Danseur). Tempo Di Tarantella • Variation 2 (Pour La Danseuse). [Danse De La Fée Dragée]. Andante Ma Non Troppo – Presto • Coda. Vivace Assai Deuxième Acte Nᵒ 15 Valse Finale Et Apothéose. Tempo Di Valse • L'Apothéose. Molto Meno The Sleeping Beauty – Suite Op. 66a Nᵒ 1 Introduction. La Fée Des Lilas. Allegro Vivo – Andantino – Più Mosso – Andante Sostenuto Nᵒ 2 Adagio. Pas D'Action. Andante – Adagio Maestoso – Molto Sostenuto, Quasi Più Andante – Tempo I Nᵒ 3 Pas De Caractère. Le Chat Botté Et La Chatte Blanche. Allegro Moderato – Moderato Nᵒ 4 Panorama. Andantino Nᵒ 5 Valse. Allegro (Tempo Di Valse) Romeo And Juliet Fantasy Overture After Shakespeare. Andante Non Tanto Quasi Moderato – Allegro – Molto Meno Mosso – Allegro Giusto – Moderato Assai",
+  "back": false,
+  "cover": true,
+  "ocr": "The Nutcracker, Seiji Ozawa, Deutsche Grammophon 459 478-2 (2), ADD/DDD",
+  "raw": "The Nutcracker, Seiji Ozawa, Deutsche Grammophon 459 478-2 (2), ADD/DDD",
+  "lines": [
+   1918
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/5032311"
+  ],
+  "country": "Europe",
+  "desc": "Tchaikovsky: The Nutcracker, Seiji Ozawa.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028945947822",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "series": {
+   "dir": "dg_double_duo_series",
+   "name": "DG Double & Duo",
+   "id": "459 478-2",
+   "file": "459478",
+   "back": true
+  },
+  "shelfName": "TCHK · Tchaikovsky"
+ },
+ {
+  "id": "TCHK-046",
+  "file": "TCHK-046",
+  "shelf": "TCHK",
+  "section": "COMPOSER",
+  "title": "Violin Concertos",
+  "composers": [
+   "Pyotr Ilyich Tchaikovsky",
+   "Felix Mendelssohn"
+  ],
+  "performers": [
+   "Ruggiero Ricci"
+  ],
+  "instruments": [
+   "Violin"
+  ],
+  "genre": "Concerto",
+  "label": "Decca",
+  "catalog": [
+   "417 687-2"
+  ],
+  "discs": 1,
+  "sound": "AAD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Violin Concerto In D Major, Op. 35",
+      "tracks": [
+       [
+        1,
+        "Allegro Moderato"
+       ],
+       [
+        2,
+        "Canzonetta: Andante Attacca"
+       ],
+       [
+        3,
+        "Finale: Allegro Vivacissimo"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Violin Concerto In E Minor, Op 64",
+      "tracks": [
+       [
+        4,
+        "Allegro Molto Appassionato"
+       ],
+       [
+        5,
+        "Andante"
+       ],
+       [
+        6,
+        "Allegro Non Troppo - Allegro Molto Vivace"
+       ]
+      ],
+      "range": "4–6"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Ruggiero Ricci"
+  ],
+  "tracktext": "Violin Concerto In D Major, Op. 35 Allegro Moderato Canzonetta: Andante Attacca Finale: Allegro Vivacissimo Violin Concerto In E Minor, Op 64 Allegro Molto Appassionato Andante Allegro Non Troppo - Allegro Molto Vivace",
+  "back": true,
+  "cover": true,
+  "ocr": "Violin Concertos, Ruggiero Ricci, Decca 417 687-2, AAD",
+  "raw": "Violin Concertos, Ruggiero Ricci, Decca 417 687-2, AAD",
+  "lines": [
+   1918
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/10181199"
+  ],
+  "country": "Germany",
+  "desc": "Tchaikovsky / Mendelssohn: Violin Concertos, Ruggiero Ricci.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028941768728",
   "added": {
    "on": "2026-12-28",
    "from": "Discogs",
@@ -387057,6 +391173,1870 @@ window.ALBUMS = [
   "barcode": "099925404123"
  },
  {
+  "id": "MISC-148",
+  "file": "MISC-148",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "Mefistofele",
+  "composers": [],
+  "performers": [
+   "Arrigo Boito",
+   "Cesare Siepi",
+   "Mario del Monaco",
+   "Renata Tebaldi",
+   "Tullio Serafin"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "London Records",
+  "catalog": [
+   "440 054-2"
+  ],
+  "discs": 2,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1993",
+  "year": 1993,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Prologue",
+      "tracks": [
+       [
+        1,
+        "Preludio"
+       ],
+       [
+        2,
+        "Ave, Signor Degli Angeli E Dei Santi!"
+       ],
+       [
+        3,
+        "Ave Signor!"
+       ],
+       [
+        4,
+        "T'E Noto Faust"
+       ],
+       [
+        5,
+        "Siam Nimbi Volanti Dai Limbi"
+       ],
+       [
+        6,
+        "Salve Regina!"
+       ]
+      ],
+      "range": "1–6"
+     },
+     {
+      "title": "Act One",
+      "tracks": [
+       [
+        7,
+        "Perche Di La?"
+       ],
+       [
+        8,
+        "Al Soave Raggiar  DI Primavera"
+       ],
+       [
+        9,
+        "Sediam Sovra Quel Sasso"
+       ],
+       [
+        10,
+        "Dai Campi, Dai Prati"
+       ],
+       [
+        11,
+        "Che Baccono!"
+       ],
+       [
+        12,
+        "Sono Lo Spirito Che Nega"
+       ],
+       [
+        13,
+        "Se Tu Mi Doni Un'Ora Di Roposo"
+       ]
+      ],
+      "range": "7–13"
+     },
+     {
+      "title": "Act Two",
+      "tracks": [
+       [
+        14,
+        "Cavaliero Illustre E Saggio"
+       ],
+       [
+        15,
+        "Dimmi Se Credi, Enrico"
+       ],
+       [
+        16,
+        "Dio Clemente, Nuova, Ignara"
+       ]
+      ],
+      "range": "14–16"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Act Two",
+      "tracks": [
+       [
+        1,
+        "Su, Cammina, Cammina, Cammina"
+       ],
+       [
+        2,
+        "Folletto!"
+       ],
+       [
+        3,
+        "Ascolta!"
+       ],
+       [
+        4,
+        "Popoli! E Scettro E Clamide"
+       ],
+       [
+        5,
+        "Ecco Il Mondo"
+       ],
+       [
+        6,
+        "Ah! Su! Riddiamo, Riddiamo"
+       ]
+      ],
+      "range": "1–6"
+     },
+     {
+      "title": "Act Three",
+      "tracks": [
+       [
+        7,
+        "L'Altra Notte In Fondo Al Mare"
+       ],
+       [
+        8,
+        "Dio Di Pieta! Son Essi!"
+       ],
+       [
+        9,
+        "Lontano, Lontano, Lontano"
+       ],
+       [
+        10,
+        "Sorge Il Di!"
+       ],
+       [
+        11,
+        "Spunta L'Aurora Pallida"
+       ]
+      ],
+      "range": "7–11"
+     },
+     {
+      "title": "Act 4",
+      "tracks": [
+       [
+        12,
+        "La Luna Immobile"
+       ],
+       [
+        13,
+        "Ecco La Notte Del Classico Sabba"
+       ],
+       [
+        14,
+        "Danza"
+       ],
+       [
+        15,
+        "Ah! Trionfi Ad Elena"
+       ],
+       [
+        16,
+        "Notte Cupa, Truce"
+       ],
+       [
+        17,
+        "Forma Ideal, Purisima"
+       ],
+       [
+        18,
+        "O Incantesimo! Parla! Parla!"
+       ]
+      ],
+      "range": "12–18"
+     },
+     {
+      "title": "Epilogue",
+      "tracks": [
+       [
+        19,
+        "Cammina, Cammina,..."
+       ],
+       [
+        20,
+        "Giunto Sul Passo Estremo"
+       ],
+       [
+        21,
+        "Ave Signor, Signor Degli Angeli"
+       ]
+      ],
+      "range": "19–21"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Arrigo Boito",
+   "Cesare Siepi",
+   "Mario del Monaco",
+   "Renata Tebaldi",
+   "Tullio Serafin"
+  ],
+  "tracktext": "Prologue Preludio Ave, Signor Degli Angeli E Dei Santi! Ave Signor! T'E Noto Faust Siam Nimbi Volanti Dai Limbi Salve Regina! Act One Perche Di La? Al Soave Raggiar  DI Primavera Sediam Sovra Quel Sasso Dai Campi, Dai Prati Che Baccono! Sono Lo Spirito Che Nega Se Tu Mi Doni Un'Ora Di Roposo Act Two Cavaliero Illustre E Saggio Dimmi Se Credi, Enrico Dio Clemente, Nuova, Ignara Act Two Su, Cammina, Cammina, Cammina Folletto! Ascolta! Popoli! E Scettro E Clamide Ecco Il Mondo Ah! Su! Riddiamo, Riddiamo Act Three L'Altra Notte In Fondo Al Mare Dio Di Pieta! Son Essi! Lontano, Lontano, Lontano Sorge Il Di! Spunta L'Aurora Pallida Act 4 La Luna Immobile Ecco La Notte Del Classico Sabba Danza Ah! Trionfi Ad Elena Notte Cupa, Truce Forma Ideal, Purisima O Incantesimo! Parla! Parla! Epilogue Cammina, Cammina,... Giunto Sul Passo Estremo Ave Signor, Signor Degli Angeli",
+  "back": false,
+  "cover": true,
+  "ocr": "Mefistofele, Arrigo Boito, Cesare Siepi, Mario del Monaco, Renata Tebaldi, Tullio Serafin, London Records 440 054-2 (2), ADD, 1993 {P}",
+  "raw": "Mefistofele, Arrigo Boito, Cesare Siepi, Mario del Monaco, Renata Tebaldi, Tullio Serafin, London Records 440 054-2 (2), ADD, 1993 {P}",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/12401536"
+  ],
+  "country": "US",
+  "desc": "Various: Mefistofele, Arrigo Boito, Cesare Siepi, Mario del Monaco.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028944005424",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-149",
+  "file": "MISC-149",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "The Ultimate Divas Album",
+  "composers": [
+   "W. A. Mozart",
+   "Gioachino Rossini",
+   "Giuseppe Verdi",
+   "Giacomo Puccini",
+   "Richard Wagner",
+   "Alfredo Catalani",
+   "Umberto Giordano",
+   "Amilcare Ponchielli",
+   "Vincenzo Bellini",
+   "Georges Bizet"
+  ],
+  "performers": [],
+  "instruments": [],
+  "genre": "Anthology",
+  "label": "London Records",
+  "catalog": [
+   "289 460 596-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1998",
+  "year": 1998,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Non Più Mesta (Cinderella)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Cruda Sorte! (L'Italiana In Algeri)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Follie Delirio! Vano E Questo!...Sempre Libera (La Traviata)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Ebben?...Ne Andro Lontana (La Wally)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "La Mamma Morta (Andrea Chenier)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Suicidio! (La Gioconda)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Puccini",
+      "tracks": [
+       [
+        7,
+        "Madame Butterfly: Un Bel Di (Madame Butterfly)"
+       ]
+      ],
+      "range": "7"
+     },
+     {
+      "title": "Casta Diva (Norma)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Vissi D'arte (Tosca)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Ave Maria (Othello)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Habanera (L'amour Est Un Oiseau Rebelle) (Carmen)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Dove Sono (The Marriage Of Figaro)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Voi Che Sapeta (The Marriage Of Figaro)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Queen Of The Night's Revenge Aria (The Magic Flute)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Durch Zartlichkeit Und Schmeicheln (The Abduction From The Seraglio)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Du Bist Der Lenz (Die Walkure)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Isolde's Liebestod (Tristan And Isolde)",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [],
+  "tracktext": "Non Più Mesta (Cinderella)  Cruda Sorte! (L'Italiana In Algeri)  Follie Delirio! Vano E Questo!...Sempre Libera (La Traviata)  Ebben?...Ne Andro Lontana (La Wally)  La Mamma Morta (Andrea Chenier)  Suicidio! (La Gioconda)  Puccini Madame Butterfly: Un Bel Di (Madame Butterfly) Casta Diva (Norma)  Vissi D'arte (Tosca)  Ave Maria (Othello)  Habanera (L'amour Est Un Oiseau Rebelle) (Carmen)  Dove Sono (The Marriage Of Figaro)  Voi Che Sapeta (The Marriage Of Figaro)  Queen Of The Night's Revenge Aria (The Magic Flute)  Durch Zartlichkeit Und Schmeicheln (The Abduction From The Seraglio)  Du Bist Der Lenz (Die Walkure)  Isolde's Liebestod (Tristan And Isolde) ",
+  "back": true,
+  "cover": true,
+  "ocr": "The Ultimate Divas Album, London Records 289 460 596-2, 1998 {P}",
+  "raw": "The Ultimate Divas Album, London Records 289 460 596-2, 1998 {P}",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/33124137"
+  ],
+  "country": "US",
+  "desc": "Mozart / Rossini / Verdi: The Ultimate Divas Album.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028946059623",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-150",
+  "file": "MISC-150",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "O Come All Ye Faithful (Favourite Carols)",
+  "composers": [],
+  "performers": [
+   "The Bach Choir",
+   "Philip Jones Brass Ensemble",
+   "David Willcocks"
+  ],
+  "instruments": [
+   "Choir"
+  ],
+  "genre": "Orchestral",
+  "label": "Decca",
+  "catalog": [
+   "417 898-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1987",
+  "year": 1987,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Fanfare - O Come All Ye Faithful",
+      "tracks": [
+       [
+        1,
+        "Fanfare"
+       ],
+       [
+        2,
+        "O Come All Ye Faithful"
+       ]
+      ],
+      "range": "1–2"
+     },
+     {
+      "title": "Gabriel's Message",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Angelus Ad Virginem",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Ding Dong! Merrily On High",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "A Virgin Most Pure",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "God Rest You Merry, Gentlemen",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "In Dulci Jubilo",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Unto Us Is Born A Son",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Once In Royal David's City",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Hush! My Dear, Lie Still And Slumber",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Shepherd's Pipe Carol",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Away In A Manger",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Stille Nacht",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Sussex Carol",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Star Carol",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 16,
+    "items": [
+     {
+      "title": "Hark! The Herald Angels Sing - Fanfare",
+      "tracks": [
+       [
+        1,
+        "Hark! The Herald Angels Sing"
+       ],
+       [
+        2,
+        "Fanfare"
+       ]
+      ],
+      "range": "1–2"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "The Bach Choir",
+   "Philip Jones Brass Ensemble",
+   "David Willcocks"
+  ],
+  "tracktext": "Fanfare - O Come All Ye Faithful Fanfare O Come All Ye Faithful Gabriel's Message  Angelus Ad Virginem  Ding Dong! Merrily On High  A Virgin Most Pure  God Rest You Merry, Gentlemen  In Dulci Jubilo  Unto Us Is Born A Son  Once In Royal David's City  Hush! My Dear, Lie Still And Slumber  Shepherd's Pipe Carol  Away In A Manger  Stille Nacht  Sussex Carol  Star Carol  Hark! The Herald Angels Sing - Fanfare Hark! The Herald Angels Sing Fanfare",
+  "back": true,
+  "cover": true,
+  "ocr": "O Come All Ye Faithful (Favourite Carols), The Bach Choir, Philip Jones Brass Ensemble, David Willcocks, Decca 417 898-2, DDD, 1987 {P}",
+  "raw": "O Come All Ye Faithful (Favourite Carols), The Bach Choir, Philip Jones Brass Ensemble, David Willcocks, Decca 417 898-2, DDD, 1987 {P}",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/14286944"
+  ],
+  "country": "Europe",
+  "desc": "Various: O Come All Ye Faithful (Favourite Carols), The Bach Choir, Philip Jones Brass Ensemble, David Willcocks.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028941789822",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-151",
+  "file": "MISC-151",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "Under The Stars",
+  "composers": [
+   "Stephen Sondheim",
+   "Andrew Lloyd Webber",
+   "Rupert Holmes",
+   "Kander And Ebb",
+   "Claude-Michel Schönberg",
+   "Rodgers & Hammerstein",
+   "Gérard Presgurvic",
+   "Jason Robert Brown",
+   "Meredith Willson",
+   "Lucy Simon",
+   "Cole Porter",
+   "Stephen Flaherty"
+  ],
+  "performers": [
+   "Renée Fleming",
+   "Bryn Terfel"
+  ],
+  "instruments": [],
+  "genre": "Anthology",
+  "label": "Decca",
+  "catalog": [
+   "473 250-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2003",
+  "year": 2003,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Not While I'm Around",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Moonfall",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "I Don't Remember You / Sometimes A Day Goes By",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "All the Love I Have",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "I Wish I Could Forget You / Loving You",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Stars",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "All I Ask Of You",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Hello, Young Lovers",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Pretty Women",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Aimer",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "All The Wasted Time",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Seventy-Six Trombones",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "How Could I Ever Know?",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "So In Love",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Wheels Of A Dream",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Renée Fleming",
+   "Bryn Terfel"
+  ],
+  "tracktext": "Not While I'm Around  Moonfall  I Don't Remember You / Sometimes A Day Goes By  All the Love I Have  I Wish I Could Forget You / Loving You  Stars  All I Ask Of You  Hello, Young Lovers  Pretty Women  Aimer  All The Wasted Time  Seventy-Six Trombones  How Could I Ever Know?  So In Love  Wheels Of A Dream ",
+  "back": false,
+  "cover": true,
+  "ocr": "Under The Stars, Renée Fleming, Bryn Terfel, Decca 473 250-2, 2003 {P}",
+  "raw": "Under The Stars, Renée Fleming, Bryn Terfel, Decca 473 250-2, 2003 {P}",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/9752756"
+  ],
+  "country": "",
+  "desc": "Sondheim / Webber / Holmes: Under The Stars, Renée Fleming, Bryn Terfel.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028947325024",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-152",
+  "file": "MISC-152",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "A Portrait",
+  "composers": [],
+  "performers": [
+   "Kiri Te Kanawa"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "Decca",
+  "catalog": [
+   "475 459-2"
+  ],
+  "discs": 2,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2004",
+  "year": 2004,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [],
+  "credits": [
+   "Kiri Te Kanawa"
+  ],
+  "tracktext": "",
+  "back": false,
+  "cover": true,
+  "ocr": "A Portrait, Kiri Te Kanawa, Decca 475 459-2 (2), 2004 {P}",
+  "raw": "A Portrait, Kiri Te Kanawa, Decca 475 459-2 (2), 2004 {P}",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/11968228"
+  ],
+  "country": "UK",
+  "desc": "Various: A Portrait, Kiri Te Kanawa.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028947545927",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-153",
+  "file": "MISC-153",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "Essential Opera",
+  "composers": [
+   "Giacomo Puccini",
+   "Giuseppe Verdi",
+   "Georges Bizet",
+   "W. A. Mozart",
+   "Alfredo Catalani",
+   "Gioachino Rossini",
+   "Jacques Offenbach",
+   "Pietro Mascagni"
+  ],
+  "performers": [
+   "Kiri Te Kanawa",
+   "London Philharmonic Orchestra",
+   "National Philharmonic Orchestra",
+   "Chicago Symphony Chorus",
+   "Chicago Symphony Orchestra",
+   "Georg Solti"
+  ],
+  "instruments": [
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Opera",
+  "label": "Decca",
+  "catalog": [
+   "433 822-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1991",
+  "year": 1991,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Carmen",
+      "tracks": [
+       [
+        1,
+        "Act I Prelude"
+       ]
+      ],
+      "range": "1"
+     },
+     {
+      "title": "Tosca",
+      "tracks": [
+       [
+        2,
+        "Vissi D'Arte"
+       ]
+      ],
+      "range": "2"
+     },
+     {
+      "title": "Il Trovatore",
+      "tracks": [
+       [
+        3,
+        "Anvil Chorus"
+       ]
+      ],
+      "range": "3"
+     },
+     {
+      "title": "La Boheme",
+      "tracks": [
+       [
+        4,
+        "Your Tiny Hand Is Frozen"
+       ]
+      ],
+      "range": "4"
+     },
+     {
+      "title": "The Marriage Of Figaro",
+      "tracks": [
+       [
+        5,
+        "Voi Che Sapete"
+       ]
+      ],
+      "range": "5"
+     },
+     {
+      "title": "Rigoletto",
+      "tracks": [
+       [
+        6,
+        "Bella Figlia Dell 'Amore"
+       ]
+      ],
+      "range": "6"
+     },
+     {
+      "title": "Nabucco",
+      "tracks": [
+       [
+        7,
+        "Chorus Of The Hebrew Slaves"
+       ]
+      ],
+      "range": "7"
+     },
+     {
+      "title": "Carmen",
+      "tracks": [
+       [
+        8,
+        "Flower Song"
+       ]
+      ],
+      "range": "8"
+     },
+     {
+      "title": "La Wally",
+      "tracks": [
+       [
+        9,
+        "Ebben? Ne Andrò Lontana"
+       ]
+      ],
+      "range": "9"
+     },
+     {
+      "title": "The Barber Of Seville",
+      "tracks": [
+       [
+        10,
+        "Largo Al Factotum"
+       ]
+      ],
+      "range": "10"
+     },
+     {
+      "title": "Aida",
+      "tracks": [
+       [
+        11,
+        "Grand March And Ballet"
+       ]
+      ],
+      "range": "11"
+     },
+     {
+      "title": "Gianni Schicchi",
+      "tracks": [
+       [
+        12,
+        "O Mio Babbino Caro"
+       ]
+      ],
+      "range": "12"
+     },
+     {
+      "title": "Turandot",
+      "tracks": [
+       [
+        13,
+        "Nessun Dorma"
+       ]
+      ],
+      "range": "13"
+     },
+     {
+      "title": "Tales Of Hoffmann",
+      "tracks": [
+       [
+        14,
+        "Barcarolle"
+       ]
+      ],
+      "range": "14"
+     },
+     {
+      "title": "Madam Butterfly",
+      "tracks": [
+       [
+        15,
+        "One Fine Day"
+       ]
+      ],
+      "range": "15"
+     },
+     {
+      "title": "Don Giovanni",
+      "tracks": [
+       [
+        16,
+        "Champagne Aria"
+       ]
+      ],
+      "range": "16"
+     },
+     {
+      "title": "Manon Lescaut",
+      "tracks": [
+       [
+        17,
+        "Donna Non Vidi Mai"
+       ]
+      ],
+      "range": "17"
+     },
+     {
+      "title": "Cavalleria Rusticana",
+      "tracks": [
+       [
+        18,
+        "Intermezzo"
+       ]
+      ],
+      "range": "18"
+     },
+     {
+      "title": "Turandot",
+      "tracks": [
+       [
+        19,
+        "Non Piangere Liù ..."
+       ]
+      ],
+      "range": "19"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Kiri Te Kanawa",
+   "London Philharmonic Orchestra",
+   "National Philharmonic Orchestra",
+   "Chicago Symphony Chorus",
+   "Chicago Symphony Orchestra",
+   "Georg Solti"
+  ],
+  "tracktext": "Carmen Act I Prelude Tosca Vissi D'Arte Il Trovatore Anvil Chorus La Boheme Your Tiny Hand Is Frozen The Marriage Of Figaro Voi Che Sapete Rigoletto Bella Figlia Dell 'Amore Nabucco Chorus Of The Hebrew Slaves Carmen Flower Song La Wally Ebben? Ne Andrò Lontana The Barber Of Seville Largo Al Factotum Aida Grand March And Ballet Gianni Schicchi O Mio Babbino Caro Turandot Nessun Dorma Tales Of Hoffmann Barcarolle Madam Butterfly One Fine Day Don Giovanni Champagne Aria Manon Lescaut Donna Non Vidi Mai Cavalleria Rusticana Intermezzo Turandot Non Piangere Liù ...",
+  "back": true,
+  "cover": true,
+  "ocr": "Essential Opera, Kiri Te Kanawa, London Philharmonic Orchestra, National Philharmonic Orchestra, Chicago Symphony Chorus, Chicago Symphony Orchestra, Georg Solti, Decca 433 822-2, 1991 {P}",
+  "raw": "Essential Opera, Kiri Te Kanawa, London Philharmonic Orchestra, National Philharmonic Orchestra, Chicago Symphony Chorus, Chicago Symphony Orchestra, Georg Solti, Decca 433 822-2, 1991 {P}",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/3690327"
+  ],
+  "country": "UK",
+  "desc": "Puccini / Verdi / Bizet: Essential Opera, Kiri Te Kanawa, London Philharmonic Orchestra, National Philharmonic Orchestra.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028943382229",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-154",
+  "file": "MISC-154",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "I Want Magic!",
+  "composers": [
+   "George Gershwin",
+   "Carlisle Floyd",
+   "Bernard Herrmann",
+   "Douglas Moore",
+   "Gian Carlo Menotti",
+   "Leonard Bernstein",
+   "Igor Stravinsky",
+   "Samuel Barber",
+   "André Previn"
+  ],
+  "performers": [
+   "Renée Fleming"
+  ],
+  "instruments": [],
+  "genre": "Anthology",
+  "label": "London Records",
+  "catalog": [
+   "289 460 567-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1998",
+  "year": 1998,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "I Have Dreamt (Wuthering Heights)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "The Letter Song (The Ballad Of Baby Doe)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Monica's Waltz (The Medium)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Summertime (Porgy And Bess)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "My Man's Gone Now (Porgy And Bess)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Glitter And Be Gay (Candide)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Ain't It A Pretty Night (Susannah)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "The Trees On The Mountains (Susanah)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "No Word From Tom...I Go, I Go To Him (The Rakes Progess)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "He Has Come, He Has Come!...Do Not Utter A Word, Antonio! (Vanessa)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "I Want Magic! (A Streetcar Named Desire)",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Renée Fleming"
+  ],
+  "tracktext": "I Have Dreamt (Wuthering Heights)  The Letter Song (The Ballad Of Baby Doe)  Monica's Waltz (The Medium)  Summertime (Porgy And Bess)  My Man's Gone Now (Porgy And Bess)  Glitter And Be Gay (Candide)  Ain't It A Pretty Night (Susannah)  The Trees On The Mountains (Susanah)  No Word From Tom...I Go, I Go To Him (The Rakes Progess)  He Has Come, He Has Come!...Do Not Utter A Word, Antonio! (Vanessa)  I Want Magic! (A Streetcar Named Desire) ",
+  "back": true,
+  "cover": true,
+  "ocr": "I Want Magic!, Renée Fleming, London Records 289 460 567-2, 1998 {P}",
+  "raw": "I Want Magic!, Renée Fleming, London Records 289 460 567-2, 1998 {P}",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/6225883"
+  ],
+  "country": "US",
+  "desc": "Gershwin / Floyd / Herrmann: I Want Magic!, Renée Fleming.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028946056721",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-155",
+  "file": "MISC-155",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "Arias - Airs - Arien",
+  "composers": [
+   "Ruggero Leoncavallo",
+   "Friedrich von Flotow",
+   "Georges Bizet",
+   "Charles Gounod"
+  ],
+  "performers": [
+   "Luciano Pavarotti"
+  ],
+  "instruments": [],
+  "genre": "Anthology",
+  "label": "Decca",
+  "catalog": [
+   "400 053-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Vesti La Giubba",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "M'Apparì",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Flower Song",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Che Gelida Manina",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "La Donna È Mobile",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Salut, Demeure",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "E Lucevan Le Stelle",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Celeste Aida",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Nessun Dorma",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Di Quella Pira",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Luciano Pavarotti"
+  ],
+  "tracktext": "Vesti La Giubba  M'Apparì  Flower Song  Che Gelida Manina  La Donna È Mobile  Salut, Demeure  E Lucevan Le Stelle  Celeste Aida  Nessun Dorma  Di Quella Pira ",
+  "back": true,
+  "cover": true,
+  "ocr": "Arias - Airs - Arien, Luciano Pavarotti, Decca 400 053-2",
+  "raw": "Arias - Airs - Arien, Luciano Pavarotti, Decca 400 053-2",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/4836916"
+  ],
+  "country": "Europe",
+  "desc": "Leoncavallo / Flotow / Bizet: Arias - Airs - Arien, Luciano Pavarotti.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028940005329",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-156",
+  "file": "MISC-156",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "Passione",
+  "composers": [],
+  "performers": [
+   "Luciano Pavarotti"
+  ],
+  "instruments": [],
+  "genre": "Sacred choral",
+  "label": "Decca",
+  "catalog": [
+   "417 117-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1985",
+  "year": 1985,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Passione",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Era De Maggio",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fenesta Che Lucive",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Chiove",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Dicitencello Vuie",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "La Palummella",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Voce 'E Notte!",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "I'Te Vurria Vasà!",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Santa Lucia Luntana",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Silenzio Cantatore",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Te Voglio Bene Assaje",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Core 'Ngrato",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Luciano Pavarotti"
+  ],
+  "tracktext": "Passione  Era De Maggio  Fenesta Che Lucive  Chiove  Dicitencello Vuie  La Palummella  Voce 'E Notte!  I'Te Vurria Vasà!  Santa Lucia Luntana  Silenzio Cantatore  Te Voglio Bene Assaje  Core 'Ngrato ",
+  "back": true,
+  "cover": true,
+  "ocr": "Passione, Luciano Pavarotti, Decca 417 117-2, DDD, 1985 {P}",
+  "raw": "Passione, Luciano Pavarotti, Decca 417 117-2, DDD, 1985 {P}",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/11167311"
+  ],
+  "country": "Europe",
+  "desc": "Various: Passione, Luciano Pavarotti.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028941711724",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-157",
+  "file": "MISC-157",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "In Concert",
+  "composers": [
+   "Giacomo Puccini",
+   "Francesco Cilea",
+   "Giacomo Meyerbeer",
+   "Franz Lehár",
+   "Vincenzo de Crescenzo",
+   "Salvatore Cardillo",
+   "Ernesto de Curtis",
+   "Agustin Lara",
+   "Pablo Sorozábal",
+   "Umberto Giordano",
+   "Eduardo di Capua"
+  ],
+  "performers": [
+   "José Carreras",
+   "Placido Domingo",
+   "Luciano Pavarotti",
+   "Zubin Mehta"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Anthology",
+  "label": "Decca",
+  "catalog": [
+   "430 433-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1990",
+  "year": 1990,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Il Lamento Di Federico (È La Solita Storia)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "O Paradis",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Recondita Armonia",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Dein Ist Mein Ganzes Herz",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Rondine Al Nido",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Core ’Ngrato",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Torna A Surriento",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Granada",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "No Puede Ser",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "L'Improvviso (Andrea Chénier)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "E Lucevan Le Stelle",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Nessun Dorma",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Maria—Tonight—'O Paese D' 'O Sole—Cielito Lindo",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Memory—Ochi Tchorniye—Caminito—La Vie En Rose",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Mattinata—Wien, Wien, Nur Du Allein—Amapola - 'O Sole Mio",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Encore",
+      "tracks": [
+       [
+        16,
+        "'O Sole Mio"
+       ],
+       [
+        17,
+        "Nessun Dorma"
+       ]
+      ],
+      "range": "16–17"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "José Carreras",
+   "Placido Domingo",
+   "Luciano Pavarotti",
+   "Zubin Mehta"
+  ],
+  "tracktext": "Il Lamento Di Federico (È La Solita Storia)  O Paradis  Recondita Armonia  Dein Ist Mein Ganzes Herz  Rondine Al Nido  Core ’Ngrato  Torna A Surriento  Granada  No Puede Ser  L'Improvviso (Andrea Chénier)  E Lucevan Le Stelle  Nessun Dorma  Maria—Tonight—'O Paese D' 'O Sole—Cielito Lindo  Memory—Ochi Tchorniye—Caminito—La Vie En Rose  Mattinata—Wien, Wien, Nur Du Allein—Amapola - 'O Sole Mio  Encore 'O Sole Mio Nessun Dorma",
+  "back": true,
+  "cover": true,
+  "ocr": "In Concert, José Carreras, Placido Domingo, Luciano Pavarotti, Zubin Mehta, Decca 430 433-2, 1990 {P}",
+  "raw": "In Concert, José Carreras, Placido Domingo, Luciano Pavarotti, Zubin Mehta, Decca 430 433-2, 1990 {P}",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/4419405"
+  ],
+  "country": "Europe",
+  "desc": "Puccini / Cilea / Meyerbeer: In Concert, José Carreras, Placido Domingo, Luciano Pavarotti.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028943043328",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-158",
+  "file": "MISC-158",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "Liebestraum: Piano Favourites",
+  "composers": [
+   "Anton Rubinstein",
+   "Antonín Dvořák",
+   "Camille Saint-Saëns",
+   "Christian Sinding",
+   "Franz Liszt",
+   "Frédéric Chopin",
+   "Ludwig van Beethoven",
+   "Robert Schumann",
+   "Sergei Rachmaninoff",
+   "Tekla Bądarzewska-Baranowska",
+   "W. A. Mozart"
+  ],
+  "performers": [
+   "Ilana Vered",
+   "Ivan Davis",
+   "Joseph Cooper",
+   "Julius Katchen",
+   "Pascal Rogé",
+   "Rhondda Gillespie"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Instrumental",
+  "label": "London Records",
+  "catalog": [
+   "417 884-2"
+  ],
+  "discs": 1,
+  "sound": "AAD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1988",
+  "year": 1988,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Die Forelle",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Rustle Of Spring (Frühlingsrauschen)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Liebestraum No. 3",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Träumerei",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Consolation No. 3",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "The Swan",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "The Maiden's Prayer",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Jesu, Joy Of Man's Desiring",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Prelude In C Sharp Minor Op. 3 No. 2",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "\"Fur Elise\" Bagatelle",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Rondo Alla Turca",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Humoresque In G Flat Op. 101 No. 7",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Étude No.3 In E Op. 10 \"Tristesse\"",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Melody In F Op. 3 No. 1",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Prelude In D Flat Op. 28 No. 15 \"Raindrop\"",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Ilana Vered",
+   "Ivan Davis",
+   "Joseph Cooper",
+   "Julius Katchen",
+   "Pascal Rogé",
+   "Rhondda Gillespie"
+  ],
+  "tracktext": "Die Forelle  Rustle Of Spring (Frühlingsrauschen)  Liebestraum No. 3  Träumerei  Consolation No. 3  The Swan  The Maiden's Prayer  Jesu, Joy Of Man's Desiring  Prelude In C Sharp Minor Op. 3 No. 2  \"Fur Elise\" Bagatelle  Rondo Alla Turca  Humoresque In G Flat Op. 101 No. 7  Étude No.3 In E Op. 10 \"Tristesse\"  Melody In F Op. 3 No. 1  Prelude In D Flat Op. 28 No. 15 \"Raindrop\" ",
+  "back": true,
+  "cover": true,
+  "ocr": "Liebestraum: Piano Favourites, Ilana Vered, Ivan Davis, Joseph Cooper, Julius Katchen, Pascal Rogé, Rhondda Gillespie, London Records 417 884-2, AAD, 1988 {P}",
+  "raw": "Liebestraum: Piano Favourites, Ilana Vered, Ivan Davis, Joseph Cooper, Julius Katchen, Pascal Rogé, Rhondda Gillespie, London Records 417 884-2, AAD, 1988 {P}",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/16135911"
+  ],
+  "country": "US",
+  "desc": "Rubinstein / Dvořák / Saint-Saëns: Liebestraum: Piano Favourites, Ilana Vered, Ivan Davis, Joseph Cooper.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028941788429",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-159",
+  "file": "MISC-159",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "Wedding Favourites",
+  "composers": [
+   "J. S. Bach",
+   "George Frideric Handel",
+   "Felix Mendelssohn",
+   "Richard Wagner",
+   "Jeremiah Clarke",
+   "Alexandre Guilmant",
+   "Samuel Sebastian Wesley",
+   "Johannes Brahms",
+   "Charles-Marie Widor"
+  ],
+  "performers": [
+   "Stephen Cleobury"
+  ],
+  "instruments": [],
+  "genre": "Anthology",
+  "label": "Decca",
+  "catalog": [
+   "421 638-2"
+  ],
+  "discs": 1,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1989",
+  "year": 1989,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Wedding March",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Chorale Prelude",
+      "tracks": [
+       [
+        2,
+        "In Dir Ist Freude"
+       ]
+      ],
+      "range": "2"
+     },
+     {
+      "title": "Bridal Chorus",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Largo",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Trumpet Voluntary",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Air On The G String",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Hornpipe From \"The Water Music\"",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Grand Choeur In D",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Air & Gavotte",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Jesu, Joy Of Man's Desiring",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "A Rose Has Bloomed",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Toccata From Fifth Symphony",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Stephen Cleobury"
+  ],
+  "tracktext": "Wedding March  Chorale Prelude In Dir Ist Freude Bridal Chorus  Largo  Trumpet Voluntary  Air On The G String  Hornpipe From \"The Water Music\"  Grand Choeur In D  Air & Gavotte  Jesu, Joy Of Man's Desiring  A Rose Has Bloomed  Toccata From Fifth Symphony ",
+  "back": true,
+  "cover": true,
+  "ocr": "Wedding Favourites, Stephen Cleobury, Decca 421 638-2, ADD, 1989 {P}",
+  "raw": "Wedding Favourites, Stephen Cleobury, Decca 421 638-2, ADD, 1989 {P}",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/15817955"
+  ],
+  "country": "Europe",
+  "desc": "Bach / Handel / Mendelssohn: Wedding Favourites, Stephen Cleobury.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028942163829",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
   "id": "KLVR-001",
   "file": "KLVR-001",
   "shelf": "KLVR",
@@ -391576,6 +397556,149 @@ window.ALBUMS = [
   "rip": "none",
   "match": "text",
   "barcode": "696998727724"
+ },
+ {
+  "id": "KLVR-045",
+  "file": "KLVR-045",
+  "shelf": "KLVR",
+  "section": "KLVR",
+  "title": "John Williams",
+  "composers": [],
+  "performers": [
+   "The Denver Brass"
+  ],
+  "instruments": [],
+  "genre": "Orchestral",
+  "label": "Klavier",
+  "catalog": [
+   "K 77038"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2006",
+  "year": 2006,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Summon The Heroes",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "The Lost World - Main Theme",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "J.F.K. - Theme",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Indiana Jones And The Temple Of Doom - Parade Of The Slave Children",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Scenes From Star Wars - Imperial March",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Scenes From Star Wars - Princess Leia's Theme",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Scenes From Star Wars - The Forest Battle",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Scenes From Star Wars - Cantina Band",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Scenes From Star Wars - Jabba The Hutt",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Scenes From Star Wars - Throne Room And Finale",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "A Hymn To New England",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Music From E.T.",
+      "tracks": [
+       [
+        12,
+        "The Extra-Terrestrial"
+       ]
+      ],
+      "range": "12"
+     },
+     {
+      "title": "Harry Potter And The Prisoner Of Azkaban - A Window To The Past",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Raiders Of The Lost Ark - Raiders March",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Music From Jurassic Park",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Winter Games Fanfare",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "The Denver Brass"
+  ],
+  "tracktext": "Summon The Heroes  The Lost World - Main Theme  J.F.K. - Theme  Indiana Jones And The Temple Of Doom - Parade Of The Slave Children  Scenes From Star Wars - Imperial March  Scenes From Star Wars - Princess Leia's Theme  Scenes From Star Wars - The Forest Battle  Scenes From Star Wars - Cantina Band  Scenes From Star Wars - Jabba The Hutt  Scenes From Star Wars - Throne Room And Finale  A Hymn To New England  Music From E.T. The Extra-Terrestrial Harry Potter And The Prisoner Of Azkaban - A Window To The Past  Raiders Of The Lost Ark - Raiders March  Music From Jurassic Park  Winter Games Fanfare ",
+  "back": false,
+  "cover": true,
+  "ocr": "John Williams, The Denver Brass, Klavier K 77038, 2006 {P}",
+  "raw": "John Williams, The Denver Brass, Klavier K 77038, 2006 {P}",
+  "lines": [
+   2277
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/24058709"
+  ],
+  "country": "US",
+  "desc": "Various: John Williams, The Denver Brass.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "019688703820",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  }
  },
  {
   "id": "NAXS-001",
