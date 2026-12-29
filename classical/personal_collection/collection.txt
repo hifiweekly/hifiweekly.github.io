@@ -753,6 +753,7 @@ Chopin, Frederic (1810 - 1849)
    * [CHPN-060] Frédéric Chopin - Favourite Piano Pieces, Martha Argerich, Tamás Vásáry, Stanislav Bunin, Jean-Marc Luisada, Lazar Berman, Anatol Ugorski, Deutsche Grammophon 469 610-2
    * [CHPN-061] 24 Préludes Op.28 / 4 Nocturnes, Jorge Bolet, London Records 421 363-2, DDD, 1988 {P}
    * [CHPN-062] The Chopin I Love, Jean-Yves Thibaudet, Decca 289 466 357-2, DDD, 1999 {P}
+   * [CHPN-063] The Complete Etudes, Earl Wild, Chesky Records CD77, DDD, 1992 {P}
 Corelli, Arcangelo (1653 - 1713)
    * [CORL-001] Twelve Concerti Grossi, The Brandenburg Consort, Goodman, Hyperion CDD22001
    * [CORL-002] Concerti grossi, op.6, I Musici, Philips 468 179-2, ADD, 1967 {R, M, P}
@@ -869,6 +870,7 @@ Fauré, Gabriel (1845 - 1924)
    * [FAUR-010] Musique de Chambre 1, Sonate pour violon & piano no1, 2, Berceuse pour violon & piano, Romance pour violon & piano, Andante pour violon & piano, Moreau de lecture a vue pour violon & piano, Sicilienne pour violoncelle & piano, Elegie pour violoncelle & piano, Romance pour violoncelle & piano, Papilon, pour violoncelle & piano, Serenade pour violoncelle & piano, Sonate pour violoncelle & piano no1, 2, Morceau de concours pour flute & piano, Trio pour piano, violon & violoncelle, Collard, Dumay, Lodeon, Debost, EMI Classics 7243 5 85279 2 6, ADD, 1979 {R}, 1988 {M}, 2003 {P}
    * [BTVN-128] Piano Concerto No.5 ‘Emperor’, Piano Variants, Dvorak: Symphony No.8, Slavonic Dances, Gilels, Cleveland Orchestra, Szell, EMI 7243 5 69509 2 4, ADD, 1970 {R} 1996 {M, P}
    * [FAUR-011] The Complete Music for Piano, Stott, Roscoe, Hyperion CDA66911/4, DDD, 1994 {R, M, P}
+   * [FAUR-012] Requiem / Symphonie En Ré Mineur, Philippe Herreweghe, Harmonia Mundi France HMC 901771, DDD, 2002 {P}
 Field, John (1782 - 1837)
    * [FILD-001] Four Piano Sonatas, O’Rourke, Chandos CHAN 8787, DDD, 1990 {R, M, P}
 Franck, Cesar (1822 - 1890)
@@ -1028,6 +1030,7 @@ Holst, Gustav (1864 - 1949)
    * [HLST-002] The planets, Britten: The Young Person’s Guide to the Orchestra, Cincinnati Symphony Orchestra, Jarvi, Telarc CD-80743
    * [HLST-003] Suite No.1 in E-flat, Suite No.2 in F, Handel: Music for the Royal Fireworks, Bach: Fantasia in G, The Cleveland Symphonic Winds, Fennell, Telarc CD-80038, DDD, 1978 {R, M, P}
    * [HLST-004] The Planets / 'Enigma' Variations, London Philharmonic Orchestra, London Symphony Orchestra, Sir Adrian Boult, EMI Classics 5099962307727, ADD, 2012 {P}
+   * [HLST-005] The Planets, Yoel Levi, Atlanta Symphony Orchestra, Telarc CD-80466, 1998 {P}
 Honegger, Arthur (1892 - 1955)
    * [HNGR-001] Symphony No.2 in D, Symphony No.3 ‘Liturgique’, Pacific 231, Weill: Symphony, Violin Concerto, Rise and Fall of the City of Mahagonny - Suite, Zimmermann, Oslo Philharmonic Orchestra, Berliner Philharmoniker, Jansons, EMMI 7243 5 75668 2 0, DDD, 1994 {R}, 2002 {M, P}
 Howells, Herbert (1892 - 1983)
@@ -1231,6 +1234,8 @@ Mahler, Gustav (1860 - 1911)
    * [MHLR-102] Symphony No. 9 / Siegfried Idyll, New Philharmonia Orchestra, Otto Klemperer, EMI CMS 7 63277 2 (2), ADD, 1989 {P}
    * [MHLR-103] Symphonie No. 2 "Resurrection", Otto Klemperer, Philharmonia Orchestra, Angel Records CDM 7 69662 2, ADD, 1989 {P}
    * [MHLR-104] Das Lied Von Der Erde (The Song Of The Earth), Christa Ludwig, Fritz Wunderlich, New Philharmonia Orchestra, Philharmonia Orchestra, Otto Klemperer, Warner Classics 0825646075980, 2015 {P}
+   * [MHLR-105] Symphony No 4, Kiri Te Kanawa, Boston Symphony Orchestra, Seiji Ozawa, Philips Digital Classics 422 072-2, 1988 {P}
+   * [MHLR-106] Symphony No. 2 In C Minor, "Resurrection", Kathleen Battle, Maureen Forrester, Saint Louis Symphony Orchestra, Saint Louis Symphony Chorus, Leonard Slatkin, Telarc 2 SACD-60081 (2)
 Mascagni, Pietro (1863 - 1945)
    * [MSCN-001] Cavalleria Rusticana, Scotto, Domingo, Elvira, Jones, Kraft, Simon, Ambrosian Opera Chorus, McCarthy, National Philharmonic Orchestra, Levine, RCA 74321-39500-2
    * [MSCN-002] Cavalleria Rusticana (Highlights), Leoncavallo: I Pagliacci (Highlights), Philharmonia Orchestra, Muti, EMI Classics 7 63933 2
@@ -1506,6 +1511,7 @@ Prokofiev, Sergei (1891 - 1953)
       * [MSSK-003] Pictures at an Exhibition, Kodaly: Hary Janos Suite, Prokofiev: Lieutenant Kije Symphonic Suite, Cleveland Orchestra, Szell, ADD, Sony Classic SBK 48162
       * [PKFV-020] “Peter and the Wolf” A Musical Tale for Children (Text adapted by Larry Gelbart), Moore, Tchaikovsky: “Nutcracker” Suite, Boston Pops, Williams, Philips 412 556-2 [P|H], DDD, 1984 {R, M, P}
       * [PKFV-021] The Violin Concertos, Shlomo Mintz, Chicago Symphony Orchestra, Claudio Abbado, Deutsche Grammophon 410 524-2, 1984 {P}
+      * [PKFV-022] Sergey Sergeyevich Prokofiev: The Five Piano Concertos, Concertgebouworkest, Chandos CHAN-8938 (2), 1991 {P}
 
 
 Puccini, Giacomo (1858 - 1924)
@@ -1583,6 +1589,7 @@ Rachmaninov, Sergei (1873 - 1943)
       * [RMNN-049] Piano Concerto No.3, 5 Etudes-tableaux, Andsnes, Oslo Philharmonic Orchestra, Berglund, EMI Classics CDC 7243 5 56350 2 0, DDD, 1995 {R, M, P}
       * [RMNN-050] Piano Concerto No. 2 in C minor, Piano Concerto No. 3 in D minor, Vocalise Op. 34, Kocsis, San Francisco Symphony, de Waart, Philips 446 199-2 [P|M], DDD, 1985 {R} 1995 {M, P}
       * [RMNN-051] Piano Concerto No. 1 in F sharp minor, Piano Concerto No. 4 in G minor, Rhapsody on a Theme by Paganini, Kocsis, San Francisco Symphony, de Waart, Philips 446 582-2 [P|M], DDD, 1983/85 {R} 1995 {M, P}
+      * [RMNN-052] Piano Concerto No. 1 / Rhapsody On A Theme Of Paganini, Vladimir Ashkenazy, Concertgebouworkest, Philharmonia Orchestra, Bernard Haitink, Decca 417 613-2, DDD, 1987 {P}
 Rautavaara, Einojuhani (1928 - )
       * [RTVR-001] Violin Concerto, Isle of Bliss, Angels and Visitations, Oliveira, Helsinki Philharmonic Orchestra, Segerstam, ONDINE ODE 881-2
 Ravel, Maurice (1875 - 1937)
@@ -1635,6 +1642,8 @@ Rimsky-Korsakov, Nikolai (1844 - 1908)
       * [RMKS-008] Scheherazade, Capriccio Espagnol, London Symphony Orchestra, Mackerras, Telarc CD-80208, DDD, 1990 {R, M, P}
       * [RMKS-009] Scheherazade - Capriccio Espagnol, Göteborgs Symfoniker, Joseph Silverstein, Boston Symphony Orchestra, Neeme Järvi, Seiji Ozawa, Deutsche Grammophon 469 659-2
       * [RMKS-010] Scheherazade Etc., Leopold Stokowski, Decca 417 753-2, ADD, 1988 {P}
+      * [RMKS-011] Scheherazade, Concertgebouworkest, London Symphony Orchestra, Kiril Kondrashin, Igor Markevitch, Philips Classics 442 643-2, ADD
+      * [RMKS-012] Suites: The Golden Cockerel / Tsar Saltan, Rotterdams Philharmonisch Orkest, David Zinman, Philips 411 435-2, 1984 {P}
 Rodrigo, Joaquin (1901 - 1999)
       * [RDRG-001] Complete Piano Works, Marianovich, Sony S2K 89828
 Rossini, Gioachino (1792 - 1868)
@@ -1837,6 +1846,7 @@ Shostakovich, Dimitri (1906 - 1975)
       * [RMNN-045] Trio elegiaque in D minor, op.9, ‘Trio elegiaque’, Shostakovich: Piano Trio in E minor, Makhtin, Berezovsky, Kniazev, WarnerClassics 2564 61937-2, DDD, 2005 {R, M, P}
       * [SHTK-015] The Complete Symphonies, Symphonieorchster des Bayerischen Rundfunks, Berliner Philharmoniker, London Philharmonic Orchestra, Oslo Philharmonic Orchestra, St Petersburg Philharmonic Orchestra (Leningrad), The Philadelphia Orchestra, Pittsburgh Symphony Orchestra, Wiener Philharmonic Orchestra, Jansons, EMI 0946 3 65300 2 4, DDD, 2006 {P}
       * [SHTK-016] The Complete String Quartets, The Shostakovich Quartet: Shishlov, Pishchugin, Galkovsky, Korchagin, Regis RRC 5001 5CD, ADD, 1978/88 {R}
+      * [SHTK-017] Symphony No. 12, Op. 112, "1917", Leningrad Philharmonic Orchestra, Evgeny Mravinsky, Erato 2292-45754-2, ADD, 1992 {P}
 Sibelius, Jean (1865 - 1957)
       * [SBLS-001] Tone Poems & Incidental Music, Atlanta Symphony Orchestra, Levi, Telarc CD-80320
       * [SBLS-002] Violin Concerto, Tchaikovsky: Violin Concerto, Sony 66829
@@ -1889,6 +1899,9 @@ Strauss, Richard (1864 - 1949)
       * [MZRT-100] concerto no.1 for flute and orhestra, k. 313 (285c), concerto for bassoon and orchestra, k. 191 (186e), Strauss: concerto for oboe and small orchestra, Kudo, Jensen, Miyamoto, Mito Chamber Orchestra, Ozawa, Sony SMK 87870, DDD, 2002 {R, M, P}
       * [STRS-082] Vier Letzte Lieder, Orchesterlieder, Schwarzkopf, Radio-Symphonie-Orchestra Berlin, London Symphony Orchestra, Szell, EMI 7243 5 57752 0 7, ADD, 1961 {R} 1997 {M} 2004 {P}
       * [STRS-083] Also Sprach Zarathustra / Till Eulenspiegel / Don Juan, Chicago Symphony Orchestra, Georg Solti, Decca 414 043-2, ADD, 1984 {P}
+      * [STRS-084] Till Eulenspiegels Lustige Streiche Op. 28 / Ein Heldenleben Op. 40, Chicago Symphony Orchestra, Daniel Barenboim, Erato 2292-45621-2, DDD, 1991 {P}
+      * [STRS-085] Suite Der Burger Als Edelmann Op.60. Metamorphosen., English Chamber Orchestra, Jeffrey Tate, Angel Records Digital CDC 7 47992 2, DDD, 1987 {P}
+      * [STRS-086] Macbeth, Op.23; Aus Italian, Op.16, Norman Del Mar, ASV CD DCA 750, 1991 {P}
 Stravinsky, Igor (1882 - 1971)
       * [STRV-001] Panorama: L’Oiseau de feu, Le Sacre du printemps, Symphonie de psaumes, Pulcinella Suite, Concerto in E flat, Petrouchka, Circus Polka, Radio-Symphonie-Orchester Berlin, Maazel, Berliner Philharmoniker, Karajan, Russian State Academy Choir, Russhian State Academy Orchestra, Markevitch, Academy of St Martin in the Fields, Marriner, Ensemble Intercontemporain, Boulez, London Symphony Orchestra, Dutoit, Deutsche Grammophon 289 469 205-2
       * [STRV-002] Petrouchka, Le Sacre du Printemps, New York Philharmonic, Cleveland Orchestra, Boulez, Sony SMK 64109
@@ -1911,8 +1924,12 @@ Stravinsky, Igor (1882 - 1971)
       * [STRV-015] Le Sacre du printemps, Petrushka, Hannisdal, Moreno, Bye, Hannisdal, Christiansen, Oslo Philharmonic Orchestra, Jansons, EMI 0777 7 54899 2 7, DDD, 1993 {R, M, P}
       * [STRV-016] Oedipus Rex, Symphony in E Flat, Violin Concerto, Petrushka, Apollon Musagete, Circus Polka, Le Chant du Rossignol, Symphony in Three Movements, Capriccio for Piano and Orchestra, Symphony of Psalms, Concerto for Piano and Wind Instruments, Symphony In C, Schnaut, Svensson, Amoretti, Grundhelber, Kannen, Rosen, Mordkovitch, Tozer, Berman, Orchestre de la Suisse Romande, Jarvi, Choeur de chambre romand, Choeur pro arte de lausanne, Societe chorale du Brassus, CHAN 9235/36/37/38/39/40, DDD, 1993 {R, M, P}
       * [VRDI-008] Quattro Pezzi Sacri (Four Sacred Pieces), Stravinsky: Symphony of Psalms, Atlanta Symphony Orchestra & Chorus, Shaw, Telarc CD-80254, 1991 {R, M, P}
+      * [STRV-017] Le Sacre Du Printemps, The Cleveland Orchestra, Lorin Maazel, Telarc CD-80054, 2005 {P}
+      * [STRV-018] The Firebird (Complete Original 1910 Version). The Song Of The Nightingale, New York Philharmonic, Pierre Boulez, CBS Masterworks MK 42396, ADD, 1987 {P}
 Svendsen, Johan (1840 - 1911)
       * [SVDN-001] Symphony No.1 in D, Symphony No.2 in B flat, Oslo Philharmonic Orchestra, Jansons, EMI 7243 5 85068 2 2, 1988 {R} 2003 {M, P}
+Szymanowski, Karol (?)
+      * [SZMN-001] The Complete Mazurkas, Marc-André Hamelin, Hyperion CDA67399, 2003 {P}
 Taneyev, Sergei (1856 - 1915)
       * [TNYV-001] Chamber Music, Repin, Gringolts, Imai, Harrell, Pletnev, Deutsche Grammophon 00289 477 5419
 Taverner, John (c1490 - 1545)
@@ -2001,6 +2018,7 @@ Verdi, Giuseppe (1813 - 1901)
       * [VRDI-009] Messa da Requiem, Gheorghiu, Barcellona, Alagna, Konstantiov, Swedish RAdio Chorus, Eric Ericson Chamber Choir, Orfeon Donostiarra, Berliner Philharmoniker, Abbado, EMI Classics 7243 5 57168 2 8, DDD, 2001 {R, M, P}
       * [VRDI-010] Requiem, Quattro Pezzi Sacri, Orgonasova, Von Otter, Canonici, Miles, Monteverdi Choir, Orchestre Revolutionnaire et Romantique, Gardiner, Philips G2 42142, DDD, 1995 {M, R, P}
       * [VRDI-011] Rigoletto (Highlights), Luciano Pavarotti, Leo Nucci, June Anderson, Nicolai Ghiaurov, Shirley Verrett, Riccardo Chailly, Orchestra Del Teatro Comunale Di Bologna, Coro del Teatro Comunale di Bologna, Decca 436 097-2
+      * [VRDI-012] Requiem, Renée Fleming, Olga Borodina, Andrea Bocelli, Ildebrando D'Arcangelo, Kirov Orchestra, Kirov Chorus, Valery Gergiev, Philips 468 079-2 (2), DDD, 2001 {P}
 Victoria, Tomas Luis de (1548 - 1611)
       * [VCTR-001] O Quam Gloriosum, Ave Maris Stella, The Choir of Westminster Cathedral, Hill, Hyperion CDA66114
       * [VCTR-002] Ave Maris Stella/o Quam Gloriosum, Westminster Cathedral Choir, Hill, Hyperion GAW21114
@@ -2089,6 +2107,7 @@ Williams, Ralph Vaughan (1872 - 1985)
       * [WLMS-004] Valiant-for-truth, Symphony No.5, The Pilgrim Pavement, Hymn-tune Prelude on Song 13 by Orlando Gibbons, The Twenty-third Psalm, Prelude and Fugue in C minor, Watson, Richard Hickox Singers, London Symphony Orchestra, Hickox, Chandos CHAN 9666, DDD, 1999 {R, M, P}
       * [WLMS-005] A London Symphony, he original 1913 version of Symphony No.2, London Symphony Orchestra, Hickox, Chandos CHAN 9902, DDD, 2001 {R, M, P}
       * [ELGR-008] Violin Concerto in B minor, Vaughan Williams: The Lark Ascending, EMI Classics CDC 5 56413 2, ADD, 1997 {R, M, P}
+      * [WLMS-006] Symphonies Nos. 5 & 6, Philharmonia Orchestra, Leonard Slatkin, RCA Victor Red Seal 09026-60556-2, DDD, 1991 {P}
 Wolf, Hugo (1860 - 1903)
       * [DHNN-001] String Quartet No.3 in a minor, Wolf: Italian Serenade in G major, Schubert: String Quartet No.14 in D minor ‘Death & The Maiden’, The Hollywood String Quartet, Testament SBT 1081
 Ysaye, Eugene (1858 - 1931)

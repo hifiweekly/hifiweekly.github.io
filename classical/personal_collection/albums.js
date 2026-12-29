@@ -115542,6 +115542,193 @@ window.ALBUMS = [
   "shelfName": "CHPN · Chopin"
  },
  {
+  "id": "CHPN-063",
+  "file": "CHPN-063",
+  "shelf": "CHPN",
+  "section": "COMPOSER",
+  "title": "The Complete Etudes",
+  "composers": [
+   "Frédéric Chopin"
+  ],
+  "performers": [
+   "Earl Wild"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "Chesky Records",
+  "catalog": [
+   "CD77"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1992",
+  "year": 1992,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Twelve Etudes, Op. 10",
+      "tracks": [
+       [
+        1,
+        "No. 1 In C Major"
+       ],
+       [
+        2,
+        "No. 2 In A Minor"
+       ],
+       [
+        3,
+        "No. 3 In E Major"
+       ],
+       [
+        4,
+        "No. 4 In C-sharp Minor"
+       ],
+       [
+        5,
+        "No. 5 In G-flat Major"
+       ],
+       [
+        6,
+        "No. 6 In E-flat Minor"
+       ],
+       [
+        7,
+        "No. 7 In C Major"
+       ],
+       [
+        8,
+        "No. 8 In I Major"
+       ],
+       [
+        9,
+        "No. 9 In F Minor"
+       ],
+       [
+        10,
+        "No. 10 In A-flat Major"
+       ],
+       [
+        11,
+        "No. 11 In E-flat Major"
+       ],
+       [
+        12,
+        "No. 12 In C Minor"
+       ]
+      ],
+      "range": "1–12"
+     },
+     {
+      "title": "Twelve Etudes, Op. 25",
+      "tracks": [
+       [
+        13,
+        "No. 1 In A-flat Major"
+       ],
+       [
+        14,
+        "No. 2 In F Minor"
+       ],
+       [
+        15,
+        "No. 3 In F Major"
+       ],
+       [
+        16,
+        "No. 4 In A Minor"
+       ],
+       [
+        17,
+        "No. 5 In E Minor"
+       ],
+       [
+        18,
+        "No. 6 In G-sharp Minor"
+       ],
+       [
+        19,
+        "No. 7 In C-sharp Minor"
+       ],
+       [
+        20,
+        "No. 8 In D-flat Major"
+       ],
+       [
+        21,
+        "No. 9 In G-flat Major"
+       ],
+       [
+        22,
+        "No. 10 In B Minor"
+       ],
+       [
+        23,
+        "No. 11 In A Minor"
+       ],
+       [
+        24,
+        "No. 12 In C Minor"
+       ]
+      ],
+      "range": "13–24"
+     },
+     {
+      "title": "Three Etudes Without Opus Number",
+      "tracks": [
+       [
+        25,
+        "No. 1 In F Minor"
+       ],
+       [
+        26,
+        "No. 2 In A-flat Major"
+       ],
+       [
+        27,
+        "No. 3 In D-flat Major"
+       ]
+      ],
+      "range": "25–27"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Earl Wild"
+  ],
+  "tracktext": "Twelve Etudes, Op. 10 No. 1 In C Major No. 2 In A Minor No. 3 In E Major No. 4 In C-sharp Minor No. 5 In G-flat Major No. 6 In E-flat Minor No. 7 In C Major No. 8 In I Major No. 9 In F Minor No. 10 In A-flat Major No. 11 In E-flat Major No. 12 In C Minor Twelve Etudes, Op. 25 No. 1 In A-flat Major No. 2 In F Minor No. 3 In F Major No. 4 In A Minor No. 5 In E Minor No. 6 In G-sharp Minor No. 7 In C-sharp Minor No. 8 In D-flat Major No. 9 In G-flat Major No. 10 In B Minor No. 11 In A Minor No. 12 In C Minor Three Etudes Without Opus Number No. 1 In F Minor No. 2 In A-flat Major No. 3 In D-flat Major",
+  "back": false,
+  "cover": true,
+  "ocr": "The Complete Etudes, Earl Wild, Chesky Records CD77, DDD, 1992 {P}",
+  "raw": "The Complete Etudes, Earl Wild, Chesky Records CD77, DDD, 1992 {P}",
+  "lines": [
+   737
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/18079432"
+  ],
+  "country": "US",
+  "desc": "Chopin: The Complete Etudes, Earl Wild.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "090368007728",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "CHPN · Chopin"
+ },
+ {
   "id": "CORL-001",
   "file": "CORL-001",
   "shelf": "CORL",
@@ -133516,6 +133703,120 @@ window.ALBUMS = [
   "shelfName": "FAUR · Fauré",
   "match": "catno",
   "barcode": "034571169118"
+ },
+ {
+  "id": "FAUR-012",
+  "file": "FAUR-012",
+  "shelf": "FAUR",
+  "section": "COMPOSER",
+  "title": "Requiem / Symphonie En Ré Mineur",
+  "composers": [
+   "Gabriel Fauré",
+   "César Franck"
+  ],
+  "performers": [
+   "Philippe Herreweghe"
+  ],
+  "instruments": [],
+  "genre": "Sacred choral",
+  "label": "Harmonia Mundi France",
+  "catalog": [
+   "HMC 901771"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2002",
+  "year": 2002,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Requiem Op.48",
+      "tracks": [
+       [
+        1,
+        "Introït Et Kyrie"
+       ],
+       [
+        2,
+        "Offertoire"
+       ],
+       [
+        3,
+        "Sanctus"
+       ],
+       [
+        4,
+        "Pie Jesus"
+       ],
+       [
+        5,
+        "Agnus Dei"
+       ],
+       [
+        6,
+        "Libera Me"
+       ],
+       [
+        7,
+        "In Paradisum"
+       ]
+      ],
+      "range": "1–7"
+     },
+     {
+      "title": "Symphonie En Ré Mineur",
+      "tracks": [
+       [
+        8,
+        "Lento. Allegro Non Troppo"
+       ],
+       [
+        9,
+        "Allegretto"
+       ],
+       [
+        10,
+        "Allegro Non Troppo"
+       ]
+      ],
+      "range": "8–10"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Philippe Herreweghe"
+  ],
+  "tracktext": "Requiem Op.48 Introït Et Kyrie Offertoire Sanctus Pie Jesus Agnus Dei Libera Me In Paradisum Symphonie En Ré Mineur Lento. Allegro Non Troppo Allegretto Allegro Non Troppo",
+  "back": true,
+  "cover": true,
+  "ocr": "Requiem / Symphonie En Ré Mineur, Philippe Herreweghe, Harmonia Mundi France HMC 901771, DDD, 2002 {P}",
+  "raw": "Requiem / Symphonie En Ré Mineur, Philippe Herreweghe, Harmonia Mundi France HMC 901771, DDD, 2002 {P}",
+  "lines": [
+   851
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/1001112"
+  ],
+  "country": "France",
+  "desc": "Fauré / Franck: Requiem / Symphonie En Ré Mineur, Philippe Herreweghe.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "794881669820",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "FAUR · Fauré"
  },
  {
   "id": "FILD-001",
@@ -161599,6 +161900,106 @@ window.ALBUMS = [
   "rip": "none",
   "match": "barcode",
   "barcode": "5099962307727",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "HLST · Holst"
+ },
+ {
+  "id": "HLST-005",
+  "file": "HLST-005",
+  "shelf": "HLST",
+  "section": "COMPOSER",
+  "title": "The Planets",
+  "composers": [
+   "Gustav Holst"
+  ],
+  "performers": [
+   "Yoel Levi",
+   "Atlanta Symphony Orchestra"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Telarc",
+  "catalog": [
+   "CD-80466"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1998",
+  "year": 1998,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Mars, The Bringer Of War",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Venus, The Bringer Of Peace",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Mercury, The Winged Messenger",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Jupiter, The Bringer Of Jollity",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Saturn, The Bringer Of Old Age",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Uranus, The Magician",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Neptune, The Mystic",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Yoel Levi",
+   "Atlanta Symphony Orchestra"
+  ],
+  "tracktext": "Mars, The Bringer Of War  Venus, The Bringer Of Peace  Mercury, The Winged Messenger  Jupiter, The Bringer Of Jollity  Saturn, The Bringer Of Old Age  Uranus, The Magician  Neptune, The Mystic ",
+  "back": true,
+  "cover": true,
+  "ocr": "The Planets, Yoel Levi, Atlanta Symphony Orchestra, Telarc CD-80466, 1998 {P}",
+  "raw": "The Planets, Yoel Levi, Atlanta Symphony Orchestra, Telarc CD-80466, 1998 {P}",
+  "lines": [
+   1003
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/4837274"
+  ],
+  "country": "US",
+  "desc": "Holst: The Planets, Yoel Levi, Atlanta Symphony Orchestra.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "089408046629",
   "added": {
    "on": "2026-12-28",
    "from": "Discogs",
@@ -199913,6 +200314,161 @@ window.ALBUMS = [
   "rip": "none",
   "match": "barcode",
   "barcode": "825646075980",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MHLR · Mahler"
+ },
+ {
+  "id": "MHLR-105",
+  "file": "MHLR-105",
+  "shelf": "MHLR",
+  "section": "COMPOSER",
+  "title": "Symphony No 4",
+  "composers": [
+   "Gustav Mahler"
+  ],
+  "performers": [
+   "Kiri Te Kanawa",
+   "Boston Symphony Orchestra",
+   "Seiji Ozawa"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Philips Digital Classics",
+  "catalog": [
+   "422 072-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1988",
+  "year": 1988,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No 4",
+      "tracks": [
+       [
+        1,
+        "1. Bedächtig. Nicht Eilen - Recht Gemächlich"
+       ],
+       [
+        2,
+        "2. In Gemächlicher Bewegung. Ohne Hast"
+       ],
+       [
+        3,
+        "3. Ruhevoll (Poco Adagio)"
+       ],
+       [
+        4,
+        "4. Sehr Behaglich \"Wir Geniessen Die Himmlischen Freuden\" (Das Knaben Wunderhorn)"
+       ]
+      ],
+      "range": "1–4"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Kiri Te Kanawa",
+   "Boston Symphony Orchestra",
+   "Seiji Ozawa"
+  ],
+  "tracktext": "Symphony No 4 1. Bedächtig. Nicht Eilen - Recht Gemächlich 2. In Gemächlicher Bewegung. Ohne Hast 3. Ruhevoll (Poco Adagio) 4. Sehr Behaglich \"Wir Geniessen Die Himmlischen Freuden\" (Das Knaben Wunderhorn)",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphony No 4, Kiri Te Kanawa, Boston Symphony Orchestra, Seiji Ozawa, Philips Digital Classics 422 072-2, 1988 {P}",
+  "raw": "Symphony No 4, Kiri Te Kanawa, Boston Symphony Orchestra, Seiji Ozawa, Philips Digital Classics 422 072-2, 1988 {P}",
+  "lines": [
+   1200
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/12913928"
+  ],
+  "country": "Europe",
+  "desc": "Mahler: Symphony No 4, Kiri Te Kanawa, Boston Symphony Orchestra, Seiji Ozawa.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028942207226",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MHLR · Mahler"
+ },
+ {
+  "id": "MHLR-106",
+  "file": "MHLR-106",
+  "shelf": "MHLR",
+  "section": "COMPOSER",
+  "title": "Symphony No. 2 In C Minor, \"Resurrection\"",
+  "composers": [
+   "Gustav Mahler"
+  ],
+  "performers": [
+   "Kathleen Battle",
+   "Maureen Forrester",
+   "Saint Louis Symphony Orchestra",
+   "Saint Louis Symphony Chorus",
+   "Leonard Slatkin"
+  ],
+  "instruments": [
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Telarc",
+  "catalog": [
+   "2 SACD-60081"
+  ],
+  "discs": 2,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [],
+  "credits": [
+   "Kathleen Battle",
+   "Maureen Forrester",
+   "Saint Louis Symphony Orchestra",
+   "Saint Louis Symphony Chorus",
+   "Leonard Slatkin"
+  ],
+  "tracktext": "",
+  "back": false,
+  "cover": true,
+  "ocr": "Symphony No. 2 In C Minor, \"Resurrection\", Kathleen Battle, Maureen Forrester, Saint Louis Symphony Orchestra, Saint Louis Symphony Chorus, Leonard Slatkin, Telarc 2 SACD-60081 (2)",
+  "raw": "Symphony No. 2 In C Minor, \"Resurrection\", Kathleen Battle, Maureen Forrester, Saint Louis Symphony Orchestra, Saint Louis Symphony Chorus, Leonard Slatkin, Telarc 2 SACD-60081 (2)",
+  "lines": [
+   1200
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/14130716"
+  ],
+  "country": "USA & Europe",
+  "desc": "Mahler: Symphony No. 2 In C Minor, \"Resurrection\", Kathleen Battle, Maureen Forrester, Saint Louis Symphony Orchestra.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "089408008160",
   "added": {
    "on": "2026-12-28",
    "from": "Discogs",
@@ -247482,6 +248038,101 @@ window.ALBUMS = [
   "shelfName": "PKFV · Prokofiev"
  },
  {
+  "id": "PKFV-022",
+  "file": "PKFV-022",
+  "shelf": "PKFV",
+  "section": "COMPOSER",
+  "title": "Sergey Sergeyevich Prokofiev: The Five Piano Concertos",
+  "composers": [
+   "Sergei Prokofiev"
+  ],
+  "performers": [
+   "Concertgebouworkest"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Concerto",
+  "label": "Chandos",
+  "catalog": [
+   "CHAN-8938"
+  ],
+  "discs": 2,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1991",
+  "year": 1991,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Disco One",
+      "tracks": [
+       [
+        1,
+        "Piano Concerto No. 1 In D-Flat Major Op. 10"
+       ],
+       [
+        2,
+        "Piano Concerto No. 4 In B-Flat Major Op. 53 (For The Left Hand)"
+       ],
+       [
+        3,
+        "Piano Concerto No. 5 In G Major Op.55"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Disc Two",
+      "tracks": [
+       [
+        4,
+        "Piano Concerto No. 2 In G Minor Op.16"
+       ],
+       [
+        5,
+        "Piano Concerto No. 3 In C Major Op. 26"
+       ]
+      ],
+      "range": "4–5"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Concertgebouworkest"
+  ],
+  "tracktext": "Disco One Piano Concerto No. 1 In D-Flat Major Op. 10 Piano Concerto No. 4 In B-Flat Major Op. 53 (For The Left Hand) Piano Concerto No. 5 In G Major Op.55 Disc Two Piano Concerto No. 2 In G Minor Op.16 Piano Concerto No. 3 In C Major Op. 26",
+  "back": false,
+  "cover": true,
+  "ocr": "Sergey Sergeyevich Prokofiev: The Five Piano Concertos, Concertgebouworkest, Chandos CHAN-8938 (2), 1991 {P}",
+  "raw": "Sergey Sergeyevich Prokofiev: The Five Piano Concertos, Concertgebouworkest, Chandos CHAN-8938 (2), 1991 {P}",
+  "lines": [
+   1472
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/3792560"
+  ],
+  "country": "Austria",
+  "desc": "Prokofiev: Sergey Sergeyevich Prokofiev: The Five Piano Concertos, Concertgebouworkest.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "095115893821",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "PKFV · Prokofiev"
+ },
+ {
   "id": "PUCN-001",
   "file": "PUCN-001",
   "shelf": "PUCN",
@@ -261201,6 +261852,99 @@ window.ALBUMS = [
   "barcode": "028944658224"
  },
  {
+  "id": "RMNN-052",
+  "file": "RMNN-052",
+  "shelf": "RMNN",
+  "section": "COMPOSER",
+  "title": "Piano Concerto No. 1 / Rhapsody On A Theme Of Paganini",
+  "composers": [
+   "Sergei Rachmaninoff"
+  ],
+  "performers": [
+   "Vladimir Ashkenazy",
+   "Concertgebouworkest",
+   "Philharmonia Orchestra",
+   "Bernard Haitink"
+  ],
+  "instruments": [
+   "Piano",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "label": "Decca",
+  "catalog": [
+   "417 613-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1987",
+  "year": 1987,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Piano Concerto No. 1",
+      "tracks": [
+       [
+        1,
+        "I Vivace"
+       ],
+       [
+        2,
+        "II Andante"
+       ],
+       [
+        3,
+        "III Allegro Vivace"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Rhapsody On A Theme Of Paganini",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Vladimir Ashkenazy",
+   "Concertgebouworkest",
+   "Philharmonia Orchestra",
+   "Bernard Haitink"
+  ],
+  "tracktext": "Piano Concerto No. 1 I Vivace II Andante III Allegro Vivace Rhapsody On A Theme Of Paganini ",
+  "back": true,
+  "cover": true,
+  "ocr": "Piano Concerto No. 1 / Rhapsody On A Theme Of Paganini, Vladimir Ashkenazy, Concertgebouworkest, Philharmonia Orchestra, Bernard Haitink, Decca 417 613-2, DDD, 1987 {P}",
+  "raw": "Piano Concerto No. 1 / Rhapsody On A Theme Of Paganini, Vladimir Ashkenazy, Concertgebouworkest, Philharmonia Orchestra, Bernard Haitink, Decca 417 613-2, DDD, 1987 {P}",
+  "lines": [
+   1547
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/13335250"
+  ],
+  "country": "Europe",
+  "desc": "Rachmaninoff: Piano Concerto No. 1 / Rhapsody On A Theme Of Paganini, Vladimir Ashkenazy, Concertgebouworkest, Philharmonia Orchestra.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028941761323",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "RMNN · Rachmaninoff"
+ },
+ {
   "id": "RTVR-001",
   "file": "RTVR-001",
   "shelf": "RTVR",
@@ -266275,6 +267019,242 @@ window.ALBUMS = [
   "rip": "none",
   "match": "barcode",
   "barcode": "028941775320",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "RMKS · Rimsky-Korsakov"
+ },
+ {
+  "id": "RMKS-011",
+  "file": "RMKS-011",
+  "shelf": "RMKS",
+  "section": "COMPOSER",
+  "title": "Scheherazade",
+  "composers": [
+   "Nikolai Rimsky-Korsakov"
+  ],
+  "performers": [
+   "Concertgebouworkest",
+   "London Symphony Orchestra",
+   "Kiril Kondrashin",
+   "Igor Markevitch"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Philips Classics",
+  "catalog": [
+   "442 643-2"
+  ],
+  "discs": 1,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Scheherazade Op. 35 Symphonic Suite After \"A Thousand And One Nights\"",
+      "tracks": [
+       [
+        1,
+        "The Sea And Sinbad's Ship"
+       ],
+       [
+        2,
+        "The Story Of The Calendar Prince"
+       ],
+       [
+        3,
+        "The Young Prince And The Young Princess"
+       ],
+       [
+        4,
+        "Festival At Baghdad - The Sea - The Shipwreck"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Capriccio Espagnol, Op. 34",
+      "tracks": [
+       [
+        5,
+        "1. Alborada"
+       ],
+       [
+        6,
+        "2. Variazioni"
+       ],
+       [
+        7,
+        "3. Alborada"
+       ],
+       [
+        8,
+        "4. Scena E Canto Gitano"
+       ],
+       [
+        9,
+        "5. Fandango Asturiano"
+       ]
+      ],
+      "range": "5–9"
+     },
+     {
+      "title": "Russian Easter Festival, Op. 36",
+      "tracks": [
+       [
+        10,
+        "Overture On Sacred Russian Themes"
+       ]
+      ],
+      "range": "10"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Concertgebouworkest",
+   "London Symphony Orchestra",
+   "Kiril Kondrashin",
+   "Igor Markevitch"
+  ],
+  "tracktext": "Scheherazade Op. 35 Symphonic Suite After \"A Thousand And One Nights\" The Sea And Sinbad's Ship The Story Of The Calendar Prince The Young Prince And The Young Princess Festival At Baghdad - The Sea - The Shipwreck Capriccio Espagnol, Op. 34 1. Alborada 2. Variazioni 3. Alborada 4. Scena E Canto Gitano 5. Fandango Asturiano Russian Easter Festival, Op. 36 Overture On Sacred Russian Themes",
+  "back": true,
+  "cover": true,
+  "ocr": "Scheherazade, Concertgebouworkest, London Symphony Orchestra, Kiril Kondrashin, Igor Markevitch, Philips Classics 442 643-2, ADD",
+  "raw": "Scheherazade, Concertgebouworkest, London Symphony Orchestra, Kiril Kondrashin, Igor Markevitch, Philips Classics 442 643-2, ADD",
+  "lines": [
+   1596
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/10539464"
+  ],
+  "country": "Europe",
+  "desc": "Rimsky-Korsakov: Scheherazade, Concertgebouworkest, London Symphony Orchestra, Kiril Kondrashin.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028944264326",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "RMKS · Rimsky-Korsakov"
+ },
+ {
+  "id": "RMKS-012",
+  "file": "RMKS-012",
+  "shelf": "RMKS",
+  "section": "COMPOSER",
+  "title": "Suites: The Golden Cockerel / Tsar Saltan",
+  "composers": [
+   "Nikolai Rimsky-Korsakov"
+  ],
+  "performers": [
+   "Rotterdams Philharmonisch Orkest",
+   "David Zinman"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Philips",
+  "catalog": [
+   "411 435-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1984",
+  "year": 1984,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "The Tale Of Tsar Saltan - Suite",
+      "tracks": [
+       [
+        1,
+        "Tsar's Farewell And Departure"
+       ],
+       [
+        2,
+        "Tsarina In A Barrel At Sea"
+       ],
+       [
+        3,
+        "Flight Of The Bumble-Bee"
+       ],
+       [
+        4,
+        "The Three Wonders"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "The Golden Cockerel - Suite",
+      "tracks": [
+       [
+        5,
+        "King Dodon In His Palace"
+       ],
+       [
+        6,
+        "King Dodon On The Battlefield"
+       ],
+       [
+        7,
+        "King Dodon As The Guest Of Queen Shemakha"
+       ],
+       [
+        8,
+        "The Marriage Feast And Lamentable End Of Dodon"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Rotterdams Philharmonisch Orkest",
+   "David Zinman"
+  ],
+  "tracktext": "The Tale Of Tsar Saltan - Suite Tsar's Farewell And Departure Tsarina In A Barrel At Sea Flight Of The Bumble-Bee The Three Wonders The Golden Cockerel - Suite King Dodon In His Palace King Dodon On The Battlefield King Dodon As The Guest Of Queen Shemakha The Marriage Feast And Lamentable End Of Dodon",
+  "back": true,
+  "cover": true,
+  "ocr": "Suites: The Golden Cockerel / Tsar Saltan, Rotterdams Philharmonisch Orkest, David Zinman, Philips 411 435-2, 1984 {P}",
+  "raw": "Suites: The Golden Cockerel / Tsar Saltan, Rotterdams Philharmonisch Orkest, David Zinman, Philips 411 435-2, 1984 {P}",
+  "lines": [
+   1596
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/7894183"
+  ],
+  "country": "Germany",
+  "desc": "Rimsky-Korsakov: Suites: The Golden Cockerel / Tsar Saltan, Rotterdams Philharmonisch Orkest, David Zinman.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028941143525",
   "added": {
    "on": "2026-12-28",
    "from": "Discogs",
@@ -299733,6 +300713,93 @@ window.ALBUMS = [
   "barcode": "5055031350018"
  },
  {
+  "id": "SHTK-017",
+  "file": "SHTK-017",
+  "shelf": "SHTK",
+  "section": "COMPOSER",
+  "title": "Symphony No. 12, Op. 112, \"1917\"",
+  "composers": [
+   "Dmitri Shostakovich"
+  ],
+  "performers": [
+   "Leningrad Philharmonic Orchestra",
+   "Evgeny Mravinsky"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Erato",
+  "catalog": [
+   "2292-45754-2"
+  ],
+  "discs": 1,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1992",
+  "year": 1992,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No. 12, Op. 112, \"1917\"",
+      "tracks": [
+       [
+        1,
+        "Revolutionary Petrograd"
+       ],
+       [
+        2,
+        "Razliv"
+       ],
+       [
+        3,
+        "Aurora"
+       ],
+       [
+        4,
+        "Dawn of Humanity"
+       ]
+      ],
+      "range": "1–4"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Leningrad Philharmonic Orchestra",
+   "Evgeny Mravinsky"
+  ],
+  "tracktext": "Symphony No. 12, Op. 112, \"1917\" Revolutionary Petrograd Razliv Aurora Dawn of Humanity",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphony No. 12, Op. 112, \"1917\", Leningrad Philharmonic Orchestra, Evgeny Mravinsky, Erato 2292-45754-2, ADD, 1992 {P}",
+  "raw": "Symphony No. 12, Op. 112, \"1917\", Leningrad Philharmonic Orchestra, Evgeny Mravinsky, Erato 2292-45754-2, ADD, 1992 {P}",
+  "lines": [
+   1787
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/8394735"
+  ],
+  "country": "Europe",
+  "desc": "Shostakovich: Symphony No. 12, Op. 112, \"1917\", Leningrad Philharmonic Orchestra, Evgeny Mravinsky.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "022924575426",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SHTK · Shostakovich"
+ },
+ {
   "id": "SBLS-001",
   "file": "SBLS-001",
   "shelf": "SBLS",
@@ -306335,6 +307402,234 @@ window.ALBUMS = [
   "shelfName": "STRS · Strauss"
  },
  {
+  "id": "STRS-084",
+  "file": "STRS-084",
+  "shelf": "STRS",
+  "section": "COMPOSER",
+  "title": "Till Eulenspiegels Lustige Streiche Op. 28 / Ein Heldenleben Op. 40",
+  "composers": [
+   "Richard Strauss"
+  ],
+  "performers": [
+   "Chicago Symphony Orchestra",
+   "Daniel Barenboim"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Erato",
+  "catalog": [
+   "2292-45621-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1991",
+  "year": 1991,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Till Eulenspiegels Lustige Streiche Op. 28",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Ein Heldenleben = Une Vie De Héros = A Hero's Life",
+      "tracks": [
+       [
+        2,
+        "Der Held = Le Heros = The Hero"
+       ],
+       [
+        3,
+        "Des Helden Widersacher = Les Adversaires Du Héros = The Hero's Adversaries"
+       ],
+       [
+        4,
+        "Des Helden Gefährtin = La Compagne Du Héros = The Hero's Helpmate"
+       ],
+       [
+        5,
+        "Des Helden Walstatt = Le Champ De Betaille Du Héros = The Hero's Battlefield"
+       ],
+       [
+        6,
+        "Des Helden Friedenswerke = Œuvres De Paix Du Héros = The Hero's Works Of Peace"
+       ],
+       [
+        7,
+        "Des Helden Weltflucht Und Vollendung = La Fuite Du Monde Et Parachèvements Du Héros = The Hero's Retreat From The World And Fulfillment"
+       ]
+      ],
+      "range": "2–7"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Chicago Symphony Orchestra",
+   "Daniel Barenboim"
+  ],
+  "tracktext": "Till Eulenspiegels Lustige Streiche Op. 28  Ein Heldenleben = Une Vie De Héros = A Hero's Life Der Held = Le Heros = The Hero Des Helden Widersacher = Les Adversaires Du Héros = The Hero's Adversaries Des Helden Gefährtin = La Compagne Du Héros = The Hero's Helpmate Des Helden Walstatt = Le Champ De Betaille Du Héros = The Hero's Battlefield Des Helden Friedenswerke = Œuvres De Paix Du Héros = The Hero's Works Of Peace Des Helden Weltflucht Und Vollendung = La Fuite Du Monde Et Parachèvements Du Héros = The Hero's Retreat From The World And Fulfillment",
+  "back": true,
+  "cover": true,
+  "ocr": "Till Eulenspiegels Lustige Streiche Op. 28 / Ein Heldenleben Op. 40, Chicago Symphony Orchestra, Daniel Barenboim, Erato 2292-45621-2, DDD, 1991 {P}",
+  "raw": "Till Eulenspiegels Lustige Streiche Op. 28 / Ein Heldenleben Op. 40, Chicago Symphony Orchestra, Daniel Barenboim, Erato 2292-45621-2, DDD, 1991 {P}",
+  "lines": [
+   1835
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/18492355"
+  ],
+  "country": "Europe",
+  "desc": "Strauss: Till Eulenspiegels Lustige Streiche Op. 28 / Ein Heldenleben Op. 40, Chicago Symphony Orchestra, Daniel Barenboim.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "022924562129",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "STRS · Strauss"
+ },
+ {
+  "id": "STRS-085",
+  "file": "STRS-085",
+  "shelf": "STRS",
+  "section": "COMPOSER",
+  "title": "Suite Der Burger Als Edelmann Op.60. Metamorphosen.",
+  "composers": [
+   "Richard Strauss"
+  ],
+  "performers": [
+   "English Chamber Orchestra",
+   "Jeffrey Tate"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Angel Records Digital",
+  "catalog": [
+   "CDC 7 47992 2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1987",
+  "year": 1987,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Suite,Der Burger Als Edelmann,Op.60 (Le Bourgeois Gentilhomme)",
+      "tracks": [
+       [
+        2,
+        "Metamorphosen. Studie Fur 23 Solostreicher"
+       ]
+      ],
+      "range": "2"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "English Chamber Orchestra",
+   "Jeffrey Tate"
+  ],
+  "tracktext": "Suite,Der Burger Als Edelmann,Op.60 (Le Bourgeois Gentilhomme) Metamorphosen. Studie Fur 23 Solostreicher",
+  "back": false,
+  "cover": true,
+  "ocr": "Suite Der Burger Als Edelmann Op.60. Metamorphosen., English Chamber Orchestra, Jeffrey Tate, Angel Records Digital CDC 7 47992 2, DDD, 1987 {P}",
+  "raw": "Suite Der Burger Als Edelmann Op.60. Metamorphosen., English Chamber Orchestra, Jeffrey Tate, Angel Records Digital CDC 7 47992 2, DDD, 1987 {P}",
+  "lines": [
+   1835
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/5884560"
+  ],
+  "country": "Europe",
+  "desc": "Strauss: Suite Der Burger Als Edelmann Op.60. Metamorphosen., English Chamber Orchestra, Jeffrey Tate.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "077774799225",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "STRS · Strauss"
+ },
+ {
+  "id": "STRS-086",
+  "file": "STRS-086",
+  "shelf": "STRS",
+  "section": "COMPOSER",
+  "title": "Macbeth, Op.23; Aus Italian, Op.16",
+  "composers": [
+   "Richard Strauss"
+  ],
+  "performers": [
+   "Norman Del Mar"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "ASV",
+  "catalog": [
+   "CD DCA 750"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1991",
+  "year": 1991,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [],
+  "credits": [
+   "Norman Del Mar"
+  ],
+  "tracktext": "",
+  "back": false,
+  "cover": false,
+  "ocr": "Macbeth, Op.23; Aus Italian, Op.16, Norman Del Mar, ASV CD DCA 750, 1991 {P}",
+  "raw": "Macbeth, Op.23; Aus Italian, Op.16, Norman Del Mar, ASV CD DCA 750, 1991 {P}",
+  "lines": [
+   1835
+  ],
+  "discogs": [],
+  "country": "",
+  "desc": "Strauss: Macbeth, Op.23; Aus Italian, Op.16, Norman Del Mar.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "5011975075028",
+  "added": {
+   "on": "2026-12-28",
+   "from": "typed in",
+   "n": 1
+  },
+  "shelfName": "STRS · Strauss"
+ },
+ {
   "id": "STRV-001",
   "file": "STRV-001",
   "shelf": "STRV",
@@ -310243,6 +311538,325 @@ window.ALBUMS = [
   "match": "catno"
  },
  {
+  "id": "STRV-017",
+  "file": "STRV-017",
+  "shelf": "STRV",
+  "section": "COMPOSER",
+  "title": "Le Sacre Du Printemps",
+  "composers": [
+   "Igor Stravinsky"
+  ],
+  "performers": [
+   "The Cleveland Orchestra",
+   "Lorin Maazel"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Telarc",
+  "catalog": [
+   "CD-80054"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2005",
+  "year": 2005,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Part One: L'Adoration De La Terre",
+      "tracks": [
+       [
+        1,
+        "Introduction"
+       ],
+       [
+        2,
+        "Danses Des Adolescentes"
+       ],
+       [
+        3,
+        "Jeu De Rapt"
+       ],
+       [
+        4,
+        "Rondes Printainières"
+       ],
+       [
+        5,
+        "Jeux Des Cités Rivales"
+       ],
+       [
+        6,
+        "Cortèges Du Sage"
+       ],
+       [
+        7,
+        "L'Adoration De La Terre"
+       ],
+       [
+        8,
+        "Danses De La Terre"
+       ]
+      ],
+      "range": "1–8"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Part Two: Le Sacrifice",
+      "tracks": [
+       [
+        1,
+        "Introduction"
+       ],
+       [
+        2,
+        "Cercles Mysterieux Des Adolescentes"
+       ],
+       [
+        3,
+        "Glorification De L'élue"
+       ],
+       [
+        4,
+        "Evocation Des Ancêtres"
+       ],
+       [
+        5,
+        "Action Rituelle Des Ancêtres"
+       ],
+       [
+        6,
+        "Danse Sacrale. L'élue"
+       ]
+      ],
+      "range": "1–6"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "The Cleveland Orchestra",
+   "Lorin Maazel"
+  ],
+  "tracktext": "Part One: L'Adoration De La Terre Introduction Danses Des Adolescentes Jeu De Rapt Rondes Printainières Jeux Des Cités Rivales Cortèges Du Sage L'Adoration De La Terre Danses De La Terre Part Two: Le Sacrifice Introduction Cercles Mysterieux Des Adolescentes Glorification De L'élue Evocation Des Ancêtres Action Rituelle Des Ancêtres Danse Sacrale. L'élue",
+  "back": true,
+  "cover": true,
+  "ocr": "Le Sacre Du Printemps, The Cleveland Orchestra, Lorin Maazel, Telarc CD-80054, 2005 {P}",
+  "raw": "Le Sacre Du Printemps, The Cleveland Orchestra, Lorin Maazel, Telarc CD-80054, 2005 {P}",
+  "lines": [
+   1857
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/7828285"
+  ],
+  "country": "",
+  "desc": "Stravinsky: Le Sacre Du Printemps, The Cleveland Orchestra, Lorin Maazel.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "089408005428",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "STRV · Stravinsky"
+ },
+ {
+  "id": "STRV-018",
+  "file": "STRV-018",
+  "shelf": "STRV",
+  "section": "COMPOSER",
+  "title": "The Firebird (Complete Original 1910 Version). The Song Of The Nightingale",
+  "composers": [
+   "Igor Stravinsky"
+  ],
+  "performers": [
+   "New York Philharmonic",
+   "Pierre Boulez"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Ballet",
+  "label": "CBS Masterworks",
+  "catalog": [
+   "MK 42396"
+  ],
+  "discs": 1,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1987",
+  "year": 1987,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Le Chant De Rossignol • The Song Of The Nightingale • Das Lied Der  Nachtigal",
+      "tracks": [
+       [
+        1,
+        "Introduction"
+       ],
+       [
+        2,
+        "Marche Chinoise"
+       ],
+       [
+        3,
+        "Chant Du Rossignol"
+       ],
+       [
+        4,
+        "Jeu Du Rossignol Mécanique"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "L'Oiseau De Feu • The Firebird • Der Feuervogel",
+      "tracks": [
+       [
+        5,
+        "Introduction"
+       ],
+       [
+        6,
+        "Le Jardin Enchanté De Kastchei"
+       ],
+       [
+        7,
+        "Apparition De L'Oiseau De Feu, Poursuivu Par Ivan Tsarévitch"
+       ],
+       [
+        8,
+        "Danse De L'Oiseau De Feu"
+       ],
+       [
+        9,
+        "Capture De L'Oiseau De Feu Par Ivan Tsarévitch"
+       ],
+       [
+        10,
+        "Supplications De L'Oiseau De Feu"
+       ],
+       [
+        11,
+        "Apparition Des Treize Princesses Enchantées"
+       ],
+       [
+        12,
+        "Jeu Des Princesses Avec Les Pommes D'Or (Scherzo)"
+       ],
+       [
+        13,
+        "Brusque Apparition D'Ivan Tsarévitch"
+       ],
+       [
+        14,
+        "Corovod (Ronde) Des Princesses"
+       ],
+       [
+        15,
+        "Lever Du Jour"
+       ],
+       [
+        16,
+        "Carillon Féerique, Apparition Des Monstres - Gardiens De Kastchei Et Capture De Ivan Tsarévitch"
+       ],
+       [
+        17,
+        "Arrivée De Kastchei L'Immortel"
+       ],
+       [
+        18,
+        "Dialogue De Kastchei Avec Ivan Tsarévitch"
+       ],
+       [
+        19,
+        "Intercession Des Princesses"
+       ],
+       [
+        20,
+        "Apparition De L'Oiseau De Feu"
+       ],
+       [
+        21,
+        "Danse De La Suite De Kastchei Enchanté Par L'Oiseau De Feu"
+       ],
+       [
+        22,
+        "Danse Infernale De Tous Les Sujets De Kastchei"
+       ],
+       [
+        23,
+        "Berceuse (L'Oiseau De Feu)"
+       ],
+       [
+        24,
+        "Réveil De Kastchei"
+       ],
+       [
+        25,
+        "Mort De Kastchei - Profondes Ténèbres"
+       ],
+       [
+        26,
+        "Disparition Du Palais Et Des Sortilèges De Kastchei, Animation Des Chevaliers, Pétrifés, Allégresse Génerale"
+       ]
+      ],
+      "range": "5–26"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "New York Philharmonic",
+   "Pierre Boulez"
+  ],
+  "tracktext": "Le Chant De Rossignol • The Song Of The Nightingale • Das Lied Der  Nachtigal Introduction Marche Chinoise Chant Du Rossignol Jeu Du Rossignol Mécanique L'Oiseau De Feu • The Firebird • Der Feuervogel Introduction Le Jardin Enchanté De Kastchei Apparition De L'Oiseau De Feu, Poursuivu Par Ivan Tsarévitch Danse De L'Oiseau De Feu Capture De L'Oiseau De Feu Par Ivan Tsarévitch Supplications De L'Oiseau De Feu Apparition Des Treize Princesses Enchantées Jeu Des Princesses Avec Les Pommes D'Or (Scherzo) Brusque Apparition D'Ivan Tsarévitch Corovod (Ronde) Des Princesses Lever Du Jour Carillon Féerique, Apparition Des Monstres - Gardiens De Kastchei Et Capture De Ivan Tsarévitch Arrivée De Kastchei L'Immortel Dialogue De Kastchei Avec Ivan Tsarévitch Intercession Des Princesses Apparition De L'Oiseau De Feu Danse De La Suite De Kastchei Enchanté Par L'Oiseau De Feu Danse Infernale De Tous Les Sujets De Kastchei Berceuse (L'Oiseau De Feu) Réveil De Kastchei Mort De Kastchei - Profondes Ténèbres Disparition Du Palais Et Des Sortilèges De Kastchei, Animation Des Chevaliers, Pétrifés, Allégresse Génerale",
+  "back": true,
+  "cover": true,
+  "ocr": "The Firebird (Complete Original 1910 Version). The Song Of The Nightingale, New York Philharmonic, Pierre Boulez, CBS Masterworks MK 42396, ADD, 1987 {P}",
+  "raw": "The Firebird (Complete Original 1910 Version). The Song Of The Nightingale, New York Philharmonic, Pierre Boulez, CBS Masterworks MK 42396, ADD, 1987 {P}",
+  "lines": [
+   1857
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/6015882"
+  ],
+  "country": "US",
+  "desc": "Stravinsky: The Firebird (Complete Original 1910 Version). The Song Of The Nightingale, New York Philharmonic, Pierre Boulez.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "074644239621",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "STRV · Stravinsky"
+ },
+ {
   "id": "SVDN-001",
   "file": "SVDN-001",
   "shelf": "SVDN",
@@ -310353,6 +311967,194 @@ window.ALBUMS = [
   "shelfName": "SVDN · Svendsen",
   "match": "catno",
   "barcode": "724358506822"
+ },
+ {
+  "id": "SZMN-001",
+  "file": "SZMN-001",
+  "shelf": "SZMN",
+  "section": "COMPOSER",
+  "title": "The Complete Mazurkas",
+  "composers": [
+   "Karol Szymanowski"
+  ],
+  "performers": [
+   "Marc-André Hamelin"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "Hyperion",
+  "catalog": [
+   "CDA67399"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2003",
+  "year": 2003,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Twenty Mazurkas Op 50",
+      "tracks": [
+       [
+        1,
+        "Sostenuto - Molto Rubato"
+       ],
+       [
+        2,
+        "Allegramente - Poco Vivace"
+       ],
+       [
+        3,
+        "Moderato"
+       ],
+       [
+        4,
+        "Allegramente, Risoluto"
+       ],
+       [
+        5,
+        "Moderato"
+       ],
+       [
+        6,
+        "Vivace"
+       ],
+       [
+        7,
+        "Poco Vivace"
+       ],
+       [
+        8,
+        "Moderato"
+       ],
+       [
+        9,
+        "Tempo Moderato"
+       ],
+       [
+        10,
+        "Allegramente - Vivace - Con Brio"
+       ],
+       [
+        11,
+        "Allegretto"
+       ],
+       [
+        12,
+        "Allegro Moderato"
+       ],
+       [
+        13,
+        "Moderato"
+       ],
+       [
+        14,
+        "Animato"
+       ],
+       [
+        15,
+        "Allegretto Dolce"
+       ],
+       [
+        16,
+        "Allegramente - Vigoroso"
+       ],
+       [
+        17,
+        "Moderato"
+       ],
+       [
+        18,
+        "Vivace - Agitato"
+       ],
+       [
+        19,
+        "Poco Vivace - Animato E Grazioso"
+       ],
+       [
+        20,
+        "Allegramente - Con Brio"
+       ]
+      ],
+      "range": "1–20"
+     },
+     {
+      "title": "Valse Romantique",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Four Polish Dances",
+      "tracks": [
+       [
+        22,
+        "Mazurek"
+       ],
+       [
+        23,
+        "Krakowiak"
+       ],
+       [
+        24,
+        "Oberek"
+       ],
+       [
+        25,
+        "Polonaise"
+       ]
+      ],
+      "range": "22–25"
+     },
+     {
+      "title": "Two Mazurkas Op 62",
+      "tracks": [
+       [
+        26,
+        "Allegretto Grazioso"
+       ],
+       [
+        27,
+        "Moderato"
+       ]
+      ],
+      "range": "26–27"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Marc-André Hamelin"
+  ],
+  "tracktext": "Twenty Mazurkas Op 50 Sostenuto - Molto Rubato Allegramente - Poco Vivace Moderato Allegramente, Risoluto Moderato Vivace Poco Vivace Moderato Tempo Moderato Allegramente - Vivace - Con Brio Allegretto Allegro Moderato Moderato Animato Allegretto Dolce Allegramente - Vigoroso Moderato Vivace - Agitato Poco Vivace - Animato E Grazioso Allegramente - Con Brio Valse Romantique  Four Polish Dances Mazurek Krakowiak Oberek Polonaise Two Mazurkas Op 62 Allegretto Grazioso Moderato",
+  "back": true,
+  "cover": true,
+  "ocr": "The Complete Mazurkas, Marc-André Hamelin, Hyperion CDA67399, 2003 {P}",
+  "raw": "The Complete Mazurkas, Marc-André Hamelin, Hyperion CDA67399, 2003 {P}",
+  "lines": [
+   1859
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/8475080"
+  ],
+  "country": "UK",
+  "desc": "Szymanowski: The Complete Mazurkas, Marc-André Hamelin.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "034571173993",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 2
+  },
+  "shelfName": "SZMN · Szymanowski"
  },
  {
   "id": "TNYV-001",
@@ -320473,6 +322275,165 @@ window.ALBUMS = [
   "rip": "none",
   "match": "barcode",
   "barcode": "028943609722",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "VRDI · Verdi"
+ },
+ {
+  "id": "VRDI-012",
+  "file": "VRDI-012",
+  "shelf": "VRDI",
+  "section": "COMPOSER",
+  "title": "Requiem",
+  "composers": [
+   "Giuseppe Verdi"
+  ],
+  "performers": [
+   "Renée Fleming",
+   "Olga Borodina",
+   "Andrea Bocelli",
+   "Ildebrando D'Arcangelo",
+   "Kirov Orchestra",
+   "Kirov Chorus",
+   "Valery Gergiev"
+  ],
+  "instruments": [
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Sacred choral",
+  "label": "Philips",
+  "catalog": [
+   "468 079-2"
+  ],
+  "discs": 2,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2001",
+  "year": 2001,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Requiem Mass, For Soloists, Chorus & Orchestra (Manzoni Requiem)",
+      "tracks": [
+       [
+        1,
+        "Requiem"
+       ]
+      ],
+      "range": "1"
+     },
+     {
+      "title": "Dies Irae",
+      "tracks": [
+       [
+        2,
+        "Dies Irae"
+       ],
+       [
+        3,
+        "Tuba Mirum"
+       ],
+       [
+        4,
+        "Liber Scriptus"
+       ],
+       [
+        5,
+        "Quid Sum Miser"
+       ],
+       [
+        6,
+        "Rex Tremendae"
+       ],
+       [
+        7,
+        "Recordare"
+       ],
+       [
+        8,
+        "Ingemisco"
+       ],
+       [
+        9,
+        "Confutatis"
+       ],
+       [
+        10,
+        "Lacrimosa"
+       ]
+      ],
+      "range": "2–10"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Dies Irae",
+      "tracks": [
+       [
+        1,
+        "Offertorium"
+       ],
+       [
+        2,
+        "Sanctus"
+       ],
+       [
+        3,
+        "Agnus Dei"
+       ],
+       [
+        4,
+        "Lux Aeterna"
+       ],
+       [
+        5,
+        "Libera Me"
+       ]
+      ],
+      "range": "1–5"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Renée Fleming",
+   "Olga Borodina",
+   "Andrea Bocelli",
+   "Ildebrando D'Arcangelo",
+   "Kirov Orchestra",
+   "Kirov Chorus",
+   "Valery Gergiev"
+  ],
+  "tracktext": "Requiem Mass, For Soloists, Chorus & Orchestra (Manzoni Requiem) Requiem Dies Irae Dies Irae Tuba Mirum Liber Scriptus Quid Sum Miser Rex Tremendae Recordare Ingemisco Confutatis Lacrimosa Dies Irae Offertorium Sanctus Agnus Dei Lux Aeterna Libera Me",
+  "back": false,
+  "cover": true,
+  "ocr": "Requiem, Renée Fleming, Olga Borodina, Andrea Bocelli, Ildebrando D'Arcangelo, Kirov Orchestra, Kirov Chorus, Valery Gergiev, Philips 468 079-2 (2), DDD, 2001 {P}",
+  "raw": "Requiem, Renée Fleming, Olga Borodina, Andrea Bocelli, Ildebrando D'Arcangelo, Kirov Orchestra, Kirov Chorus, Valery Gergiev, Philips 468 079-2 (2), DDD, 2001 {P}",
+  "lines": [
+   1939
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/1274103"
+  ],
+  "country": "Europe",
+  "desc": "Verdi: Requiem, Renée Fleming, Olga Borodina, Andrea Bocelli.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028946807927",
   "added": {
    "on": "2026-12-28",
    "from": "Discogs",
@@ -335340,6 +337301,115 @@ window.ALBUMS = [
   "shelfName": "WLMS · Williams",
   "match": "catno",
   "barcode": "095115990223"
+ },
+ {
+  "id": "WLMS-006",
+  "file": "WLMS-006",
+  "shelf": "WLMS",
+  "section": "COMPOSER",
+  "title": "Symphonies Nos. 5 & 6",
+  "composers": [
+   "Ralph Vaughan Williams"
+  ],
+  "performers": [
+   "Philharmonia Orchestra",
+   "Leonard Slatkin"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "RCA Victor Red Seal",
+  "catalog": [
+   "09026-60556-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1991",
+  "year": 1991,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No. 5 In D",
+      "tracks": [
+       [
+        1,
+        "Preludio: Moderato"
+       ],
+       [
+        2,
+        "Scherzo: Presto Misterioso"
+       ],
+       [
+        3,
+        "Romanza: Lento"
+       ],
+       [
+        4,
+        "Passacaglia: Moderato"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No. 6 In E Minor",
+      "tracks": [
+       [
+        5,
+        "Allegro"
+       ],
+       [
+        6,
+        "Moderato"
+       ],
+       [
+        7,
+        "Scherzo: Allegro Vivace"
+       ],
+       [
+        8,
+        "Epilogue: Moderato"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Philharmonia Orchestra",
+   "Leonard Slatkin"
+  ],
+  "tracktext": "Symphony No. 5 In D Preludio: Moderato Scherzo: Presto Misterioso Romanza: Lento Passacaglia: Moderato Symphony No. 6 In E Minor Allegro Moderato Scherzo: Allegro Vivace Epilogue: Moderato",
+  "back": false,
+  "cover": true,
+  "ocr": "Symphonies Nos. 5 & 6, Philharmonia Orchestra, Leonard Slatkin, RCA Victor Red Seal 09026-60556-2, DDD, 1991 {P}",
+  "raw": "Symphonies Nos. 5 & 6, Philharmonia Orchestra, Leonard Slatkin, RCA Victor Red Seal 09026-60556-2, DDD, 1991 {P}",
+  "lines": [
+   2025
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/10954217"
+  ],
+  "country": "US",
+  "desc": "Williams: Symphonies Nos. 5 & 6, Philharmonia Orchestra, Leonard Slatkin.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "090266055623",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "WLMS · Williams"
  },
  {
   "id": "ZLSK-001",
