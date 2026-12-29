@@ -160781,9 +160781,9 @@ window.ALBUMS = [
   "barcode": "095115921722"
  },
  {
-  "id": "PKFV-022",
-  "file": "PKFV-022",
-  "shelf": "PKFV",
+  "id": "HNDM-002",
+  "file": "HNDM-002",
+  "shelf": "HNDM",
   "section": "COMPOSER",
   "title": "Orchestral Works",
   "composers": [
@@ -161014,7 +161014,7 @@ window.ALBUMS = [
    "file": "475264-2",
    "back": false
   },
-  "shelfName": "PKFV · Prokofiev"
+  "shelfName": "HNDM · Hindemith"
  },
  {
   "id": "HLST-001",
@@ -333499,7 +333499,8 @@ window.ALBUMS = [
    "Ernst Kozub",
    "Annelies Burmeister",
    "BBC Symphony Chorus",
-   "New Philharmonia Orchestra"
+   "New Philharmonia Orchestra",
+   "Otto Klemperer"
   ],
   "instruments": [
    "Choir",
@@ -333753,13 +333754,14 @@ window.ALBUMS = [
    "Ernst Kozub",
    "Annelies Burmeister",
    "BBC Symphony Chorus",
-   "New Philharmonia Orchestra"
+   "New Philharmonia Orchestra",
+   "Otto Klemperer"
   ],
   "tracktext": "Ouvertüre  Erster Act Hojohe! Hojohe! Mite Gewitter Und Dturm Aus Fernem Meer Die Frist Ist Um Wie Oft In Meeres Tiefsten Schlund Dich Frage Ich... Nur Win Hoffnung Soll Mir Bleiben He! Holla! Steuermann Weit Komm' Ich Her Durch Sturm Und Bösen Wind Vershlagen Wie Wunderbar! Was Muss Ich Hören? Wohl, Fremding, Hab' Ich Eine Schöne Tochter? Wenn Aud Der Qualen Schreckewalten Südwind! Süudwind Mit Gewitter Und Strum Aus Fernem Meer Zweiter Akt Introduktion Summ Und Brumm Du Böses Kind, Wenn Du Nicht Spinnst O Macht Dem Dummen Lied Ein Ende Johoho! Bei Bösem Wind Und Strumes Wut Vor Anker Alle Sieben Jahr Zweiter Akt Ach! Wo Weit Sie Bleib, Sental! Mein Herz, Voll Treue Bis Zum Sterben Wie? Zweifest Du An Meinem Herzen? Fühlst Du Den Schmerz Auf Hohem Felsen Lag Ich Träumend Ach Möchtest Du, Bleicher Seemann Mein Kind, Du Siehst Mich Auf Der Schwelle Mögst Du, Mein Kind Doch Keines Spricht Wie Aus Der Ferne Längst Vergangner Zeiten Versank Ich Jetzt In Wunderbares Träumen Wirst Du Des Vaters Wahl Nicht Schelten Du Bist Ein Engel! Ein Heil'ger Balsam Meinen Wunden Verzeiht! Mein Volk Hält Draussen Sich Nicht Mehr Dritter Akt Zwischenspiel Mein! Seht Doch An! Juchhe! Juchhe! Johohoe! Johohoe! Was Muss Ich Hören! Willst Jenes Tags Du Nicht Dich Mehr Entsinnen Erfahre Das Geschick, Vor Dem Ich Dich Bewhr'! Zu Hilfe! Rettet, Rettet Sie!",
   "back": true,
   "cover": true,
-  "ocr": "Der Fliegende Holländer, Theo Adam, Anja Silja, Martti Talvela, Gerhard Unger, Ernst Kozub, Annelies Burmeister, BBC Symphony Chorus, New Philharmonia Orchestra, Warner Classics 0825646908066 (2), ADD, 2016 {P}",
-  "raw": "Der Fliegende Holländer, Theo Adam, Anja Silja, Martti Talvela, Gerhard Unger, Ernst Kozub, Annelies Burmeister, BBC Symphony Chorus, New Philharmonia Orchestra, Warner Classics 0825646908066 (2), ADD, 2016 {P}",
+  "ocr": "Der Fliegende Holländer, Theo Adam, Anja Silja, Martti Talvela, Gerhard Unger, Ernst Kozub, Annelies Burmeister, BBC Symphony Chorus, New Philharmonia Orchestra, Otto Klemperer, Warner Classics 0825646908066 (2), ADD, 2016 {P}",
+  "raw": "Der Fliegende Holländer, Theo Adam, Anja Silja, Martti Talvela, Gerhard Unger, Ernst Kozub, Annelies Burmeister, BBC Symphony Chorus, New Philharmonia Orchestra, Otto Klemperer, Warner Classics 0825646908066 (2), ADD, 2016 {P}",
   "lines": [
    1999
   ],

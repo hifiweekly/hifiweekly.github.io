@@ -1022,7 +1022,7 @@ Hindemith, Paul (1895 - 1963)
    * [BRTK-004] The Miraculous Mandarin, Hindemith: Nobilissima Visione, Varese, Arcana, Chicago Symphony Orchestra, Martinon, BMG 09026 63315 2
    * [PKFV-007] String Quartet No.2 In F, Hindemith: String Quartet No.3, Walton: String Quartet in A Minor, The Hollywood String Quartet, Slatkin, Shure, Robyn, Aller, Testament SBT 1052
    * [HNDM-001] Symphonia Serena, Symphony ‘Die Harmonie der Welt’, BBC Philharmonic, Tortelier, Chandos CHAN 9217, DDD, 1993 {R, M, P}
-   * [PKFV-022] Orchestral Works, San Francisco Symphony, Gewandhausorchester Leipzig, Herbert Blomstedt, Decca 475 264-2 (3), 2003 {P}
+   * [HNDM-002] Orchestral Works, San Francisco Symphony, Gewandhausorchester Leipzig, Herbert Blomstedt, Decca 475 264-2 (3), 2003 {P}
 Holst, Gustav (1864 - 1949)
    * [HLST-001] The Planets, Strauss: Also sprach Zarathustra, Boston Symphony Orchestra, Steinberg, Deutsche Grammophon 289 463 627-2
    * [HLST-002] The planets, Britten: The Young Person’s Guide to the Orchestra, Cincinnati Symphony Orchestra, Jarvi, Telarc CD-80743
@@ -2062,7 +2062,7 @@ Wagner, Richard (1813 - 1883)
       * [WGNR-025] Die Meistersinger von Nurnberg, Bailey, Weikl, Kollo, Bode, Dallapozza, Hamari, Moll, Wiener Staatsopernchor, Wiener Philharmoniker, Solti, Decca 417 497-2 [D|H|4] ADD/1975
       * [WGNR-026] Overture of Tristan und Isolde, Siegfrieds Trauermarsch, Einzug der Gotter in Valhal, Walkurenritt, Waldeben, Siegfieds Rheinfahrt, Tannhauser Act III prelude, Parsifal Act I prelude, Philharmonia Orchestra, Klemperer, 7243 5 66806 2 3 EMI Classics ADD 1960/1963
       * [WGNR-027] Tannhauser, Complete Recording, Greindl, Windgassen, Waechter, Stolze, Silja, Crass, Paskuda, Chor und Orchester der Bayreuther Festspiele, Sawallisch, Austromechana CLA 10156-2
-      * [WGNR-028] Der Fliegende Holländer, Theo Adam, Anja Silja, Martti Talvela, Gerhard Unger, Ernst Kozub, Annelies Burmeister, BBC Symphony Chorus, New Philharmonia Orchestra, Warner Classics 0825646908066 (2), ADD, 2016 {P}
+      * [WGNR-028] Der Fliegende Holländer, Theo Adam, Anja Silja, Martti Talvela, Gerhard Unger, Ernst Kozub, Annelies Burmeister, BBC Symphony Chorus, New Philharmonia Orchestra, Otto Klemperer, Warner Classics 0825646908066 (2), ADD, 2016 {P}
 Waldteufel, Emile (1837 - 1915)
       * [OFBH-003] Gaite Parisienne, Waldteufel: Waltzes, Monte Carlo Philharmonic Orchestra, Rosenthal, Boskovsky, EMI 7243 5 85066 2 4, ADD, 1976/77 {R}, 1989/2003 {M, P}
 Walton, William (1902 - 1983)
