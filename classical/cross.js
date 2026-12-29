@@ -1,5 +1,6 @@
 /* Cross-links between the classical mini-sites (data: cross_data.js, built by build_cross.js).
  * Cross.summary(q)  — fills #xsites in the sidebar: the other series, with match counts for the current search.
+ * Cross.owns(id)    — is this page's album in my own collection (for the "owned" search term)?
  * Cross.related(id) — HTML for the album popup: albums in the other series sharing a work (same composer + catalogue no.).
  */
 (() => {
@@ -10,8 +11,12 @@
   const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const norm = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim();
   const lastName = n => { const p = n.replace(/\s*\(.*\)$/, '').split(' '); return p[p.length - 1]; };
-  // "youtube" / "apple" / "amazon" / "spotify" mean "playable there" (tokens added by build_cross.js)
-  const SVC_TERM = { youtube: '⟨ytm⟩', ytm: '⟨ytm⟩', apple: '⟨apple⟩', amazon: '⟨amazon⟩', spotify: '⟨spotify⟩' };
+  // "youtube" / "apple" / "amazon" / "spotify" mean "playable there", "owned" / "my collection" mean "in my own collection" (tokens added by build_cross.js)
+  const SVC_TERM = { youtube: '⟨ytm⟩', ytm: '⟨ytm⟩', apple: '⟨apple⟩', amazon: '⟨amazon⟩', spotify: '⟨spotify⟩', owned: '⟨owned⟩', mycollection: '⟨owned⟩' };
+  const termsOf = q => { const n = norm(q).replace(/\b(?:in )?my (?:cd )?collection\b/g, 'owned'); return n ? n.split(/\s+/).map(t => SVC_TERM[t] || t) : []; };
+  // is this page's album in my own collection?
+  const ownedHere = (here && (C.owned || {})[here.dir]) || {};
+  const owns = id => !!here && (here.k === 'mine' || !!ownedHere[id]);
   const link = (s, hash) => `../${s.dir}/index.html${hash ? '#' + hash : ''}`;
   const thumb = (s, a) => `../${s.dir}/thumbs/${a[1]}_front.jpg`;
 
@@ -62,7 +67,7 @@
     lastQ = q || '';
     const el = document.getElementById('xsites');
     if (!el) return;
-    const terms = norm(lastQ) ? norm(lastQ).split(/\s+/).map(t => SVC_TERM[t] || t) : [];
+    const terms = termsOf(lastQ);
     if (terms.length) loadSearch();
     const ready = !!window.CROSS_S;
     const rows = others.map(s => {
@@ -83,5 +88,5 @@
     el.innerHTML = `<h6>${terms.length ? `“${esc(lastQ.trim())}” in other series` : 'Other series'}</h6>${rows}`;
   }
 
-  window.Cross = { summary, related };
+  window.Cross = { summary, related, owns };
 })();

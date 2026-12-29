@@ -490,11 +490,11 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 
   // Precompute a lowercase search blob per album.
   // Streaming availability is searchable: "youtube", "apple", "amazon" (or "spotify") match only albums
-  // playable there, via tokens that ordinary text can't contain. Keep in sync with ../cross.js and ../build_cross.js.
-  const SVC_TERM = { youtube: '⟨ytm⟩', ytm: '⟨ytm⟩', apple: '⟨apple⟩', amazon: '⟨amazon⟩', spotify: '⟨spotify⟩' };
+  // playable there, via tokens that ordinary text can't contain; "owned" or "my collection" match albums I own. Keep in sync with ../cross.js and ../build_cross.js.
+  const SVC_TERM = { youtube: '⟨ytm⟩', ytm: '⟨ytm⟩', apple: '⟨apple⟩', amazon: '⟨amazon⟩', spotify: '⟨spotify⟩', owned: '⟨owned⟩', mycollection: '⟨owned⟩' };
   const svcTokens = a => Object.keys((window.STREAMING || {})[a.id] || {}).filter(k => ['spotify', 'apple', 'ytm', 'amazon'].includes(k)).map(k => '⟨' + k + '⟩');
   for (const a of A) {
-    a._s = [a.id, (window.ROSETTES || {})[a.id] ? 'rosette penguin guide' : '', (window.GRAMMYS || {})[a.id] ? 'grammy award' : '', (window.GRAMOPHONES || {})[a.id] ? 'gramophone award' : '', (window.PENGUIN1000 || {})[a.id] ? 'penguin 1000 finest' : '', (window.DIAPASON || {})[a.id] ? 'diapason d\'or d\u2019or golden tuning fork' : '', (window.WPH175 || {})[a.id] ? 'wiener philharmoniker 175 175th anniversary edition vienna philharmonic' : '', a.title, a.composers, a.performers, a.instruments, a.label, a.genre, a.year, a.desc, a.catalog, a.tracktext, a.credits, a.ocr, svcTokens(a)]
+    a._s = [a.id, (window.ROSETTES || {})[a.id] ? 'rosette penguin guide' : '', (window.GRAMMYS || {})[a.id] ? 'grammy award' : '', (window.GRAMOPHONES || {})[a.id] ? 'gramophone award' : '', (window.PENGUIN1000 || {})[a.id] ? 'penguin 1000 finest' : '', (window.DIAPASON || {})[a.id] ? 'diapason d\'or d\u2019or golden tuning fork' : '', (window.WPH175 || {})[a.id] ? 'wiener philharmoniker 175 175th anniversary edition vienna philharmonic' : '', a.title, a.composers, a.performers, a.instruments, a.label, a.genre, a.year, a.desc, a.catalog, a.tracktext, a.credits, a.ocr, svcTokens(a), window.Cross && Cross.owns(a.id) ? '⟨owned⟩' : '']
       .flat().join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
   }
 
@@ -519,7 +519,7 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
   };
 
   function filtered() {
-    const q = state.q.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim();
+    const q = state.q.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').trim().replace(/\b(?:in )?my (?:cd )?collection\b/g, 'owned');
     const terms = q ? q.split(/\s+/).map(t => SVC_TERM[t] || t) : [];
     return A.filter(a => terms.every(t => a._s.includes(t)) &&
       (!state.f || keyFor[state.f.k](a).includes(state.f.v)));
