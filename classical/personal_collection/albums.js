@@ -43567,6 +43567,476 @@ window.ALBUMS = [
   "shelfName": "BACH · Bach"
  },
  {
+  "id": "BACH-124",
+  "file": "BACH-124",
+  "shelf": "BACH",
+  "section": "COMPOSER",
+  "title": "Brandenburg Concertos · Brandenburgische Konzerte · Concertos Brandebourgeois",
+  "composers": [
+   "J. S. Bach"
+  ],
+  "performers": [
+   "The Academy Of Ancient Music",
+   "Christopher Hogwood"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "label": "L'Oiseau-Lyre",
+  "catalog": [
+   "414 187-2"
+  ],
+  "discs": 2,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Concerto No. 1 In F Major - Fa Majeur - F-Dur BWV 1046a",
+      "tracks": [
+       [
+        1,
+        "I. [Allegro]"
+       ],
+       [
+        2,
+        "II. Adagio, Sempre Piano"
+       ],
+       [
+        3,
+        "III. Menuet - Trio A 2 Hautbois Et Basson - Menuet - Trio Pour Les Cors De Chasse - Menuet"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Concerto No. 2 In F Major - Fa Majeur - F-Dur BWV 1047",
+      "tracks": [
+       [
+        4,
+        "I. [Allegro]"
+       ],
+       [
+        5,
+        "II. Andante"
+       ],
+       [
+        6,
+        "III. Allegro Assai"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Concerto No. 3 In G Major - Sol Majeur - G-Dur BWV 1048",
+      "tracks": [
+       [
+        7,
+        "I. [Allegro]"
+       ],
+       [
+        8,
+        "II. Adagio"
+       ],
+       [
+        9,
+        "III. Allegro"
+       ]
+      ],
+      "range": "7–9"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Concerto No. 4 In G Major - Sol Majeur - G-Dur BWV 1049",
+      "tracks": [
+       [
+        1,
+        "I. Allegro"
+       ],
+       [
+        2,
+        "II. Andante"
+       ],
+       [
+        3,
+        "III. Presto"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Concerto No. 5 In D Major - Ré Majeur - D-Dur BWV 1050a",
+      "tracks": [
+       [
+        4,
+        "I. Allegro"
+       ],
+       [
+        5,
+        "II. Adagio"
+       ],
+       [
+        6,
+        "III. Allegro"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Concerto No. 6 In B Flat Major - Si Bémol Majeur - B-Dur BWV 1051",
+      "tracks": [
+       [
+        7,
+        "I. [Allegro]"
+       ],
+       [
+        8,
+        "II. Adagio Ma Non Tanto"
+       ],
+       [
+        9,
+        "III. Allegro"
+       ]
+      ],
+      "range": "7–9"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "The Academy Of Ancient Music",
+   "Christopher Hogwood"
+  ],
+  "tracktext": "Concerto No. 1 In F Major - Fa Majeur - F-Dur BWV 1046a I. [Allegro] II. Adagio, Sempre Piano III. Menuet - Trio A 2 Hautbois Et Basson - Menuet - Trio Pour Les Cors De Chasse - Menuet Concerto No. 2 In F Major - Fa Majeur - F-Dur BWV 1047 I. [Allegro] II. Andante III. Allegro Assai Concerto No. 3 In G Major - Sol Majeur - G-Dur BWV 1048 I. [Allegro] II. Adagio III. Allegro Concerto No. 4 In G Major - Sol Majeur - G-Dur BWV 1049 I. Allegro II. Andante III. Presto Concerto No. 5 In D Major - Ré Majeur - D-Dur BWV 1050a I. Allegro II. Adagio III. Allegro Concerto No. 6 In B Flat Major - Si Bémol Majeur - B-Dur BWV 1051 I. [Allegro] II. Adagio Ma Non Tanto III. Allegro",
+  "back": true,
+  "cover": true,
+  "ocr": "Brandenburg Concertos · Brandenburgische Konzerte · Concertos Brandebourgeois, The Academy Of Ancient Music, Christopher Hogwood, L'Oiseau-Lyre 414 187-2 (2), DDD",
+  "raw": "Brandenburg Concertos · Brandenburgische Konzerte · Concertos Brandebourgeois, The Academy Of Ancient Music, Christopher Hogwood, L'Oiseau-Lyre 414 187-2 (2), DDD",
+  "lines": [
+   306
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/1001411"
+  ],
+  "country": "Europe",
+  "desc": "Bach: Brandenburg Concertos · Brandenburgische Konzerte · Concertos Brandebourgeois, The Academy Of Ancient Music, Christopher Hogwood.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028941418722",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BACH · Bach"
+ },
+ {
+  "id": "BACH-125",
+  "file": "BACH-125",
+  "shelf": "BACH",
+  "section": "COMPOSER",
+  "title": "Orchestral Suites 3 & 4 / Concerto For 2 Harpsichords, BWV 1062",
+  "composers": [
+   "J. S. Bach"
+  ],
+  "performers": [
+   "The Academy Of Ancient Music",
+   "Christopher Hogwood"
+  ],
+  "instruments": [
+   "Harpsichord",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "label": "L'Oiseau-Lyre",
+  "catalog": [
+   "443 182-2",
+   "D103311"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [
+   "D103311 (BMG Direct)"
+  ],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Orchestral Suite No.3 In D Major, BWV 1068",
+      "tracks": [
+       [
+        1,
+        "I Ouverture"
+       ],
+       [
+        2,
+        "II Air"
+       ],
+       [
+        3,
+        "III Gavotte I Alternativement—Gavotte II"
+       ],
+       [
+        4,
+        "IV Bourée"
+       ],
+       [
+        5,
+        "V Gigue"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Orchestral Suite No.4 In D Major, BWV 1069",
+      "tracks": [
+       [
+        6,
+        "I Ouverture"
+       ],
+       [
+        7,
+        "II Bourée Alternativement—Bourée II"
+       ],
+       [
+        8,
+        "III Gavotte"
+       ],
+       [
+        9,
+        "IV Menuet I Alternativement—Menuet II"
+       ],
+       [
+        10,
+        "V Réjouissance"
+       ]
+      ],
+      "range": "6–10"
+     },
+     {
+      "title": "Concerto For Two Harpsichords In C Minor, BWV 1062",
+      "tracks": [
+       [
+        11,
+        "I Allegro"
+       ],
+       [
+        12,
+        "II Andante"
+       ],
+       [
+        13,
+        "III Allegro Assai"
+       ]
+      ],
+      "range": "11–13"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "The Academy Of Ancient Music",
+   "Christopher Hogwood"
+  ],
+  "tracktext": "Orchestral Suite No.3 In D Major, BWV 1068 I Ouverture II Air III Gavotte I Alternativement—Gavotte II IV Bourée V Gigue Orchestral Suite No.4 In D Major, BWV 1069 I Ouverture II Bourée Alternativement—Bourée II III Gavotte IV Menuet I Alternativement—Menuet II V Réjouissance Concerto For Two Harpsichords In C Minor, BWV 1062 I Allegro II Andante III Allegro Assai",
+  "back": true,
+  "cover": true,
+  "ocr": "Orchestral Suites 3 & 4 / Concerto For 2 Harpsichords, BWV 1062, The Academy Of Ancient Music, Christopher Hogwood, L'Oiseau-Lyre 443 182-2, D103311 (BMG Direct)",
+  "raw": "Orchestral Suites 3 & 4 / Concerto For 2 Harpsichords, BWV 1062, The Academy Of Ancient Music, Christopher Hogwood, L'Oiseau-Lyre 443 182-2, D103311 (BMG Direct)",
+  "lines": [
+   306
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/6970039"
+  ],
+  "country": "US",
+  "desc": "Bach: Orchestral Suites 3 & 4 / Concerto For 2 Harpsichords, BWV 1062, The Academy Of Ancient Music, Christopher Hogwood.",
+  "rip": "none",
+  "match": "catno",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BACH · Bach"
+ },
+ {
+  "id": "BACH-126",
+  "file": "BACH-126",
+  "shelf": "BACH",
+  "section": "COMPOSER",
+  "title": "Orchestral Suites 1 & 2 / Concerto For 2 Harpsichords, BWV 1060",
+  "composers": [
+   "J. S. Bach"
+  ],
+  "performers": [
+   "The Academy Of Ancient Music",
+   "Christopher Hogwood"
+  ],
+  "instruments": [
+   "Harpsichord",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "label": "L'Oiseau-Lyre",
+  "catalog": [
+   "443 181-2",
+   "D103224"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1994",
+  "year": 1994,
+  "yearInferred": false,
+  "original": "",
+  "extra": [
+   "D103224 (BMG Direct)"
+  ],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Orchestral Suite No.1 In C Major, BWV 1066 ",
+      "tracks": [
+       [
+        1,
+        "I Ouverture"
+       ],
+       [
+        2,
+        "II Courante"
+       ],
+       [
+        3,
+        "III Gavotte I Alternativement—Gavotte II"
+       ],
+       [
+        4,
+        "IV Forlane"
+       ],
+       [
+        5,
+        "V Menuet I Alternativement—Menuet II"
+       ],
+       [
+        6,
+        "VI Bourrée I Alternativement—Bourrée II"
+       ],
+       [
+        7,
+        "VII Passepied I Alternativement—Passepied II"
+       ]
+      ],
+      "range": "1–7"
+     },
+     {
+      "title": "Orchestral Suite No.2 In B Minor, BWV 1067 ",
+      "tracks": [
+       [
+        8,
+        "I Ouverture"
+       ],
+       [
+        9,
+        "II Rondeau"
+       ],
+       [
+        10,
+        "III Sarabande"
+       ],
+       [
+        11,
+        "IV Bourrée I Alternativement—Bourrée II"
+       ],
+       [
+        12,
+        "V Polonaise: Lentement—Double"
+       ],
+       [
+        13,
+        "VI Menuet"
+       ],
+       [
+        14,
+        "VII Badinerie"
+       ]
+      ],
+      "range": "8–14"
+     },
+     {
+      "title": "Concerto For Two Harpsichords In C Minor, BWV 1060",
+      "tracks": [
+       [
+        15,
+        "I Allegro"
+       ],
+       [
+        16,
+        "II Adagio"
+       ],
+       [
+        17,
+        "III Allegro"
+       ]
+      ],
+      "range": "15–17"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "The Academy Of Ancient Music",
+   "Christopher Hogwood"
+  ],
+  "tracktext": "Orchestral Suite No.1 In C Major, BWV 1066  I Ouverture II Courante III Gavotte I Alternativement—Gavotte II IV Forlane V Menuet I Alternativement—Menuet II VI Bourrée I Alternativement—Bourrée II VII Passepied I Alternativement—Passepied II Orchestral Suite No.2 In B Minor, BWV 1067  I Ouverture II Rondeau III Sarabande IV Bourrée I Alternativement—Bourrée II V Polonaise: Lentement—Double VI Menuet VII Badinerie Concerto For Two Harpsichords In C Minor, BWV 1060 I Allegro II Adagio III Allegro",
+  "back": true,
+  "cover": true,
+  "ocr": "Orchestral Suites 1 & 2 / Concerto For 2 Harpsichords, BWV 1060, The Academy Of Ancient Music, Christopher Hogwood, L'Oiseau-Lyre 443 181-2, DDD, 1994 {P}, D103224 (BMG Direct)",
+  "raw": "Orchestral Suites 1 & 2 / Concerto For 2 Harpsichords, BWV 1060, The Academy Of Ancient Music, Christopher Hogwood, L'Oiseau-Lyre 443 181-2, DDD, 1994 {P}, D103224 (BMG Direct)",
+  "lines": [
+   306
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/6971790"
+  ],
+  "country": "US",
+  "desc": "Bach: Orchestral Suites 1 & 2 / Concerto For 2 Harpsichords, BWV 1060, The Academy Of Ancient Music, Christopher Hogwood.",
+  "rip": "none",
+  "match": "catno",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BACH · Bach"
+ },
+ {
   "id": "BNTK-001",
   "file": "BNTK-001",
   "shelf": "BNTK",
@@ -75231,6 +75701,106 @@ window.ALBUMS = [
   "shelfName": "BTVN · Beethoven"
  },
  {
+  "id": "BTVN-144",
+  "file": "BTVN-144",
+  "shelf": "BTVN",
+  "section": "COMPOSER",
+  "title": "The 9th Symphony",
+  "composers": [
+   "Ludwig van Beethoven"
+  ],
+  "performers": [
+   "Hans Sotin",
+   "Reinhild Runkel",
+   "Jessye Norman",
+   "Robert Schunk",
+   "Chicago Symphony Chorus",
+   "Chicago Symphony Orchestra",
+   "Georg Solti"
+  ],
+  "instruments": [
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "London Records",
+  "catalog": [
+   "448 617-2",
+   "D103847"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1995",
+  "year": 1995,
+  "yearInferred": false,
+  "original": "",
+  "extra": [
+   "D103847 (BMG Direct)"
+  ],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "The 9th Symphony In D Minor, Op.125",
+      "tracks": [
+       [
+        1,
+        "Allegro Ma Non Troppo, Un Poco Maestoso"
+       ],
+       [
+        2,
+        "Molto Vivace"
+       ],
+       [
+        3,
+        "Adagio Molto E Cantabile"
+       ],
+       [
+        4,
+        "Presto - Allegro Assai - Andante Maestoso - Allegro Energico, Sempre Ben Marcato"
+       ]
+      ],
+      "range": "1–4"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Hans Sotin",
+   "Reinhild Runkel",
+   "Jessye Norman",
+   "Robert Schunk",
+   "Chicago Symphony Chorus",
+   "Chicago Symphony Orchestra",
+   "Georg Solti"
+  ],
+  "tracktext": "The 9th Symphony In D Minor, Op.125 Allegro Ma Non Troppo, Un Poco Maestoso Molto Vivace Adagio Molto E Cantabile Presto - Allegro Assai - Andante Maestoso - Allegro Energico, Sempre Ben Marcato",
+  "back": true,
+  "cover": true,
+  "ocr": "The 9th Symphony, Hans Sotin, Reinhild Runkel, Jessye Norman, Robert Schunk, Chicago Symphony Chorus, Chicago Symphony Orchestra, Georg Solti, London Records 448 617-2, DDD, 1995 {P}, D103847 (BMG Direct)",
+  "raw": "The 9th Symphony, Hans Sotin, Reinhild Runkel, Jessye Norman, Robert Schunk, Chicago Symphony Chorus, Chicago Symphony Orchestra, Georg Solti, London Records 448 617-2, DDD, 1995 {P}, D103847 (BMG Direct)",
+  "lines": [
+   484
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/13824291"
+  ],
+  "country": "US",
+  "desc": "Beethoven: The 9th Symphony, Hans Sotin, Reinhild Runkel, Jessye Norman.",
+  "rip": "none",
+  "match": "catno",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BTVN · Beethoven"
+ },
+ {
   "id": "BERG-001",
   "file": "BERG-001",
   "shelf": "BERG",
@@ -102230,6 +102800,178 @@ window.ALBUMS = [
   "shelfName": "BRKN · Bruckner"
  },
  {
+  "id": "BRKN-028",
+  "file": "BRKN-028",
+  "shelf": "BRKN",
+  "section": "COMPOSER",
+  "title": "Symphony No. 9",
+  "composers": [
+   "Anton Bruckner"
+  ],
+  "performers": [
+   "Berliner Philharmoniker",
+   "Daniel Barenboim"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Teldec",
+  "catalog": [
+   "9031-72140-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1991",
+  "year": 1991,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No. 9 In D Minor \"Dem Lieben Gott\"",
+      "tracks": [
+       [
+        1,
+        "Feierlich, Misterioso"
+       ],
+       [
+        2,
+        "Scherzo: Bewegt, Lebhaft - Trio: Schnell"
+       ],
+       [
+        3,
+        "Adagio: Langsam, Feierlich"
+       ]
+      ],
+      "range": "1–3"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Berliner Philharmoniker",
+   "Daniel Barenboim"
+  ],
+  "tracktext": "Symphony No. 9 In D Minor \"Dem Lieben Gott\" Feierlich, Misterioso Scherzo: Bewegt, Lebhaft - Trio: Schnell Adagio: Langsam, Feierlich",
+  "back": false,
+  "cover": true,
+  "ocr": "Symphony No. 9, Berliner Philharmoniker, Daniel Barenboim, Teldec 9031-72140-2, DDD, 1991 {P}",
+  "raw": "Symphony No. 9, Berliner Philharmoniker, Daniel Barenboim, Teldec 9031-72140-2, DDD, 1991 {P}",
+  "lines": [
+   668
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/11563809"
+  ],
+  "country": "Europe",
+  "desc": "Bruckner: Symphony No. 9, Berliner Philharmoniker, Daniel Barenboim.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "090317214023",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BRKN · Bruckner"
+ },
+ {
+  "id": "BRKN-029",
+  "file": "BRKN-029",
+  "shelf": "BRKN",
+  "section": "COMPOSER",
+  "title": "Symphony No.7",
+  "composers": [
+   "Anton Bruckner"
+  ],
+  "performers": [
+   "Berliner Philharmoniker",
+   "Daniel Barenboim"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Teldec",
+  "catalog": [
+   "9031-77118-2",
+   "D174154"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1993",
+  "year": 1993,
+  "yearInferred": false,
+  "original": "",
+  "extra": [
+   "D174154 (BMG Direct)"
+  ],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No. 7 In E Major",
+      "tracks": [
+       [
+        1,
+        "Allegro Moderato"
+       ],
+       [
+        2,
+        "Adagio: Sehr Feierlich Und Sehr Langsam"
+       ],
+       [
+        3,
+        "Scherzo: Sehr Schnell"
+       ],
+       [
+        4,
+        "Finale: Bewegt, Doch Nicht Schnell"
+       ]
+      ],
+      "range": "1–4"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Berliner Philharmoniker",
+   "Daniel Barenboim"
+  ],
+  "tracktext": "Symphony No. 7 In E Major Allegro Moderato Adagio: Sehr Feierlich Und Sehr Langsam Scherzo: Sehr Schnell Finale: Bewegt, Doch Nicht Schnell",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphony No.7, Berliner Philharmoniker, Daniel Barenboim, Teldec 9031-77118-2, 1993 {P}, D174154 (BMG Direct)",
+  "raw": "Symphony No.7, Berliner Philharmoniker, Daniel Barenboim, Teldec 9031-77118-2, 1993 {P}, D174154 (BMG Direct)",
+  "lines": [
+   668
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/23260139"
+  ],
+  "country": "US",
+  "desc": "Bruckner: Symphony No.7, Berliner Philharmoniker, Daniel Barenboim.",
+  "rip": "none",
+  "match": "catno",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BRKN · Bruckner"
+ },
+ {
   "id": "BYRD-001",
   "file": "BYRD-001",
   "shelf": "BYRD",
@@ -128605,6 +129347,59 @@ window.ALBUMS = [
   "added": {
    "on": "2026-12-28",
    "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "DVRK · Dvořák"
+ },
+ {
+  "id": "DVRK-021",
+  "file": "DVRK-021",
+  "shelf": "DVRK",
+  "section": "COMPOSER",
+  "title": "Symphony No. 9",
+  "composers": [
+   "Antonín Dvořák"
+  ],
+  "performers": [
+   "Eliahu Inbal"
+  ],
+  "instruments": [],
+  "genre": "Symphony",
+  "label": "Teldec",
+  "catalog": [
+   "2292-46468-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1990",
+  "year": 1990,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [],
+  "credits": [
+   "Eliahu Inbal"
+  ],
+  "tracktext": "",
+  "back": false,
+  "cover": false,
+  "ocr": "Symphony No. 9, Eliahu Inbal, Teldec 2292-46468-2, 1990 {P}",
+  "raw": "Symphony No. 9, Eliahu Inbal, Teldec 2292-46468-2, 1990 {P}",
+  "lines": [
+   820
+  ],
+  "discogs": [],
+  "country": "",
+  "desc": "Dvořák: Symphony No. 9, Eliahu Inbal.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "022924646829",
+  "added": {
+   "on": "2026-12-28",
+   "from": "typed in",
    "n": 1
   },
   "shelfName": "DVRK · Dvořák"
@@ -269002,6 +269797,150 @@ window.ALBUMS = [
    "id": "443 850-2",
    "file": "443850-2",
    "back": true
+  },
+  "shelfName": "RSSN · Rossini"
+ },
+ {
+  "id": "RSSN-012",
+  "file": "RSSN-012",
+  "shelf": "RSSN",
+  "section": "COMPOSER",
+  "title": "La Boutique Fantasque / Les Sylphides",
+  "composers": [
+   "Gioachino Rossini",
+   "Frédéric Chopin"
+  ],
+  "performers": [
+   "National Philharmonic Orchestra",
+   "Richard Bonynge"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "London Records",
+  "catalog": [
+   "430 723-2",
+   "D105677"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1991",
+  "year": 1991,
+  "yearInferred": false,
+  "original": "",
+  "extra": [
+   "D105677 (BMG Direct)"
+  ],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "La Boutique Fantasque",
+      "tracks": [
+       [
+        1,
+        "Overture"
+       ],
+       [
+        2,
+        "Tarantella"
+       ],
+       [
+        3,
+        "Mazurka"
+       ],
+       [
+        4,
+        "Cossack Danse"
+       ],
+       [
+        5,
+        "Can-Can"
+       ],
+       [
+        6,
+        "Valse Lente"
+       ],
+       [
+        7,
+        "Nocturne"
+       ],
+       [
+        8,
+        "Galop"
+       ]
+      ],
+      "range": "1–8"
+     },
+     {
+      "title": "Les Sylphides",
+      "tracks": [
+       [
+        9,
+        "I. Prelude"
+       ],
+       [
+        10,
+        "II. Nocturne"
+       ],
+       [
+        11,
+        "III. Valse"
+       ],
+       [
+        12,
+        "IV. Mazurka"
+       ],
+       [
+        13,
+        "V. Mazurka"
+       ],
+       [
+        14,
+        "VI. Prelude"
+       ],
+       [
+        15,
+        "VII. Valse"
+       ],
+       [
+        16,
+        "VIII. Valse"
+       ]
+      ],
+      "range": "9–16"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "National Philharmonic Orchestra",
+   "Richard Bonynge"
+  ],
+  "tracktext": "La Boutique Fantasque Overture Tarantella Mazurka Cossack Danse Can-Can Valse Lente Nocturne Galop Les Sylphides I. Prelude II. Nocturne III. Valse IV. Mazurka V. Mazurka VI. Prelude VII. Valse VIII. Valse",
+  "back": false,
+  "cover": true,
+  "ocr": "La Boutique Fantasque / Les Sylphides, National Philharmonic Orchestra, Richard Bonynge, London Records 430 723-2, 1991 {P}, D105677 (BMG Direct)",
+  "raw": "La Boutique Fantasque / Les Sylphides, National Philharmonic Orchestra, Richard Bonynge, London Records 430 723-2, 1991 {P}, D105677 (BMG Direct)",
+  "lines": [
+   1608
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/7374873"
+  ],
+  "country": "US",
+  "desc": "Rossini / Chopin: La Boutique Fantasque / Les Sylphides, National Philharmonic Orchestra, Richard Bonynge.",
+  "rip": "none",
+  "match": "catno",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
   },
   "shelfName": "RSSN · Rossini"
  },

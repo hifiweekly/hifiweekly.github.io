@@ -308,6 +308,9 @@ Bach, Johann Sebastian (1685 - 1750)
 * [BACH-121] Toccata & Fugue: Famous Organ Works, Karl Richter, Decca 417 679-2, AAD, 1989 {P}
 * [BACH-122] The Organ Works Vol 2, Peter Hurford, London Records 421 341-2 (3), ADD, 1988 {P}
 * [BACH-123] The Organ Works Vol 1, Peter Hurford, London Records 421 337-2 (3), ADD, 1989 {P}
+* [BACH-124] Brandenburg Concertos · Brandenburgische Konzerte · Concertos Brandebourgeois, The Academy Of Ancient Music, Christopher Hogwood, L'Oiseau-Lyre 414 187-2 (2), DDD
+* [BACH-125] Orchestral Suites 3 & 4 / Concerto For 2 Harpsichords, BWV 1062, The Academy Of Ancient Music, Christopher Hogwood, L'Oiseau-Lyre 443 182-2, D103311 (BMG Direct)
+* [BACH-126] Orchestral Suites 1 & 2 / Concerto For 2 Harpsichords, BWV 1060, The Academy Of Ancient Music, Christopher Hogwood, L'Oiseau-Lyre 443 181-2, DDD, 1994 {P}, D103224 (BMG Direct)
 Bantock, Granville (1868 - 1946)
 * [BNTK-001] Thalaba The Destroyer (& c), Royal Philharmonic Orchestra, Handley, Hyperion CDA67250
 Barber, Samuel (1910 - 1981)
@@ -489,6 +492,7 @@ Beethoven, Ludwig van (1770 - 1827)
 * [BTVN-141] The Late Piano Sonatas, Alfred Brendel, Philips Classics 438 374-2 (2), 1993 {P}
 * [BTVN-142] Symphonies Nos. 4 & 6, Gewandhausorchester Leipzig, Kurt Masur, Universal Classics B0003440-02, DDD, 2004 {P}
 * [BTVN-143] Symphony No.3 and No. 8, Wiener Philharmoniker, Karl Böhm, Universal Classics Group B0002174-02, 2004 {P}
+* [BTVN-144] The 9th Symphony, Hans Sotin, Reinhild Runkel, Jessye Norman, Robert Schunk, Chicago Symphony Chorus, Chicago Symphony Orchestra, Georg Solti, London Records 448 617-2, DDD, 1995 {P}, D103847 (BMG Direct)
 Berg, Alban (1885 - 1935)
 * [BERG-001] Violin Concerto, Stravinsky: Violin Concerto, Kaplan, Budapest Festival Orchestra, Foster, Koch 3-7530-2 HI
 Berlioz, Hector (1803 - 1869)
@@ -681,6 +685,8 @@ Bruckner, Anton (1824 - 1896)
    * [BRKN-025] Symphonies 3 & 8, The Cleveland Orchestra, Christoph von Dohnányi, Decca 466 333-2 (2), DDD, 1999 {P}
    * [BRKN-026] Symphony No. 4, The Cleveland Orchestra, Christoph von Dohnányi, London Records 430 099-2, DDD
    * [BRKN-027] Symphony No. 2, Concertgebouworkest, Riccardo Chailly, Decca 436 154-2, DDD, 1994 {P}
+   * [BRKN-028] Symphony No. 9, Berliner Philharmoniker, Daniel Barenboim, Teldec 9031-72140-2, DDD, 1991 {P}
+   * [BRKN-029] Symphony No.7, Berliner Philharmoniker, Daniel Barenboim, Teldec 9031-77118-2, 1993 {P}, D174154 (BMG Direct)
 Byrd, William (c1540 - 1623)
    * [BYRD-001] The Complete Keyboard Music, Moroney, Hyperion CDA66551/7
 Chabrier, Emmanuel (1841 - 1894)
@@ -839,6 +845,7 @@ Dvořák, Antonín (1841 - 1904)
    * [DVRK-018] Piano Concerto, Schubert: ‘Wanderer’ Fantasy, Richter, Orchester des Bayerischen Rundfunks, Kleiber, EMI 7243 5 66947 2 9, ADD, 1963/77 {R} 1987 {M} 1998 {P}
    * [DVRK-019] Piano Quartet in D Major, Piano Quartet in E Flat Major, Domus (Tomes, Osostowicz, Boulton, Lester), Hyperion CDA66287, DDD, 1987 {R, M, P}
    * [DVRK-020] Stabat Mater / Psalm 149, The Czech Philharmonic Orchestra, Jiří Bělohlávek, Chandos CHAN 8985/6 (2), DDD, 1991 {P}
+   * [DVRK-021] Symphony No. 9, Eliahu Inbal, Teldec 2292-46468-2, 1990 {P}
 Dyson, George (1883 - 1964)
    * [DYSN-001] Violin Concerto, Children’s Suite after Walter de la Mare, Mordkovitch, City of London Sinfonia, Hickox, Chandos CHAN 9369, DDD, 1995 {R, M, P}
    * [DYSN-002] Concerto Leggiero for piano & strings, Concerto da Camera, Concerto da Chiesa, Parkin, City of London Sinfonia, Hickox, Chandos CHAN 9076, DDD, 1992 {R, M, P}
@@ -1658,6 +1665,7 @@ Rossini, Gioachino (1792 - 1868)
       * [RSSN-009] Overtures, Chicago Symphony Orchestra, Reiner, RCA 82876 65844 2, ADD, 1958 {R} 2005 {M, P}
       * [RSSN-010] Heroines, Cecilia Bartoli, Orchestra Del Teatro La Fenice, Coro Del Teatro La Fenice, Ion Marin, Decca 436 075-2, DDD, 1992 {P}
       * [RSSN-011] Overtures, National Philharmonic Orchestra, Riccardo Chailly, London Records 5272002 (2), 1995 {P}
+      * [RSSN-012] La Boutique Fantasque / Les Sylphides, National Philharmonic Orchestra, Richard Bonynge, London Records 430 723-2, 1991 {P}, D105677 (BMG Direct)
 Rubbra, Edmund (1901 - 1986)
       * [RBBR-001] The Morning Watch Op. 55, Symphony No.9, ‘Sinfonia Sacra’, Op. 140 ‘The Resurrection’, Dawson, Jones, Roberts, BBC National Chorus of Wales, BBC National Orchestra of Wales, Hickox, Chandos CHAN 9441, DDD, 1996 {R, M, P}
 Saint-Saëns, Camille (1835 - 1921)
