@@ -42528,6 +42528,263 @@ window.ALBUMS = [
   "barcode": "028942714328"
  },
  {
+  "id": "BACH-120",
+  "file": "BACH-120",
+  "shelf": "BACH",
+  "section": "COMPOSER",
+  "title": "The French Suites",
+  "composers": [
+   "J. S. Bach"
+  ],
+  "performers": [
+   "Glenn Gould"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "Sony Classical",
+  "catalog": [
+   "SK 87764"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2001",
+  "year": 2001,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Suite No. 1 In D Minor, BWV 812",
+      "tracks": [
+       [
+        1,
+        "I. Allemande"
+       ],
+       [
+        2,
+        "II. Courante"
+       ],
+       [
+        3,
+        "III. Sarabande"
+       ],
+       [
+        4,
+        "IV. Menuett I"
+       ],
+       [
+        5,
+        "V. Menuett II"
+       ],
+       [
+        6,
+        "VI. Gigue"
+       ]
+      ],
+      "range": "1–6"
+     },
+     {
+      "title": "Suite No. 2 In C Minor, BWV 813",
+      "tracks": [
+       [
+        7,
+        "I. Allemande"
+       ],
+       [
+        8,
+        "II. Courante"
+       ],
+       [
+        9,
+        "III. Sarabande"
+       ],
+       [
+        10,
+        "IV. Air"
+       ],
+       [
+        11,
+        "V. Menuett"
+       ],
+       [
+        12,
+        "VI. Gigue"
+       ]
+      ],
+      "range": "7–12"
+     },
+     {
+      "title": "Suite No. 3 In B Minor, BWV 814",
+      "tracks": [
+       [
+        13,
+        "I. Allemande"
+       ],
+       [
+        14,
+        "II. Courante"
+       ],
+       [
+        15,
+        "III. Sarabande"
+       ],
+       [
+        16,
+        "IV. Menuett - Trio"
+       ],
+       [
+        17,
+        "V. Anglaise"
+       ],
+       [
+        18,
+        "VI. Gigue"
+       ]
+      ],
+      "range": "13–18"
+     },
+     {
+      "title": "Suite No. 4 In E-Flat Major, BWV 815",
+      "tracks": [
+       [
+        19,
+        "I. Allemande"
+       ],
+       [
+        20,
+        "II. Courante"
+       ],
+       [
+        21,
+        "III. Sarabande"
+       ],
+       [
+        22,
+        "IV. Menuett (BWV 815a)"
+       ],
+       [
+        23,
+        "V. Gavotte"
+       ],
+       [
+        24,
+        "VI. Air"
+       ],
+       [
+        25,
+        "VII. Gigue"
+       ]
+      ],
+      "range": "19–25"
+     },
+     {
+      "title": "Suite No. 5 In G Major, BWV 816",
+      "tracks": [
+       [
+        26,
+        "I. Allemande"
+       ],
+       [
+        27,
+        "II. Courante"
+       ],
+       [
+        28,
+        "III. Sarabande"
+       ],
+       [
+        29,
+        "IV. Gavotte"
+       ],
+       [
+        30,
+        "V. Bourrée"
+       ],
+       [
+        31,
+        "VI. Loure"
+       ],
+       [
+        32,
+        "VII. Gigue"
+       ]
+      ],
+      "range": "26–32"
+     },
+     {
+      "title": "Suite No. 6 In E Minor, BWV 817",
+      "tracks": [
+       [
+        33,
+        "I. Allemande"
+       ],
+       [
+        34,
+        "II. Courante"
+       ],
+       [
+        35,
+        "III. Sarabande"
+       ],
+       [
+        36,
+        "IV. Gavotte"
+       ],
+       [
+        37,
+        "V. Polonaise"
+       ],
+       [
+        38,
+        "VI. Menuett"
+       ],
+       [
+        39,
+        "VII. Bourrée"
+       ],
+       [
+        40,
+        "VIII. Gigue"
+       ]
+      ],
+      "range": "33–40"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Glenn Gould"
+  ],
+  "tracktext": "Suite No. 1 In D Minor, BWV 812 I. Allemande II. Courante III. Sarabande IV. Menuett I V. Menuett II VI. Gigue Suite No. 2 In C Minor, BWV 813 I. Allemande II. Courante III. Sarabande IV. Air V. Menuett VI. Gigue Suite No. 3 In B Minor, BWV 814 I. Allemande II. Courante III. Sarabande IV. Menuett - Trio V. Anglaise VI. Gigue Suite No. 4 In E-Flat Major, BWV 815 I. Allemande II. Courante III. Sarabande IV. Menuett (BWV 815a) V. Gavotte VI. Air VII. Gigue Suite No. 5 In G Major, BWV 816 I. Allemande II. Courante III. Sarabande IV. Gavotte V. Bourrée VI. Loure VII. Gigue Suite No. 6 In E Minor, BWV 817 I. Allemande II. Courante III. Sarabande IV. Gavotte V. Polonaise VI. Menuett VII. Bourrée VIII. Gigue",
+  "back": false,
+  "cover": true,
+  "ocr": "The French Suites, Glenn Gould, Sony Classical SK 87764, 2001 {P}",
+  "raw": "The French Suites, Glenn Gould, Sony Classical SK 87764, 2001 {P}",
+  "lines": [
+   306
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/5410841"
+  ],
+  "country": "US",
+  "desc": "Bach: The French Suites, Glenn Gould.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "696998776425",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BACH · Bach"
+ },
+ {
   "id": "BNTK-001",
   "file": "BNTK-001",
   "shelf": "BNTK",
@@ -73777,6 +74034,197 @@ window.ALBUMS = [
   "shelfName": "BTVN · Beethoven",
   "match": "catno",
   "barcode": "028946278123"
+ },
+ {
+  "id": "BTVN-141",
+  "file": "BTVN-141",
+  "shelf": "BTVN",
+  "section": "COMPOSER",
+  "title": "The Late Piano Sonatas",
+  "composers": [
+   "Ludwig van Beethoven"
+  ],
+  "performers": [
+   "Alfred Brendel"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Instrumental",
+  "label": "Philips Classics",
+  "catalog": [
+   "438 374-2"
+  ],
+  "discs": 2,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1993",
+  "year": 1993,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Piano Sonata No.27 In E Minor, Op.90",
+      "tracks": [
+       [
+        1,
+        "I. Mit Lebhaft"
+       ],
+       [
+        2,
+        "II. Nicht Zu Geschwind"
+       ]
+      ],
+      "range": "1–2"
+     },
+     {
+      "title": "Piano Sonata No.28 In A, Op.101",
+      "tracks": [
+       [
+        3,
+        "I. Allegretto Ma Non Troppo"
+       ],
+       [
+        4,
+        "II. Vivace Alla Marcia"
+       ],
+       [
+        5,
+        "III. Andante Molto Cantabile Ed Espressivo"
+       ],
+       [
+        6,
+        "IV. Allegro"
+       ]
+      ],
+      "range": "3–6"
+     },
+     {
+      "title": "Piano Sonata No.30 In E, Op.109",
+      "tracks": [
+       [
+        7,
+        "Vivace, Ma Non Trpppo"
+       ],
+       [
+        8,
+        "II. Prestissimo"
+       ],
+       [
+        9,
+        "III. Andante Molto Cantabile Ed Espressivo"
+       ]
+      ],
+      "range": "7–9"
+     },
+     {
+      "title": "Piano Sonata No.31 In A Flat, Op.110",
+      "tracks": [
+       [
+        10,
+        "I. Moderato Cantabile Molto Espressivo"
+       ],
+       [
+        11,
+        "II. Allegro Molto"
+       ],
+       [
+        12,
+        "III. Adagio Ma Non Troppo"
+       ],
+       [
+        13,
+        "IV. Fuga (Allegro Ma Non Troppo)"
+       ]
+      ],
+      "range": "10–13"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Piano Sonata No. 29 In B-Flat, Op.106 'Hammerklavier'",
+      "tracks": [
+       [
+        1,
+        "I. Allegro"
+       ],
+       [
+        2,
+        "II. Scherzo (Assai Vivace)"
+       ],
+       [
+        3,
+        "III. Adagio Sostenuto"
+       ],
+       [
+        4,
+        "IV. Largo - Allegro Risoluto"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Piano Sonata No. 32 In C Minor, Op. 111",
+      "tracks": [
+       [
+        5,
+        "I. Maestoso"
+       ],
+       [
+        6,
+        "II.Allegro Con Brio Ed Appassionato"
+       ],
+       [
+        7,
+        "II. Arietta"
+       ]
+      ],
+      "range": "5–7"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Alfred Brendel"
+  ],
+  "tracktext": "Piano Sonata No.27 In E Minor, Op.90 I. Mit Lebhaft II. Nicht Zu Geschwind Piano Sonata No.28 In A, Op.101 I. Allegretto Ma Non Troppo II. Vivace Alla Marcia III. Andante Molto Cantabile Ed Espressivo IV. Allegro Piano Sonata No.30 In E, Op.109 Vivace, Ma Non Trpppo II. Prestissimo III. Andante Molto Cantabile Ed Espressivo Piano Sonata No.31 In A Flat, Op.110 I. Moderato Cantabile Molto Espressivo II. Allegro Molto III. Adagio Ma Non Troppo IV. Fuga (Allegro Ma Non Troppo) Piano Sonata No. 29 In B-Flat, Op.106 'Hammerklavier' I. Allegro II. Scherzo (Assai Vivace) III. Adagio Sostenuto IV. Largo - Allegro Risoluto Piano Sonata No. 32 In C Minor, Op. 111 I. Maestoso II.Allegro Con Brio Ed Appassionato II. Arietta",
+  "back": true,
+  "cover": true,
+  "ocr": "The Late Piano Sonatas, Alfred Brendel, Philips Classics 438 374-2 (2), 1993 {P}",
+  "raw": "The Late Piano Sonatas, Alfred Brendel, Philips Classics 438 374-2 (2), 1993 {P}",
+  "lines": [
+   484
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/3081749"
+  ],
+  "country": "US",
+  "desc": "Beethoven: The Late Piano Sonatas, Alfred Brendel.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028943837422",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "series": {
+   "dir": "philips_duo_series",
+   "name": "Philips Duo",
+   "id": "438374-2",
+   "file": "438374-2",
+   "back": true
+  },
+  "shelfName": "BTVN · Beethoven"
  },
  {
   "id": "BERG-001",
@@ -112601,6 +113049,169 @@ window.ALBUMS = [
   "shelfName": "CHPN · Chopin",
   "match": "catno",
   "barcode": "822186002124"
+ },
+ {
+  "id": "CHPN-060",
+  "file": "CHPN-060",
+  "shelf": "CHPN",
+  "section": "COMPOSER",
+  "title": "Frédéric Chopin - Favourite Piano Pieces",
+  "composers": [
+   "Frédéric Chopin"
+  ],
+  "performers": [
+   "Martha Argerich",
+   "Tamás Vásáry",
+   "Stanislav Bunin",
+   "Jean-Marc Luisada",
+   "Lazar Berman",
+   "Anatol Ugorski"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Instrumental",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "469 610-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Prélude In D Flat Major, Op. 28 No. 15 \"Raindrop\"",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Étude In E Major, Op. 10 No. 3 \"Tristesse\"",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Mazurka In C Sharp Minor, Op. 41 No. 1",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Waltz In A Flat Major, Op. 34 No. 1 \"Valse Brillante\"",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Étude In C Minor, Op. 10 No. 12 \"Revolutionary\"",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Nocturne In E Flat Major, Op. 9 No. 2",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Polonaise No. 6 In A Flat Major, Op. 53 \"Heroic\"",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Berceuse In D Flat Major, Op. 57",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Waltz In E Flat Major, Op. 18 \"Grande Valse Brillante\"",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Nocturne In B Major, Op. 32 No. 1",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Mazurka In A Minor, Op. 68 No. 2",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fantaisie-Impromptu In C Sharp Minor, Op. 66",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Waltz In D Flat Major, Op. 64 No. 1 \"Minute\"",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Prelude In E Minor, Op. 28 No. 4",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Étude In A Flat Major, Op. 25 No. 1 \"Harp Study\"",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Waltz In A Minor, Op. 34 No. 2",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Mazurka In B Flat Major, Op. 7 No. 1",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "WaltzIn A Flat Major, Op. 69 No. 1",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Martha Argerich",
+   "Tamás Vásáry",
+   "Stanislav Bunin",
+   "Jean-Marc Luisada",
+   "Lazar Berman",
+   "Anatol Ugorski"
+  ],
+  "tracktext": "Prélude In D Flat Major, Op. 28 No. 15 \"Raindrop\"  Étude In E Major, Op. 10 No. 3 \"Tristesse\"  Mazurka In C Sharp Minor, Op. 41 No. 1  Waltz In A Flat Major, Op. 34 No. 1 \"Valse Brillante\"  Étude In C Minor, Op. 10 No. 12 \"Revolutionary\"  Nocturne In E Flat Major, Op. 9 No. 2  Polonaise No. 6 In A Flat Major, Op. 53 \"Heroic\"  Berceuse In D Flat Major, Op. 57  Waltz In E Flat Major, Op. 18 \"Grande Valse Brillante\"  Nocturne In B Major, Op. 32 No. 1  Mazurka In A Minor, Op. 68 No. 2  Fantaisie-Impromptu In C Sharp Minor, Op. 66  Waltz In D Flat Major, Op. 64 No. 1 \"Minute\"  Prelude In E Minor, Op. 28 No. 4  Étude In A Flat Major, Op. 25 No. 1 \"Harp Study\"  Waltz In A Minor, Op. 34 No. 2  Mazurka In B Flat Major, Op. 7 No. 1  WaltzIn A Flat Major, Op. 69 No. 1 ",
+  "back": true,
+  "cover": true,
+  "ocr": "Frédéric Chopin - Favourite Piano Pieces, Martha Argerich, Tamás Vásáry, Stanislav Bunin, Jean-Marc Luisada, Lazar Berman, Anatol Ugorski, Deutsche Grammophon 469 610-2",
+  "raw": "Frédéric Chopin - Favourite Piano Pieces, Martha Argerich, Tamás Vásáry, Stanislav Bunin, Jean-Marc Luisada, Lazar Berman, Anatol Ugorski, Deutsche Grammophon 469 610-2",
+  "lines": [
+   737
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/11703782"
+  ],
+  "country": "Germany",
+  "desc": "Chopin: Frédéric Chopin - Favourite Piano Pieces, Martha Argerich, Tamás Vásáry, Stanislav Bunin.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028946961025",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "CHPN · Chopin"
  },
  {
   "id": "CORL-001",
@@ -194365,6 +194976,351 @@ window.ALBUMS = [
   "barcode": "028944775624"
  },
  {
+  "id": "MHLR-100",
+  "file": "MHLR-100",
+  "shelf": "MHLR",
+  "section": "COMPOSER",
+  "title": "Symphony No. 9",
+  "composers": [
+   "Gustav Mahler"
+  ],
+  "performers": [
+   "Wiener Philharmoniker",
+   "Bruno Walter"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Dutton",
+  "catalog": [
+   "CDEA 5005"
+  ],
+  "discs": 1,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1996",
+  "year": 1996,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No. 9 In D Minor",
+      "tracks": [
+       [
+        1,
+        "I. Andante Commodo"
+       ],
+       [
+        2,
+        "II. Im Tempo Eines Gemächlichen Ländlers"
+       ],
+       [
+        3,
+        "III. Rondo - Burleske"
+       ],
+       [
+        4,
+        "IV. Adagio"
+       ]
+      ],
+      "range": "1–4"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Wiener Philharmoniker",
+   "Bruno Walter"
+  ],
+  "tracktext": "Symphony No. 9 In D Minor I. Andante Commodo II. Im Tempo Eines Gemächlichen Ländlers III. Rondo - Burleske IV. Adagio",
+  "back": false,
+  "cover": true,
+  "ocr": "Symphony No. 9, Wiener Philharmoniker, Bruno Walter, Dutton CDEA 5005, ADD, 1996 {P}",
+  "raw": "Symphony No. 9, Wiener Philharmoniker, Bruno Walter, Dutton CDEA 5005, ADD, 1996 {P}",
+  "lines": [
+   1200
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/12346286"
+  ],
+  "country": "Europe",
+  "desc": "Mahler: Symphony No. 9, Wiener Philharmoniker, Bruno Walter.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "765387500528",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MHLR · Mahler"
+ },
+ {
+  "id": "MHLR-101",
+  "file": "MHLR-101",
+  "shelf": "MHLR",
+  "section": "COMPOSER",
+  "title": "Symphonies No. 1 & No. 2 / Lieder Eines Fahrenden Gesellen",
+  "composers": [
+   "Gustav Mahler"
+  ],
+  "performers": [
+   "Emilia Cundari",
+   "Maureen Foster",
+   "Mildred Miller",
+   "New York Philharmonic",
+   "Columbia Symphony Orchestra",
+   "Bruno Walter"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Sony Classical",
+  "catalog": [
+   "SM2K 64447"
+  ],
+  "discs": 2,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1995",
+  "year": 1995,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Symphony No. 1 \"Titan\"",
+      "tracks": [
+       [
+        1,
+        "I. Langsam. Schleppend. Wie Ein Naturlaut"
+       ],
+       [
+        2,
+        "II. Kräftig Bewegt, Doch Nicht Zu Schnell"
+       ],
+       [
+        3,
+        "III. Feierlich Und Gemessen, Ohne Zu Schleppen"
+       ],
+       [
+        4,
+        "IV. Stürmisch Bewegt - Energisch"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No. 2 \"Resurrection\"",
+      "tracks": [
+       [
+        5,
+        "I. Allegro Maestoso"
+       ]
+      ],
+      "range": "5"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Symphony No. 2 \"Resurrection\"",
+      "tracks": [
+       [
+        1,
+        "II. Andante Moderato"
+       ],
+       [
+        2,
+        "III. [Scherzo]. In Ruhig Fließender Bewegung"
+       ],
+       [
+        3,
+        "IV. »Urlicht«. Sehr Feierlich, Aber Schlicht"
+       ],
+       [
+        4,
+        "V. Im Tempo Des Scherzos, Wild Herausfahrend"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "»Lieder Eines Fahrenden Gesellen« Liederzyklus Nach Gedichten Von Gustav Mahler",
+      "tracks": [
+       [
+        5,
+        "1. Wenn Mein Schatz Hochzeit Macht"
+       ],
+       [
+        6,
+        "2. Ging Heut Morgen Übers Feld"
+       ],
+       [
+        7,
+        "3. Ich Hab Ein Glühend Messer"
+       ],
+       [
+        8,
+        "4. Die Zwei Blauen Augen"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Emilia Cundari",
+   "Maureen Foster",
+   "Mildred Miller",
+   "New York Philharmonic",
+   "Columbia Symphony Orchestra",
+   "Bruno Walter"
+  ],
+  "tracktext": "Symphony No. 1 \"Titan\" I. Langsam. Schleppend. Wie Ein Naturlaut II. Kräftig Bewegt, Doch Nicht Zu Schnell III. Feierlich Und Gemessen, Ohne Zu Schleppen IV. Stürmisch Bewegt - Energisch Symphony No. 2 \"Resurrection\" I. Allegro Maestoso Symphony No. 2 \"Resurrection\" II. Andante Moderato III. [Scherzo]. In Ruhig Fließender Bewegung IV. »Urlicht«. Sehr Feierlich, Aber Schlicht V. Im Tempo Des Scherzos, Wild Herausfahrend »Lieder Eines Fahrenden Gesellen« Liederzyklus Nach Gedichten Von Gustav Mahler 1. Wenn Mein Schatz Hochzeit Macht 2. Ging Heut Morgen Übers Feld 3. Ich Hab Ein Glühend Messer 4. Die Zwei Blauen Augen",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphonies No. 1 & No. 2 / Lieder Eines Fahrenden Gesellen, Emilia Cundari, Maureen Foster, Mildred Miller, New York Philharmonic, Columbia Symphony Orchestra, Bruno Walter, Sony Classical SM2K 64447 (2), 1995 {P}",
+  "raw": "Symphonies No. 1 & No. 2 / Lieder Eines Fahrenden Gesellen, Emilia Cundari, Maureen Foster, Mildred Miller, New York Philharmonic, Columbia Symphony Orchestra, Bruno Walter, Sony Classical SM2K 64447 (2), 1995 {P}",
+  "lines": [
+   1200
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/11694597"
+  ],
+  "country": "US",
+  "desc": "Mahler: Symphonies No. 1 & No. 2 / Lieder Eines Fahrenden Gesellen, Emilia Cundari, Maureen Foster, Mildred Miller.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "074646444726",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MHLR · Mahler"
+ },
+ {
+  "id": "MHLR-102",
+  "file": "MHLR-102",
+  "shelf": "MHLR",
+  "section": "COMPOSER",
+  "title": "Symphony No. 9 / Siegfried Idyll",
+  "composers": [
+   "Gustav Mahler",
+   "Richard Wagner"
+  ],
+  "performers": [
+   "New Philharmonia Orchestra",
+   "Otto Klemperer"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "EMI",
+  "catalog": [
+   "CMS 7 63277 2"
+  ],
+  "discs": 2,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1989",
+  "year": 1989,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Symphony Nr. 9 In D Major",
+      "tracks": [
+       [
+        1,
+        "I - Andante Comodo"
+       ],
+       [
+        2,
+        "II - Im Tempo Eines Gemächlichen Ländlers"
+       ]
+      ],
+      "range": "1–2"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Symphony Nr. 9 In D Major",
+      "tracks": [
+       [
+        1,
+        "III - Rondo - Burleske"
+       ],
+       [
+        2,
+        "IV - Adagio"
+       ]
+      ],
+      "range": "1–2"
+     },
+     {
+      "title": "Siegfried Idyll",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "New Philharmonia Orchestra",
+   "Otto Klemperer"
+  ],
+  "tracktext": "Symphony Nr. 9 In D Major I - Andante Comodo II - Im Tempo Eines Gemächlichen Ländlers Symphony Nr. 9 In D Major III - Rondo - Burleske IV - Adagio Siegfried Idyll ",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphony No. 9 / Siegfried Idyll, New Philharmonia Orchestra, Otto Klemperer, EMI CMS 7 63277 2 (2), ADD, 1989 {P}",
+  "raw": "Symphony No. 9 / Siegfried Idyll, New Philharmonia Orchestra, Otto Klemperer, EMI CMS 7 63277 2 (2), ADD, 1989 {P}",
+  "lines": [
+   1200
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/9555199"
+  ],
+  "country": "Germany",
+  "desc": "Mahler / Wagner: Symphony No. 9 / Siegfried Idyll, New Philharmonia Orchestra, Otto Klemperer.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "077776327723",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MHLR · Mahler"
+ },
+ {
   "id": "MSCN-001",
   "file": "MSCN-001",
   "shelf": "MSCN",
@@ -234397,6 +235353,448 @@ window.ALBUMS = [
   "barcode": "5099704654027"
  },
  {
+  "id": "MZRT-125",
+  "file": "MZRT-125",
+  "shelf": "MZRT",
+  "section": "COMPOSER",
+  "title": "Don Giovanni KV. 527",
+  "composers": [
+   "W. A. Mozart"
+  ],
+  "performers": [
+   "Bo Skovhus",
+   "Alessandro Corbelli",
+   "Christine Brewer",
+   "Jerry Hadley",
+   "Felicity Lott",
+   "Nuccia Focile",
+   "Umberto Chiummo",
+   "Scottish Chamber Orchestra"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Opera",
+  "label": "Telarc",
+  "catalog": [
+   "CD-80420"
+  ],
+  "discs": 3,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1996",
+  "year": 1996,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Overture",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act One",
+      "tracks": [
+       [
+        2,
+        "Introduzione: 'Notte E Giorno Faticar' - 'Non Sperar, Se Non M'uccidi' - 'Lasciala, Indegno!'"
+       ],
+       [
+        3,
+        "Recitativo: 'Leporello, Ove Sei?'"
+       ],
+       [
+        4,
+        "Recitativo: 'Ah! Del Padre in Periglio'"
+       ],
+       [
+        5,
+        "Recitativo Accompagnato: Ma Qual Mai S' Offre, Oh Dei'"
+       ],
+       [
+        6,
+        "E Duetto: 'Fuggi, Crudele, Fuggi!'"
+       ],
+       [
+        7,
+        "Recitativo: 'Orsu, Spicciati Presto'"
+       ],
+       [
+        8,
+        "Aria: 'Ah Chi Mi Dice Mai'"
+       ],
+       [
+        9,
+        "Recitativo: 'Chi E La?'"
+       ],
+       [
+        10,
+        "Aria: 'Madamina, Il Catalogo E Questo'"
+       ],
+       [
+        11,
+        "Recitativo: 'In Questa Forma'"
+       ],
+       [
+        12,
+        "Coro: 'Giovinette Che Fate All'amore'"
+       ],
+       [
+        13,
+        "Recitativo: 'Manco Male E Partita'"
+       ],
+       [
+        14,
+        "Aria: 'Ho Capito, Signor, Si'"
+       ],
+       [
+        15,
+        "Recitativo: 'Alfin Siam Liberati'"
+       ],
+       [
+        16,
+        "Duettino: 'La CI Darem la Mano'"
+       ],
+       [
+        17,
+        "Recitativo: 'Fermati, Scellerato'"
+       ],
+       [
+        18,
+        "Aria: 'Ah, Fuggi Il Traditor'"
+       ],
+       [
+        19,
+        "Recitativo: 'Mi Par Ch'oggi Il Demonio'"
+       ],
+       [
+        20,
+        "Quaretto: 'Non Ti Fidar, O Misera'"
+       ],
+       [
+        21,
+        "Recitativo: 'Povera Sventurata!'"
+       ],
+       [
+        22,
+        "Recitativo Accompagnato: 'Don Ottavio, Son Morta!'"
+       ],
+       [
+        23,
+        "Aria: 'Or Sai Chi L'onore'"
+       ],
+       [
+        24,
+        "Recitativo: 'Come Mai Creder Deggio'"
+       ],
+       [
+        25,
+        "Aria: 'Dalla Sua Pace'"
+       ],
+       [
+        26,
+        "Recitativo: 'Lo Deggio Ad Ogni Patto'"
+       ],
+       [
+        27,
+        "Aria: 'Finch'han Dal Vino'"
+       ],
+       [
+        28,
+        "Recitativo: 'Masetto, Senti Un Po'"
+       ],
+       [
+        29,
+        "Aria: 'Batti, Batti, O Bel Masetto'"
+       ]
+      ],
+      "range": "2–29"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Act One",
+      "tracks": [
+       [
+        1,
+        "Recitativo: 'Guarda Un Po' Come Seppe'"
+       ],
+       [
+        2,
+        "Finale I: 'Presto Presto Pria Ch'ei Venga'"
+       ],
+       [
+        3,
+        "Tra Quest'arbori Celata"
+       ],
+       [
+        4,
+        "Bisogna Aver Coraggio"
+       ],
+       [
+        5,
+        "Protegga-Vendichi Il Giusto Cielo"
+       ],
+       [
+        6,
+        "Riposate, Vezzose Ragazze!"
+       ],
+       [
+        7,
+        "Venite Pur Avanti"
+       ],
+       [
+        8,
+        "Ecco Il Birbo Che T'ha Offesa"
+       ],
+       [
+        9,
+        "Trema, Trema, O Scellerato!"
+       ]
+      ],
+      "range": "1–9"
+     },
+     {
+      "title": "Act Two",
+      "tracks": [
+       [
+        10,
+        "Duetto: 'Eh Via, Buffone, Non Mi Seccar'"
+       ],
+       [
+        11,
+        "Recitativo: 'Leporello... Signore'"
+       ],
+       [
+        12,
+        "Terzetto: 'Ah! Taci, Ingiusto Core'"
+       ],
+       [
+        13,
+        "Recitativo: 'Amico, Che Ti Par?'"
+       ],
+       [
+        14,
+        "Recitativo: 'Eccomi a Voi!'"
+       ],
+       [
+        15,
+        "Canzonetta: 'Deh, Vieni Alla Finestra'"
+       ],
+       [
+        16,
+        "Recitativo: 'V'e Gente Alla Finestra!'"
+       ],
+       [
+        17,
+        "Aria: 'Meta Di Voi Qua Vadano'"
+       ],
+       [
+        18,
+        "Recitativo: 'Zitto! Lascia Ch'io Senta'"
+       ],
+       [
+        19,
+        "Recitativo: 'Ahi! Ahi! la Testa Mia!'"
+       ],
+       [
+        20,
+        "Aria: 'Vedrai, Carino'"
+       ],
+       [
+        21,
+        "Recitativo: 'Di Molte Faci Il Lume'"
+       ],
+       [
+        22,
+        "Sestetto: 'Sola, Sola in Buio Loco' - 'Tergi Il Ciglio, O Vita Mia' - 'Fermo, Briccone'"
+       ],
+       [
+        23,
+        "Recitativo: 'Dunque Quello Sei Tu'"
+       ],
+       [
+        24,
+        "Aria: 'Ah, Pieta, Signori Miei'"
+       ],
+       [
+        25,
+        "Recitativo: 'Ferma, Perfido, Ferma'"
+       ],
+       [
+        26,
+        "Aria: 'Il Mio Tesoro Intanto'"
+       ],
+       [
+        27,
+        "Recitativo: 'Ah, Ah, Ah, Ah, Questa E Buona'"
+       ],
+       [
+        28,
+        "Duetto: 'O Statua Gentilissima'"
+       ]
+      ],
+      "range": "10–28"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Act Two",
+      "tracks": [
+       [
+        1,
+        "Recitativo: 'Dunque Quello Sei Tu'"
+       ],
+       [
+        2,
+        "Recitativo: 'Ferma, Perfido, Ferma'"
+       ],
+       [
+        3,
+        "Recitativo: 'Restate Qua!'"
+       ],
+       [
+        4,
+        "Duetto: 'Per Queste Tue Manine'"
+       ],
+       [
+        5,
+        "Recitativo: 'Amico, Per Pieta'"
+       ],
+       [
+        6,
+        "Recitativo: 'Andiam, Andiam, Signora'"
+       ],
+       [
+        7,
+        "Recitativo Accompagnato: 'In Quali Eccessi, O Numi'"
+       ],
+       [
+        8,
+        "Aria: 'Mi Tradi Quell' Alma Ingrata'"
+       ],
+       [
+        9,
+        "Recitativo: 'Ah, Ah, Ah, Ah Questa E Buona'"
+       ],
+       [
+        10,
+        "Duetto: 'O Statua Gentilissima'"
+       ],
+       [
+        11,
+        "Recitativo: 'Calmatevi, Idol Mio'"
+       ],
+       [
+        12,
+        "Recitativo Accompagnato: 'Crudele! Ah No, Mio Bene!'"
+       ],
+       [
+        13,
+        "E Rondo: 'Non Mi Dir, Bell'idol Mio'"
+       ],
+       [
+        14,
+        "Recitativo: 'Ah, Si Segua Il Suo Passo'"
+       ],
+       [
+        15,
+        "Finale II: 'Gia la Mensa E Preparata'"
+       ],
+       [
+        16,
+        "L'umtima Prova Dell'amor Mio"
+       ],
+       [
+        17,
+        "Che Grido E Questo Mai!"
+       ],
+       [
+        18,
+        "Don Giovanni, a Cenar Teco"
+       ],
+       [
+        19,
+        "Da Qual Tremore Insolito"
+       ],
+       [
+        20,
+        "Ah! Dov'e Il Perfido"
+       ],
+       [
+        21,
+        "Or Che Tutti, O Mio Tesoro"
+       ],
+       [
+        22,
+        "Resti Dunque Quel Birbon"
+       ],
+       [
+        23,
+        "Questo E Il Fin"
+       ]
+      ],
+      "range": "1–23"
+     },
+     {
+      "title": "Appendix",
+      "tracks": [
+       [
+        24,
+        "Overture (Concert Version)"
+       ]
+      ],
+      "range": "24"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Bo Skovhus",
+   "Alessandro Corbelli",
+   "Christine Brewer",
+   "Jerry Hadley",
+   "Felicity Lott",
+   "Nuccia Focile",
+   "Umberto Chiummo",
+   "Scottish Chamber Orchestra"
+  ],
+  "tracktext": "Overture  Act One Introduzione: 'Notte E Giorno Faticar' - 'Non Sperar, Se Non M'uccidi' - 'Lasciala, Indegno!' Recitativo: 'Leporello, Ove Sei?' Recitativo: 'Ah! Del Padre in Periglio' Recitativo Accompagnato: Ma Qual Mai S' Offre, Oh Dei' E Duetto: 'Fuggi, Crudele, Fuggi!' Recitativo: 'Orsu, Spicciati Presto' Aria: 'Ah Chi Mi Dice Mai' Recitativo: 'Chi E La?' Aria: 'Madamina, Il Catalogo E Questo' Recitativo: 'In Questa Forma' Coro: 'Giovinette Che Fate All'amore' Recitativo: 'Manco Male E Partita' Aria: 'Ho Capito, Signor, Si' Recitativo: 'Alfin Siam Liberati' Duettino: 'La CI Darem la Mano' Recitativo: 'Fermati, Scellerato' Aria: 'Ah, Fuggi Il Traditor' Recitativo: 'Mi Par Ch'oggi Il Demonio' Quaretto: 'Non Ti Fidar, O Misera' Recitativo: 'Povera Sventurata!' Recitativo Accompagnato: 'Don Ottavio, Son Morta!' Aria: 'Or Sai Chi L'onore' Recitativo: 'Come Mai Creder Deggio' Aria: 'Dalla Sua Pace' Recitativo: 'Lo Deggio Ad Ogni Patto' Aria: 'Finch'han Dal Vino' Recitativo: 'Masetto, Senti Un Po' Aria: 'Batti, Batti, O Bel Masetto' Act One Recitativo: 'Guarda Un Po' Come Seppe' Finale I: 'Presto Presto Pria Ch'ei Venga' Tra Quest'arbori Celata Bisogna Aver Coraggio Protegga-Vendichi Il Giusto Cielo Riposate, Vezzose Ragazze! Venite Pur Avanti Ecco Il Birbo Che T'ha Offesa Trema, Trema, O Scellerato! Act Two Duetto: 'Eh Via, Buffone, Non Mi Seccar' Recitativo: 'Leporello... Signore' Terzetto: 'Ah! Taci, Ingiusto Core' Recitativo: 'Amico, Che Ti Par?' Recitativo: 'Eccomi a Voi!' Canzonetta: 'Deh, Vieni Alla Finestra' Recitativo: 'V'e Gente Alla Finestra!' Aria: 'Meta Di Voi Qua Vadano' Recitativo: 'Zitto! Lascia Ch'io Senta' Recitativo: 'Ahi! Ahi! la Testa Mia!' Aria: 'Vedrai, Carino' Recitativo: 'Di Molte Faci Il Lume' Sestetto: 'Sola, Sola in Buio Loco' - 'Tergi Il Ciglio, O Vita Mia' - 'Fermo, Briccone' Recitativo: 'Dunque Quello Sei Tu' Aria: 'Ah, Pieta, Signori Miei' Recitativo: 'Ferma, Perfido, Ferma' Aria: 'Il Mio Tesoro Intanto' Recitativo: 'Ah, Ah, Ah, Ah, Questa E Buona' Duetto: 'O Statua Gentilissima' Act Two Recitativo: 'Dunque Quello Sei Tu' Recitativo: 'Ferma, Perfido, Ferma' Recitativo: 'Restate Qua!' Duetto: 'Per Queste Tue Manine' Recitativo: 'Amico, Per Pieta' Recitativo: 'Andiam, Andiam, Signora' Recitativo Accompagnato: 'In Quali Eccessi, O Numi' Aria: 'Mi Tradi Quell' Alma Ingrata' Recitativo: 'Ah, Ah, Ah, Ah Questa E Buona' Duetto: 'O Statua Gentilissima' Recitativo: 'Calmatevi, Idol Mio' Recitativo Accompagnato: 'Crudele! Ah No, Mio Bene!' E Rondo: 'Non Mi Dir, Bell'idol Mio' Recitativo: 'Ah, Si Segua Il Suo Passo' Finale II: 'Gia la Mensa E Preparata' L'umtima Prova Dell'amor Mio Che Grido E Questo Mai! Don Giovanni, a Cenar Teco Da Qual Tremore Insolito Ah! Dov'e Il Perfido Or Che Tutti, O Mio Tesoro Resti Dunque Quel Birbon Questo E Il Fin Appendix Overture (Concert Version)",
+  "back": true,
+  "cover": true,
+  "ocr": "Don Giovanni KV. 527, Bo Skovhus, Alessandro Corbelli, Christine Brewer, Jerry Hadley, Felicity Lott, Nuccia Focile, Umberto Chiummo, Scottish Chamber Orchestra, Telarc CD-80420 (3), 1996 {P}",
+  "raw": "Don Giovanni KV. 527, Bo Skovhus, Alessandro Corbelli, Christine Brewer, Jerry Hadley, Felicity Lott, Nuccia Focile, Umberto Chiummo, Scottish Chamber Orchestra, Telarc CD-80420 (3), 1996 {P}",
+  "lines": [
+   1412
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/5589307"
+  ],
+  "country": "US",
+  "desc": "Mozart: Don Giovanni KV. 527, Bo Skovhus, Alessandro Corbelli, Christine Brewer.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "089408042027",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MZRT · Mozart"
+ },
+ {
   "id": "MSGS-001",
   "file": "MSGS-001",
   "shelf": "MSGS",
@@ -241237,6 +242635,110 @@ window.ALBUMS = [
   "shelfName": "PKFV · Prokofiev",
   "match": "catno",
   "barcode": "029941255621"
+ },
+ {
+  "id": "PKFV-021",
+  "file": "PKFV-021",
+  "shelf": "PKFV",
+  "section": "COMPOSER",
+  "title": "The Violin Concertos",
+  "composers": [
+   "Sergei Prokofiev"
+  ],
+  "performers": [
+   "Shlomo Mintz",
+   "Chicago Symphony Orchestra",
+   "Claudio Abbado"
+  ],
+  "instruments": [
+   "Violin",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "410 524-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1984",
+  "year": 1984,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Concerto For Violin And Orchestra No. 1 In D Major, Op. 19",
+      "tracks": [
+       [
+        1,
+        "1. Andantino — Andante Assai"
+       ],
+       [
+        2,
+        "2. Scherzo: Vivacissimo"
+       ],
+       [
+        3,
+        "3. Moderato — Allegro Moderato — Moderato — Più Tranquillo"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Concerto For Violin And Orchestra No. 2 In G Minor, Op. 63",
+      "tracks": [
+       [
+        4,
+        "1. Allegro Moderato"
+       ],
+       [
+        5,
+        "2. Andante Assai — Allegretto — Andante Assai"
+       ],
+       [
+        6,
+        "3. Allegro, Ben Marcato"
+       ]
+      ],
+      "range": "4–6"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Shlomo Mintz",
+   "Chicago Symphony Orchestra",
+   "Claudio Abbado"
+  ],
+  "tracktext": "Concerto For Violin And Orchestra No. 1 In D Major, Op. 19 1. Andantino — Andante Assai 2. Scherzo: Vivacissimo 3. Moderato — Allegro Moderato — Moderato — Più Tranquillo Concerto For Violin And Orchestra No. 2 In G Minor, Op. 63 1. Allegro Moderato 2. Andante Assai — Allegretto — Andante Assai 3. Allegro, Ben Marcato",
+  "back": true,
+  "cover": true,
+  "ocr": "The Violin Concertos, Shlomo Mintz, Chicago Symphony Orchestra, Claudio Abbado, Deutsche Grammophon 410 524-2, 1984 {P}",
+  "raw": "The Violin Concertos, Shlomo Mintz, Chicago Symphony Orchestra, Claudio Abbado, Deutsche Grammophon 410 524-2, 1984 {P}",
+  "lines": [
+   1472
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/3312218"
+  ],
+  "country": "Europe",
+  "desc": "Prokofiev: The Violin Concertos, Shlomo Mintz, Chicago Symphony Orchestra, Claudio Abbado.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028941052421",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "PKFV · Prokofiev"
  },
  {
   "id": "PUCN-001",
@@ -259458,6 +260960,125 @@ window.ALBUMS = [
   "shelfName": "RMKS · Rimsky-Korsakov",
   "match": "catno",
   "barcode": "089408020827"
+ },
+ {
+  "id": "RMKS-009",
+  "file": "RMKS-009",
+  "shelf": "RMKS",
+  "section": "COMPOSER",
+  "title": "Scheherazade - Capriccio Espagnol",
+  "composers": [
+   "Nikolai Rimsky-Korsakov"
+  ],
+  "performers": [
+   "Göteborgs Symfoniker",
+   "Joseph Silverstein",
+   "Boston Symphony Orchestra",
+   "Neeme Järvi",
+   "Seiji Ozawa"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "469 659-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Scheherazade, Op. 35",
+      "tracks": [
+       [
+        1,
+        "1. Largo E Maestoso - Lento - Allegro Non Troppo - Tranquillo"
+       ],
+       [
+        2,
+        "2. Lento - Andantino - Allegro Molto - Vivace Scherzando - Moderato Assai - Allegro Molto Ed Animato"
+       ],
+       [
+        3,
+        "3. Andantino Quasi Allegretto"
+       ],
+       [
+        4,
+        "4. Allegro Molto - Lento - Vivo - Allegro Non Troppo E Maestoso - Lento - Tempo Come I"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Capriccio Espagnol, Op. 34",
+      "tracks": [
+       [
+        5,
+        "1. Alborada. Vivo E Strepitoso - Attacca:"
+       ],
+       [
+        6,
+        "2. Variazioni. Andante Con Moto - Attacca:"
+       ],
+       [
+        7,
+        "3. Alborada. Vivo E Strepitoso - Attacca:"
+       ],
+       [
+        8,
+        "4. Scena E Canto Gitano. Allegretto - Attacca:"
+       ],
+       [
+        9,
+        "5. Fandango Asturiano"
+       ]
+      ],
+      "range": "5–9"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Göteborgs Symfoniker",
+   "Joseph Silverstein",
+   "Boston Symphony Orchestra",
+   "Neeme Järvi",
+   "Seiji Ozawa"
+  ],
+  "tracktext": "Scheherazade, Op. 35 1. Largo E Maestoso - Lento - Allegro Non Troppo - Tranquillo 2. Lento - Andantino - Allegro Molto - Vivace Scherzando - Moderato Assai - Allegro Molto Ed Animato 3. Andantino Quasi Allegretto 4. Allegro Molto - Lento - Vivo - Allegro Non Troppo E Maestoso - Lento - Tempo Come I Capriccio Espagnol, Op. 34 1. Alborada. Vivo E Strepitoso - Attacca: 2. Variazioni. Andante Con Moto - Attacca: 3. Alborada. Vivo E Strepitoso - Attacca: 4. Scena E Canto Gitano. Allegretto - Attacca: 5. Fandango Asturiano",
+  "back": true,
+  "cover": true,
+  "ocr": "Scheherazade - Capriccio Espagnol, Göteborgs Symfoniker, Joseph Silverstein, Boston Symphony Orchestra, Neeme Järvi, Seiji Ozawa, Deutsche Grammophon 469 659-2",
+  "raw": "Scheherazade - Capriccio Espagnol, Göteborgs Symfoniker, Joseph Silverstein, Boston Symphony Orchestra, Neeme Järvi, Seiji Ozawa, Deutsche Grammophon 469 659-2",
+  "lines": [
+   1596
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/3375116"
+  ],
+  "country": "UK & Europe",
+  "desc": "Rimsky-Korsakov: Scheherazade - Capriccio Espagnol, Göteborgs Symfoniker, Joseph Silverstein, Boston Symphony Orchestra.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028946965924",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "RMKS · Rimsky-Korsakov"
  },
  {
   "id": "RDRG-001",
@@ -293596,6 +295217,92 @@ window.ALBUMS = [
   "barcode": "5029365921220"
  },
  {
+  "id": "SBLS-016",
+  "file": "SBLS-016",
+  "shelf": "SBLS",
+  "section": "COMPOSER",
+  "title": "Symphonie No.2",
+  "composers": [
+   "Jean Sibelius",
+   "Leonard Bernstein"
+  ],
+  "performers": [
+   "Wiener Philharmoniker"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "419 772-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1987",
+  "year": 1987,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphonie Nr. 2 D-dur Op. 43",
+      "tracks": [
+       [
+        1,
+        "1. Allegretto"
+       ],
+       [
+        2,
+        "2. Tempo Andante, Ma Rubato"
+       ],
+       [
+        3,
+        "3. Vivacissimo - (Attacca)"
+       ],
+       [
+        4,
+        "4. Finale. Allegro Moderato"
+       ]
+      ],
+      "range": "1–4"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Wiener Philharmoniker"
+  ],
+  "tracktext": "Symphonie Nr. 2 D-dur Op. 43 1. Allegretto 2. Tempo Andante, Ma Rubato 3. Vivacissimo - (Attacca) 4. Finale. Allegro Moderato",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphonie No.2, Wiener Philharmoniker, Deutsche Grammophon 419 772-2, DDD, 1987 {P}",
+  "raw": "Symphonie No.2, Wiener Philharmoniker, Deutsche Grammophon 419 772-2, DDD, 1987 {P}",
+  "lines": [
+   1804
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/2815117"
+  ],
+  "country": "Europe",
+  "desc": "Sibelius / Bernstein: Symphonie No.2, Wiener Philharmoniker.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028941977229",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SBLS · Sibelius"
+ },
+ {
   "id": "SMTN-001",
   "file": "SMTN-001",
   "shelf": "SMTN",
@@ -308318,6 +310025,248 @@ window.ALBUMS = [
   "shelfName": "TCHK · Tchaikovsky",
   "match": "catno",
   "barcode": "095115967621"
+ },
+ {
+  "id": "TCHK-043",
+  "file": "TCHK-043",
+  "shelf": "TCHK",
+  "section": "COMPOSER",
+  "title": "Symphony No. 5 1812 Overture",
+  "composers": [
+   "Pyotr Ilyich Tchaikovsky"
+  ],
+  "performers": [
+   "Berliner Philharmoniker",
+   "Seiji Ozawa"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "469 611-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Andante - Allegro Con Anima",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Andante Cantabile, Con Alcuna Licenza - Moderato Con Anima - Andante Mosso - Allegro Non Troppo - Tempo I",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Valse",
+      "tracks": [
+       [
+        3,
+        "Allegro Moderato"
+       ]
+      ],
+      "range": "3"
+     },
+     {
+      "title": "Finale",
+      "tracks": [
+       [
+        4,
+        "Andante Maestoso - Allegro Vivace - Molto Vivace - Moderato Assai E Molto Maestoso - Presto"
+       ]
+      ],
+      "range": "4"
+     },
+     {
+      "title": "Largo - Andante - Allegro Giusto - Largo - Allegro Vivace",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Berliner Philharmoniker",
+   "Seiji Ozawa"
+  ],
+  "tracktext": "Andante - Allegro Con Anima  Andante Cantabile, Con Alcuna Licenza - Moderato Con Anima - Andante Mosso - Allegro Non Troppo - Tempo I  Valse Allegro Moderato Finale Andante Maestoso - Allegro Vivace - Molto Vivace - Moderato Assai E Molto Maestoso - Presto Largo - Andante - Allegro Giusto - Largo - Allegro Vivace ",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphony No. 5 1812 Overture, Berliner Philharmoniker, Seiji Ozawa, Deutsche Grammophon 469 611-2, DDD",
+  "raw": "Symphony No. 5 1812 Overture, Berliner Philharmoniker, Seiji Ozawa, Deutsche Grammophon 469 611-2, DDD",
+  "lines": [
+   1918
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/7530806"
+  ],
+  "country": "Canada",
+  "desc": "Tchaikovsky: Symphony No. 5 1812 Overture, Berliner Philharmoniker, Seiji Ozawa.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028946961124",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "TCHK · Tchaikovsky"
+ },
+ {
+  "id": "TCHK-044",
+  "file": "TCHK-044",
+  "shelf": "TCHK",
+  "section": "COMPOSER",
+  "title": "Symphonies 4, 5 & 6 Pathétique",
+  "composers": [
+   "Pyotr Ilyich Tchaikovsky"
+  ],
+  "performers": [
+   "Philharmonia Orchestra",
+   "Otto Klemperer"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "EMI Classics",
+  "catalog": [
+   "CMS 7 63838 2"
+  ],
+  "discs": 2,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1991",
+  "year": 1991,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Symphony No.4 In F Minor Op.36",
+      "tracks": [
+       [
+        1,
+        "I. Andante Sostenuto - Moderato Con Anima"
+       ],
+       [
+        2,
+        "II. Andantino In Modo Di Canzona"
+       ],
+       [
+        3,
+        "III. Scherzo: Pizzicato Ostinato. Allegro - Meno Mosso - Tempo I"
+       ],
+       [
+        4,
+        "IV. Finale: Allegro Con Fuoco"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No.6 In B Minor Op.74 'Pathétique'",
+      "tracks": [
+       [
+        5,
+        "I. Adagio - Allegro Non Troppo - Andante - Moderato Mosso - Andante - Allegro Vivo - Andante Come Prima"
+       ]
+      ],
+      "range": "5"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Symphony No.6 In B Minor Op.74 'Pathétique'",
+      "tracks": [
+       [
+        1,
+        "II. Allegro Con Grazia"
+       ],
+       [
+        2,
+        "III. Allegro Molto Vivace"
+       ],
+       [
+        3,
+        "IV. Finale: Adagio Lamentoso - Andante"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Symphony No.5 In E Minor Op.64",
+      "tracks": [
+       [
+        4,
+        "I. Andante - Allegro Con Anima"
+       ],
+       [
+        5,
+        "II. Andante Cantabile, Con Alcuna Licenza"
+       ],
+       [
+        6,
+        "III. Valse: Allegro Moderato"
+       ],
+       [
+        7,
+        "IV. Finale: Andante Maestoso - Allegro Vivace"
+       ]
+      ],
+      "range": "4–7"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Philharmonia Orchestra",
+   "Otto Klemperer"
+  ],
+  "tracktext": "Symphony No.4 In F Minor Op.36 I. Andante Sostenuto - Moderato Con Anima II. Andantino In Modo Di Canzona III. Scherzo: Pizzicato Ostinato. Allegro - Meno Mosso - Tempo I IV. Finale: Allegro Con Fuoco Symphony No.6 In B Minor Op.74 'Pathétique' I. Adagio - Allegro Non Troppo - Andante - Moderato Mosso - Andante - Allegro Vivo - Andante Come Prima Symphony No.6 In B Minor Op.74 'Pathétique' II. Allegro Con Grazia III. Allegro Molto Vivace IV. Finale: Adagio Lamentoso - Andante Symphony No.5 In E Minor Op.64 I. Andante - Allegro Con Anima II. Andante Cantabile, Con Alcuna Licenza III. Valse: Allegro Moderato IV. Finale: Andante Maestoso - Allegro Vivace",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphonies 4, 5 & 6 Pathétique, Philharmonia Orchestra, Otto Klemperer, EMI Classics CMS 7 63838 2 (2), ADD, 1991 {P}",
+  "raw": "Symphonies 4, 5 & 6 Pathétique, Philharmonia Orchestra, Otto Klemperer, EMI Classics CMS 7 63838 2 (2), ADD, 1991 {P}",
+  "lines": [
+   1918
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/12711472"
+  ],
+  "country": "Germany",
+  "desc": "Tchaikovsky: Symphonies 4, 5 & 6 Pathétique, Philharmonia Orchestra, Otto Klemperer.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "077776383828",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "TCHK · Tchaikovsky"
  },
  {
   "id": "TLMN-001",
