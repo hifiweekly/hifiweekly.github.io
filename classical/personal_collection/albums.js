@@ -101546,7 +101546,6 @@ window.ALBUMS = [
    "J. S. Bach"
   ],
   "performers": [
-   "Anton Webern",
    "The Cleveland Orchestra",
    "Christoph von Dohnányi"
   ],
@@ -101603,15 +101602,14 @@ window.ALBUMS = [
    }
   ],
   "credits": [
-   "Anton Webern",
    "The Cleveland Orchestra",
    "Christoph von Dohnányi"
   ],
   "tracktext": "Symphony No. 6 In A Major I Maestoso II Adagio; Sehr Feierlich III Scherzo: Nicht Schnell - Trio IV Finale: Bewegt, Doch Nicht Zu Schnell Fuga Ricercata A 6 Voci (Das Musikalische Opfer) ",
   "back": true,
   "cover": true,
-  "ocr": "Symphony No. 6 - Ricercare, Anton Webern, The Cleveland Orchestra, Christoph von Dohnányi, Decca 436 153-2, DDD, 1994 {P}",
-  "raw": "Symphony No. 6 - Ricercare, Anton Webern, The Cleveland Orchestra, Christoph von Dohnányi, Decca 436 153-2, DDD, 1994 {P}",
+  "ocr": "Symphony No. 6 - Ricercare, The Cleveland Orchestra, Christoph von Dohnányi, Decca 436 153-2, DDD, 1994 {P}",
+  "raw": "Symphony No. 6 - Ricercare, The Cleveland Orchestra, Christoph von Dohnányi, Decca 436 153-2, DDD, 1994 {P}",
   "lines": [
    668
   ],
@@ -101619,7 +101617,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/14947211"
   ],
   "country": "Europe",
-  "desc": "Bruckner / Bach: Symphony No. 6 - Ricercare, Anton Webern, The Cleveland Orchestra, Christoph von Dohnányi.",
+  "desc": "Bruckner / Bach: Symphony No. 6 - Ricercare, The Cleveland Orchestra, Christoph von Dohnányi.",
   "rip": "none",
   "match": "barcode",
   "barcode": "028943615327",
@@ -134554,6 +134552,335 @@ window.ALBUMS = [
   "shelfName": "GLBT · Gilbert & Sullivan",
   "match": "catno",
   "barcode": "089408040429"
+ },
+ {
+  "id": "GLBT-002",
+  "file": "GLBT-002",
+  "shelf": "GLBT",
+  "section": "COMPOSER",
+  "title": "Gilbert & Sullivan Weekend",
+  "composers": [
+   "Gilbert & Sullivan"
+  ],
+  "performers": [
+   "D'Oyly Carte Opera Company"
+  ],
+  "instruments": [],
+  "genre": "Orchestral",
+  "label": "London Records",
+  "catalog": [
+   "430 144-2"
+  ],
+  "discs": 1,
+  "sound": "AAD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "H.M.S Pinafore",
+      "tracks": [
+       [
+        1,
+        "Now Give Three Cheers / I Am A Monarch Of The Sea / When I Was A Lad"
+       ],
+       [
+        2,
+        "I'm Called Little Buttercup"
+       ],
+       [
+        3,
+        "Never Mind The Why And Wherefore"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "The Mikado",
+      "tracks": [
+       [
+        4,
+        "A Wand'ring Minstrel I"
+       ],
+       [
+        5,
+        "Three Little Maids From School Are We"
+       ],
+       [
+        6,
+        "As Someday It May Happen"
+       ],
+       [
+        7,
+        "The Flowers That Bloom In The Spring"
+       ],
+       [
+        8,
+        "On A Tree By A River A Little Tom-Tit"
+       ]
+      ],
+      "range": "4–8"
+     },
+     {
+      "title": "The Yeomen Of The Guard",
+      "tracks": [
+       [
+        9,
+        "When Our Gallant Norman Foes"
+       ],
+       [
+        10,
+        "I Have A Song To Sing, O!"
+       ]
+      ],
+      "range": "9–10"
+     },
+     {
+      "title": "The Pirates Of Penzance",
+      "tracks": [
+       [
+        11,
+        "I Am The Very Model Of A Modern Major-General"
+       ],
+       [
+        12,
+        "When The Foeman Bares His Steel"
+       ],
+       [
+        13,
+        "Poor Wand'Ring One"
+       ],
+       [
+        14,
+        "When A Felon's Not Engaged In His Employment"
+       ]
+      ],
+      "range": "11–14"
+     },
+     {
+      "title": "Iolanthe",
+      "tracks": [
+       [
+        15,
+        "Loudly Let The Trumpet Bray"
+       ],
+       [
+        16,
+        "If You Go In You're Sure To Win"
+       ]
+      ],
+      "range": "15–16"
+     },
+     {
+      "title": "The Gondoliers",
+      "tracks": [
+       [
+        17,
+        "We're Called Condolieri"
+       ],
+       [
+        18,
+        "In Enterprise Of Martial Kind"
+       ],
+       [
+        19,
+        "Take A Pair Of Sparkling Eyes"
+       ],
+       [
+        20,
+        "Dance A Cachucha, Fandango, Bolero"
+       ]
+      ],
+      "range": "17–20"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "D'Oyly Carte Opera Company"
+  ],
+  "tracktext": "H.M.S Pinafore Now Give Three Cheers / I Am A Monarch Of The Sea / When I Was A Lad I'm Called Little Buttercup Never Mind The Why And Wherefore The Mikado A Wand'ring Minstrel I Three Little Maids From School Are We As Someday It May Happen The Flowers That Bloom In The Spring On A Tree By A River A Little Tom-Tit The Yeomen Of The Guard When Our Gallant Norman Foes I Have A Song To Sing, O! The Pirates Of Penzance I Am The Very Model Of A Modern Major-General When The Foeman Bares His Steel Poor Wand'Ring One When A Felon's Not Engaged In His Employment Iolanthe Loudly Let The Trumpet Bray If You Go In You're Sure To Win The Gondoliers We're Called Condolieri In Enterprise Of Martial Kind Take A Pair Of Sparkling Eyes Dance A Cachucha, Fandango, Bolero",
+  "back": false,
+  "cover": true,
+  "ocr": "Gilbert & Sullivan Weekend, D'Oyly Carte Opera Company, London Records 430 144-2, AAD",
+  "raw": "Gilbert & Sullivan Weekend, D'Oyly Carte Opera Company, London Records 430 144-2, AAD",
+  "lines": [
+   867
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/9382916"
+  ],
+  "country": "US",
+  "desc": "Sullivan: Gilbert & Sullivan Weekend, D'Oyly Carte Opera Company.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028943014427",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "GLBT · Gilbert & Sullivan"
+ },
+ {
+  "id": "GLBT-003",
+  "file": "GLBT-003",
+  "shelf": "GLBT",
+  "section": "COMPOSER",
+  "title": "HMS Pinafore Highlights",
+  "composers": [
+   "Gilbert & Sullivan"
+  ],
+  "performers": [
+   "D'Oyly Carte Opera Company",
+   "Isidore Godfrey"
+  ],
+  "instruments": [],
+  "genre": "Orchestral",
+  "label": "London Records",
+  "catalog": [
+   "433 881-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1992",
+  "year": 1992,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Overture",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Act One",
+      "tracks": [
+       [
+        2,
+        "We Sail The Ocean Blue"
+       ],
+       [
+        3,
+        "Hail, Men O'War's Men...I'm Called Little Buttercup"
+       ],
+       [
+        4,
+        "A Maiden Fair To See"
+       ],
+       [
+        5,
+        "My Gallant Crew...I Am The Captain Of The Pinafore"
+       ],
+       [
+        6,
+        "Sorry Her Lot Who Loves Too Well"
+       ],
+       [
+        7,
+        "Over The Bright Blue Sea"
+       ],
+       [
+        8,
+        "Sir Joseph's Barge Is Seen"
+       ],
+       [
+        9,
+        "Now Give Three Cheers"
+       ],
+       [
+        10,
+        "When I Was A Lad I Served A Term"
+       ],
+       [
+        11,
+        "Refrain, Audacious Tar"
+       ]
+      ],
+      "range": "2–11"
+     },
+     {
+      "title": "Act Two",
+      "tracks": [
+       [
+        12,
+        "Fair Moon, To Thee I Sing"
+       ],
+       [
+        13,
+        "Things Are Seldom What They Seem"
+       ],
+       [
+        14,
+        "The Hours Creep On Apace"
+       ],
+       [
+        15,
+        "Never Mind The Why And Wherefore"
+       ],
+       [
+        16,
+        "Kind Captain, I've Important Information"
+       ],
+       [
+        17,
+        "Farewell, My Own"
+       ],
+       [
+        18,
+        "A Many Years Ago"
+       ],
+       [
+        19,
+        "Oh Joy, Oh Rapture Unforeseen"
+       ]
+      ],
+      "range": "12–19"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "D'Oyly Carte Opera Company",
+   "Isidore Godfrey"
+  ],
+  "tracktext": "Overture  Act One We Sail The Ocean Blue Hail, Men O'War's Men...I'm Called Little Buttercup A Maiden Fair To See My Gallant Crew...I Am The Captain Of The Pinafore Sorry Her Lot Who Loves Too Well Over The Bright Blue Sea Sir Joseph's Barge Is Seen Now Give Three Cheers When I Was A Lad I Served A Term Refrain, Audacious Tar Act Two Fair Moon, To Thee I Sing Things Are Seldom What They Seem The Hours Creep On Apace Never Mind The Why And Wherefore Kind Captain, I've Important Information Farewell, My Own A Many Years Ago Oh Joy, Oh Rapture Unforeseen",
+  "back": true,
+  "cover": true,
+  "ocr": "HMS Pinafore Highlights, D'Oyly Carte Opera Company, Isidore Godfrey, London Records 433 881-2, 1992 {P}",
+  "raw": "HMS Pinafore Highlights, D'Oyly Carte Opera Company, Isidore Godfrey, London Records 433 881-2, 1992 {P}",
+  "lines": [
+   867
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/10363250"
+  ],
+  "country": "US",
+  "desc": "Sullivan: HMS Pinafore Highlights, D'Oyly Carte Opera Company, Isidore Godfrey.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028943388122",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "GLBT · Gilbert & Sullivan"
  },
  {
   "id": "GLAS-001",
@@ -298608,11 +298935,11 @@ window.ALBUMS = [
   "section": "COMPOSER",
   "title": "Symphonie No.2",
   "composers": [
-   "Jean Sibelius",
-   "Leonard Bernstein"
+   "Jean Sibelius"
   ],
   "performers": [
-   "Wiener Philharmoniker"
+   "Wiener Philharmoniker",
+   "Leonard Bernstein"
   ],
   "instruments": [
    "Orchestra"
@@ -298662,13 +298989,14 @@ window.ALBUMS = [
    }
   ],
   "credits": [
-   "Wiener Philharmoniker"
+   "Wiener Philharmoniker",
+   "Leonard Bernstein"
   ],
   "tracktext": "Symphonie Nr. 2 D-dur Op. 43 1. Allegretto 2. Tempo Andante, Ma Rubato 3. Vivacissimo - (Attacca) 4. Finale. Allegro Moderato",
   "back": true,
   "cover": true,
-  "ocr": "Symphonie No.2, Wiener Philharmoniker, Deutsche Grammophon 419 772-2, DDD, 1987 {P}",
-  "raw": "Symphonie No.2, Wiener Philharmoniker, Deutsche Grammophon 419 772-2, DDD, 1987 {P}",
+  "ocr": "Symphonie No.2, Wiener Philharmoniker, Leonard Bernstein, Deutsche Grammophon 419 772-2, DDD, 1987 {P}",
+  "raw": "Symphonie No.2, Wiener Philharmoniker, Leonard Bernstein, Deutsche Grammophon 419 772-2, DDD, 1987 {P}",
   "lines": [
    1804
   ],
@@ -298676,7 +299004,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/2815117"
   ],
   "country": "Europe",
-  "desc": "Sibelius / Bernstein: Symphonie No.2, Wiener Philharmoniker.",
+  "desc": "Sibelius: Symphonie No.2, Wiener Philharmoniker, Leonard Bernstein.",
   "rip": "none",
   "match": "barcode",
   "barcode": "028941977229",
@@ -306634,335 +306962,6 @@ window.ALBUMS = [
   "rip": "none",
   "shelfName": "VRDI · Verdi",
   "match": "catno"
- },
- {
-  "id": "GLBT-002",
-  "file": "GLBT-002",
-  "shelf": "GLBT",
-  "section": "COMPOSER",
-  "title": "Gilbert & Sullivan Weekend",
-  "composers": [
-   "Gilbert & Sullivan"
-  ],
-  "performers": [
-   "D'Oyly Carte Opera Company"
-  ],
-  "instruments": [],
-  "genre": "Orchestral",
-  "label": "London Records",
-  "catalog": [
-   "430 144-2"
-  ],
-  "discs": 1,
-  "sound": "AAD",
-  "priceCode": "",
-  "recorded": "",
-  "mastered": "",
-  "published": "",
-  "year": null,
-  "yearInferred": false,
-  "original": "",
-  "extra": [],
-  "tracks": [
-   {
-    "disc": 0,
-    "items": [
-     {
-      "title": "H.M.S Pinafore",
-      "tracks": [
-       [
-        1,
-        "Now Give Three Cheers / I Am A Monarch Of The Sea / When I Was A Lad"
-       ],
-       [
-        2,
-        "I'm Called Little Buttercup"
-       ],
-       [
-        3,
-        "Never Mind The Why And Wherefore"
-       ]
-      ],
-      "range": "1–3"
-     },
-     {
-      "title": "The Mikado",
-      "tracks": [
-       [
-        4,
-        "A Wand'ring Minstrel I"
-       ],
-       [
-        5,
-        "Three Little Maids From School Are We"
-       ],
-       [
-        6,
-        "As Someday It May Happen"
-       ],
-       [
-        7,
-        "The Flowers That Bloom In The Spring"
-       ],
-       [
-        8,
-        "On A Tree By A River A Little Tom-Tit"
-       ]
-      ],
-      "range": "4–8"
-     },
-     {
-      "title": "The Yeomen Of The Guard",
-      "tracks": [
-       [
-        9,
-        "When Our Gallant Norman Foes"
-       ],
-       [
-        10,
-        "I Have A Song To Sing, O!"
-       ]
-      ],
-      "range": "9–10"
-     },
-     {
-      "title": "The Pirates Of Penzance",
-      "tracks": [
-       [
-        11,
-        "I Am The Very Model Of A Modern Major-General"
-       ],
-       [
-        12,
-        "When The Foeman Bares His Steel"
-       ],
-       [
-        13,
-        "Poor Wand'Ring One"
-       ],
-       [
-        14,
-        "When A Felon's Not Engaged In His Employment"
-       ]
-      ],
-      "range": "11–14"
-     },
-     {
-      "title": "Iolanthe",
-      "tracks": [
-       [
-        15,
-        "Loudly Let The Trumpet Bray"
-       ],
-       [
-        16,
-        "If You Go In You're Sure To Win"
-       ]
-      ],
-      "range": "15–16"
-     },
-     {
-      "title": "The Gondoliers",
-      "tracks": [
-       [
-        17,
-        "We're Called Condolieri"
-       ],
-       [
-        18,
-        "In Enterprise Of Martial Kind"
-       ],
-       [
-        19,
-        "Take A Pair Of Sparkling Eyes"
-       ],
-       [
-        20,
-        "Dance A Cachucha, Fandango, Bolero"
-       ]
-      ],
-      "range": "17–20"
-     }
-    ]
-   }
-  ],
-  "credits": [
-   "D'Oyly Carte Opera Company"
-  ],
-  "tracktext": "H.M.S Pinafore Now Give Three Cheers / I Am A Monarch Of The Sea / When I Was A Lad I'm Called Little Buttercup Never Mind The Why And Wherefore The Mikado A Wand'ring Minstrel I Three Little Maids From School Are We As Someday It May Happen The Flowers That Bloom In The Spring On A Tree By A River A Little Tom-Tit The Yeomen Of The Guard When Our Gallant Norman Foes I Have A Song To Sing, O! The Pirates Of Penzance I Am The Very Model Of A Modern Major-General When The Foeman Bares His Steel Poor Wand'Ring One When A Felon's Not Engaged In His Employment Iolanthe Loudly Let The Trumpet Bray If You Go In You're Sure To Win The Gondoliers We're Called Condolieri In Enterprise Of Martial Kind Take A Pair Of Sparkling Eyes Dance A Cachucha, Fandango, Bolero",
-  "back": false,
-  "cover": true,
-  "ocr": "Gilbert & Sullivan Weekend, D'Oyly Carte Opera Company, London Records 430 144-2, AAD",
-  "raw": "Gilbert & Sullivan Weekend, D'Oyly Carte Opera Company, London Records 430 144-2, AAD",
-  "lines": [
-   1857
-  ],
-  "discogs": [
-   "https://www.discogs.com/release/9382916"
-  ],
-  "country": "US",
-  "desc": "Sullivan: Gilbert & Sullivan Weekend, D'Oyly Carte Opera Company.",
-  "rip": "none",
-  "match": "barcode",
-  "barcode": "028943014427",
-  "added": {
-   "on": "2026-12-28",
-   "from": "Discogs",
-   "n": 2
-  },
-  "shelfName": "GLBT · Gilbert & Sullivan"
- },
- {
-  "id": "GLBT-003",
-  "file": "GLBT-003",
-  "shelf": "GLBT",
-  "section": "COMPOSER",
-  "title": "HMS Pinafore Highlights",
-  "composers": [
-   "Gilbert & Sullivan"
-  ],
-  "performers": [
-   "D'Oyly Carte Opera Company",
-   "Isidore Godfrey"
-  ],
-  "instruments": [],
-  "genre": "Orchestral",
-  "label": "London Records",
-  "catalog": [
-   "433 881-2"
-  ],
-  "discs": 1,
-  "sound": "",
-  "priceCode": "",
-  "recorded": "",
-  "mastered": "",
-  "published": "1992",
-  "year": 1992,
-  "yearInferred": false,
-  "original": "",
-  "extra": [],
-  "tracks": [
-   {
-    "disc": 0,
-    "items": [
-     {
-      "title": "Overture",
-      "tracks": [],
-      "range": ""
-     },
-     {
-      "title": "Act One",
-      "tracks": [
-       [
-        2,
-        "We Sail The Ocean Blue"
-       ],
-       [
-        3,
-        "Hail, Men O'War's Men...I'm Called Little Buttercup"
-       ],
-       [
-        4,
-        "A Maiden Fair To See"
-       ],
-       [
-        5,
-        "My Gallant Crew...I Am The Captain Of The Pinafore"
-       ],
-       [
-        6,
-        "Sorry Her Lot Who Loves Too Well"
-       ],
-       [
-        7,
-        "Over The Bright Blue Sea"
-       ],
-       [
-        8,
-        "Sir Joseph's Barge Is Seen"
-       ],
-       [
-        9,
-        "Now Give Three Cheers"
-       ],
-       [
-        10,
-        "When I Was A Lad I Served A Term"
-       ],
-       [
-        11,
-        "Refrain, Audacious Tar"
-       ]
-      ],
-      "range": "2–11"
-     },
-     {
-      "title": "Act Two",
-      "tracks": [
-       [
-        12,
-        "Fair Moon, To Thee I Sing"
-       ],
-       [
-        13,
-        "Things Are Seldom What They Seem"
-       ],
-       [
-        14,
-        "The Hours Creep On Apace"
-       ],
-       [
-        15,
-        "Never Mind The Why And Wherefore"
-       ],
-       [
-        16,
-        "Kind Captain, I've Important Information"
-       ],
-       [
-        17,
-        "Farewell, My Own"
-       ],
-       [
-        18,
-        "A Many Years Ago"
-       ],
-       [
-        19,
-        "Oh Joy, Oh Rapture Unforeseen"
-       ]
-      ],
-      "range": "12–19"
-     }
-    ]
-   }
-  ],
-  "credits": [
-   "D'Oyly Carte Opera Company",
-   "Isidore Godfrey"
-  ],
-  "tracktext": "Overture  Act One We Sail The Ocean Blue Hail, Men O'War's Men...I'm Called Little Buttercup A Maiden Fair To See My Gallant Crew...I Am The Captain Of The Pinafore Sorry Her Lot Who Loves Too Well Over The Bright Blue Sea Sir Joseph's Barge Is Seen Now Give Three Cheers When I Was A Lad I Served A Term Refrain, Audacious Tar Act Two Fair Moon, To Thee I Sing Things Are Seldom What They Seem The Hours Creep On Apace Never Mind The Why And Wherefore Kind Captain, I've Important Information Farewell, My Own A Many Years Ago Oh Joy, Oh Rapture Unforeseen",
-  "back": true,
-  "cover": true,
-  "ocr": "HMS Pinafore Highlights, D'Oyly Carte Opera Company, Isidore Godfrey, London Records 433 881-2, 1992 {P}",
-  "raw": "HMS Pinafore Highlights, D'Oyly Carte Opera Company, Isidore Godfrey, London Records 433 881-2, 1992 {P}",
-  "lines": [
-   1857
-  ],
-  "discogs": [
-   "https://www.discogs.com/release/10363250"
-  ],
-  "country": "US",
-  "desc": "Sullivan: HMS Pinafore Highlights, D'Oyly Carte Opera Company, Isidore Godfrey.",
-  "rip": "none",
-  "match": "barcode",
-  "barcode": "028943388122",
-  "added": {
-   "on": "2026-12-28",
-   "from": "Discogs",
-   "n": 1
-  },
-  "shelfName": "GLBT · Gilbert & Sullivan"
  },
  {
   "id": "SVDN-001",
@@ -391178,16 +391177,17 @@ window.ALBUMS = [
   "shelf": "MISC",
   "section": "MISC",
   "title": "Mefistofele",
-  "composers": [],
+  "composers": [
+   "Arrigo Boito"
+  ],
   "performers": [
-   "Arrigo Boito",
    "Cesare Siepi",
    "Mario del Monaco",
    "Renata Tebaldi",
    "Tullio Serafin"
   ],
   "instruments": [],
-  "genre": "Instrumental",
+  "genre": "Opera",
   "label": "London Records",
   "catalog": [
    "440 054-2"
@@ -391405,7 +391405,6 @@ window.ALBUMS = [
    }
   ],
   "credits": [
-   "Arrigo Boito",
    "Cesare Siepi",
    "Mario del Monaco",
    "Renata Tebaldi",
@@ -391414,8 +391413,8 @@ window.ALBUMS = [
   "tracktext": "Prologue Preludio Ave, Signor Degli Angeli E Dei Santi! Ave Signor! T'E Noto Faust Siam Nimbi Volanti Dai Limbi Salve Regina! Act One Perche Di La? Al Soave Raggiar  DI Primavera Sediam Sovra Quel Sasso Dai Campi, Dai Prati Che Baccono! Sono Lo Spirito Che Nega Se Tu Mi Doni Un'Ora Di Roposo Act Two Cavaliero Illustre E Saggio Dimmi Se Credi, Enrico Dio Clemente, Nuova, Ignara Act Two Su, Cammina, Cammina, Cammina Folletto! Ascolta! Popoli! E Scettro E Clamide Ecco Il Mondo Ah! Su! Riddiamo, Riddiamo Act Three L'Altra Notte In Fondo Al Mare Dio Di Pieta! Son Essi! Lontano, Lontano, Lontano Sorge Il Di! Spunta L'Aurora Pallida Act 4 La Luna Immobile Ecco La Notte Del Classico Sabba Danza Ah! Trionfi Ad Elena Notte Cupa, Truce Forma Ideal, Purisima O Incantesimo! Parla! Parla! Epilogue Cammina, Cammina,... Giunto Sul Passo Estremo Ave Signor, Signor Degli Angeli",
   "back": false,
   "cover": true,
-  "ocr": "Mefistofele, Arrigo Boito, Cesare Siepi, Mario del Monaco, Renata Tebaldi, Tullio Serafin, London Records 440 054-2 (2), ADD, 1993 {P}",
-  "raw": "Mefistofele, Arrigo Boito, Cesare Siepi, Mario del Monaco, Renata Tebaldi, Tullio Serafin, London Records 440 054-2 (2), ADD, 1993 {P}",
+  "ocr": "Mefistofele, Cesare Siepi, Mario del Monaco, Renata Tebaldi, Tullio Serafin, London Records 440 054-2 (2), ADD, 1993 {P}",
+  "raw": "Mefistofele, Cesare Siepi, Mario del Monaco, Renata Tebaldi, Tullio Serafin, London Records 440 054-2 (2), ADD, 1993 {P}",
   "lines": [
    2231
   ],
@@ -391423,7 +391422,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/12401536"
   ],
   "country": "US",
-  "desc": "Various: Mefistofele, Arrigo Boito, Cesare Siepi, Mario del Monaco.",
+  "desc": "Boito: Mefistofele, Cesare Siepi, Mario del Monaco, Renata Tebaldi.",
   "rip": "none",
   "match": "barcode",
   "barcode": "028944005424",
@@ -393030,6 +393029,348 @@ window.ALBUMS = [
   "rip": "none",
   "match": "barcode",
   "barcode": "028942163829",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-160",
+  "file": "MISC-160",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "Be Still My Soul (The Ultimate Hymns Collection)",
+  "composers": [],
+  "performers": [
+   "Richard Farnes",
+   "Bruce Blyth",
+   "Alexander Anderson",
+   "Charles MacDonald",
+   "Brian Runnett",
+   "Michael Laird Brass Ensemble"
+  ],
+  "instruments": [],
+  "genre": "Orchestral",
+  "label": "London Records",
+  "catalog": [
+   "452 212-2",
+   "D116467"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1996",
+  "year": 1996,
+  "yearInferred": false,
+  "original": "",
+  "extra": [
+   "D116467 (BMG Direct)"
+  ],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Holy! Holy! Holy! Lord God Almighty",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Praise To The Lord",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "O Worship The King",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Christ The Lord Is Risen Today",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "The Church’s One Foundation",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Abide With Me",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "All Things Bright And Beautiful",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Crown Him With Many Crowns",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Be Still My Soul",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fairest Lord Jesus",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Amazing Grace",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Come Thou Almighty King",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Onward Christian Soldiers",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Be Thou My Vision",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Joyful, Joyful",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Guide Me, O Thou Great Jehovah",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Praise, My Soul, The King Of Heaven",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "O For A Closer Walk With God",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "All Creatures Of Our God And King",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Nearer My God To Thee",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "All Hail The Power Of Jesus’ Name",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "The King Of Love My Shepherd Is",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "The Holy City",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Richard Farnes",
+   "Bruce Blyth",
+   "Alexander Anderson",
+   "Charles MacDonald",
+   "Brian Runnett",
+   "Michael Laird Brass Ensemble"
+  ],
+  "tracktext": "Holy! Holy! Holy! Lord God Almighty  Praise To The Lord  O Worship The King  Christ The Lord Is Risen Today  The Church’s One Foundation  Abide With Me  All Things Bright And Beautiful  Crown Him With Many Crowns  Be Still My Soul  Fairest Lord Jesus  Amazing Grace  Come Thou Almighty King  Onward Christian Soldiers  Be Thou My Vision  Joyful, Joyful  Guide Me, O Thou Great Jehovah  Praise, My Soul, The King Of Heaven  O For A Closer Walk With God  All Creatures Of Our God And King  Nearer My God To Thee  All Hail The Power Of Jesus’ Name  The King Of Love My Shepherd Is  The Holy City ",
+  "back": false,
+  "cover": true,
+  "ocr": "Be Still My Soul (The Ultimate Hymns Collection), Richard Farnes, Bruce Blyth, Alexander Anderson, Charles MacDonald, Brian Runnett, Michael Laird Brass Ensemble, London Records 452 212-2, 1996 {P}, D116467 (BMG Direct)",
+  "raw": "Be Still My Soul (The Ultimate Hymns Collection), Richard Farnes, Bruce Blyth, Alexander Anderson, Charles MacDonald, Brian Runnett, Michael Laird Brass Ensemble, London Records 452 212-2, 1996 {P}, D116467 (BMG Direct)",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/10497406"
+  ],
+  "country": "US",
+  "desc": "Various: Be Still My Soul (The Ultimate Hymns Collection), Richard Farnes, Bruce Blyth, Alexander Anderson.",
+  "rip": "none",
+  "match": "catno",
+  "added": {
+   "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-161",
+  "file": "MISC-161",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "Dreams Of Love: The Ultimate Romantic Piano Album",
+  "composers": [
+   "Frédéric Chopin",
+   "Claude Debussy",
+   "Ludwig van Beethoven",
+   "Franz Liszt",
+   "Erik Satie",
+   "Maurice Ravel",
+   "Robert Schumann",
+   "Edvard Grieg"
+  ],
+  "performers": [],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Instrumental",
+  "label": "London Records",
+  "catalog": [
+   "289 466 097-2",
+   "D132394"
+  ],
+  "discs": 1,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1999",
+  "year": 1999,
+  "yearInferred": false,
+  "original": "",
+  "extra": [
+   "D132394 (BMG Direct)"
+  ],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Liebestraum No. 3",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Clair De Lune",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Rêverie",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Gymnopédie No. 1",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Arabesque No. 1",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Pavane For A Dead Princess",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Etude No. 3 In E, Op 10",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "The Maid With The Flaxen Hair (From Préludes)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Nocturne In F-Sharp, Op 15, No. 2",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Träumerei (From Scenes From Childhood)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Nocturne, Op. 54, No. 4  (From Lyric Pieces)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Nocturne In E-Falt, Op. 9, No. 2",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Prelude In D-Flat, Op. 28, No. 15 (\"Raindrop\")",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Für Elise",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Berceuse",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Waltz No. 2 In C-Sharp Minor, Op. 64",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "\"Pathétique\" Sonata - Adagio Cantabile",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "\"Moonlight\" Sonata - Adagio Sostenuto",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [],
+  "tracktext": "Liebestraum No. 3  Clair De Lune  Rêverie  Gymnopédie No. 1  Arabesque No. 1  Pavane For A Dead Princess  Etude No. 3 In E, Op 10  The Maid With The Flaxen Hair (From Préludes)  Nocturne In F-Sharp, Op 15, No. 2  Träumerei (From Scenes From Childhood)  Nocturne, Op. 54, No. 4  (From Lyric Pieces)  Nocturne In E-Falt, Op. 9, No. 2  Prelude In D-Flat, Op. 28, No. 15 (\"Raindrop\")  Für Elise  Berceuse  Waltz No. 2 In C-Sharp Minor, Op. 64  \"Pathétique\" Sonata - Adagio Cantabile  \"Moonlight\" Sonata - Adagio Sostenuto ",
+  "back": true,
+  "cover": true,
+  "ocr": "Dreams Of Love: The Ultimate Romantic Piano Album, London Records 289 466 097-2, ADD, 1999 {P}, D132394 (BMG Direct)",
+  "raw": "Dreams Of Love: The Ultimate Romantic Piano Album, London Records 289 466 097-2, ADD, 1999 {P}, D132394 (BMG Direct)",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/7968123"
+  ],
+  "country": "US",
+  "desc": "Chopin / Debussy / Beethoven: Dreams Of Love: The Ultimate Romantic Piano Album.",
+  "rip": "none",
+  "match": "catno",
   "added": {
    "on": "2026-12-28",
    "from": "Discogs",

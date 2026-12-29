@@ -674,7 +674,7 @@ Bruckner, Anton (1824 - 1896)
    * [BRKN-020] Symphony No. 8 (ed. Haas), Reger: Variations and Fugue on a Theme of Beethoven, Op. 86, London Philharmonic Orchestra, Jarvi, Chandos CHAN 7080(2), 1990 {R}, 1998 {M, P}
    * [BRKN-021] Symphonie No.4 “Romantische”, Wiener Philharmoniker, Abbado, Deutsche Grammophon D 153330, DDD, 1991 {R, M, P}
    * [BRKN-022] Symphony No. 5, The Cleveland Orchestra, Christoph von Dohnányi, Decca 433 318-2, DDD, 1993 {P}
-   * [BRKN-023] Symphony No. 6 - Ricercare, Anton Webern, The Cleveland Orchestra, Christoph von Dohnányi, Decca 436 153-2, DDD, 1994 {P}
+   * [BRKN-023] Symphony No. 6 - Ricercare, The Cleveland Orchestra, Christoph von Dohnányi, Decca 436 153-2, DDD, 1994 {P}
    * [BRKN-024] Symphony No. 7, Christoph von Dohnányi, The Cleveland Orchestra, London Records 430 841-2, DDD, 1992 {P}
    * [BRKN-025] Symphonies 3 & 8, The Cleveland Orchestra, Christoph von Dohnányi, Decca 466 333-2 (2), DDD, 1999 {P}
    * [BRKN-026] Symphony No. 4, The Cleveland Orchestra, Christoph von Dohnányi, London Records 430 099-2, DDD
@@ -882,6 +882,8 @@ Gershwin, George (1898 - 1937)
    * [GSWN-006] Rhapsody in Blue, Concerto in F, An American in Paris, London Symphony Orchestra, Previn, EMI 7243 5 66943 2 3
 Gilbert, W. S. (1836 - 1911) & Sullivan, Arthur (1842 - 1900)
    * [GLBT-001] The Yeomen of the Guard, Trial by Jury, Mellor, Archer, Suart, Stephen, Palmer, Adams, Maxwell, Suart, Evans, Banks, Garrett, Savidge, Orchestra & Chorus of the Welsh National Opera, Mackerras, Telarc 2CD-80404
+      * [GLBT-002] Gilbert & Sullivan Weekend, D'Oyly Carte Opera Company, London Records 430 144-2, AAD
+      * [GLBT-003] HMS Pinafore Highlights, D'Oyly Carte Opera Company, Isidore Godfrey, London Records 433 881-2, 1992 {P}
 Glass, Philip (1937 -)
    * [GLAS-001] Glassworks, In the Upper Room (Choreography by Twyla Tharp), Philip Glass Ensemble, Riesman, Sony SK 90394, DDD, 1982/87 {R}, 2003 {M, P}
 Glazunov, Alexander (1865 - 1936)
@@ -1831,7 +1833,7 @@ Sibelius, Jean (1865 - 1957)
       * [SBLS-013] Sympnonies Nos. 2, 3 & 5, The Swan of Tuonela, Valse triste, Oslo Philharmonic Orhcestra, Jansons, EMI 7243 5 75673 2 9, DDD, 1993/95 {R} 2002 {M, P}
       * [SBLS-014] The Seven Symphonies, The Oceanides, Night Ride and Sunrise, Scene With Cranes (Kuolema), City of Birmingham Symphony Orchestra, Rattle, EMI CMS 7 64118 2, DDD, 1991 {R, M, P}
       * [SBLS-015] Complete symphonic poems, Moscow Philharmonic Orchestra, Sinaisky, Brilliant Classics 9212, DDD, 2010 {M, P}
-      * [SBLS-016] Symphonie No.2, Wiener Philharmoniker, Deutsche Grammophon 419 772-2, DDD, 1987 {P}
+      * [SBLS-016] Symphonie No.2, Wiener Philharmoniker, Leonard Bernstein, Deutsche Grammophon 419 772-2, DDD, 1987 {P}
 Smetana, Bedrich (1824 - 1884)
       * [SMTN-001] A Cycle of Symphonic Poems, Czech Philharmonic Orchestra, Kubelik, Supraphon 11 1208-2 031
 Solder, Vicente Martin Y (1754 - 1806)
@@ -1886,9 +1888,6 @@ Stravinsky, Igor (1882 - 1971)
       * [STRV-015] Le Sacre du printemps, Petrushka, Hannisdal, Moreno, Bye, Hannisdal, Christiansen, Oslo Philharmonic Orchestra, Jansons, EMI 0777 7 54899 2 7, DDD, 1993 {R, M, P}
       * [STRV-016] Oedipus Rex, Symphony in E Flat, Violin Concerto, Petrushka, Apollon Musagete, Circus Polka, Le Chant du Rossignol, Symphony in Three Movements, Capriccio for Piano and Orchestra, Symphony of Psalms, Concerto for Piano and Wind Instruments, Symphony In C, Schnaut, Svensson, Amoretti, Grundhelber, Kannen, Rosen, Mordkovitch, Tozer, Berman, Orchestre de la Suisse Romande, Jarvi, Choeur de chambre romand, Choeur pro arte de lausanne, Societe chorale du Brassus, CHAN 9235/36/37/38/39/40, DDD, 1993 {R, M, P}
       * [VRDI-008] Quattro Pezzi Sacri (Four Sacred Pieces), Stravinsky: Symphony of Psalms, Atlanta Symphony Orchestra & Chorus, Shaw, Telarc CD-80254, 1991 {R, M, P}
-Sullivan, Gilbert & (?)
-      * [GLBT-002] Gilbert & Sullivan Weekend, D'Oyly Carte Opera Company, London Records 430 144-2, AAD
-      * [GLBT-003] HMS Pinafore Highlights, D'Oyly Carte Opera Company, Isidore Godfrey, London Records 433 881-2, 1992 {P}
 Svendsen, Johan (1840 - 1911)
       * [SVDN-001] Symphony No.1 in D, Symphony No.2 in B flat, Oslo Philharmonic Orchestra, Jansons, EMI 7243 5 85068 2 2, 1988 {R} 2003 {M, P}
 Taneyev, Sergei (1856 - 1915)
@@ -2267,7 +2266,7 @@ Miscellaneous & Collections
       * [MISC-145] Alfred Cortot Anniversary Edition (Recordings: 1919 - 1959), Albeniz - Bach - Beethoven - Brahms - Chausson - Chopin - Couperin - Debussy - Faure - Franck - Handel - haydn - Liszt - Mendelssohn - Purcell - Ravel - Saint-Saens - Schubert - Schumann - Scriabin - Weber, EMI Classics 50999 704907 2 5, 2012 {M, P}
       * [MISC-146] Decca Sound: Dutoit Montreal edition, Ravel - Falla - Sant-Saens - Respighi - Rimsky-Korsakov - Offenbach/Rosenthal - Gounod - Berlioz - Stravinsky - Suppe - Stranvinsky - Mussorgsky - Mendelssohn - Holst - Bizet - Faure - Bartok - Debussy - Franck - Tchaikovsky - Ibert - Bizet - Orff - Liszt - Dovrak - Enescu - Glazunov - Alfven - Piazzolla - Theodorakis, Decca 478 9466, 2016 {M, P}
       * [MISC-147] Sir Charles Mackerras: Life With Czech Music, Dvořák / Smetana, Czech Philharmonic Orchestra, Prague Symphony Orchestra, Mackerras, SU 4041-2, 2010
-      * [MISC-148] Mefistofele, Arrigo Boito, Cesare Siepi, Mario del Monaco, Renata Tebaldi, Tullio Serafin, London Records 440 054-2 (2), ADD, 1993 {P}
+      * [MISC-148] Mefistofele, Cesare Siepi, Mario del Monaco, Renata Tebaldi, Tullio Serafin, London Records 440 054-2 (2), ADD, 1993 {P}
       * [MISC-149] The Ultimate Divas Album, London Records 289 460 596-2, 1998 {P}
       * [MISC-150] O Come All Ye Faithful (Favourite Carols), The Bach Choir, Philip Jones Brass Ensemble, David Willcocks, Decca 417 898-2, DDD, 1987 {P}
       * [MISC-151] Under The Stars, Renée Fleming, Bryn Terfel, Decca 473 250-2, 2003 {P}
@@ -2279,6 +2278,8 @@ Miscellaneous & Collections
       * [MISC-157] In Concert, José Carreras, Placido Domingo, Luciano Pavarotti, Zubin Mehta, Decca 430 433-2, 1990 {P}
       * [MISC-158] Liebestraum: Piano Favourites, Ilana Vered, Ivan Davis, Joseph Cooper, Julius Katchen, Pascal Rogé, Rhondda Gillespie, London Records 417 884-2, AAD, 1988 {P}
       * [MISC-159] Wedding Favourites, Stephen Cleobury, Decca 421 638-2, ADD, 1989 {P}
+      * [MISC-160] Be Still My Soul (The Ultimate Hymns Collection), Richard Farnes, Bruce Blyth, Alexander Anderson, Charles MacDonald, Brian Runnett, Michael Laird Brass Ensemble, London Records 452 212-2, 1996 {P}, D116467 (BMG Direct)
+      * [MISC-161] Dreams Of Love: The Ultimate Romantic Piano Album, London Records 289 466 097-2, ADD, 1999 {P}, D132394 (BMG Direct)
 Special Collection
 Klavier Label
       * [KLVR*001] a salute to benny carter, the two o’clock jazz band, Carter, Jones, Porter, McNeil, Foster, Allen, Jones, Shelby, Mundy, Goodman, Chirstian, Cohn, Klavier KD-77028, DDD 24/24, 1999 {R, M, P}
