@@ -133715,6 +133715,7 @@ window.ALBUMS = [
    "César Franck"
   ],
   "performers": [
+   "Collegium Vocale",
    "Philippe Herreweghe"
   ],
   "instruments": [],
@@ -133793,13 +133794,14 @@ window.ALBUMS = [
    }
   ],
   "credits": [
+   "Collegium Vocale",
    "Philippe Herreweghe"
   ],
   "tracktext": "Requiem Op.48 Introït Et Kyrie Offertoire Sanctus Pie Jesus Agnus Dei Libera Me In Paradisum Symphonie En Ré Mineur Lento. Allegro Non Troppo Allegretto Allegro Non Troppo",
   "back": true,
   "cover": true,
-  "ocr": "Requiem / Symphonie En Ré Mineur, Philippe Herreweghe, Harmonia Mundi France HMC 901771, DDD, 2002 {P}",
-  "raw": "Requiem / Symphonie En Ré Mineur, Philippe Herreweghe, Harmonia Mundi France HMC 901771, DDD, 2002 {P}",
+  "ocr": "Requiem / Symphonie En Ré Mineur, Collegium Vocale, Philippe Herreweghe, Harmonia Mundi France HMC 901771, DDD, 2002 {P}",
+  "raw": "Requiem / Symphonie En Ré Mineur, Collegium Vocale, Philippe Herreweghe, Harmonia Mundi France HMC 901771, DDD, 2002 {P}",
   "lines": [
    851
   ],
@@ -133807,7 +133809,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/1001112"
   ],
   "country": "France",
-  "desc": "Fauré / Franck: Requiem / Symphonie En Ré Mineur, Philippe Herreweghe.",
+  "desc": "Fauré / Franck: Requiem / Symphonie En Ré Mineur, Collegium Vocale, Philippe Herreweghe.",
   "rip": "none",
   "match": "barcode",
   "barcode": "794881669820",
@@ -240666,7 +240668,8 @@ window.ALBUMS = [
    "Felicity Lott",
    "Nuccia Focile",
    "Umberto Chiummo",
-   "Scottish Chamber Orchestra"
+   "Scottish Chamber Orchestra",
+   "Sir Charles Mackerras"
   ],
   "instruments": [
    "Orchestra"
@@ -241066,13 +241069,14 @@ window.ALBUMS = [
    "Felicity Lott",
    "Nuccia Focile",
    "Umberto Chiummo",
-   "Scottish Chamber Orchestra"
+   "Scottish Chamber Orchestra",
+   "Sir Charles Mackerras"
   ],
   "tracktext": "Overture  Act One Introduzione: 'Notte E Giorno Faticar' - 'Non Sperar, Se Non M'uccidi' - 'Lasciala, Indegno!' Recitativo: 'Leporello, Ove Sei?' Recitativo: 'Ah! Del Padre in Periglio' Recitativo Accompagnato: Ma Qual Mai S' Offre, Oh Dei' E Duetto: 'Fuggi, Crudele, Fuggi!' Recitativo: 'Orsu, Spicciati Presto' Aria: 'Ah Chi Mi Dice Mai' Recitativo: 'Chi E La?' Aria: 'Madamina, Il Catalogo E Questo' Recitativo: 'In Questa Forma' Coro: 'Giovinette Che Fate All'amore' Recitativo: 'Manco Male E Partita' Aria: 'Ho Capito, Signor, Si' Recitativo: 'Alfin Siam Liberati' Duettino: 'La CI Darem la Mano' Recitativo: 'Fermati, Scellerato' Aria: 'Ah, Fuggi Il Traditor' Recitativo: 'Mi Par Ch'oggi Il Demonio' Quaretto: 'Non Ti Fidar, O Misera' Recitativo: 'Povera Sventurata!' Recitativo Accompagnato: 'Don Ottavio, Son Morta!' Aria: 'Or Sai Chi L'onore' Recitativo: 'Come Mai Creder Deggio' Aria: 'Dalla Sua Pace' Recitativo: 'Lo Deggio Ad Ogni Patto' Aria: 'Finch'han Dal Vino' Recitativo: 'Masetto, Senti Un Po' Aria: 'Batti, Batti, O Bel Masetto' Act One Recitativo: 'Guarda Un Po' Come Seppe' Finale I: 'Presto Presto Pria Ch'ei Venga' Tra Quest'arbori Celata Bisogna Aver Coraggio Protegga-Vendichi Il Giusto Cielo Riposate, Vezzose Ragazze! Venite Pur Avanti Ecco Il Birbo Che T'ha Offesa Trema, Trema, O Scellerato! Act Two Duetto: 'Eh Via, Buffone, Non Mi Seccar' Recitativo: 'Leporello... Signore' Terzetto: 'Ah! Taci, Ingiusto Core' Recitativo: 'Amico, Che Ti Par?' Recitativo: 'Eccomi a Voi!' Canzonetta: 'Deh, Vieni Alla Finestra' Recitativo: 'V'e Gente Alla Finestra!' Aria: 'Meta Di Voi Qua Vadano' Recitativo: 'Zitto! Lascia Ch'io Senta' Recitativo: 'Ahi! Ahi! la Testa Mia!' Aria: 'Vedrai, Carino' Recitativo: 'Di Molte Faci Il Lume' Sestetto: 'Sola, Sola in Buio Loco' - 'Tergi Il Ciglio, O Vita Mia' - 'Fermo, Briccone' Recitativo: 'Dunque Quello Sei Tu' Aria: 'Ah, Pieta, Signori Miei' Recitativo: 'Ferma, Perfido, Ferma' Aria: 'Il Mio Tesoro Intanto' Recitativo: 'Ah, Ah, Ah, Ah, Questa E Buona' Duetto: 'O Statua Gentilissima' Act Two Recitativo: 'Dunque Quello Sei Tu' Recitativo: 'Ferma, Perfido, Ferma' Recitativo: 'Restate Qua!' Duetto: 'Per Queste Tue Manine' Recitativo: 'Amico, Per Pieta' Recitativo: 'Andiam, Andiam, Signora' Recitativo Accompagnato: 'In Quali Eccessi, O Numi' Aria: 'Mi Tradi Quell' Alma Ingrata' Recitativo: 'Ah, Ah, Ah, Ah Questa E Buona' Duetto: 'O Statua Gentilissima' Recitativo: 'Calmatevi, Idol Mio' Recitativo Accompagnato: 'Crudele! Ah No, Mio Bene!' E Rondo: 'Non Mi Dir, Bell'idol Mio' Recitativo: 'Ah, Si Segua Il Suo Passo' Finale II: 'Gia la Mensa E Preparata' L'umtima Prova Dell'amor Mio Che Grido E Questo Mai! Don Giovanni, a Cenar Teco Da Qual Tremore Insolito Ah! Dov'e Il Perfido Or Che Tutti, O Mio Tesoro Resti Dunque Quel Birbon Questo E Il Fin Appendix Overture (Concert Version)",
   "back": true,
   "cover": true,
-  "ocr": "Don Giovanni KV. 527, Bo Skovhus, Alessandro Corbelli, Christine Brewer, Jerry Hadley, Felicity Lott, Nuccia Focile, Umberto Chiummo, Scottish Chamber Orchestra, Telarc CD-80420 (3), 1996 {P}",
-  "raw": "Don Giovanni KV. 527, Bo Skovhus, Alessandro Corbelli, Christine Brewer, Jerry Hadley, Felicity Lott, Nuccia Focile, Umberto Chiummo, Scottish Chamber Orchestra, Telarc CD-80420 (3), 1996 {P}",
+  "ocr": "Don Giovanni KV. 527, Bo Skovhus, Alessandro Corbelli, Christine Brewer, Jerry Hadley, Felicity Lott, Nuccia Focile, Umberto Chiummo, Scottish Chamber Orchestra, Sir Charles Mackerras, Telarc CD-80420 (3), 1996 {P}",
+  "raw": "Don Giovanni KV. 527, Bo Skovhus, Alessandro Corbelli, Christine Brewer, Jerry Hadley, Felicity Lott, Nuccia Focile, Umberto Chiummo, Scottish Chamber Orchestra, Sir Charles Mackerras, Telarc CD-80420 (3), 1996 {P}",
   "lines": [
    1412
   ],
@@ -248047,7 +248051,10 @@ window.ALBUMS = [
    "Sergei Prokofiev"
   ],
   "performers": [
-   "Concertgebouworkest"
+   "Boris Berman",
+   "Horacio Gutiérrez",
+   "Concertgebouworkest",
+   "Neeme Järvi"
   ],
   "instruments": [
    "Piano"
@@ -248107,13 +248114,16 @@ window.ALBUMS = [
    }
   ],
   "credits": [
-   "Concertgebouworkest"
+   "Boris Berman",
+   "Horacio Gutiérrez",
+   "Concertgebouworkest",
+   "Neeme Järvi"
   ],
   "tracktext": "Disco One Piano Concerto No. 1 In D-Flat Major Op. 10 Piano Concerto No. 4 In B-Flat Major Op. 53 (For The Left Hand) Piano Concerto No. 5 In G Major Op.55 Disc Two Piano Concerto No. 2 In G Minor Op.16 Piano Concerto No. 3 In C Major Op. 26",
   "back": false,
   "cover": true,
-  "ocr": "Sergey Sergeyevich Prokofiev: The Five Piano Concertos, Concertgebouworkest, Chandos CHAN-8938 (2), 1991 {P}",
-  "raw": "Sergey Sergeyevich Prokofiev: The Five Piano Concertos, Concertgebouworkest, Chandos CHAN-8938 (2), 1991 {P}",
+  "ocr": "Sergey Sergeyevich Prokofiev: The Five Piano Concertos, Boris Berman, Horacio Gutiérrez, Concertgebouworkest, Neeme Järvi, Chandos CHAN-8938 (2), 1991 {P}",
+  "raw": "Sergey Sergeyevich Prokofiev: The Five Piano Concertos, Boris Berman, Horacio Gutiérrez, Concertgebouworkest, Neeme Järvi, Chandos CHAN-8938 (2), 1991 {P}",
   "lines": [
    1472
   ],
@@ -248121,7 +248131,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/3792560"
   ],
   "country": "Austria",
-  "desc": "Prokofiev: Sergey Sergeyevich Prokofiev: The Five Piano Concertos, Concertgebouworkest.",
+  "desc": "Prokofiev: Sergey Sergeyevich Prokofiev: The Five Piano Concertos, Boris Berman, Horacio Gutiérrez, Concertgebouworkest.",
   "rip": "none",
   "match": "barcode",
   "barcode": "095115893821",
@@ -307581,7 +307591,7 @@ window.ALBUMS = [
   "file": "STRS-086",
   "shelf": "STRS",
   "section": "COMPOSER",
-  "title": "Macbeth, Op.23; Aus Italian, Op.16",
+  "title": "Macbeth, Op.23; Aus Italien, Op.16",
   "composers": [
    "Richard Strauss"
   ],
@@ -307611,14 +307621,14 @@ window.ALBUMS = [
   "tracktext": "",
   "back": false,
   "cover": false,
-  "ocr": "Macbeth, Op.23; Aus Italian, Op.16, Norman Del Mar, ASV CD DCA 750, 1991 {P}",
-  "raw": "Macbeth, Op.23; Aus Italian, Op.16, Norman Del Mar, ASV CD DCA 750, 1991 {P}",
+  "ocr": "Macbeth, Op.23; Aus Italien, Op.16, Norman Del Mar, ASV CD DCA 750, 1991 {P}",
+  "raw": "Macbeth, Op.23; Aus Italien, Op.16, Norman Del Mar, ASV CD DCA 750, 1991 {P}",
   "lines": [
    1835
   ],
   "discogs": [],
   "country": "",
-  "desc": "Strauss: Macbeth, Op.23; Aus Italian, Op.16, Norman Del Mar.",
+  "desc": "Strauss: Macbeth, Op.23; Aus Italien, Op.16, Norman Del Mar.",
   "rip": "none",
   "match": "barcode",
   "barcode": "5011975075028",
@@ -319375,7 +319385,8 @@ window.ALBUMS = [
    "Felix Mendelssohn"
   ],
   "performers": [
-   "Ruggiero Ricci"
+   "Ruggiero Ricci",
+   "Jean Fournet"
   ],
   "instruments": [
    "Violin"
@@ -319439,13 +319450,14 @@ window.ALBUMS = [
    }
   ],
   "credits": [
-   "Ruggiero Ricci"
+   "Ruggiero Ricci",
+   "Jean Fournet"
   ],
   "tracktext": "Violin Concerto In D Major, Op. 35 Allegro Moderato Canzonetta: Andante Attacca Finale: Allegro Vivacissimo Violin Concerto In E Minor, Op 64 Allegro Molto Appassionato Andante Allegro Non Troppo - Allegro Molto Vivace",
   "back": true,
   "cover": true,
-  "ocr": "Violin Concertos, Ruggiero Ricci, Decca 417 687-2, AAD",
-  "raw": "Violin Concertos, Ruggiero Ricci, Decca 417 687-2, AAD",
+  "ocr": "Violin Concertos, Ruggiero Ricci, Jean Fournet, Decca 417 687-2, AAD",
+  "raw": "Violin Concertos, Ruggiero Ricci, Jean Fournet, Decca 417 687-2, AAD",
   "lines": [
    1918
   ],
@@ -319453,7 +319465,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/10181199"
   ],
   "country": "Germany",
-  "desc": "Tchaikovsky / Mendelssohn: Violin Concertos, Ruggiero Ricci.",
+  "desc": "Tchaikovsky / Mendelssohn: Violin Concertos, Ruggiero Ricci, Jean Fournet.",
   "rip": "none",
   "match": "barcode",
   "barcode": "028941768728",
@@ -398522,7 +398534,8 @@ window.ALBUMS = [
    "André Previn"
   ],
   "performers": [
-   "Renée Fleming"
+   "Renée Fleming",
+   "James Levine"
   ],
   "instruments": [],
   "genre": "Anthology",
@@ -398603,13 +398616,14 @@ window.ALBUMS = [
    }
   ],
   "credits": [
-   "Renée Fleming"
+   "Renée Fleming",
+   "James Levine"
   ],
   "tracktext": "I Have Dreamt (Wuthering Heights)  The Letter Song (The Ballad Of Baby Doe)  Monica's Waltz (The Medium)  Summertime (Porgy And Bess)  My Man's Gone Now (Porgy And Bess)  Glitter And Be Gay (Candide)  Ain't It A Pretty Night (Susannah)  The Trees On The Mountains (Susanah)  No Word From Tom...I Go, I Go To Him (The Rakes Progess)  He Has Come, He Has Come!...Do Not Utter A Word, Antonio! (Vanessa)  I Want Magic! (A Streetcar Named Desire) ",
   "back": true,
   "cover": true,
-  "ocr": "I Want Magic!, Renée Fleming, London Records 289 460 567-2, 1998 {P}",
-  "raw": "I Want Magic!, Renée Fleming, London Records 289 460 567-2, 1998 {P}",
+  "ocr": "I Want Magic!, Renée Fleming, James Levine, London Records 289 460 567-2, 1998 {P}",
+  "raw": "I Want Magic!, Renée Fleming, James Levine, London Records 289 460 567-2, 1998 {P}",
   "lines": [
    2231
   ],
@@ -398617,7 +398631,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/6225883"
   ],
   "country": "US",
-  "desc": "Gershwin / Floyd / Herrmann: I Want Magic!, Renée Fleming.",
+  "desc": "Gershwin / Floyd / Herrmann: I Want Magic!, Renée Fleming, James Levine.",
   "rip": "none",
   "match": "barcode",
   "barcode": "028946056721",

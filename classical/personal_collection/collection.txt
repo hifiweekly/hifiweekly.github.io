@@ -870,7 +870,7 @@ Fauré, Gabriel (1845 - 1924)
    * [FAUR-010] Musique de Chambre 1, Sonate pour violon & piano no1, 2, Berceuse pour violon & piano, Romance pour violon & piano, Andante pour violon & piano, Moreau de lecture a vue pour violon & piano, Sicilienne pour violoncelle & piano, Elegie pour violoncelle & piano, Romance pour violoncelle & piano, Papilon, pour violoncelle & piano, Serenade pour violoncelle & piano, Sonate pour violoncelle & piano no1, 2, Morceau de concours pour flute & piano, Trio pour piano, violon & violoncelle, Collard, Dumay, Lodeon, Debost, EMI Classics 7243 5 85279 2 6, ADD, 1979 {R}, 1988 {M}, 2003 {P}
    * [BTVN-128] Piano Concerto No.5 ‘Emperor’, Piano Variants, Dvorak: Symphony No.8, Slavonic Dances, Gilels, Cleveland Orchestra, Szell, EMI 7243 5 69509 2 4, ADD, 1970 {R} 1996 {M, P}
    * [FAUR-011] The Complete Music for Piano, Stott, Roscoe, Hyperion CDA66911/4, DDD, 1994 {R, M, P}
-   * [FAUR-012] Requiem / Symphonie En Ré Mineur, Philippe Herreweghe, Harmonia Mundi France HMC 901771, DDD, 2002 {P}
+   * [FAUR-012] Requiem / Symphonie En Ré Mineur, Collegium Vocale, Philippe Herreweghe, Harmonia Mundi France HMC 901771, DDD, 2002 {P}
 Field, John (1782 - 1837)
    * [FILD-001] Four Piano Sonatas, O’Rourke, Chandos CHAN 8787, DDD, 1990 {R, M, P}
 Franck, Cesar (1822 - 1890)
@@ -1449,7 +1449,7 @@ Mozart, Wolfgang Amadeus (1756 - 1791)
    * [MZRT-116] Violin Concertos (Complete), Grumiaux, London Symphony Orchestra, Davis, New Philharmonia Orchestra, Leppard, Philips 438 323-2 [P|M|2] [PG|925], ADD, 1962/65/67 {R} 1993 {M,P}
    * [MZRT-117] Complete String Quintets - Volume 1: String Quintet in C major, K.V.515, String Quintet in D major, K.V. 593, The Orlando Quartet {Harding, Oberdorfer, Erblich, Metz}, Imai, BIS BIS-CD-431, DDD, 1989 {R, M, P}
    * [MZRT-118] Complete String Quintets - Volume 2: String String Quintet in G minor, K.V.516, String Quintet in E flat major, K.V.614, The Orlando Quartet {Harding, Oberdorfer, Erblich, Metz}, Imai, BIS BIS-CD-432, DDD, 1989 {R, M,P}
-   * [MZRT-125] Don Giovanni KV. 527, Bo Skovhus, Alessandro Corbelli, Christine Brewer, Jerry Hadley, Felicity Lott, Nuccia Focile, Umberto Chiummo, Scottish Chamber Orchestra, Telarc CD-80420 (3), 1996 {P}
+   * [MZRT-125] Don Giovanni KV. 527, Bo Skovhus, Alessandro Corbelli, Christine Brewer, Jerry Hadley, Felicity Lott, Nuccia Focile, Umberto Chiummo, Scottish Chamber Orchestra, Sir Charles Mackerras, Telarc CD-80420 (3), 1996 {P}
 Mussorgsky, Modest (1839 - 1881)
       * [MSGS-001] Pictures at an Exhibition, Rimsky-Korsakov: Russian Easter Festival Overture, Orchestre Symphonique de Montreal, Dutoit, London 417 299-2
       * [MSGS-002] Pictures at an exhibition, Tchaikovsky: The Sleeping Beauty, The Seasons, 6 Piano Pieces, Pletnev, Virgin Classics 7243 4 82055 2 0
@@ -1511,7 +1511,7 @@ Prokofiev, Sergei (1891 - 1953)
       * [MSSK-003] Pictures at an Exhibition, Kodaly: Hary Janos Suite, Prokofiev: Lieutenant Kije Symphonic Suite, Cleveland Orchestra, Szell, ADD, Sony Classic SBK 48162
       * [PKFV-020] “Peter and the Wolf” A Musical Tale for Children (Text adapted by Larry Gelbart), Moore, Tchaikovsky: “Nutcracker” Suite, Boston Pops, Williams, Philips 412 556-2 [P|H], DDD, 1984 {R, M, P}
       * [PKFV-021] The Violin Concertos, Shlomo Mintz, Chicago Symphony Orchestra, Claudio Abbado, Deutsche Grammophon 410 524-2, 1984 {P}
-      * [PKFV-022] Sergey Sergeyevich Prokofiev: The Five Piano Concertos, Concertgebouworkest, Chandos CHAN-8938 (2), 1991 {P}
+      * [PKFV-022] Sergey Sergeyevich Prokofiev: The Five Piano Concertos, Boris Berman, Horacio Gutiérrez, Concertgebouworkest, Neeme Järvi, Chandos CHAN-8938 (2), 1991 {P}
 
 
 Puccini, Giacomo (1858 - 1924)
@@ -1901,7 +1901,7 @@ Strauss, Richard (1864 - 1949)
       * [STRS-083] Also Sprach Zarathustra / Till Eulenspiegel / Don Juan, Chicago Symphony Orchestra, Georg Solti, Decca 414 043-2, ADD, 1984 {P}
       * [STRS-084] Till Eulenspiegels Lustige Streiche Op. 28 / Ein Heldenleben Op. 40, Chicago Symphony Orchestra, Daniel Barenboim, Erato 2292-45621-2, DDD, 1991 {P}
       * [STRS-085] Suite Der Burger Als Edelmann Op.60. Metamorphosen., English Chamber Orchestra, Jeffrey Tate, Angel Records Digital CDC 7 47992 2, DDD, 1987 {P}
-      * [STRS-086] Macbeth, Op.23; Aus Italian, Op.16, Norman Del Mar, ASV CD DCA 750, 1991 {P}
+      * [STRS-086] Macbeth, Op.23; Aus Italien, Op.16, Norman Del Mar, ASV CD DCA 750, 1991 {P}
 Stravinsky, Igor (1882 - 1971)
       * [STRV-001] Panorama: L’Oiseau de feu, Le Sacre du printemps, Symphonie de psaumes, Pulcinella Suite, Concerto in E flat, Petrouchka, Circus Polka, Radio-Symphonie-Orchester Berlin, Maazel, Berliner Philharmoniker, Karajan, Russian State Academy Choir, Russhian State Academy Orchestra, Markevitch, Academy of St Martin in the Fields, Marriner, Ensemble Intercontemporain, Boulez, London Symphony Orchestra, Dutoit, Deutsche Grammophon 289 469 205-2
       * [STRV-002] Petrouchka, Le Sacre du Printemps, New York Philharmonic, Cleveland Orchestra, Boulez, Sony SMK 64109
@@ -1992,7 +1992,7 @@ Tchaikovsky, Peter (1840 - 1892)
       * [TCHK-043] Symphony No. 5 1812 Overture, Berliner Philharmoniker, Seiji Ozawa, Deutsche Grammophon 469 611-2, DDD
       * [TCHK-044] Symphonies 4, 5 & 6 Pathétique, Philharmonia Orchestra, Otto Klemperer, EMI Classics CMS 7 63838 2 (2), ADD, 1991 {P}
       * [TCHK-045] The Nutcracker, Seiji Ozawa, Deutsche Grammophon 459 478-2 (2), ADD/DDD
-      * [TCHK-046] Violin Concertos, Ruggiero Ricci, Decca 417 687-2, AAD
+      * [TCHK-046] Violin Concertos, Ruggiero Ricci, Jean Fournet, Decca 417 687-2, AAD
       * [TCHK-047] Symphony No. 5 / Overture 1812, Chicago Symphony Orchestra, Daniel Barenboim, Teldec T2 10904, DDD, 1996 {P}
       * [TCHK-048] Piano Concerto No. 2 / Piano Sonata In G Major, Elisabeth Leonskaja, Gewandhausorchester Leipzig, Kurt Masur, Teldec 9031-72296-2, DDD
       * [TCHK-049] Piano Concerto No. 1 / Sonata In B Minor, Fazıl Say, St. Petersburg Philharmonic Orchestra, Yuri Temirkanov, Teldec Classics 8573-87009-2, DDD
@@ -2320,7 +2320,7 @@ Miscellaneous & Collections
       * [MISC-151] Under The Stars, Renée Fleming, Bryn Terfel, Decca 473 250-2, 2003 {P}
       * [MISC-152] A Portrait, Kiri Te Kanawa, Decca 475 459-2 (2), 2004 {P}
       * [MISC-153] Essential Opera, Kiri Te Kanawa, London Philharmonic Orchestra, National Philharmonic Orchestra, Chicago Symphony Chorus, Chicago Symphony Orchestra, Georg Solti, Decca 433 822-2, 1991 {P}
-      * [MISC-154] I Want Magic!, Renée Fleming, London Records 289 460 567-2, 1998 {P}
+      * [MISC-154] I Want Magic!, Renée Fleming, James Levine, London Records 289 460 567-2, 1998 {P}
       * [MISC-155] Arias - Airs - Arien, Luciano Pavarotti, Decca 400 053-2
       * [MISC-156] Passione, Luciano Pavarotti, Decca 417 117-2, DDD, 1985 {P}
       * [MISC-157] In Concert, José Carreras, Placido Domingo, Luciano Pavarotti, Zubin Mehta, Decca 430 433-2, 1990 {P}
