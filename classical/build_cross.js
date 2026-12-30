@@ -204,7 +204,7 @@ function works(a) {
   return [...seen];
 }
 
-// the exact search text each page builds (see the "_s" line in each index.html)
+// the exact search text each page builds (see the "_s" line in series.js and personal_collection/index.html)
 const blob = (site, a, ro = {}, gr = {}, gm = {}, st = {}, p1 = {}, di = {}, wp = {}) => [a.id, ro[a.id] ? 'rosette penguin guide' : '', gr[a.id] ? 'grammy award' : '', gm[a.id] ? 'gramophone award' : '', p1[a.id] ? 'penguin 1000 finest' : '', di[a.id] ? 'diapason d\'or d\u2019or golden tuning fork' : '', wp[a.id] ? 'wiener philharmoniker 175 175th anniversary edition vienna philharmonic' : '', a.title, a.composers, a.performers, a.instruments, a.genre, a.year, a.desc,
   site === 'philips' ? (a.pg ? 'PG ' + a.pg + ' PG' + a.pg : '') : a.catalog, a.tracktext, a.credits, a.ocr, svcTokens(st, a)]
   .flat().map(x => x == null ? '' : x).join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');

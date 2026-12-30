@@ -1,0 +1,18 @@
+/* typography from DG Double & Duo (fonts only): Cormorant for titles and composers, Inter for everything else */
+body, button, input, .card, dialog { font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+.head h1 { font-family: Cormorant, Georgia, serif; font-size: 52px; font-weight: 500; letter-spacing: 0; line-height: 1.05; }
+section.group > h2 { font-family: Cormorant, Georgia, serif; font-size: 32px; font-weight: 500; letter-spacing: 0; }
+section.group > h2 small { font-family: Inter, system-ui, sans-serif; font-size: 10px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+.card .k, .dlg .info .comp { font-family: Cormorant, Georgia, serif; font-size: 25px; font-weight: 500; letter-spacing: 0; text-transform: none; line-height: 1.15; }
+.card .k { font-size: 20px; }
+.card .t, .dlg .info h3 { font-size: 15px; font-weight: 600; }
+.card .c { font-size: 13px; font-weight: 400; }
+.card .n, .count, dl.meta, .dlg .cat { font-size: 12px; font-weight: 400; }
+.views button, .jump a, .brand a, .xsites a, .xs-h { font-size: 13px; font-weight: 500; }
+.side h6, .badge, .card .flac { font-size: 10px; font-weight: 600; }
+@media (max-width: 760px) {
+  .head h1 { font-size: 38px; }
+  section.group > h2 { font-size: 26px; }
+  .card .k, .dlg .info .comp { font-size: 21px; }
+  .card .k { font-size: 18px; }
+}

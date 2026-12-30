@@ -1,13 +1,25 @@
-/* Shared engine of the classical series pages (styles: series.css).
+/* Shared engine of the classical series pages (styles: series.css, series_fonts.css).
  *
  * A page holds only its own parts: the <head>, an intro inside <main><header class="head">, and
- *   <script>window.SERIES = { name, key, about };</script>
+ *   <script>window.SERIES = { name, key, about, ... };</script>
  *   <script src="../series.js"></script>      right after </main>
  *   <script src="albums.js"></script> ...     the data files, then ../cross_data.js and ../cross.js
  *
- *   name   series name: sidebar heading, and in capitals above the title in the popup
- *   key    short id, used to name the player window
- *   about  line under the name in the sidebar
+ *   name        series name in the sidebar
+ *   key         short id, used to name the player window
+ *   about       line under the name in the sidebar
+ * and, where the defaults don't fit:
+ *   heading     capitals line above the title in the popup: text or album => text (default: the album's label, else name)
+ *   tracksFrom  source named beside "Track list": text (" and MusicBrainz" is added for albums that have it)
+ *               or album => text (default: Discogs or MusicBrainz, whichever the album has)
+ *   recorded    name of the "recorded" row in the details (default "Original ℗")
+ *   released    name of the "year" row in the details (default "Released")
+ *   yearMark    true: the popup's heading shows the year as "℗ 1994", or "c. 1994" when estimated
+ *   notes       name of the fold-out text at the end of the popup (default "Release notes (Discogs)")
+ *   byLabel     true: adds "By label", makes the label clickable in the details and searchable
+ *
+ * Everything else follows from the album data: discs, barcode, PG mark, Apple Music country (sf in streaming.js)...
+ * Fonts: series_fonts.css, used by most of the pages. A page's own colours go in a <style> after these files.
  *
  * The page frame is built straight away; the albums are drawn once the data files have loaded.
  * Plain scripts only (no modules, no fetch), so the pages also work opened from disk.
@@ -42,7 +54,8 @@
         <button data-g="none"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>All albums</button>
         <button data-g="year"><svg viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>By year</button>
         <button data-g="composer"><svg viewBox="0 0 24 24"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg>By composer</button>
-        <button data-g="performer"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>By performer</button>
+        <button data-g="performer"><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-7 8-7s8 2.6 8 7"/></svg>By performer</button>${CFG.byLabel ? `
+        <button data-g="label"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="2.5"/></svg>By label</button>` : ''}
         <button data-g="instrument"><svg viewBox="0 0 24 24"><path d="M14.5 3.5l6 6M17.5 6.5 9 15M7 13l4 4-3.5 3.5a2.8 2.8 0 0 1-4-4z"/></svg>By instrument</button>
       </nav>
     </div>
@@ -100,6 +113,7 @@
   function start() {
   const A = window.ALBUMS.slice().sort((a, b) => a.id.localeCompare(b.id));
   const slug = s => 'g-' + String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-');
+  const fileOf = a => a.file || a.id;   // image file name
   const lastName = n => { const p = n.replace(/\s*\(.*\)$/, '').split(' '); return p[p.length - 1]; };
 
   // Precompute a lowercase search blob per album.
@@ -108,7 +122,7 @@
   const SVC_TERM = { youtube: '⟨ytm⟩', ytm: '⟨ytm⟩', apple: '⟨apple⟩', amazon: '⟨amazon⟩', spotify: '⟨spotify⟩', owned: '⟨owned⟩', mycollection: '⟨owned⟩' };
   const svcTokens = a => Object.keys((window.STREAMING || {})[a.id] || {}).filter(k => ['spotify', 'apple', 'ytm', 'amazon'].includes(k)).map(k => '⟨' + k + '⟩');
   for (const a of A) {
-    a._s = [a.id, (window.ROSETTES || {})[a.id] ? 'rosette penguin guide' : '', (window.GRAMMYS || {})[a.id] ? 'grammy award' : '', (window.GRAMOPHONES || {})[a.id] ? 'gramophone award' : '', (window.PENGUIN1000 || {})[a.id] ? 'penguin 1000 finest' : '', (window.DIAPASON || {})[a.id] ? 'diapason d\'or d\u2019or golden tuning fork' : '', (window.WPH175 || {})[a.id] ? 'wiener philharmoniker 175 175th anniversary edition vienna philharmonic' : '', a.title, a.composers, a.performers, a.instruments, a.genre, a.year, a.desc, a.catalog, a.tracktext, a.credits, a.ocr, svcTokens(a), window.Cross && Cross.owns(a.id) ? '⟨owned⟩' : '']
+    a._s = [a.id, (window.ROSETTES || {})[a.id] ? 'rosette penguin guide' : '', (window.GRAMMYS || {})[a.id] ? 'grammy award' : '', (window.GRAMOPHONES || {})[a.id] ? 'gramophone award' : '', (window.PENGUIN1000 || {})[a.id] ? 'penguin 1000 finest' : '', (window.DIAPASON || {})[a.id] ? 'diapason d\'or d\u2019or golden tuning fork' : '', (window.WPH175 || {})[a.id] ? 'wiener philharmoniker 175 175th anniversary edition vienna philharmonic' : '', a.title, a.composers, a.performers, a.instruments, CFG.byLabel ? a.label : '', a.genre, a.year, a.desc, a.catalog, a.pg ? 'PG ' + a.pg + ' PG' + a.pg : '', a.tracktext, a.credits, a.ocr, svcTokens(a), window.Cross && Cross.owns(a.id) ? '⟨owned⟩' : '']
       .flat().join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
   }
 
@@ -122,12 +136,14 @@
     composer: a => a.composers.length ? a.composers : ['Various'],
     performer: a => a.performers.length ? a.performers : ['Various'],
     instrument: a => a.instruments.length ? a.instruments : ['Other'],
+    label: a => [a.label || 'Other'],
   };
   const sortKeys = {
     year: (x, y) => x.localeCompare(y),
     composer: (x, y) => lastName(x).localeCompare(lastName(y)) || x.localeCompare(y),
     performer: (x, y) => x.localeCompare(y),
     instrument: (x, y) => x.localeCompare(y),
+    label: (x, y) => x.localeCompare(y),
   };
 
   function filtered() {
@@ -205,7 +221,7 @@
   }
   const SVC = {
     spotify: { name: 'Spotify', h: 552, embed: id => `https://open.spotify.com/embed/album/${id}`, open: id => `https://open.spotify.com/album/${id}` },
-    apple:   { name: 'Apple Music', h: 450, embed: id => `https://embed.music.apple.com/us/album/${id}`, open: id => `https://music.apple.com/us/album/${id}` },
+    apple:   { name: 'Apple Music', h: 450, embed: (id, sf) => `https://embed.music.apple.com/${sf || 'us'}/album/${id}`, open: (id, sf) => `https://music.apple.com/${sf || 'us'}/album/${id}` },
     ytm:     { name: 'YouTube Music', popup: true, open: id => `https://music.youtube.com/playlist?list=${id}` },
     amazon:  { name: 'Amazon Music', h: 552, embed: id => `https://music.amazon.com/embed/${id}`, open: id => `https://music.amazon.com/albums/${id}` },
   };
@@ -218,7 +234,7 @@
 
   const COL = window.ALBUM_COLORS || {};
   // composer portraits (../portraits, public domain) shown on the card when that composer leads the album
-  const PORTRAIT = { 'Ludwig van Beethoven': 'beethoven', 'J. S. Bach': 'bach', 'Johannes Brahms': 'brahms', 'Frédéric Chopin': 'chopin',
+  const PORTRAIT = { 'Ludwig van Beethoven': 'beethoven', 'J. S. Bach': 'bach', 'Johann Sebastian Bach': 'bach', 'Wolfgang Amadeus Mozart': 'mozart', 'Carl Philipp Emanuel Bach': 'cpe-bach', 'Johann Christian Bach': 'jc-bach', 'Johannes Brahms': 'brahms', 'Frédéric Chopin': 'chopin',
     'Claude Debussy': 'debussy', 'Béla Bartók': 'bartok', 'Sergei Rachmaninoff': 'rachmaninoff', 'Gustav Mahler': 'mahler',
     'Antonín Dvořák': 'dvorak', 'Franz Schubert': 'schubert', 'Robert Schumann': 'schumann', 'Richard Wagner': 'wagner',
     'Giuseppe Verdi': 'verdi', 'Giacomo Puccini': 'puccini', 'W. A. Mozart': 'mozart',
@@ -250,7 +266,7 @@
     'Giuseppe Tartini': 'tartini', 'Ralph Vaughan Williams': 'vaughan-williams', 'Heitor Villa-Lobos': 'villa-lobos', 'William Walton': 'walton',
     'Kurt Weill': 'weill', 'Adrian Willaert': 'willaert' };
   const portrait = a => { const f = PORTRAIT[a.composers[0]]; return f ? `<span class="por" aria-hidden="true" style="--por:url('${abs(`../portraits/${f}.jpg`)}')"></span>` : ''; };
-  const tint = a => { const c = COL[a.id]; return c ? ` style="--ac-bg:${c.bg};--ac-fg:${c.fg};--art:url('${abs(`thumbs/${encodeURIComponent(a.file || a.id)}_front.jpg`)}')"` : ''; };
+  const tint = a => { const c = COL[a.id]; return c ? ` style="--ac-bg:${c.bg};--ac-fg:${c.fg};--art:url('${abs(`thumbs/${encodeURIComponent(fileOf(a))}_front.jpg`)}')"` : ''; };
   // my own copies of this series' albums: { id: [[collection id, shelf name], ...] } (built by ../build_cross.js)
   const OWNED = (() => { const o = (window.CROSS || {}).owned || {}, p = decodeURIComponent(location.pathname);
     const k = Object.keys(o).find(dir => p.includes('/' + dir + '/')); return k ? o[k] : {}; })();
@@ -262,12 +278,12 @@
     return `<div class="card${tint(a) ? ' tinted' : ''}${own ? ' owned' : ''}" role="button" tabindex="0" data-id="${a.id}"${tint(a)}>
       ${tint(a) && a.year ? `<span class="yr" aria-hidden="true">${String(a.year).slice(-2)}</span>` : ''}
       ${tint(a) ? portrait(a) : ''}
-      <div class="cover">${badges(a)}${own ? `<span class="own-stamp" title="In my collection">${OWN_SVG}</span>` : ''}<img loading="lazy" src="thumbs/${a.file}_front.jpg" alt="${esc(a.title)} — front cover">${a.back ? `<img class="back" loading="lazy" src="thumbs/${a.file}_back.jpg" alt="">` : ''}</div>
+      <div class="cover">${badges(a)}${own ? `<span class="own-stamp" title="In my collection">${OWN_SVG}</span>` : ''}<img loading="lazy" src="thumbs/${fileOf(a)}_front.jpg" alt="${esc(a.title)} — front cover">${a.back ? `<img class="back" loading="lazy" src="thumbs/${fileOf(a)}_back.jpg" alt="">` : ''}</div>
       ${svcRow(a)}
       <div class="k">${esc(who)}</div>
       <div class="t">${esc(a.title)}</div>
       <div class="c">${esc(perf)}</div>
-      <div class="n">${a.id}${a.year ? ' · ' + a.year : ''}${a.pg ? ` <span class="pg" title="Back cover carries a PG ${a.pg} mark">PG ${a.pg}</span>` : ''}</div>${own ? `<div class="own"><span class="own-pill" title="In my collection: ${own.map(o => o[0]).join(', ')}">${OWN_SVG} My collection · ${own[0][0]}${own.length > 1 ? ' +' + (own.length - 1) : ''}</span></div>` : ''}</div>`;
+      <div class="n">${a.id}${a.year ? ' · ' + a.year : ''}${a.discs > 1 ? ' · ' + a.discs + ' CDs' : ''}${a.pg ? ` <span class="pg" title="Back cover carries a PG ${a.pg} mark">PG ${a.pg}</span>` : ''}</div>${own ? `<div class="own"><span class="own-pill" title="In my collection: ${own.map(o => o[0]).join(', ')}">${OWN_SVG} My collection · ${own[0][0]}${own.length > 1 ? ' +' + (own.length - 1) : ''}</span></div>` : ''}</div>`;
   }
 
   let order = [];
@@ -298,7 +314,7 @@
     }
     $('#jump').innerHTML = jump;
     $('#jumpWrap').hidden = !jump;
-    $('#jumpH').textContent = { year: 'Years', composer: 'Composers', performer: 'Performers', instrument: 'Instruments' }[state.g] || '';
+    $('#jumpH').textContent = { year: 'Years', composer: 'Composers', performer: 'Performers', instrument: 'Instruments', label: 'Labels' }[state.g] || '';
     spy();
     $('#out').innerHTML = html || `<p class="empty">No albums match.</p>`;
     const h = new URLSearchParams();
@@ -313,7 +329,7 @@
   let cur = null, side = 'front';
   function showSide(s) {
     side = s;
-    const src = `${cur.file}_${s}.jpg`;
+    const src = `${fileOf(cur)}_${s}.jpg`;
     $('#dimg').src = src; $('#dimg').alt = `${cur.title} — ${s} cover`;
     $('#full').href = src;
     document.querySelectorAll('#side button').forEach(b => b.setAttribute('aria-pressed', b.dataset.s === s));
@@ -332,6 +348,11 @@
       </section>`).join('')}</div>`;
   }
   const tags = (k, arr) => arr.map(v => `<button class="tag" data-k="${k}" data-v="${esc(v)}">${esc(v)}</button>`).join('');
+  const heading = a => typeof CFG.heading === 'function' ? CFG.heading(a) : CFG.heading || a.label || CFG.name;
+  const tracksFrom = a => {
+    const f = CFG.tracksFrom, mb = a.musicbrainz && a.musicbrainz.length;
+    return !f ? (a.discogs && a.discogs.length ? 'Discogs' : 'MusicBrainz') : typeof f === 'function' ? f(a) : f + (mb ? ' and MusicBrainz' : '');
+  };
   function open(id) {
     cur = A.find(a => a.id === id);
     $('#side').hidden = !cur.back;
@@ -341,7 +362,7 @@
     if (col) { dlg.style.setProperty('--ac-bg', col.bg); dlg.style.setProperty('--ac-fg', col.fg); }
     $('#info').scrollTop = 0; dlg.querySelector('.dlg').scrollTop = 0;
     $('#info').innerHTML = `
-      <div class="cat">${esc(CFG.name.toUpperCase())} · ${cur.id}${cur.year ? ' · ' + cur.year : ''}${cur.sound ? ' · ' + esc(cur.sound) : ''}</div>
+      <div class="cat">${esc(heading(cur).toUpperCase())} · ${cur.id}${cur.year ? ' · ' + (CFG.yearMark ? (cur.yearInferred ? 'c. ' : '℗ ') : '') + cur.year : ''}${cur.discs ? ' · ' + cur.discs + (cur.discs > 1 ? ' CDs' : ' CD') : ''}${cur.sound ? ' · ' + esc(cur.sound) : ''}</div>
       <h3>${esc(cur.title)}</h3>
       <p class="comp">${esc(cur.composers.join(', ') || 'Various composers')}</p>
       ${svcRow(cur)}
@@ -353,7 +374,7 @@
       ${diaBlock(cur)}
       ${wphBlock(cur)}
       <p class="desc">${cur.pg ? `<span class="pg" title="Back cover carries a PG ${cur.pg} mark">PG ${cur.pg}</span> ` : ''}${esc(cur.desc)}</p>
-      <h5 class="sec">Track list <small>from ${cur.discogs && cur.discogs.length ? 'Discogs' : 'MusicBrainz'}</small></h5>
+      <h5 class="sec">Track list <small>from ${esc(tracksFrom(cur))}</small></h5>
       ${trackList(cur)}
       ${cur.credits && cur.credits.length ? `<h5 class="sec">Credits</h5><p class="credits">${cur.credits.map(esc).join(' · ')}</p>` : ''}
       <h5 class="sec">Details</h5>
@@ -361,16 +382,22 @@
         ${cur.performers.length ? `<dt>Performers</dt><dd>${tags('performer', cur.performers)}</dd>` : ''}
         ${cur.instruments.length ? `<dt>Instrument</dt><dd>${tags('instrument', cur.instruments)}</dd>` : ''}
         ${cur.composers.length ? `<dt>Composer</dt><dd>${tags('composer', cur.composers)}</dd>` : ''}
-        ${cur.year ? `<dt>Released</dt><dd>${tags('year', [String(cur.year)])}${cur.yearInferred ? '<span class="hint" title="Not legible on the scans; estimated from neighbouring catalogue numbers">estimated</span>' : ''}</dd>` : ''}
+        ${cur.year ? `<dt>${CFG.released || 'Released'}</dt><dd>${tags('year', [String(cur.year)])}${cur.yearInferred ? '<span class="hint" title="Not legible on the scans; estimated from neighbouring catalogue numbers">estimated</span>' : ''}</dd>` : ''}
         ${cur.genre ? `<dt>Genre</dt><dd>${esc(cur.genre)}</dd>` : ''}
-        ${cur.recorded ? `<dt>Original ℗</dt><dd>${esc(cur.recorded)}</dd>` : ''}
+        ${cur.label && !CFG.byLabel ? `<dt>Label</dt><dd>${esc(cur.label)}</dd>` : ''}
+        ${cur.discs ? `<dt>Discs</dt><dd>${cur.discs}</dd>` : ''}
+        ${cur.barcode ? `<dt>Barcode</dt><dd>${esc(cur.barcode)}</dd>` : ''}
+        ${cur.recorded ? `<dt>${CFG.recorded || 'Original ℗'}</dt><dd>${esc(cur.recorded)}</dd>` : ''}
         ${cur.sound ? `<dt>Sound</dt><dd>${esc(cur.sound)}</dd>` : ''}
         ${cur.catalog && cur.catalog.length ? `<dt>Catalogue</dt><dd>${cur.catalog.map(esc).join('<br>')}</dd>` : ''}
+        ${cur.label && CFG.byLabel ? `<dt>Label</dt><dd>${tags('label', [cur.label])}</dd>` : ''}
+        ${cur.dg ? `<dt>Source</dt><dd><a href="${cur.dg}" target="_blank" rel="noopener">Deutsche Grammophon catalogue</a></dd>` : ''}
         ${cur.discogs && cur.discogs.length ? `<dt>Discogs</dt><dd>${cur.discogs.map((u, i) => `<a href="${u}" target="_blank" rel="noopener">release ${i + 1}</a>`).join(' · ')}</dd>` : ''}
         ${cur.musicbrainz && cur.musicbrainz.length ? `<dt>MusicBrainz</dt><dd>${cur.musicbrainz.map((u, i) => `<a href="${u}" target="_blank" rel="noopener">release ${i + 1}</a>`).join(' · ')}</dd>` : ''}
         ${cur.series && cur.series.length ? `<dt>Issued as</dt><dd>${esc(cur.series.join(' · '))}</dd>` : ''}
+        ${cur.pg ? `<dt>PG mark</dt><dd>PG ${esc(cur.pg)} <span class="hint" title="Printed in a box beside the catalogue number on the back cover">on back cover</span></dd>` : ''}
       </dl>
-      ${cur.ocr ? `<details class="ocr"><summary>Release notes (Discogs)</summary><pre>${esc(cur.ocr)}</pre></details>` : ''}`;
+      ${cur.ocr ? `<details class="ocr"><summary>${CFG.notes || 'Release notes (Discogs)'}</summary><pre>${esc(cur.ocr)}</pre></details>` : ''}`;
     const rel = window.Cross ? Cross.related(cur.id) : '';
     $('#rel').innerHTML = rel;
     $('#rel').closest('.art').classList.toggle('has-rel', !!rel);
@@ -393,27 +420,27 @@
     const ks = svcOf(pAlbum);
     if (!ks.includes(k)) k = ks[0];
     const sid = S[id][k], sv = SVC[k];
-    $('#pimg').src = `thumbs/${pAlbum.file}_front.jpg`;
+    $('#pimg').src = `thumbs/${fileOf(pAlbum)}_front.jpg`;
     $('#ptitle').textContent = pAlbum.title;
     $('#psub').textContent = `${pAlbum.composers.map(lastName).join(', ')} · ${pAlbum.performers.slice(0, 2).join(', ')} · ${id}`;
     $('#ptabs').innerHTML = ks.map(x => `<button data-svc="${x}" aria-pressed="${x === k}">${ico(x)}${SVC[x].name}</button>`).join('') +
-      `<a href="${sv.open(sid)}" target="_blank" rel="noopener">Open in ${sv.name} ↗</a>`;
+      `<a href="${sv.open(sid, S[id].sf)}" target="_blank" rel="noopener">Open in ${sv.name} ↗</a>`;
     const f = $('#pframe');
     f.hidden = !!sv.popup; $('#plaunch').hidden = !sv.popup;
     if (sv.popup) {
       f.src = 'about:blank';
-      $('#plaunch').innerHTML = `<img src="thumbs/${pAlbum.file}_front.jpg" alt=""><div><p>${sv.name} doesn’t allow its album player inside other sites, so it opens in its own window.</p>
+      $('#plaunch').innerHTML = `<img src="thumbs/${fileOf(pAlbum)}_front.jpg" alt=""><div><p>${sv.name} doesn’t allow its album player inside other sites, so it opens in its own window.</p>
         <button data-svc="${k}">${ico(k)}Play in ${sv.name}</button></div>`;
     } else {
       f.style.height = `min(${sv.h}px, 70vh)`;
-      f.src = sv.embed(sid);
+      f.src = sv.embed(sid, S[id].sf);
     }
     if (!pdlg.open) pdlg.showModal();
   }
   // services that refuse to be framed open in a real popup window
   function popup(id, k) {
     const w = 520, h = Math.min(820, screen.availHeight - 60);
-    const win = window.open(SVC[k].open(S[id][k]), CFG.key + '-' + k,
+    const win = window.open(SVC[k].open(S[id][k], S[id].sf), CFG.key + '-' + k,
       `popup,width=${w},height=${h},left=${Math.round(screen.availWidth - w - 40)},top=40`);
     if (win) win.focus();
   }
