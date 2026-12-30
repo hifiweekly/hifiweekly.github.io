@@ -24,7 +24,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1988,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -3262,11 +3262,52 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "BWV 846-857",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "BWV 858-869",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "BWV 870-881",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 4,
+    "items": [
+     {
+      "title": "BWV 882-893",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Roberts"
   ],
-  "tracktext": "",
+  "tracktext": "BWV 846-857  BWV 858-869  BWV 870-881  BWV 882-893 ",
   "back": false,
   "cover": true,
   "ocr": "The Well-Tempered Clavier, Books I & II, Roberts, Nimbus NI 5608/11",
@@ -4695,7 +4736,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1992,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -5080,7 +5121,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2000,
   "yearInferred": false,
   "original": "",
   "extra": [
@@ -5926,11 +5967,32 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Partitas Nos 1, 2 & 4",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Partitas Nos 3, 5 & 6",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Roberts"
   ],
-  "tracktext": "",
+  "tracktext": "Partitas Nos 1, 2 & 4  Partitas Nos 3, 5 & 6 ",
   "back": false,
   "cover": true,
   "ocr": "The Complete Partitas, Roberts, Nimbus NI 5673/4",
@@ -8848,7 +8910,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1996,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -10950,7 +11012,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1988,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -11263,7 +11325,38 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Am Ersten Weihnachtsfeiertage, Am Zweiten Weihnachtsfeiertage",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Am Dritten Weihnachtsfeiertage, Am Feste Der Beschneidung Christi",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Am Sonntage Nach Neujahr, Am Feste Der Erscheinung Christi",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Regensburger Domspatzen",
    "Ratzinger",
@@ -11275,7 +11368,7 @@ window.ALBUMS = [
    "Collegium St. Emmeram",
    "Schneigt"
   ],
-  "tracktext": "",
+  "tracktext": "Am Ersten Weihnachtsfeiertage, Am Zweiten Weihnachtsfeiertage  Am Dritten Weihnachtsfeiertage, Am Feste Der Beschneidung Christi  Am Sonntage Nach Neujahr, Am Feste Der Erscheinung Christi ",
   "back": true,
   "cover": true,
   "ocr": "Weihnachtsoratorium, Regensburger Domspatzen, Ratzinger, Baumann, Sahesch-Pur, Hoffman, Hopfner, Hillebrand, Collegium St. Emmeram, Schneigt, Archiv Produktion 00289 477 6282",
@@ -20330,7 +20423,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1994,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -21108,7 +21201,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1991,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -21252,7 +21345,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1985,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -21392,7 +21485,7 @@ window.ALBUMS = [
   "catalog": [
    "446 545-2"
   ],
-  "discs": null,
+  "discs": 2,
   "sound": "",
   "priceCode": "",
   "recorded": "",
@@ -21402,11 +21495,226 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "The Well-Tempered Clavier (24), Collection Of Preludes & Fugues, Book I, BWC 846-869 (BC L80-103)",
+      "tracks": [
+       [
+        1,
+        "Prelude No. 1 In C"
+       ],
+       [
+        2,
+        "Fugue No. 1 In C"
+       ],
+       [
+        3,
+        "Prelude No. 2 In C Minor"
+       ],
+       [
+        4,
+        "Fugue No. 2 In C Minor"
+       ],
+       [
+        5,
+        "Prelude No. 3 In C Sharp"
+       ],
+       [
+        6,
+        "Fugue No. 3 In C Sharp"
+       ],
+       [
+        7,
+        "Prelude No. 4 In C Sharp Minor"
+       ],
+       [
+        8,
+        "Fugue No. 4 In C Sharp Minor"
+       ],
+       [
+        9,
+        "Prelude No. 5 In D"
+       ],
+       [
+        10,
+        "Fugue No. 5 In D"
+       ],
+       [
+        11,
+        "Prelude No. 6 In D Minor"
+       ],
+       [
+        12,
+        "Fugue No. 6 In D Minor"
+       ],
+       [
+        13,
+        "Prelude No. 7 In E Flat"
+       ],
+       [
+        14,
+        "Fugue No. 7 In E Flat"
+       ],
+       [
+        15,
+        "Prelude No. 8 In E Flat Minor"
+       ],
+       [
+        16,
+        "Fugue No. 8 In E Flat Minor"
+       ],
+       [
+        17,
+        "Prelude No. 9 In E"
+       ],
+       [
+        18,
+        "Fugue No. 9 In E"
+       ],
+       [
+        19,
+        "Prelude No. 10 In E Minor"
+       ],
+       [
+        20,
+        "Fugue No. 10 In E Minor"
+       ],
+       [
+        21,
+        "Prelude No. 11 In F"
+       ],
+       [
+        22,
+        "Fugue No. 11 In F"
+       ],
+       [
+        23,
+        "Prelude No. 12 In F Minor"
+       ],
+       [
+        24,
+        "Fugue No. 12 In F Minor"
+       ],
+       [
+        25,
+        "Prelude No. 13 In F Sharp"
+       ],
+       [
+        26,
+        "Fugue No. 13 In F Sharp"
+       ],
+       [
+        27,
+        "Prelude No. 14 In F Sharp Minor"
+       ],
+       [
+        28,
+        "Fugue No. No. 14 In F Sharp Minor"
+       ],
+       [
+        29,
+        "Prelude No. 15 In G"
+       ],
+       [
+        30,
+        "Fugue No. 15 In G"
+       ]
+      ],
+      "range": "1–30"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "The Well-Tempered Clavier (24), Collection Of Preludes & Fugues, Book I, BWC 846-869 (BC L80-103)",
+      "tracks": [
+       [
+        1,
+        "Prelude No. 16 In G Minor"
+       ],
+       [
+        2,
+        "Fugue No. 16 In G Minor"
+       ],
+       [
+        3,
+        "Prelude No. 17 In A Flat"
+       ],
+       [
+        4,
+        "Fugue No. 17 In A Flat"
+       ],
+       [
+        5,
+        "Prelude No. 18 In G Sharp Minor"
+       ],
+       [
+        6,
+        "Fugue No. 18 In G Sharp Minor"
+       ],
+       [
+        7,
+        "Prelude No. 19 In A"
+       ],
+       [
+        8,
+        "Fugue No. 19 In A"
+       ],
+       [
+        9,
+        "Prelude No. 20 In A Minor"
+       ],
+       [
+        10,
+        "Fugue No. 20 In A Minor"
+       ],
+       [
+        11,
+        "Prelude No. 21 In B Flat"
+       ],
+       [
+        12,
+        "Fugue No. 21 In B Flat"
+       ],
+       [
+        13,
+        "Prelude No. 22 In B Blat Minor"
+       ],
+       [
+        14,
+        "Fugue No. 22 In B Blat Minor"
+       ],
+       [
+        15,
+        "Prelude No. 23 In B"
+       ],
+       [
+        16,
+        "Fugue No. 23 In B"
+       ],
+       [
+        17,
+        "Prelude No. 24 In B Minor"
+       ],
+       [
+        18,
+        "Fugue No. 24 In B Minor"
+       ]
+      ],
+      "range": "1–18"
+     }
+    ]
+   }
+  ],
   "credits": [
    "Gulda"
   ],
-  "tracktext": "",
+  "tracktext": "The Well-Tempered Clavier (24), Collection Of Preludes & Fugues, Book I, BWC 846-869 (BC L80-103) Prelude No. 1 In C Fugue No. 1 In C Prelude No. 2 In C Minor Fugue No. 2 In C Minor Prelude No. 3 In C Sharp Fugue No. 3 In C Sharp Prelude No. 4 In C Sharp Minor Fugue No. 4 In C Sharp Minor Prelude No. 5 In D Fugue No. 5 In D Prelude No. 6 In D Minor Fugue No. 6 In D Minor Prelude No. 7 In E Flat Fugue No. 7 In E Flat Prelude No. 8 In E Flat Minor Fugue No. 8 In E Flat Minor Prelude No. 9 In E Fugue No. 9 In E Prelude No. 10 In E Minor Fugue No. 10 In E Minor Prelude No. 11 In F Fugue No. 11 In F Prelude No. 12 In F Minor Fugue No. 12 In F Minor Prelude No. 13 In F Sharp Fugue No. 13 In F Sharp Prelude No. 14 In F Sharp Minor Fugue No. No. 14 In F Sharp Minor Prelude No. 15 In G Fugue No. 15 In G The Well-Tempered Clavier (24), Collection Of Preludes & Fugues, Book I, BWC 846-869 (BC L80-103) Prelude No. 16 In G Minor Fugue No. 16 In G Minor Prelude No. 17 In A Flat Fugue No. 17 In A Flat Prelude No. 18 In G Sharp Minor Fugue No. 18 In G Sharp Minor Prelude No. 19 In A Fugue No. 19 In A Prelude No. 20 In A Minor Fugue No. 20 In A Minor Prelude No. 21 In B Flat Fugue No. 21 In B Flat Prelude No. 22 In B Blat Minor Fugue No. 22 In B Blat Minor Prelude No. 23 In B Fugue No. 23 In B Prelude No. 24 In B Minor Fugue No. 24 In B Minor",
   "back": false,
   "cover": false,
   "ocr": "The Well-tempered Clavier Bk I, Gulda, Philips 446 545-2",
@@ -21414,7 +21722,9 @@ window.ALBUMS = [
   "lines": [
    238
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/5580098"
+  ],
   "country": "",
   "desc": "Bach: The Well-tempered Clavier Bk I, Gulda.",
   "rip": "none",
@@ -21425,7 +21735,9 @@ window.ALBUMS = [
    "file": "446545-2",
    "back": false
   },
-  "shelfName": "BACH · Bach"
+  "shelfName": "BACH · Bach",
+  "match": "manual",
+  "barcode": "028944654523"
  },
  {
   "id": "BACH-052",
@@ -21447,7 +21759,7 @@ window.ALBUMS = [
   "catalog": [
    "446 548-2"
   ],
-  "discs": null,
+  "discs": 2,
   "sound": "",
   "priceCode": "",
   "recorded": "",
@@ -21457,11 +21769,226 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "The Well-Tempered Clavier (24), Collection Of Preludes & Fugues, Book II, BWV 870-893 (BC L104-127)",
+      "tracks": [
+       [
+        1,
+        "Prelude No. 1 In C"
+       ],
+       [
+        2,
+        "Fugue No. 1 In C"
+       ],
+       [
+        3,
+        "Prelude No. 2 In C Minor"
+       ],
+       [
+        4,
+        "Fugue No. 2 In C Minor"
+       ],
+       [
+        5,
+        "Prelude No. 3 In C Sharp"
+       ],
+       [
+        6,
+        "Fugue No. 3 In C Sharp"
+       ],
+       [
+        7,
+        "Prelude No. 4 In C Sharp Minor"
+       ],
+       [
+        8,
+        "Fugue No. 4 In C Sharp Minor"
+       ],
+       [
+        9,
+        "Prelude No. 5 In D"
+       ],
+       [
+        10,
+        "Fugue No. 5 In D"
+       ],
+       [
+        11,
+        "Prelude No. 6 In D Minor"
+       ],
+       [
+        12,
+        "Fugue No. 6 In D Minor"
+       ],
+       [
+        13,
+        "Prelude No. 7 In E Flat"
+       ],
+       [
+        14,
+        "Fugue No. 7 In E Flat"
+       ],
+       [
+        15,
+        "Prelude No. 8 In E Flat Minor"
+       ],
+       [
+        16,
+        "Fugue No. 8 In E Flat Minor"
+       ],
+       [
+        17,
+        "Prelude No. 9 In E"
+       ],
+       [
+        18,
+        "Fugue No. 9 In E"
+       ],
+       [
+        19,
+        "Prelude No. 10 In E Minor"
+       ],
+       [
+        20,
+        "Fugue No. 10 In E Minor"
+       ],
+       [
+        21,
+        "Prelude No. 11 In F"
+       ],
+       [
+        22,
+        "Fugue No. 11 In F"
+       ],
+       [
+        23,
+        "Prelude No. 12 In F Minor"
+       ],
+       [
+        24,
+        "Fugue No. 12 In F Minor"
+       ],
+       [
+        25,
+        "Prelude No. 13 In F Sharp"
+       ],
+       [
+        26,
+        "Fugue No. 13 In F Sharp"
+       ]
+      ],
+      "range": "1–26"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "The Well-Tempered Clavier (24), Collection Of Preludes & Fugues, Book II, BWV 870-893 (BC L104-127)",
+      "tracks": [
+       [
+        1,
+        "Prelude No. 14 In F Sharp Minor"
+       ],
+       [
+        2,
+        "Fugue No. No. 14 In F Sharp Minor"
+       ],
+       [
+        3,
+        "Prelude No. 15 In G"
+       ],
+       [
+        4,
+        "Fugue No. 15 In G"
+       ],
+       [
+        5,
+        "Prelude No. 16 In G Minor"
+       ],
+       [
+        6,
+        "Fugue No. 16 In G Minor"
+       ],
+       [
+        7,
+        "Prelude No. 17 In A Flat"
+       ],
+       [
+        8,
+        "Fugue No. 17 In A Flat"
+       ],
+       [
+        9,
+        "Prelude No. 18 In G Sharp Minor"
+       ],
+       [
+        10,
+        "Fugue No. 18 In G Sharp Minor"
+       ],
+       [
+        11,
+        "Prelude No. 19 In A"
+       ],
+       [
+        12,
+        "Fugue No. 19 In A"
+       ],
+       [
+        13,
+        "Prelude No. 20 In A Minor"
+       ],
+       [
+        14,
+        "Fugue No. 20 In A Minor"
+       ],
+       [
+        15,
+        "Prelude No. 21 In B Flat"
+       ],
+       [
+        16,
+        "Fugue No. 21 In B Flat"
+       ],
+       [
+        17,
+        "Prelude No. 22 In B Blat Minor"
+       ],
+       [
+        18,
+        "Fugue No. 22 In B Blat Minor"
+       ],
+       [
+        19,
+        "Prelude No. 23 In B"
+       ],
+       [
+        20,
+        "Fugue No. 23 In B"
+       ],
+       [
+        21,
+        "Prelude No. 24 In B Minor"
+       ],
+       [
+        22,
+        "Fugue No. 24 In B Minor"
+       ]
+      ],
+      "range": "1–22"
+     }
+    ]
+   }
+  ],
   "credits": [
    "Gulda"
   ],
-  "tracktext": "",
+  "tracktext": "The Well-Tempered Clavier (24), Collection Of Preludes & Fugues, Book II, BWV 870-893 (BC L104-127) Prelude No. 1 In C Fugue No. 1 In C Prelude No. 2 In C Minor Fugue No. 2 In C Minor Prelude No. 3 In C Sharp Fugue No. 3 In C Sharp Prelude No. 4 In C Sharp Minor Fugue No. 4 In C Sharp Minor Prelude No. 5 In D Fugue No. 5 In D Prelude No. 6 In D Minor Fugue No. 6 In D Minor Prelude No. 7 In E Flat Fugue No. 7 In E Flat Prelude No. 8 In E Flat Minor Fugue No. 8 In E Flat Minor Prelude No. 9 In E Fugue No. 9 In E Prelude No. 10 In E Minor Fugue No. 10 In E Minor Prelude No. 11 In F Fugue No. 11 In F Prelude No. 12 In F Minor Fugue No. 12 In F Minor Prelude No. 13 In F Sharp Fugue No. 13 In F Sharp The Well-Tempered Clavier (24), Collection Of Preludes & Fugues, Book II, BWV 870-893 (BC L104-127) Prelude No. 14 In F Sharp Minor Fugue No. No. 14 In F Sharp Minor Prelude No. 15 In G Fugue No. 15 In G Prelude No. 16 In G Minor Fugue No. 16 In G Minor Prelude No. 17 In A Flat Fugue No. 17 In A Flat Prelude No. 18 In G Sharp Minor Fugue No. 18 In G Sharp Minor Prelude No. 19 In A Fugue No. 19 In A Prelude No. 20 In A Minor Fugue No. 20 In A Minor Prelude No. 21 In B Flat Fugue No. 21 In B Flat Prelude No. 22 In B Blat Minor Fugue No. 22 In B Blat Minor Prelude No. 23 In B Fugue No. 23 In B Prelude No. 24 In B Minor Fugue No. 24 In B Minor",
   "back": false,
   "cover": false,
   "ocr": "The Well-tempered Clavier Bk II, Gulda, Philips 446 548-2",
@@ -21469,7 +21996,9 @@ window.ALBUMS = [
   "lines": [
    239
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/5580206"
+  ],
   "country": "",
   "desc": "Bach: The Well-tempered Clavier Bk II, Gulda.",
   "rip": "none",
@@ -21480,7 +22009,9 @@ window.ALBUMS = [
    "file": "446548-2",
    "back": false
   },
-  "shelfName": "BACH · Bach"
+  "shelfName": "BACH · Bach",
+  "match": "manual",
+  "barcode": "028944654820"
  },
  {
   "id": "BACH-053",
@@ -26863,7 +27394,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1988,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -27108,7 +27639,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1985,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -28430,7 +28961,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1987,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -28577,8 +29108,8 @@ window.ALBUMS = [
    "Goebel"
   ],
   "tracktext": "Brandenburg Concerto No.1 In F Major, BWV 1046 (Allegro Moderato) Adagio Allegro Menuetto - Trio I - Polacca - Trio II Brandenburg Concerto No.2 In F Major, BWV 1047 (Allegro Moderato) Andante Allegro Assai Brandenburg Concerto No.3 In G Major, BWV 1048 (Allegro Moderato) Allegro Brandenburg Concerto No.4 In G Major, BWV 1049  Allegro Andante Presto Brandenburg Concerto No.5 In D Major, BWV 1050  Allegro Affetuoso Allegro Brandenburg Concerto No.6 In B-Flat Major, BWV 1051 [Ohne Satzbezeichnung / Without Tempo Indication] Adagio Ma Non Tanto Allegro Concerto For Flute, Violin, Harpsichord, Strings And Basso Continuo In A Minor, BWV 1044 \"Tripelkonzert\" Allegro Adagio, Ma Non Tanto, E Dolce Alla Breve",
-  "back": false,
-  "cover": false,
+  "back": true,
+  "cover": true,
   "ocr": "Brandenburgische Konzerte, Musica Antiqua Koln, Goebel, Archiv Produktion 423 116-2",
   "raw": "Brandenburgische Konzerte, Musica Antiqua Koln, Goebel, Archiv Produktion 423 116-2",
   "lines": [
@@ -30883,7 +31414,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1998,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -32493,7 +33024,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2001,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -37588,13 +38119,59 @@ window.ALBUMS = [
   "extra": [
    "ADD (mono)"
   ],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Sonata No. 1 In B Minor, BWV 1014",
+      "tracks": [],
+      "range": "1–4"
+     },
+     {
+      "title": "Sonata No. 2 In A Major, BWV 1015",
+      "tracks": [],
+      "range": "5–8"
+     },
+     {
+      "title": "Sonata No. 3 In E Major, BWV 1016",
+      "tracks": [],
+      "range": "9–12"
+     },
+     {
+      "title": "Sonata No. 3 In E Major, BWV 1016",
+      "tracks": [],
+      "range": "13–16"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Sonata No. 4 In C Minor, BWV 1017",
+      "tracks": [],
+      "range": "1–4"
+     },
+     {
+      "title": "Sonata No. 5 In F Minor, BWV 1018",
+      "tracks": [],
+      "range": "5–8"
+     },
+     {
+      "title": "Sonata No. 6 In G Major, BWV 1019",
+      "tracks": [],
+      "range": "9–12"
+     }
+    ]
+   }
+  ],
   "credits": [
    "Menuhin",
    "Kentner",
    "Landowska"
   ],
-  "tracktext": "",
+  "tracktext": "Sonata No. 1 In B Minor, BWV 1014  Sonata No. 2 In A Major, BWV 1015  Sonata No. 3 In E Major, BWV 1016  Sonata No. 3 In E Major, BWV 1016  Sonata No. 4 In C Minor, BWV 1017  Sonata No. 5 In F Minor, BWV 1018  Sonata No. 6 In G Major, BWV 1019 ",
   "back": true,
   "cover": true,
   "ocr": "Sonatas for violin & piano BWV 1014-19, Menuhin, Kentner, Landowska, EMI 7243 5 67203 2 9, ADD (mono), 1951/52 {R}, 1999 {M, P}",
@@ -38892,7 +39469,9 @@ window.ALBUMS = [
   "composers": [
    "J. S. Bach"
   ],
-  "performers": [],
+  "performers": [
+   "Christophe Rousset"
+  ],
   "instruments": [
    "Piano",
    "Harpsichord"
@@ -38912,21 +39491,744 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
-  "credits": [],
-  "tracktext": "",
-  "back": false,
-  "cover": false,
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Deuxième Suite En la Mineur Bwv 807",
+      "tracks": [
+       [
+        1,
+        "Prélude"
+       ],
+       [
+        2,
+        "Allemande"
+       ],
+       [
+        3,
+        "Courante"
+       ],
+       [
+        4,
+        "Sarabande"
+       ],
+       [
+        5,
+        "Bourrée I Et II"
+       ],
+       [
+        6,
+        "Gigue"
+       ]
+      ],
+      "range": "1–6"
+     },
+     {
+      "title": "Quatrième Suite En Fa Majeur Bwv 809",
+      "tracks": [
+       [
+        7,
+        "Prélude"
+       ],
+       [
+        8,
+        "Allemande"
+       ],
+       [
+        9,
+        "Courante"
+       ],
+       [
+        10,
+        "Sarabande"
+       ],
+       [
+        11,
+        "Menuet I Et II"
+       ],
+       [
+        12,
+        "Gigue"
+       ]
+      ],
+      "range": "7–12"
+     },
+     {
+      "title": "Sixième Suite En Ré Mineur Bwv 811",
+      "tracks": [
+       [
+        13,
+        "Prélude"
+       ],
+       [
+        14,
+        "Allemande"
+       ],
+       [
+        15,
+        "Courante"
+       ],
+       [
+        16,
+        "Sarabande"
+       ],
+       [
+        17,
+        "Gavotte I Et II"
+       ],
+       [
+        18,
+        "Gigue"
+       ]
+      ],
+      "range": "13–18"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Première Suite En la Majeur Bwv 806",
+      "tracks": [
+       [
+        1,
+        "Prélude"
+       ],
+       [
+        2,
+        "Allemande"
+       ],
+       [
+        3,
+        "Courante"
+       ],
+       [
+        4,
+        "Courante II"
+       ],
+       [
+        5,
+        "Sarabande"
+       ],
+       [
+        6,
+        "Bourrée I Et II"
+       ],
+       [
+        7,
+        "Gigue"
+       ]
+      ],
+      "range": "1–7"
+     },
+     {
+      "title": "Troisième Suite En Sol Mineur Bwv 808",
+      "tracks": [
+       [
+        8,
+        "Prélude"
+       ],
+       [
+        9,
+        "Allemande"
+       ],
+       [
+        10,
+        "Courante"
+       ],
+       [
+        11,
+        "Sarabande"
+       ],
+       [
+        12,
+        "Gavotte I Et II (ou La Musette)"
+       ],
+       [
+        13,
+        "Gigue"
+       ]
+      ],
+      "range": "8–13"
+     },
+     {
+      "title": "Cinquième Suite En Mi Mineur Bwv 810",
+      "tracks": [
+       [
+        14,
+        "Prélude"
+       ],
+       [
+        15,
+        "Allemande"
+       ],
+       [
+        16,
+        "Courante"
+       ],
+       [
+        17,
+        "Sarabande"
+       ],
+       [
+        18,
+        "Passepied I et II"
+       ],
+       [
+        19,
+        "Gigue"
+       ]
+      ],
+      "range": "14–19"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Quatrième Suite En Mi Bémol Majeur, Bwv 815",
+      "tracks": [
+       [
+        1,
+        "Allemande"
+       ],
+       [
+        2,
+        "Courante"
+       ],
+       [
+        3,
+        "Sarabande"
+       ],
+       [
+        4,
+        "Gavotte"
+       ],
+       [
+        5,
+        "Air"
+       ],
+       [
+        6,
+        "Menuet"
+       ],
+       [
+        7,
+        "Gigue"
+       ]
+      ],
+      "range": "1–7"
+     },
+     {
+      "title": "Deuxième Suite En Ut Mineur, Bwv 813",
+      "tracks": [
+       [
+        8,
+        "Allemande"
+       ],
+       [
+        9,
+        "Courante"
+       ],
+       [
+        10,
+        "Sarabande"
+       ],
+       [
+        11,
+        "Air"
+       ],
+       [
+        12,
+        "Menuet"
+       ],
+       [
+        13,
+        "Gigue"
+       ]
+      ],
+      "range": "8–13"
+     },
+     {
+      "title": "Sixième Suite En Mi Majeur, Bwv 817",
+      "tracks": [
+       [
+        14,
+        "Prélude"
+       ],
+       [
+        15,
+        "Allemande"
+       ],
+       [
+        16,
+        "Courante"
+       ],
+       [
+        17,
+        "Sarabande"
+       ],
+       [
+        18,
+        "Gavotte"
+       ],
+       [
+        19,
+        "Menuet Polonais"
+       ],
+       [
+        20,
+        "Bourrée"
+       ],
+       [
+        21,
+        "Gigue"
+       ],
+       [
+        22,
+        "Petit Menuet"
+       ]
+      ],
+      "range": "14–22"
+     }
+    ]
+   },
+   {
+    "disc": 4,
+    "items": [
+     {
+      "title": "Cinquième Suite En Sol Majeur, Bwv 816\t",
+      "tracks": [
+       [
+        1,
+        "Allemande"
+       ],
+       [
+        2,
+        "Courante"
+       ],
+       [
+        3,
+        "Sarabande"
+       ],
+       [
+        4,
+        "Gavotte"
+       ],
+       [
+        5,
+        "Bourrée"
+       ],
+       [
+        6,
+        "Loure"
+       ],
+       [
+        7,
+        "Gigue"
+       ]
+      ],
+      "range": "1–7"
+     },
+     {
+      "title": "Première Suite En Ré Mineur, Bwv 812\t",
+      "tracks": [
+       [
+        8,
+        "Allemande"
+       ],
+       [
+        9,
+        "Courante"
+       ],
+       [
+        10,
+        "Sarabande"
+       ],
+       [
+        11,
+        "Menuet"
+       ],
+       [
+        12,
+        "Gigue"
+       ]
+      ],
+      "range": "8–12"
+     },
+     {
+      "title": "Troisième Suite En Si Mineur, Bwv 814",
+      "tracks": [
+       [
+        13,
+        "Allemande"
+       ],
+       [
+        14,
+        "Courante"
+       ],
+       [
+        15,
+        "Sarabande"
+       ],
+       [
+        16,
+        "Anglaise"
+       ],
+       [
+        17,
+        "Menuet"
+       ],
+       [
+        18,
+        "Gigue"
+       ]
+      ],
+      "range": "13–18"
+     }
+    ]
+   },
+   {
+    "disc": 5,
+    "items": [
+     {
+      "title": "Klavierbüchlein Für Wilhelm Friedemann",
+      "tracks": [
+       [
+        1,
+        "Praeludium 1, Bwv 846a"
+       ],
+       [
+        2,
+        "Praeludium 2, Bwv 847"
+       ],
+       [
+        3,
+        "Praeludium 3, Bwv 851"
+       ],
+       [
+        4,
+        "Praeludium 4, Bwv 850"
+       ],
+       [
+        5,
+        "Praeludium 5, Bwv 855a"
+       ],
+       [
+        6,
+        "Praeludium 6, Bwv 854"
+       ],
+       [
+        7,
+        "Praeludium 7, Bwv 856"
+       ],
+       [
+        8,
+        "Praeludium [8], Bwv 848"
+       ],
+       [
+        9,
+        "Praeludium [9], Bwv 849"
+       ],
+       [
+        10,
+        "Praeludium [10], Bwv 853"
+       ],
+       [
+        11,
+        "Praeludium [11], Bwv 857"
+       ],
+       [
+        12,
+        "Praeambulum 1, Bwv 924"
+       ],
+       [
+        13,
+        "Praeludium 2, Bwv 926"
+       ],
+       [
+        14,
+        "Praeambulum, Bwv 927a"
+       ],
+       [
+        15,
+        "Praeambulum, Bwv 930"
+       ],
+       [
+        16,
+        "Praeludium, Bwv 928"
+       ],
+       [
+        17,
+        "Praeambulum 1 À 2, Bwv 772"
+       ],
+       [
+        18,
+        "Praeambulum 2, Bwv 775"
+       ],
+       [
+        19,
+        "Praeambulum 3, Bwv 778"
+       ],
+       [
+        20,
+        "Praeambulum 4, Bwv 779"
+       ],
+       [
+        21,
+        "Praeambulum 5, Bwv 781"
+       ],
+       [
+        22,
+        "Praeambulum 6, Bwv 784"
+       ],
+       [
+        23,
+        "Praeambulum 7, Bwv 786"
+       ],
+       [
+        24,
+        "Praeambulum 8, Bwv 785"
+       ],
+       [
+        25,
+        "Praeambulum 9, Bwv 783"
+       ],
+       [
+        26,
+        "Praeambulum 10, Bwv 782"
+       ],
+       [
+        27,
+        "Praeambulum 11, Bwv 780"
+       ],
+       [
+        28,
+        "Praeambulum 12, Bwv 777"
+       ],
+       [
+        29,
+        "Praeambulum 13, Bwv 776"
+       ],
+       [
+        30,
+        "Praeambulum 14, Bwv 774"
+       ],
+       [
+        31,
+        "Praeambulum 15, Bwv 773"
+       ]
+      ],
+      "range": "1–31"
+     }
+    ]
+   },
+   {
+    "disc": 6,
+    "items": [
+     {
+      "title": "Klavierbüchlein Für Wilhelm Friedemann",
+      "tracks": [
+       [
+        1,
+        "Fantasia 1 À 3, Bwv 787"
+       ],
+       [
+        2,
+        "Fantasia 2, Bwv 790"
+       ],
+       [
+        3,
+        "Fantasia 3, Bwv 793"
+       ],
+       [
+        4,
+        "Fantasia 4, Bwv 794"
+       ],
+       [
+        5,
+        "Fantasia 5, Bwv 796"
+       ],
+       [
+        6,
+        "Fantasia 6, Bwv 799"
+       ],
+       [
+        7,
+        "Fantasia 7, Bwv 801"
+       ],
+       [
+        8,
+        "Fantasia 8, Bwv 800"
+       ],
+       [
+        9,
+        "Fantasia 9, Bwv 798"
+       ],
+       [
+        10,
+        "Fantasia 10, Bwv 797"
+       ],
+       [
+        11,
+        "Fantasia 11, Bwv 795"
+       ],
+       [
+        12,
+        "Fantasia 12, Bwv 792"
+       ],
+       [
+        13,
+        "Fantasia 13, Bwv 791"
+       ],
+       [
+        14,
+        "Fantasia 14, Bwv 789"
+       ],
+       [
+        15,
+        "Fantasia 15, Bwv 788"
+       ],
+       [
+        16,
+        "Praeludium Ex C Natural, Bwv 924a"
+       ],
+       [
+        17,
+        "Praeludium Ex D Natural, Bwv 925"
+       ],
+       [
+        18,
+        "Praeludium Ex E Natural, Bwv 932"
+       ],
+       [
+        19,
+        "Praeludium, Bwv 931"
+       ],
+       [
+        20,
+        "Applicatio, Bwv 994"
+       ],
+       [
+        21,
+        "Allemande (1), Bwv 836"
+       ],
+       [
+        22,
+        "Allemande (2), Bwv 837"
+       ],
+       [
+        23,
+        "Fuga À 3, Bwv 953"
+       ],
+       [
+        24,
+        "Menuet 1, Bwv 841"
+       ],
+       [
+        25,
+        "Menuet 2, Bwv 842"
+       ],
+       [
+        26,
+        "Menuet 3, Bwv 843"
+       ],
+       [
+        27,
+        "Baß-Skizze In G-Moll (Ohne Bwv-Nr.)"
+       ],
+       [
+        28,
+        "Wer Nur Den Lieben Gott Läßt Walten, Bwv 691"
+       ],
+       [
+        29,
+        "Jesu, Meine Freude, Bwv 753"
+       ]
+      ],
+      "range": "1–29"
+     },
+     {
+      "title": "Partia Di Signore Steltzeln (G. H. Stölzel)",
+      "tracks": [
+       [
+        30,
+        "Ouverture"
+       ],
+       [
+        31,
+        "Air Italien"
+       ],
+       [
+        32,
+        "Bourée"
+       ],
+       [
+        33,
+        "Menuet"
+       ]
+      ],
+      "range": "30–33"
+     },
+     {
+      "title": "Suite A-Dur, Bwv 824 (G. Ph. Telemann)",
+      "tracks": [
+       [
+        34,
+        "Allemande"
+       ],
+       [
+        35,
+        "Courante"
+       ],
+       [
+        36,
+        "Gigue"
+       ]
+      ],
+      "range": "34–36"
+     },
+     {
+      "title": "Pièce Pour Le Clavecin, Composée Par J. C. Richter ",
+      "tracks": [
+       [
+        37,
+        "Allemande"
+       ],
+       [
+        38,
+        "Courante"
+       ]
+      ],
+      "range": "37–38"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Christophe Rousset"
+  ],
+  "tracktext": "Deuxième Suite En la Mineur Bwv 807 Prélude Allemande Courante Sarabande Bourrée I Et II Gigue Quatrième Suite En Fa Majeur Bwv 809 Prélude Allemande Courante Sarabande Menuet I Et II Gigue Sixième Suite En Ré Mineur Bwv 811 Prélude Allemande Courante Sarabande Gavotte I Et II Gigue Première Suite En la Majeur Bwv 806 Prélude Allemande Courante Courante II Sarabande Bourrée I Et II Gigue Troisième Suite En Sol Mineur Bwv 808 Prélude Allemande Courante Sarabande Gavotte I Et II (ou La Musette) Gigue Cinquième Suite En Mi Mineur Bwv 810 Prélude Allemande Courante Sarabande Passepied I et II Gigue Quatrième Suite En Mi Bémol Majeur, Bwv 815 Allemande Courante Sarabande Gavotte Air Menuet Gigue Deuxième Suite En Ut Mineur, Bwv 813 Allemande Courante Sarabande Air Menuet Gigue Sixième Suite En Mi Majeur, Bwv 817 Prélude Allemande Courante Sarabande Gavotte Menuet Polonais Bourrée Gigue Petit Menuet Cinquième Suite En Sol Majeur, Bwv 816\t Allemande Courante Sarabande Gavotte Bourrée Loure Gigue Première Suite En Ré Mineur, Bwv 812\t Allemande Courante Sarabande Menuet Gigue Troisième Suite En Si Mineur, Bwv 814 Allemande Courante Sarabande Anglaise Menuet Gigue Klavierbüchlein Für Wilhelm Friedemann Praeludium 1, Bwv 846a Praeludium 2, Bwv 847 Praeludium 3, Bwv 851 Praeludium 4, Bwv 850 Praeludium 5, Bwv 855a Praeludium 6, Bwv 854 Praeludium 7, Bwv 856 Praeludium [8], Bwv 848 Praeludium [9], Bwv 849 Praeludium [10], Bwv 853 Praeludium [11], Bwv 857 Praeambulum 1, Bwv 924 Praeludium 2, Bwv 926 Praeambulum, Bwv 927a Praeambulum, Bwv 930 Praeludium, Bwv 928 Praeambulum 1 À 2, Bwv 772 Praeambulum 2, Bwv 775 Praeambulum 3, Bwv 778 Praeambulum 4, Bwv 779 Praeambulum 5, Bwv 781 Praeambulum 6, Bwv 784 Praeambulum 7, Bwv 786 Praeambulum 8, Bwv 785 Praeambulum 9, Bwv 783 Praeambulum 10, Bwv 782 Praeambulum 11, Bwv 780 Praeambulum 12, Bwv 777 Praeambulum 13, Bwv 776 Praeambulum 14, Bwv 774 Praeambulum 15, Bwv 773 Klavierbüchlein Für Wilhelm Friedemann Fantasia 1 À 3, Bwv 787 Fantasia 2, Bwv 790 Fantasia 3, Bwv 793 Fantasia 4, Bwv 794 Fantasia 5, Bwv 796 Fantasia 6, Bwv 799 Fantasia 7, Bwv 801 Fantasia 8, Bwv 800 Fantasia 9, Bwv 798 Fantasia 10, Bwv 797 Fantasia 11, Bwv 795 Fantasia 12, Bwv 792 Fantasia 13, Bwv 791 Fantasia 14, Bwv 789 Fantasia 15, Bwv 788 Praeludium Ex C Natural, Bwv 924a Praeludium Ex D Natural, Bwv 925 Praeludium Ex E Natural, Bwv 932 Praeludium, Bwv 931 Applicatio, Bwv 994 Allemande (1), Bwv 836 Allemande (2), Bwv 837 Fuga À 3, Bwv 953 Menuet 1, Bwv 841 Menuet 2, Bwv 842 Menuet 3, Bwv 843 Baß-Skizze In G-Moll (Ohne Bwv-Nr.) Wer Nur Den Lieben Gott Läßt Walten, Bwv 691 Jesu, Meine Freude, Bwv 753 Partia Di Signore Steltzeln (G. H. Stölzel) Ouverture Air Italien Bourée Menuet Suite A-Dur, Bwv 824 (G. Ph. Telemann) Allemande Courante Gigue Pièce Pour Le Clavecin, Composée Par J. C. Richter  Allemande Courante",
+  "back": true,
+  "cover": true,
   "ocr": "English Suites, French Suites, Klaviermuchlein fur Wilhelm Friedemann, Rousset (Harpsichord), Naive AM196 (AM9942/60/77), DDD, 2003 {R, M,P}",
   "raw": "English Suites, French Suites, Klaviermuchlein fur Wilhelm Friedemann, Rousset (Harpsichord), Naive AM196 (AM9942/60/77), DDD, 2003 {R, M,P}",
   "lines": [
    296
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/14433875"
+  ],
   "country": "",
-  "desc": "Bach: English Suites, French Suites, Klaviermuchlein fur Wilhelm Friedemann, Rousset (Harpsichord).",
+  "desc": "Bach: English Suites, French Suites, Klaviermuchlein fur Wilhelm Friedemann, Rousset (Harpsichord), Christophe Rousset.",
   "rip": "none",
-  "shelfName": "BACH · Bach"
+  "shelfName": "BACH · Bach",
+  "match": "manual",
+  "barcode": "822186001967"
  },
  {
   "id": "BACH-110",
@@ -40824,7 +42126,7 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Concerto",
-  "label": "",
+  "label": "Philips",
   "catalog": [
    "420 889-2"
   ],
@@ -44191,7 +45493,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1985,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -44371,7 +45673,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1994,
   "yearInferred": false,
   "original": "",
   "extra": [
@@ -46921,7 +48223,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1993,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -48396,7 +49698,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1992,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -48696,7 +49998,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1983,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -49036,7 +50338,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1987,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -57250,7 +58552,7 @@ window.ALBUMS = [
    "Piano"
   ],
   "genre": "Chamber",
-  "label": "",
+  "label": "Deutsche Grammophon",
   "catalog": [
    "415 879-2"
   ],
@@ -57463,7 +58765,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1990,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -58914,7 +60216,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1987,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -60637,7 +61939,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1996,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -61462,7 +62764,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2001,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -62432,7 +63734,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1993,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -63309,35 +64611,182 @@ window.ALBUMS = [
   "genre": "Orchestral",
   "label": "Decca",
   "catalog": [
-   "B00001864-02"
+   "B0001864-02"
   ],
-  "discs": null,
+  "discs": 2,
   "sound": "",
   "priceCode": "",
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2004,
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Quartet No. 1 In F Major",
+      "tracks": [
+       [
+        1,
+        "I. Allegro Con Brio"
+       ],
+       [
+        2,
+        "II. Adagio Affettuoso Ed Appassionato"
+       ],
+       [
+        3,
+        "III. Scherzo: Allegro Molto"
+       ],
+       [
+        4,
+        "IV. Allegro"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Quartet No. 2 In G Major",
+      "tracks": [
+       [
+        5,
+        "I. Allegro"
+       ],
+       [
+        6,
+        "II. Adagio Cantabile – Allegro – Tempo I"
+       ],
+       [
+        7,
+        "III. Scherzo: Allegro"
+       ],
+       [
+        8,
+        "IV. Allegro Molto, Quasi Presto"
+       ]
+      ],
+      "range": "5–8"
+     },
+     {
+      "title": "Quartet No. 3 In D Major",
+      "tracks": [
+       [
+        9,
+        "I. Allegro"
+       ],
+       [
+        10,
+        "II. Andante Con Moto"
+       ],
+       [
+        11,
+        "III. Allegro"
+       ],
+       [
+        12,
+        "IV. Presto"
+       ]
+      ],
+      "range": "9–12"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Quartet No. 4 In C Minor",
+      "tracks": [
+       [
+        1,
+        "I. Allegro Ma Non Tanto"
+       ],
+       [
+        2,
+        "II. Andante Scherzoso Quasi Allegretto"
+       ],
+       [
+        3,
+        "III. Menuetto: Allegretto"
+       ],
+       [
+        4,
+        "IV. Allegro – Prestissimo"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Quartet No. 5 In A Major",
+      "tracks": [
+       [
+        5,
+        "I. Allegro"
+       ],
+       [
+        6,
+        "II. Menuetto"
+       ],
+       [
+        7,
+        "III. Andante Cantabile"
+       ],
+       [
+        8,
+        "IV. Allegro"
+       ]
+      ],
+      "range": "5–8"
+     },
+     {
+      "title": "Quartet No. 6 In B Flat Major",
+      "tracks": [
+       [
+        9,
+        "I. Allegro Con Brio"
+       ],
+       [
+        10,
+        "II. Adagio Ma Non Troppo"
+       ],
+       [
+        11,
+        "III. Scherzo: Allegro"
+       ],
+       [
+        12,
+        "IV. La Malinconia: Adagio – Allegretto Quasi Allegro"
+       ]
+      ],
+      "range": "9–12"
+     }
+    ]
+   }
+  ],
   "credits": [
    "Takacs Quartet"
   ],
-  "tracktext": "",
-  "back": false,
-  "cover": false,
-  "ocr": "The early string qartets, Op.18, Takacs Quartet, Decca B00001864-02",
-  "raw": "The early string qartets, Op.18, Takacs Quartet, Decca B00001864-02",
+  "tracktext": "Quartet No. 1 In F Major I. Allegro Con Brio II. Adagio Affettuoso Ed Appassionato III. Scherzo: Allegro Molto IV. Allegro Quartet No. 2 In G Major I. Allegro II. Adagio Cantabile – Allegro – Tempo I III. Scherzo: Allegro IV. Allegro Molto, Quasi Presto Quartet No. 3 In D Major I. Allegro II. Andante Con Moto III. Allegro IV. Presto Quartet No. 4 In C Minor I. Allegro Ma Non Tanto II. Andante Scherzoso Quasi Allegretto III. Menuetto: Allegretto IV. Allegro – Prestissimo Quartet No. 5 In A Major I. Allegro II. Menuetto III. Andante Cantabile IV. Allegro Quartet No. 6 In B Flat Major I. Allegro Con Brio II. Adagio Ma Non Troppo III. Scherzo: Allegro IV. La Malinconia: Adagio – Allegretto Quasi Allegro",
+  "back": true,
+  "cover": true,
+  "ocr": "The early string qartets, Op.18, Takacs Quartet, Decca B0001864-02",
+  "raw": "The early string qartets, Op.18, Takacs Quartet, Decca B0001864-02",
   "lines": [
    398
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/5161363"
+  ],
   "country": "",
   "desc": "Beethoven: The early string qartets, Op.18, Takacs Quartet.",
   "rip": "none",
-  "shelfName": "BTVN · Beethoven"
+  "shelfName": "BTVN · Beethoven",
+  "match": "manual",
+  "barcode": "028947084822"
  },
  {
   "id": "BTVN-055",
@@ -64241,13 +65690,199 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Overture",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Duet - Jetzt Schatzchen, Jetzt Sind Wir Allein",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Dialogue",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Aria - O War Ich Schon Mit Dir Vereint",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Dialogue",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Mir Ist So Wunderbar",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Dialogue",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Aria - Hat Man Nicht Auch Gold Beineben",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Dialogue",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Gut, Söhnchen",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Dialogue, March",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Dialogue",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Aria - Ha! Welch Ein Augenblick",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Dialogue",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Duet - Jetzt Alter Jetzt Hat Es Eile",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Abscheulicher! Wo Eilst Du Hin?",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Dialogue",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "O Welche Lust",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Nun Sprecht: Wie Ging's?",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Ach, Vater, Eilt!",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Leb Wohl, Du Warmes Sonnenlicht",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Gott, Welch Dunkel Hier! . . . In Des Lebens Frühlingstagen",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Wie Kalt Ist Es In Diesem",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Nur Hurtig Fort, Nur Frisch Gegraben",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Er Erwacht",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Euch Werde Lohn In Bessern Welten",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Alles Ist Bereit",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Er Sterbe!",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Vater Rocco, Der Herr Minister Kommt An",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Meine Leonore Was Hast Du Für Mich Getan",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "O Namenlose Freude",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Finale - Heil Sei Dem Tag",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Des Besten Königs Wink Und Wille",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Hinweg Mit Diesem Bösewicht!",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Wer Ein Holdes Weib Errungen",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Leonore Overture No. 3",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Scottish Chamber Orchestra",
    "Edinburgh Festival Chorus",
    "Mackerras"
   ],
-  "tracktext": "",
+  "tracktext": "Overture  Duet - Jetzt Schatzchen, Jetzt Sind Wir Allein  Dialogue  Aria - O War Ich Schon Mit Dir Vereint  Dialogue  Mir Ist So Wunderbar  Dialogue  Aria - Hat Man Nicht Auch Gold Beineben  Dialogue  Gut, Söhnchen  Dialogue, March  Dialogue  Aria - Ha! Welch Ein Augenblick  Dialogue  Duet - Jetzt Alter Jetzt Hat Es Eile  Abscheulicher! Wo Eilst Du Hin?  Dialogue  O Welche Lust  Nun Sprecht: Wie Ging's?  Ach, Vater, Eilt!  Leb Wohl, Du Warmes Sonnenlicht  Gott, Welch Dunkel Hier! . . . In Des Lebens Frühlingstagen  Wie Kalt Ist Es In Diesem  Nur Hurtig Fort, Nur Frisch Gegraben  Er Erwacht  Euch Werde Lohn In Bessern Welten  Alles Ist Bereit  Er Sterbe!  Vater Rocco, Der Herr Minister Kommt An  Meine Leonore Was Hast Du Für Mich Getan  O Namenlose Freude  Finale - Heil Sei Dem Tag  Des Besten Königs Wink Und Wille  Hinweg Mit Diesem Bösewicht!  Wer Ein Holdes Weib Errungen  Leonore Overture No. 3 ",
   "back": true,
   "cover": true,
   "ocr": "Fidelio Op. 72, Scottish Chamber Orchestra, Edinburgh Festival Chorus, Mackerras, Telarc 2CD-80439",
@@ -65645,7 +67280,11 @@ window.ALBUMS = [
   "composers": [
    "Ludwig van Beethoven"
   ],
-  "performers": [],
+  "performers": [
+   "Sviatoslav Richter",
+   "London Symphony Orchestra",
+   "Kiril Kondrashin"
+  ],
   "instruments": [
    "Piano"
   ],
@@ -65761,7 +67400,11 @@ window.ALBUMS = [
     ]
    }
   ],
-  "credits": [],
+  "credits": [
+   "Sviatoslav Richter",
+   "London Symphony Orchestra",
+   "Kiril Kondrashin"
+  ],
   "tracktext": "Piano Concerto No. 1 In E Flat I Allegro Maestoso II Quasi Adagio III Allegretto Vivace IV Allegro Marziale Animato Piano Concerto No. 2 In A Major I Adagio Sostenuto Assai II Allegro Moderato - Allegro Agitato Assai III Allegro Deciso - Marziale In Poco Menlo Allegro IV Allegro Animato Piano Sonata No. 10 In G Major, Op. 14 No. 2 I Allegro II Andante III Scherzo: Allegro Assai Piano Sonata No. 19 In G Minor, Op. 49 No. 1 I Andante II Rondo: Allegro Piano Sonata No. 20 In G Major, Op. 49 No. 2 I Allegro Ma Non Troppo II Tempo Di Menuetto",
   "back": false,
   "cover": false,
@@ -65771,11 +67414,10 @@ window.ALBUMS = [
    410
   ],
   "discogs": [
-   "https://www.discogs.com/release/10443988",
-   "https://www.discogs.com/release/13612301"
+   "https://www.discogs.com/release/23807825"
   ],
   "country": "",
-  "desc": "Beethoven: The Piano Concertos, Beethoven: Piano Sonatas 10, 19 & 20.",
+  "desc": "Beethoven: The Piano Concertos, Beethoven: Piano Sonatas 10, 19 & 20, Sviatoslav Richter, London Symphony Orchestra, Kiril Kondrashin.",
   "rip": "none",
   "series": {
    "dir": "philips_greatest_50",
@@ -65784,7 +67426,8 @@ window.ALBUMS = [
    "file": "464710-2",
    "back": true
   },
-  "shelfName": "BTVN · Beethoven"
+  "shelfName": "BTVN · Beethoven",
+  "match": "manual"
  },
  {
   "id": "BTVN-067",
@@ -66273,8 +67916,8 @@ window.ALBUMS = [
    "Leitner"
   ],
   "tracktext": "Konzert Für Klavier Und Orchester Nr. 1 C-dur Op. 15 = Concerto For Piano And Orchestra No. 1 In C Major, Op. 15 = Concerto Pour Piano Et Orchestre Nᵒ 1 En Ut Majeur, Op. 15 1. Allegro Con Brio 2. Largo 3. Rondo. Allegro Konzert Für Klavier Und Orchester Nr. 2 B-dur Op. 19 = Concerto For Piano And Orchestra No. 2 In B Flat Major, Op. 19 = Concerto Pour Piano Et Orchestre Nᵒ 2 En Si Bémol Majeur, Op. 19 1. Allegro Con Brio 2. Adagio 3. Rondo. Allegro Molto Konzert Für Klavier Und Orchester Nr. 3 C-moll Op. 37 = Concerto For Piano And Orchestra No. 3 In C Minor, Op. 37 = Concerto Pour Piano Et Orchestre Nᵒ 3 En Ut Mineur, Op. 37 1. Allegro Con Brio 2. Largo 3. Rondo. Allegro Konzert Für Klavier Und Orchester Nr. 4 G-dur Op. 58 = Concerto For Piano And Orchestra No. 4 In G Major, Op. 58 = Concerto Pour Piano Et Orchestre Nᵒ 4 En Sol Majeur, Op. 58 1. Allegro Moderato 2. Andanta Con Moto 3. Rondo. Vivace Konzert Für Klavier Und Orchester Nr. 5 Es-dur Op. 73 = Concerto For Piano And Orchestra No. 5 In E Flat Major, Op. 73 »Emperor« = Concerto Pour Piano Et Orchestre Nᵒ 5 En Mi Bémol Majeur, Op. 73 »L'Empereur« 1. Allegro 2. Adagio Un Poco Mosso – Attacca: 3. Rondo. Allegro Klaviersonate Nr. 32 C-moll Op. 111 = Piano Sonata No. 32 In C Minor, Op. 111 = Sonate Pour Piano Nᵒ 32 En Ut Mineur, Op. 111 1. Maestoso – Allegro Con Brio Ed Appassionato 2. Arietta. Adagio Molto Semplice E Cantabile",
-  "back": false,
-  "cover": false,
+  "back": true,
+  "cover": true,
   "ocr": "Piano Concertos, Kempff, Berliner Philharmoniker, Leitner, Deutsche Grammophon 427 237-2",
   "raw": "Piano Concertos, Kempff, Berliner Philharmoniker, Leitner, Deutsche Grammophon 427 237-2",
   "lines": [
@@ -67845,7 +69488,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1984,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -69176,7 +70819,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2003,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -70934,7 +72577,11 @@ window.ALBUMS = [
   "composers": [
    "Ludwig van Beethoven"
   ],
-  "performers": [],
+  "performers": [
+   "Julius Katchen",
+   "London Symphony Orchestra",
+   "Pierino Gamba"
+  ],
   "instruments": [
    "Piano"
   ],
@@ -70943,7 +72590,7 @@ window.ALBUMS = [
   "catalog": [
    "460 822-2"
   ],
-  "discs": null,
+  "discs": 2,
   "sound": "",
   "priceCode": "",
   "recorded": "",
@@ -71042,7 +72689,11 @@ window.ALBUMS = [
     ]
    }
   ],
-  "credits": [],
+  "credits": [
+   "Julius Katchen",
+   "London Symphony Orchestra",
+   "Pierino Gamba"
+  ],
   "tracktext": "Piano Concerto No. 1 In C Major, Op. 15 = Ut Majeur = C-dur I. Allegro Con Brio II. Largo III. Rondo: Allegro Scherzando Piano Concerto No. 2 In B Flat Major, Op. 19 = Si Bémol Majeur = B-dur I. Allegro Con Brio II. Adagio III. Rondo: Molto Allegro Rondo In B Flat For Piano And Orchestra = Si Bémol Majeur = B-dur  Piano Concerto No. 3 In C Minor, Op. 37 = Ut Mineur = C-moll I. Allegro Con Brio II. Largo III. Rondo Piano Concerto No. 5 In E Flat Major, Op. 73 \"Emperor\" = Mi Bémol Majeur = Es-dur I. Allegro II. Adagio Un Poco Mosso III. Rondo. Allegro",
   "back": false,
   "cover": false,
@@ -71052,11 +72703,10 @@ window.ALBUMS = [
    436
   ],
   "discogs": [
-   "https://www.discogs.com/release/4321255",
-   "https://www.discogs.com/release/12561403"
+   "https://www.discogs.com/release/4321255"
   ],
   "country": "",
-  "desc": "Beethoven: The Art of Julius Katchen Vol. 1 - PIano Concertos Nos 1, 2, 3 & 5, Rondo in B Flat.",
+  "desc": "Beethoven: The Art of Julius Katchen Vol. 1 - PIano Concertos Nos 1, 2, 3 & 5, Rondo in B Flat, Julius Katchen, London Symphony Orchestra, Pierino Gamba.",
   "rip": "none",
   "series": {
    "dir": "double_decca_series",
@@ -71065,7 +72715,9 @@ window.ALBUMS = [
    "file": "460822-2",
    "back": true
   },
-  "shelfName": "BTVN · Beethoven"
+  "shelfName": "BTVN · Beethoven",
+  "match": "manual",
+  "barcode": "028946082225"
  },
  {
   "id": "BTVN-094",
@@ -71077,7 +72729,9 @@ window.ALBUMS = [
    "Ludwig van Beethoven",
    "W. A. Mozart"
   ],
-  "performers": [],
+  "performers": [
+   "Julius Katchen"
+  ],
   "instruments": [
    "Piano"
   ],
@@ -71086,7 +72740,7 @@ window.ALBUMS = [
   "catalog": [
    "460 825-2"
   ],
-  "discs": null,
+  "discs": 2,
   "sound": "",
   "priceCode": "",
   "recorded": "",
@@ -71203,7 +72857,9 @@ window.ALBUMS = [
     ]
    }
   ],
-  "credits": [],
+  "credits": [
+   "Julius Katchen"
+  ],
   "tracktext": "Piano Concerto No 4 In G Major, Op 58 I Allegro Moderato II Andante Con Molto III Rondo: Vivace Choral Fantasia, Op 80  Piano Concerto No 13 In C Major, KV 415 I Allegro II Andante III Allegro Piano Concerto No 20 In D Minor, KV 466 I Allegro II Romanza III Rondo (Allegro Assai) Piano Concerto No 25 In C Major, KV 503 I Allegro Maestoso II Andante III Allegretto Piano Sonata In A Major, KV 331 I Andante Grazioso II Menuetto III Allegretto (Rondo Alla Turca)",
   "back": false,
   "cover": false,
@@ -71214,11 +72870,10 @@ window.ALBUMS = [
    1348
   ],
   "discogs": [
-   "https://www.discogs.com/release/1997152",
    "https://www.discogs.com/release/6508858"
   ],
   "country": "",
-  "desc": "Beethoven / Mozart: The Art of Julius Katchen Vol. 2 - Piano Concerto Nos 4, Choral Fantasia, Mozart: Piano Concertos Nos 13, 20 & 25, Piano Sonata in A, KV331.",
+  "desc": "Beethoven / Mozart: The Art of Julius Katchen Vol. 2 - Piano Concerto Nos 4, Choral Fantasia, Mozart: Piano Concertos Nos 13, 20 & 25, Piano Sonata in A, KV331, Julius Katchen.",
   "rip": "none",
   "series": {
    "dir": "double_decca_series",
@@ -71227,7 +72882,9 @@ window.ALBUMS = [
    "file": "460825-2",
    "back": true
   },
-  "shelfName": "BTVN · Beethoven"
+  "shelfName": "BTVN · Beethoven",
+  "match": "manual",
+  "barcode": "028946082522"
  },
  {
   "id": "BTVN-095",
@@ -72849,7 +74506,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1992,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -75306,7 +76963,18 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Fidelio",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Denoke",
    "Villars",
@@ -75320,7 +76988,7 @@ window.ALBUMS = [
    "Arnold Schoenberg Chor",
    "Berliner Philharmoniker"
   ],
-  "tracktext": "",
+  "tracktext": "Fidelio ",
   "back": false,
   "cover": true,
   "ocr": "Fidelio, Denoke, Villars, Held, Polgar, Banse, Trost, Quasthoff, Eberstein, Tibrea, Arnold Schoenberg Chor, Berliner Philharmoniker, Rattle EMI Classics 7243 5 57555 2 0, DDD, 2003 {R, M, P}",
@@ -76385,7 +78053,7 @@ window.ALBUMS = [
   "recorded": "1965",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1991,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -82044,8 +83712,10 @@ window.ALBUMS = [
    "String quartet"
   ],
   "genre": "Chamber",
-  "label": "",
-  "catalog": [],
+  "label": "Profil",
+  "catalog": [
+   "PH06062"
+  ],
   "discs": 1,
   "sound": "",
   "priceCode": "",
@@ -82056,23 +83726,71 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Allegro",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Allegretto Vivace E Sempre Scherzando",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Adagio molto e mesto",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Thème russe. Allegro",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Introduzione. Andante Con Moto - Allegro Vivace",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Andante Con Moto Quasi Allegretto",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Menuetto Grazioso - Trio",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Allegro Molto",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Vogler String Quartet"
   ],
-  "tracktext": "",
+  "tracktext": "Allegro  Allegretto Vivace E Sempre Scherzando  Adagio molto e mesto  Thème russe. Allegro  Introduzione. Andante Con Moto - Allegro Vivace  Andante Con Moto Quasi Allegretto  Menuetto Grazioso - Trio  Allegro Molto ",
   "back": false,
   "cover": true,
-  "ocr": "Beethoven: String Quartets Nos. 7 and 9, Vogler String Quartet, 2007 {P}",
-  "raw": "Beethoven: String Quartets Nos. 7 and 9, Vogler String Quartet, 2007 {P}",
+  "ocr": "Beethoven: String Quartets Nos. 7 and 9, Vogler String Quartet, Profil PH06062, 2007 {P}",
+  "raw": "Beethoven: String Quartets Nos. 7 and 9, Vogler String Quartet, Profil PH06062, 2007 {P}",
   "lines": [
    484
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/14531840"
+  ],
   "country": "",
   "desc": "Beethoven: Beethoven: String Quartets Nos. 7 and 9, Vogler String Quartet.",
   "rip": "none",
-  "match": "barcode",
+  "match": "manual",
   "barcode": "881488606225",
   "added": {
    "on": "2026-12-29",
@@ -83558,7 +85276,48 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Part I: Introduction - Prologue & Strophe - Scherzetto",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Part II (beginning): Romeo Seul - Grand Fete Chez Capulet",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Scene D'Amour",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Part II (conclusion): Scherzo: La Reine Mab",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Part III (beginning): Convoi Funebre De Juliette",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Romeo Au Tombeau Des Capulets",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Part III (conclusion): Finale",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Norman",
    "Aler",
@@ -83567,7 +85326,7 @@ window.ALBUMS = [
    "The Philadelphia Orchestra",
    "Muti"
   ],
-  "tracktext": "",
+  "tracktext": "Part I: Introduction - Prologue & Strophe - Scherzetto  Part II (beginning): Romeo Seul - Grand Fete Chez Capulet  Scene D'Amour  Part II (conclusion): Scherzo: La Reine Mab  Part III (beginning): Convoi Funebre De Juliette  Romeo Au Tombeau Des Capulets  Part III (conclusion): Finale ",
   "back": true,
   "cover": true,
   "ocr": "Romeo et Juliette, Norman, Aler, Estes, The Westminster Choir, The Philadelphia Orchestra, Muti, EMI CDS 7 47437 8",
@@ -84153,39 +85912,292 @@ window.ALBUMS = [
   "composers": [
    "Hector Berlioz"
   ],
-  "performers": [],
+  "performers": [
+   "Sir Colin Davis",
+   "London Symphony Orchestra"
+  ],
   "instruments": [
    "Cello",
    "Orchestra"
   ],
   "genre": "Ballet",
-  "label": "",
-  "catalog": [],
-  "discs": null,
+  "label": "LSO Live",
+  "catalog": [
+   "LSO0046"
+  ],
+  "discs": 12,
   "sound": "",
   "priceCode": "",
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2003,
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
-  "credits": [],
-  "tracktext": "",
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Les Troyens",
+      "tracks": [
+       [
+        1,
+        "Act One"
+       ]
+      ],
+      "range": "1"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Les Troyens",
+      "tracks": [
+       [
+        1,
+        "Act Two"
+       ],
+       [
+        8,
+        "Act Three"
+       ]
+      ],
+      "range": "1–8"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Les Troyens",
+      "tracks": [
+       [
+        1,
+        "Act Four"
+       ]
+      ],
+      "range": "1"
+     }
+    ]
+   },
+   {
+    "disc": 4,
+    "items": [
+     {
+      "title": "Les Troyens",
+      "tracks": [
+       [
+        1,
+        "Act Five"
+       ]
+      ],
+      "range": "1"
+     }
+    ]
+   },
+   {
+    "disc": 5,
+    "items": [
+     {
+      "title": "La Damnation De Faust",
+      "tracks": [
+       [
+        1,
+        "Première Partie"
+       ],
+       [
+        4,
+        "Deuxième Partie"
+       ]
+      ],
+      "range": "1–4"
+     }
+    ]
+   },
+   {
+    "disc": 6,
+    "items": [
+     {
+      "title": "La Damnation De Faust",
+      "tracks": [
+       [
+        1,
+        "Troisième Partie"
+       ],
+       [
+        11,
+        "Quatrième Partie"
+       ]
+      ],
+      "range": "1–11"
+     }
+    ]
+   },
+   {
+    "disc": 7,
+    "items": [
+     {
+      "title": "Béatrice Et Bénédict",
+      "tracks": [
+       [
+        1,
+        "CD 7"
+       ]
+      ],
+      "range": "1"
+     }
+    ]
+   },
+   {
+    "disc": 8,
+    "items": [
+     {
+      "title": "Béatrice Et Bénédict",
+      "tracks": [
+       [
+        1,
+        "CD 8"
+       ]
+      ],
+      "range": "1"
+     }
+    ]
+   },
+   {
+    "disc": 9,
+    "items": [
+     {
+      "title": "Roméo Et Juliette",
+      "tracks": [
+       [
+        1,
+        "CD 1"
+       ]
+      ],
+      "range": "1"
+     }
+    ]
+   },
+   {
+    "disc": 10,
+    "items": [
+     {
+      "title": "Roméo Et Juliette",
+      "tracks": [
+       [
+        1,
+        "CD 2"
+       ]
+      ],
+      "range": "1"
+     }
+    ]
+   },
+   {
+    "disc": 11,
+    "items": [
+     {
+      "title": "Harold En Italie",
+      "tracks": [
+       [
+        1,
+        "Harols Aux Montagnes. Scènes De Mèlancolie, De Bonheur Et De Joie"
+       ],
+       [
+        2,
+        "Marche Des Pèlerins Chantant Du Soir"
+       ],
+       [
+        3,
+        "Sérénade D'Un Montagnard Des Abruzzes À Sa Maîtresse"
+       ],
+       [
+        4,
+        "Orgie Des Brigands. Souvenirs Des Scènes Précédentes"
+       ],
+       [
+        5,
+        "Marche Pour L'Entrée De La Reine"
+       ],
+       [
+        6,
+        "Pas Des Almées"
+       ],
+       [
+        7,
+        "Danse Des Esclaves"
+       ],
+       [
+        8,
+        "Pas D'Esclaves Nubiennes"
+       ]
+      ],
+      "range": "1–8"
+     }
+    ]
+   },
+   {
+    "disc": 12,
+    "items": [
+     {
+      "title": "Symphonie Fantastique",
+      "tracks": [
+       [
+        1,
+        "Réveries - Passions"
+       ],
+       [
+        2,
+        "Un Bal"
+       ],
+       [
+        3,
+        "Scène Aux Champs"
+       ],
+       [
+        4,
+        "Marche Au Suplice"
+       ],
+       [
+        5,
+        "Ronde Du Sabbat"
+       ],
+       [
+        6,
+        "Overture: Béatrice Et Bénédict"
+       ]
+      ],
+      "range": "1–6"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Sir Colin Davis",
+   "London Symphony Orchestra"
+  ],
+  "tracktext": "Les Troyens Act One Les Troyens Act Two Act Three Les Troyens Act Four Les Troyens Act Five La Damnation De Faust Première Partie Deuxième Partie La Damnation De Faust Troisième Partie Quatrième Partie Béatrice Et Bénédict CD 7 Béatrice Et Bénédict CD 8 Roméo Et Juliette CD 1 Roméo Et Juliette CD 2 Harold En Italie Harols Aux Montagnes. Scènes De Mèlancolie, De Bonheur Et De Joie Marche Des Pèlerins Chantant Du Soir Sérénade D'Un Montagnard Des Abruzzes À Sa Maîtresse Orgie Des Brigands. Souvenirs Des Scènes Précédentes Marche Pour L'Entrée De La Reine Pas Des Almées Danse Des Esclaves Pas D'Esclaves Nubiennes Symphonie Fantastique Réveries - Passions Un Bal Scène Aux Champs Marche Au Suplice Ronde Du Sabbat Overture: Béatrice Et Bénédict",
   "back": false,
-  "cover": false,
+  "cover": true,
   "ocr": "Edition du bicentendaire, Les Troyns, La damnation de Faust, Beatrice et Benedict, Romeo et Juliette, Harold en Italie, Symphonie fantastique, Heppner, DeYoung, Lang, Mingardo, Mattei, Sabbatini, Shkosa, Pertusi, Tarver, Gritton, Mingardo, Barcellona, Anastassov, Zimmermann, London Symphony Orchestra, LSO Live LS00046",
   "raw": "Edition du bicentendaire, Les Troyns, La damnation de Faust, Beatrice et Benedict, Romeo et Juliette, Harold en Italie, Symphonie fantastique, Heppner, DeYoung, Lang, Mingardo, Mattei, Sabbatini, Shkosa, Pertusi, Tarver, Gritton, Mingardo, Barcellona, Anastassov, Zimmermann, London Symphony Orchestra, LSO Live LS00046",
   "lines": [
    497
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/34127332"
+  ],
   "country": "",
-  "desc": "Berlioz: Edition du bicentendaire, Les Troyns, La damnation de Faust, Beatrice et Benedict, Romeo et Juliette, Harold en Italie, Symphonie fantastique, Heppner, DeYoung, Lang, Mingardo, Mattei, Sabbatini, Shkosa, Pertusi, Tarver, Gritton, Mingardo, Barcellona, Anastassov, Zimmermann, London Symphony Orchestra, LSO Live LS00046.",
+  "desc": "Berlioz: Edition du bicentendaire, Les Troyns, La damnation de Faust, Beatrice et Benedict, Romeo et Juliette, Harold en Italie, Symphonie fantastique, Heppner, DeYoung, Lang, Mingardo, Mattei, Sabbatini, Shkosa, Pertusi, Tarver, Gritton, Mingardo, Barcellona, Anastassov, Zimmermann, London Symphony Orchestra, LSO Live LS00046, Sir Colin Davis, London Symphony Orchestra.",
   "rip": "none",
-  "shelfName": "BRLZ · Berlioz"
+  "shelfName": "BRLZ · Berlioz",
+  "match": "manual",
+  "barcode": "822231104629"
  },
  {
   "id": "BRLZ-011",
@@ -86304,7 +88316,98 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "No. 1 Prologue",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "No. 2 Jet Song",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "No. 3 Something's Coming",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "No. 4 The Dance At The Gym: Blues - Promenade - Mambo - Cha-Cha",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "No. 5 Maria",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "No. 6 Balcony Scene",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "No. 7 America",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "No. 8 Cool",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "No. 9 One Hand, One Heart",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "No. 10 Tonight",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "No. 11 The Rumble",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "No. 12 I Feel Pretty",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "No. 13 Ballet Sequence",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "No. 14 Gee, Officer Krupke",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "No. 15 A Boy Like That / I Have Love",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "No. 16 Taunting Scene",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "No. 17 Finale",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Te Kanawa",
    "Carreras",
@@ -86314,7 +88417,7 @@ window.ALBUMS = [
    "Israel Philharmonic Orchestra",
    "Bernstein"
   ],
-  "tracktext": "",
+  "tracktext": "No. 1 Prologue  No. 2 Jet Song  No. 3 Something's Coming  No. 4 The Dance At The Gym: Blues - Promenade - Mambo - Cha-Cha  No. 5 Maria  No. 6 Balcony Scene  No. 7 America  No. 8 Cool  No. 9 One Hand, One Heart  No. 10 Tonight  No. 11 The Rumble  No. 12 I Feel Pretty  No. 13 Ballet Sequence  No. 14 Gee, Officer Krupke  No. 15 A Boy Like That / I Have Love  No. 16 Taunting Scene  No. 17 Finale ",
   "back": false,
   "cover": true,
   "ocr": "West Side STory, Symphonic Suite from the film “On the Waterfront”, Te Kanawa, Carreras, Troyanos, Ollmann, Horne, Israel Philharmonic Orchestra, Bernstein, Deutsche Grammophon D 215404, DDD, 1982/85 {R} 1985 {M, P}",
@@ -86588,8 +88691,10 @@ window.ALBUMS = [
   ],
   "instruments": [],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-1799"
+  ],
   "discs": 1,
   "sound": "",
   "priceCode": "",
@@ -86600,19 +88705,81 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Concerto For Flute And Orchestra, Op. 63",
+      "tracks": [
+       [
+        1,
+        "I. Largo Misterioso - Allegro Moderato"
+       ],
+       [
+        2,
+        "II. Estatico"
+       ],
+       [
+        3,
+        "III. Andante Scorrevole"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Halil - Nocturne For Solo Flute With Piccolo, Alto Flute, Percussion, Harp And Strings",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "The Siduri Dances - Music For Flute And String Orchestra, After Demons For Solo Flute",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Flute Concerto",
+      "tracks": [
+       [
+        6,
+        "I. Amhrán"
+       ],
+       [
+        7,
+        "II. Alla Marcia"
+       ],
+       [
+        8,
+        "III. Elegia"
+       ],
+       [
+        9,
+        "IV. Scherzo"
+       ],
+       [
+        10,
+        "V. Amhrán"
+       ]
+      ],
+      "range": "6–10"
+     }
+    ]
+   }
+  ],
   "credits": [
    "Sharon Bezaly"
   ],
-  "tracktext": "",
+  "tracktext": "Concerto For Flute And Orchestra, Op. 63 I. Largo Misterioso - Allegro Moderato II. Estatico III. Andante Scorrevole Halil - Nocturne For Solo Flute With Piccolo, Alto Flute, Percussion, Harp And Strings  The Siduri Dances - Music For Flute And String Orchestra, After Demons For Solo Flute  Flute Concerto I. Amhrán II. Alla Marcia III. Elegia IV. Scherzo V. Amhrán",
   "back": false,
   "cover": true,
-  "ocr": "Sharon Bezaly plays Bacri, Bernstein, Dean, Rouse, Sharon Bezaly, 2010 {P}",
-  "raw": "Sharon Bezaly plays Bacri, Bernstein, Dean, Rouse, Sharon Bezaly, 2010 {P}",
+  "ocr": "Sharon Bezaly plays Bacri, Bernstein, Dean, Rouse, Sharon Bezaly, BIS BIS-CD-1799, 2010 {P}",
+  "raw": "Sharon Bezaly plays Bacri, Bernstein, Dean, Rouse, Sharon Bezaly, BIS BIS-CD-1799, 2010 {P}",
   "lines": [
    504
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/28798963"
+  ],
   "country": "",
   "desc": "Bernstein: Sharon Bezaly plays Bacri, Bernstein, Dean, Rouse, Sharon Bezaly.",
   "rip": "none",
@@ -89888,7 +92055,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1993,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -90473,7 +92640,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1987,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -91607,7 +93774,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1996,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -91772,7 +93939,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2001,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -93994,7 +96161,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1987,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -96884,7 +99051,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1989,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -98196,7 +100363,7 @@ window.ALBUMS = [
   "catalog": [
    "438 320-2"
   ],
-  "discs": null,
+  "discs": 2,
   "sound": "",
   "priceCode": "",
   "recorded": "",
@@ -98206,13 +100373,79 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Piano Concerto No. 1 In D Minor, Op. 15",
+      "tracks": [
+       [
+        1,
+        "Maestoso - Poco Più Moderato"
+       ],
+       [
+        2,
+        "Adagio"
+       ],
+       [
+        3,
+        "Rondo (Allegro Non Tropo - Più Animato - Temo I)"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Variations On  A Theme By Haydn, Op. 56a  \"St. Antoni Chorale\"",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Piano Concerto No. 2 In B Flat, Op. 83",
+      "tracks": [
+       [
+        1,
+        "Allegro Non Troppo"
+       ],
+       [
+        2,
+        "Allegro Appassionato"
+       ],
+       [
+        3,
+        "Andante - Più Adagio"
+       ],
+       [
+        4,
+        "Allegretto Grazioso - In Poco Più Presto"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Tragic Overture, Op. 81",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Academic Festival Overture, Op. 80",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Arrau",
    "Royal Concertgebouw Orchestra",
    "Haitink"
   ],
-  "tracktext": "",
+  "tracktext": "Piano Concerto No. 1 In D Minor, Op. 15 Maestoso - Poco Più Moderato Adagio Rondo (Allegro Non Tropo - Più Animato - Temo I) Variations On  A Theme By Haydn, Op. 56a  \"St. Antoni Chorale\"  Piano Concerto No. 2 In B Flat, Op. 83 Allegro Non Troppo Allegro Appassionato Andante - Più Adagio Allegretto Grazioso - In Poco Più Presto Tragic Overture, Op. 81  Academic Festival Overture, Op. 80 ",
   "back": false,
   "cover": false,
   "ocr": "Piano Concertos (complete), Overtures (complete), Haydn Variations, Arrau, Royal Concertgebouw Orchestra, Haitink, Philips 438 320-2",
@@ -98220,7 +100453,9 @@ window.ALBUMS = [
   "lines": [
    570
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/5887965"
+  ],
   "country": "",
   "desc": "Brahms: Piano Concertos (complete), Overtures (complete), Haydn Variations, Arrau, Royal Concertgebouw Orchestra, Haitink.",
   "rip": "none",
@@ -98231,7 +100466,9 @@ window.ALBUMS = [
    "file": "438320-2",
    "back": true
   },
-  "shelfName": "BRMS · Brahms"
+  "shelfName": "BRMS · Brahms",
+  "match": "manual",
+  "barcode": "028943832021"
  },
  {
   "id": "BRMS-039",
@@ -98437,7 +100674,7 @@ window.ALBUMS = [
   "catalog": [
    "446 172-2"
   ],
-  "discs": null,
+  "discs": 2,
   "sound": "",
   "priceCode": "",
   "recorded": "",
@@ -98447,12 +100684,107 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Piano Quintet In F Minor Op. 34",
+      "tracks": [
+       [
+        1,
+        "Allegro Non Troppo"
+       ],
+       [
+        2,
+        "Andante, Un Poco Adagio"
+       ],
+       [
+        3,
+        "Scherzo. Allegro"
+       ],
+       [
+        4,
+        "Finale. Poco Sostenuto - Allegro Non Troppo"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "String Quintet In F, Op. 88",
+      "tracks": [
+       [
+        5,
+        "Allegro Non Troppo, Ma Con Brio"
+       ],
+       [
+        6,
+        "Grave Et Appassionato - Allegretto Vivace -Tempo I - Presto"
+       ],
+       [
+        7,
+        "Allegro Energico"
+       ]
+      ],
+      "range": "5–7"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "String Quintet In G, Op. 111",
+      "tracks": [
+       [
+        1,
+        "Allegro Non Troppo, Ma Con Brio"
+       ],
+       [
+        2,
+        "Adagio"
+       ],
+       [
+        3,
+        "Un Poco Allegretto"
+       ],
+       [
+        4,
+        "Vivace Ma Non Troppo Presto"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Clarinet Quintet In B Minor, Op 115",
+      "tracks": [
+       [
+        5,
+        "Allegro"
+       ],
+       [
+        6,
+        "Adagio"
+       ],
+       [
+        7,
+        "Andantino - Presto Non Assai, Ma Con Sentimento"
+       ],
+       [
+        8,
+        "Con Moto"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
   "credits": [
    "Berlin Philharmonic Octet",
    "Haas"
   ],
-  "tracktext": "",
+  "tracktext": "Piano Quintet In F Minor Op. 34 Allegro Non Troppo Andante, Un Poco Adagio Scherzo. Allegro Finale. Poco Sostenuto - Allegro Non Troppo String Quintet In F, Op. 88 Allegro Non Troppo, Ma Con Brio Grave Et Appassionato - Allegretto Vivace -Tempo I - Presto Allegro Energico String Quintet In G, Op. 111 Allegro Non Troppo, Ma Con Brio Adagio Un Poco Allegretto Vivace Ma Non Troppo Presto Clarinet Quintet In B Minor, Op 115 Allegro Adagio Andantino - Presto Non Assai, Ma Con Sentimento Con Moto",
   "back": false,
   "cover": false,
   "ocr": "The Complete Quintets, including The Clarinet Quintet, The Piano Quintet, Berlin Philharmonic Octet, Haas, Philips 446 172-2",
@@ -98460,7 +100792,9 @@ window.ALBUMS = [
   "lines": [
    572
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/27547287"
+  ],
   "country": "",
   "desc": "Brahms: The Complete Quintets, including The Clarinet Quintet, The Piano Quintet, Berlin Philharmonic Octet, Haas.",
   "rip": "none",
@@ -98471,7 +100805,9 @@ window.ALBUMS = [
    "file": "446172-2",
    "back": false
   },
-  "shelfName": "BRMS · Brahms"
+  "shelfName": "BRMS · Brahms",
+  "match": "manual",
+  "barcode": "028944617221"
  },
  {
   "id": "BRMS-041",
@@ -99169,7 +101505,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2000,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -100581,7 +102917,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1990,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -105131,14 +107467,35 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Piano Quartet In G Minor Op. 25",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Piano Quartet In C Minor Op. 60",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Piano Quartet In A Major Op. 26",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "The Borodin Trio {Edlina",
    "Dubinsky",
    "Turovsky}",
    "Golani"
   ],
-  "tracktext": "",
+  "tracktext": "Piano Quartet In G Minor Op. 25  Piano Quartet In C Minor Op. 60  Piano Quartet In A Major Op. 26 ",
   "back": true,
   "cover": true,
   "ocr": "Piano Quartets, Op.25 in G minor, Op.26 in A, Op.60 in C minor, The Borodin Trio {Edlina, Dubinsky, Turovsky}, Golani, Chandos CHAN 8809/10, DDD, 1989 {R, M, P}",
@@ -105416,25 +107773,79 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Trio Op. 8 (Version 1889) in B major",
+      "tracks": [
+       [
+        1,
+        "Allegro con brio"
+       ],
+       [
+        2,
+        "Scherzo. Allegro molto"
+       ],
+       [
+        3,
+        "Adagio"
+       ],
+       [
+        4,
+        "Allegro"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Sextet Op. 36 in G major",
+      "tracks": [
+       [
+        5,
+        "Allegro Non Troppo"
+       ],
+       [
+        6,
+        "Scherzo. Allegro Non Troppo"
+       ],
+       [
+        7,
+        "Poco Adagio"
+       ],
+       [
+        8,
+        "Poco Allegro"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
   "credits": [
    "Trio Parnassus {W. Streicher",
    "M. Grors",
    "C. Chou}"
   ],
-  "tracktext": "",
+  "tracktext": "Trio Op. 8 (Version 1889) in B major Allegro con brio Scherzo. Allegro molto Adagio Allegro Sextet Op. 36 in G major Allegro Non Troppo Scherzo. Allegro Non Troppo Poco Adagio Poco Allegro",
   "back": false,
-  "cover": false,
+  "cover": true,
   "ocr": "Complete Piano Trios, Vol.1: Trio B major Op. 8 (1889), Sextet G major Op. 36 (arranged for Piano Trio by T. Kirchner), Trio Parnassus {W. Streicher, M. Grors, C. Chou}, MDG 303 0655-2, DDD, 1996 {R, M, P}",
   "raw": "Complete Piano Trios, Vol.1: Trio B major Op. 8 (1889), Sextet G major Op. 36 (arranged for Piano Trio by T. Kirchner), Trio Parnassus {W. Streicher, M. Grors, C. Chou}, MDG 303 0655-2, DDD, 1996 {R, M, P}",
   "lines": [
    626
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/20218405"
+  ],
   "country": "",
   "desc": "Brahms: Complete Piano Trios, Vol.1: Trio B major Op. 8 (1889), Sextet G major Op. 36 (arranged for Piano Trio by T. Kirchner), Trio Parnassus {W. Streicher, M. Grors, C. Chou}.",
   "rip": "none",
-  "shelfName": "BRMS · Brahms"
+  "shelfName": "BRMS · Brahms",
+  "match": "manual",
+  "barcode": "760623065526"
  },
  {
   "id": "BRMS-092",
@@ -107773,7 +110184,9 @@ window.ALBUMS = [
   ],
   "genre": "Symphony",
   "label": "RCA Red Seal",
-  "catalog": [],
+  "catalog": [
+   "88697 93349 2"
+  ],
   "discs": 3,
   "sound": "",
   "priceCode": "",
@@ -107896,13 +110309,15 @@ window.ALBUMS = [
   ],
   "tracktext": "Symphony 1 in C minor I. Un poco sostenuto - Allegro  Symphony 1 in C minor II. Andante sostenuto  Symphony 1 in C minor III. Un poco allegretto e grazioso - Trio  Symphony 1 in C minor IV. Finale Adagio - Piu Andante - Allegro non troop ma con brio - Piu Allegro Symphony No.2 in D major, Op.73 - 1. Allegro non troppo  Symphony No.2 in D major, Op.73 - 2. Adagio non troppo  Symphony No.2 in D major, Op.73 - 3. Allegretto grazioso (Quasi andantino) - Presto ma non assai  Symphony No.2 in D major, Op.73 - 4. Allegro con spirito  Symphony No. 3 in F major I Allegro con brio II Andante III Poco allegretto IV Allegro Symphony No. 4 in E minor I Allegro non troppo II Andante moderato III Allegro giocoso - Poco menu presto - Tempo I IV Allegro energico e passionato. Più allegro",
   "back": false,
-  "cover": false,
-  "ocr": "Symphonies 1-4, Tonhalle Orchestra Zurich, David Zinman, RCA Red Seal (3), 2011 {P}",
-  "raw": "Symphonies 1-4, Tonhalle Orchestra Zurich, David Zinman, RCA Red Seal (3), 2011 {P}",
+  "cover": true,
+  "ocr": "Symphonies 1-4, Tonhalle Orchestra Zurich, David Zinman, RCA Red Seal 88697 93349 2 (3), 2011 {P}",
+  "raw": "Symphonies 1-4, Tonhalle Orchestra Zurich, David Zinman, RCA Red Seal 88697 93349 2 (3), 2011 {P}",
   "lines": [
    628
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/7955845"
+  ],
   "country": "",
   "desc": "Brahms: Symphonies 1-4, Tonhalle Orchestra Zurich, David Zinman.",
   "rip": "none",
@@ -108271,7 +110686,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1995,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -108903,19 +111318,276 @@ window.ALBUMS = [
   "catalog": [
    "CDA66941/2"
   ],
-  "discs": null,
+  "discs": 2,
   "sound": "",
   "priceCode": "",
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1994,
   "yearInferred": false,
   "original": "",
   "extra": [
    "reissued as Hyperion Dyad CDD22042"
   ],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Volume 1, The British Isles, With Piano",
+      "tracks": [
+       [
+        1,
+        "The Sally Gardens"
+       ],
+       [
+        2,
+        "Little Sir William"
+       ],
+       [
+        3,
+        "The Bonny Earl O'Moray"
+       ],
+       [
+        4,
+        "O Can Ye Sew Cushions?"
+       ],
+       [
+        5,
+        "The Trees They Grow So High"
+       ],
+       [
+        6,
+        "The Ash Grove"
+       ],
+       [
+        7,
+        "Oliver Cromwell"
+       ]
+      ],
+      "range": "1–7"
+     },
+     {
+      "title": "Volume 2, France, With Piano",
+      "tracks": [
+       [
+        8,
+        "La Noël Passée"
+       ],
+       [
+        9,
+        "Voici Le Printemps"
+       ],
+       [
+        10,
+        "Fileuse"
+       ],
+       [
+        11,
+        "Le Roi S'en Va-T'en Chasse"
+       ],
+       [
+        12,
+        "La Belle Est Au Jardin D'Amour"
+       ],
+       [
+        13,
+        "Il Est Quelqu'Un Sur Terre"
+       ],
+       [
+        14,
+        "Eho! Eho!"
+       ],
+       [
+        15,
+        "Quand J'Étais Chez Mon Père"
+       ]
+      ],
+      "range": "8–15"
+     },
+     {
+      "title": "Volume 3, The British Isles, With Piano",
+      "tracks": [
+       [
+        16,
+        "The Plough Boy"
+       ],
+       [
+        17,
+        "There's None To Soothe"
+       ],
+       [
+        18,
+        "Sweet Polly Oliver"
+       ],
+       [
+        19,
+        "The Miller Of Dee"
+       ],
+       [
+        20,
+        "The Foggy, Foggy Dew"
+       ],
+       [
+        21,
+        "O Waly, Waly"
+       ],
+       [
+        22,
+        "Come You Not From Newcastle?"
+       ]
+      ],
+      "range": "16–22"
+     },
+     {
+      "title": "Volume 5, The British Isles, With Piano",
+      "tracks": [
+       [
+        23,
+        "The Brisk Young Widow"
+       ],
+       [
+        24,
+        "Sally In Our Alley"
+       ],
+       [
+        25,
+        "The Lincolnshire Poacher"
+       ],
+       [
+        26,
+        "Early One Morning"
+       ],
+       [
+        27,
+        "Ca' The Yowes"
+       ]
+      ],
+      "range": "23–27"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Volume 6, England, With Guitar",
+      "tracks": [
+       [
+        1,
+        "I Will Give My Love An Apple"
+       ],
+       [
+        2,
+        "Sailor-Boy"
+       ],
+       [
+        3,
+        "Master Kilby"
+       ],
+       [
+        4,
+        "The Soldier And The Sailor"
+       ],
+       [
+        5,
+        "Bonny At Morn"
+       ],
+       [
+        6,
+        "The Shooting Of His Dear"
+       ]
+      ],
+      "range": "1–6"
+     },
+     {
+      "title": "Eight Folk Song Arrangements, With Harp",
+      "tracks": [
+       [
+        7,
+        "Lord! I Married Me A Wife"
+       ],
+       [
+        8,
+        "She's Like The Swallow"
+       ],
+       [
+        9,
+        "Lemady"
+       ],
+       [
+        10,
+        "Bonny At Morn"
+       ],
+       [
+        11,
+        "I Was Lonely And Forlorn"
+       ],
+       [
+        12,
+        "David Of The White Rock"
+       ],
+       [
+        13,
+        "The False Knight Upon The Road"
+       ],
+       [
+        14,
+        "Bird Scarer's Song"
+       ]
+      ],
+      "range": "7–14"
+     },
+     {
+      "title": "Volume 4, Moorer's Irish Melodies, With Piano",
+      "tracks": [
+       [
+        15,
+        "Avenging And Bright"
+       ],
+       [
+        16,
+        "Sail On, Sail On"
+       ],
+       [
+        17,
+        "How Sweet The Answer"
+       ],
+       [
+        18,
+        "The Minstrel Boy"
+       ],
+       [
+        19,
+        "At The Mid Hour Of Night"
+       ],
+       [
+        20,
+        "Rich And Rare"
+       ],
+       [
+        21,
+        "Dear Harp Of My Country!"
+       ],
+       [
+        22,
+        "Oft In The Stilly Night"
+       ],
+       [
+        23,
+        "The Last Rose Of Summer"
+       ],
+       [
+        24,
+        "O The Sight Entrancing"
+       ]
+      ],
+      "range": "15–24"
+     }
+    ]
+   }
+  ],
   "credits": [
    "Anderson",
    "Nathan",
@@ -108924,19 +111596,23 @@ window.ALBUMS = [
    "Lewis",
    "Ogden"
   ],
-  "tracktext": "",
-  "back": false,
-  "cover": false,
+  "tracktext": "Volume 1, The British Isles, With Piano The Sally Gardens Little Sir William The Bonny Earl O'Moray O Can Ye Sew Cushions? The Trees They Grow So High The Ash Grove Oliver Cromwell Volume 2, France, With Piano La Noël Passée Voici Le Printemps Fileuse Le Roi S'en Va-T'en Chasse La Belle Est Au Jardin D'Amour Il Est Quelqu'Un Sur Terre Eho! Eho! Quand J'Étais Chez Mon Père Volume 3, The British Isles, With Piano The Plough Boy There's None To Soothe Sweet Polly Oliver The Miller Of Dee The Foggy, Foggy Dew O Waly, Waly Come You Not From Newcastle? Volume 5, The British Isles, With Piano The Brisk Young Widow Sally In Our Alley The Lincolnshire Poacher Early One Morning Ca' The Yowes Volume 6, England, With Guitar I Will Give My Love An Apple Sailor-Boy Master Kilby The Soldier And The Sailor Bonny At Morn The Shooting Of His Dear Eight Folk Song Arrangements, With Harp Lord! I Married Me A Wife She's Like The Swallow Lemady Bonny At Morn I Was Lonely And Forlorn David Of The White Rock The False Knight Upon The Road Bird Scarer's Song Volume 4, Moorer's Irish Melodies, With Piano Avenging And Bright Sail On, Sail On How Sweet The Answer The Minstrel Boy At The Mid Hour Of Night Rich And Rare Dear Harp Of My Country! Oft In The Stilly Night The Last Rose Of Summer O The Sight Entrancing",
+  "back": true,
+  "cover": true,
   "ocr": "Folksong Arrangements, Anderson, Nathan, MacDougall, Martineau, Lewis, Ogden, Hyperion CDA66941/2, reissued as Hyperion Dyad CDD22042",
   "raw": "Folksong Arrangements, Anderson, Nathan, MacDougall, Martineau, Lewis, Ogden, Hyperion CDA66941/2, reissued as Hyperion Dyad CDD22042",
   "lines": [
    631
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/3217632"
+  ],
   "country": "",
   "desc": "Britten: Folksong Arrangements, Anderson, Nathan, MacDougall.",
   "rip": "none",
-  "shelfName": "BRTN · Britten"
+  "shelfName": "BRTN · Britten",
+  "match": "manual",
+  "barcode": "034571169415"
  },
  {
   "id": "HLST-002",
@@ -109962,7 +112638,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1989,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -110140,14 +112816,35 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Violin Concerto In E Minor Op. 64",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Violin Concerto No. 1 In G Minor Op. 26",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Violin Concerto No. 3 In G K216",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Menuhin",
    "Philharmonia Orchestra",
    "Kurtz",
    "Susskind"
   ],
-  "tracktext": "",
+  "tracktext": "Violin Concerto In E Minor Op. 64  Violin Concerto No. 1 In G Minor Op. 26  Violin Concerto No. 3 In G K216 ",
   "back": true,
   "cover": true,
   "ocr": "Violin Concerto in E minor, Bruch: Violin Concerto No.1 in G minor, Menuhin, Philharmonia Orchestra, Kurtz, Susskind, EMI 7243 5 57766 0 0, ADD, 1959 {R} 2004 {P}",
@@ -111751,7 +114448,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1989,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -112129,7 +114826,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1990,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -112376,7 +115073,7 @@ window.ALBUMS = [
   ],
   "tracktext": "Symphonie Nr. 1 C-moll (1865/66; Rev. 1890/91) = Symphony No. 1 In C Minor = Symphonie Nᵒ 1 En Ut Mineur (Fassung/Version: 1865/66 »Linzer« • \"Linz\"; Hrsg./Ed.: Leopold Nowak) 1. Allegro 2. Adagio 3. Scherzo. Schnell Symphonie Nr. 2 C-moll (1871/72; Rev. 1875/76) = Symphony No. 2 In C Minor = Symphonie Nᵒ 2 En Ut Mineur (Fassung/Version: 1875/76; Hrsg./Ed.: Leopold Nowak) 1. Moderato 2. Andante 3. Scherzo. Mäßig Schnell 4. Finale. Mehr Schnell Symphonie Nr. 3 D-moll (1873–77; Rev. 1888/89) = Symphony No. 3 In D Minor = Symphonie Nᵒ 3 En Ré Mineur (Fassung/Version: 1888/89; Hrsg./Ed.: Leopold Nowak) 1. Mehr Langsam, Misterioso 2. Adagio, Bewegt, Quasi Andante 3. Ziemlich Schnell 4. Allegro Symphonie Nr. 4 Es-dur »Romantische« (1874, 1878–80; Rev. 1887/88) = Symphony No. 4 In E Flat Major \"Romantic\" = Symphonie Nᵒ 4 En Mi Bémol Majeur «Romantique» (Fassung/Version: 1878–80; Hrsg./Ed.: Robert Haas) 1. Bewegt, Nicht Zu Schnell 2. Andante Quasi Allegretto 3. Scherzo. Bewegt 4. Finale. Bewegt, Doch Nicht Zu Schnell Symphonie Nr. 5 B-dur (1875/76) = Symphony No. 5 In B Flat Major = Symphonie Nᵒ 5 En Si Bémol Majeur 1. Introduction. Adagio – Allegro 2. Adagio. Sehr Langsam 3. Scherzo. Molto Vivace (Schnell) 4. Finale. Adagio – Allegro Moderato Symphonie Nr. 6 A-dur (1879–81) = Symphony No. 6 In A Major = Symphonie Nᵒ 6 En La Majeur 1. Majestoso 2. Adagio. Sehr Feierlich 3. Scherzo. Nicht Schnell 4. Finale. Bewegt, Doch Nicht Zu Schnell Symphonie Nr. 7 E-dur (1881–83) = Symphony No. 7 In E Major = Symphonie Nᵒ 7 En Mi Majeur 1. Allegro Moderato 2. Adagio. Sehr Feierlich Und Sehr Langsam 3. Scherzo. Sehr Schnell 4. Finale. Bewegt, Doch Nicht Schnell Symphonie Nr. 8 C-moll (1884–87; Rev. 1887–90) = Symphony No. 8 In C Minor = Symphonie Nᵒ 8 En Ut Mineur (Fassung/Version: 1887–90; Hrsg./Ed.: Leopold Nowak) 1. Allegro Moderato 2. Scherzo. Allegro Moderato 3. Adagio. Feierlich Langsam; Doch Nicht Schleppend 4. Finale. Feierlich, Nicht Schnell Symphonie Nr. 9 D-moll (1887–96) = Symphony No. 9 In D Minor = Symphonie Nᵒ 9 En Ré Mineur 1. Feierlich, Misterioso 2. Scherzo. Bewegt, Lebhaft 3. Adagio. Langsam, Feierlich",
   "back": false,
-  "cover": false,
+  "cover": true,
   "ocr": "9 Symphonien, Berliner Philharmoniker, Jochum, Deutsche Grammophon 429 079-2",
   "raw": "9 Symphonien, Berliner Philharmoniker, Jochum, Deutsche Grammophon 429 079-2",
   "lines": [
@@ -112907,7 +115604,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1996,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -113525,7 +116222,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2003,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -114636,7 +117333,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1991,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -117109,7 +119806,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2005,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -117629,7 +120326,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1993,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -117856,7 +120553,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1996,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -121124,13 +123821,369 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "24 Préludes, Op.28",
+      "tracks": [],
+      "range": "1–24"
+     },
+     {
+      "title": "Prélude No.25 In C Sharp Minor, Op.45",
+      "tracks": [],
+      "range": "25"
+     },
+     {
+      "title": "Prélude No.26 In A Flat, Op.Posth.",
+      "tracks": [],
+      "range": "26"
+     },
+     {
+      "title": "Impromptu No.1 In A Flat, Op.29",
+      "tracks": [],
+      "range": "27"
+     },
+     {
+      "title": "Impromptu No.2 In F Sharp, Op.36",
+      "tracks": [],
+      "range": "28"
+     },
+     {
+      "title": "Impromptu No.3 In G Flat, Op.51",
+      "tracks": [],
+      "range": "29"
+     },
+     {
+      "title": "Impromptu No.4 In C Sharp Minor, Op.66 \"Fantaisie-Impromptu\"",
+      "tracks": [],
+      "range": "30"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Waltz No.1 In E Flat, Op.18 -\"Grande Valse Brillante\"",
+      "tracks": [],
+      "range": "1"
+     },
+     {
+      "title": "Waltz No.2 In A Flat, Op.34 No.1 - \"Valse Brillante\"",
+      "tracks": [],
+      "range": "2"
+     },
+     {
+      "title": "Waltz No.3 In A Minor, Op.34 No.2",
+      "tracks": [],
+      "range": "3"
+     },
+     {
+      "title": "Waltz No.4 In F, Op.34 No.3",
+      "tracks": [],
+      "range": "4"
+     },
+     {
+      "title": "Waltz No.5 In A Flat, Op.42 - \"Grande Valse\"",
+      "tracks": [],
+      "range": "5"
+     },
+     {
+      "title": "Waltz No.6 In D Flat, Op.64 No.1 -\"Minute\"",
+      "tracks": [],
+      "range": "6"
+     },
+     {
+      "title": "Waltz No.7 In C Sharp Minor, Op.64 No.2",
+      "tracks": [],
+      "range": "7"
+     },
+     {
+      "title": "Waltz No.8 In A Flat, Op.64 No.3",
+      "tracks": [],
+      "range": "8"
+     },
+     {
+      "title": "Waltz No.9 In A Flat, Op.69 No.1 -\"Farewell\"",
+      "tracks": [],
+      "range": "9"
+     },
+     {
+      "title": "Waltz No.10 In B Minor, Op.69 No.2",
+      "tracks": [],
+      "range": "10"
+     },
+     {
+      "title": "Waltz No.11 In G Flat, Op.70 No.1",
+      "tracks": [],
+      "range": "11"
+     },
+     {
+      "title": "Waltz No.12 In F Minor/A Flat, Op.70 No.2",
+      "tracks": [],
+      "range": "12"
+     },
+     {
+      "title": "Waltz No.13 In D Flat, Op.70 No.3",
+      "tracks": [],
+      "range": "13"
+     },
+     {
+      "title": "Waltz No.14 In E Minor, Op.Posth.",
+      "tracks": [],
+      "range": "14"
+     },
+     {
+      "title": "Waltz No.16 In A Flat, Op.Posth.",
+      "tracks": [],
+      "range": "15"
+     },
+     {
+      "title": "Waltz No.15 In E, Op.Posth.",
+      "tracks": [],
+      "range": "16"
+     },
+     {
+      "title": "Waltz No.19 In A Minor, Op.Posth.",
+      "tracks": [],
+      "range": "17"
+     },
+     {
+      "title": "Waltz No.18 In E Flat, Op.Posth.",
+      "tracks": [],
+      "range": "18"
+     },
+     {
+      "title": "Waltz No.17 In E Flat, Op.Posth.",
+      "tracks": [],
+      "range": "19"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "No.1 In G Minor, Op.23",
+      "tracks": [],
+      "range": "1"
+     },
+     {
+      "title": "No.2 In F, Op.38",
+      "tracks": [],
+      "range": "2"
+     },
+     {
+      "title": "No.3 In A Flat, Op.47",
+      "tracks": [],
+      "range": "3"
+     },
+     {
+      "title": "No.4 In F Minor, Op.52",
+      "tracks": [],
+      "range": "4"
+     },
+     {
+      "title": "Barcarolle In F Sharp, Op.60",
+      "tracks": [],
+      "range": "5"
+     },
+     {
+      "title": "Fantaisie In F Minor, Op.49",
+      "tracks": [],
+      "range": "6"
+     }
+    ]
+   },
+   {
+    "disc": 4,
+    "items": [
+     {
+      "title": "No.1 In B Minor, Op.20",
+      "tracks": [],
+      "range": "1"
+     },
+     {
+      "title": "No.2 In B Flat Minor, Op.31",
+      "tracks": [],
+      "range": "2"
+     },
+     {
+      "title": "No.3 In C Sharp Minor, Op.39",
+      "tracks": [],
+      "range": "3"
+     },
+     {
+      "title": "No.4 In E, Op.54",
+      "tracks": [],
+      "range": "5"
+     },
+     {
+      "title": "Polonaise No.7 In A Flat, Op.61 Polonaise-Fantaisie",
+      "tracks": [],
+      "range": "6"
+     }
+    ]
+   },
+   {
+    "disc": 5,
+    "items": [
+     {
+      "title": "Nocturne No.1 In B Flat Minor, Op.9 No.1",
+      "tracks": [],
+      "range": "1"
+     },
+     {
+      "title": "Nocturne No.2 In E Flat, Op.9 No.2",
+      "tracks": [],
+      "range": "2"
+     },
+     {
+      "title": "Nocturne No.3 In B, Op.9 No.3",
+      "tracks": [],
+      "range": "3"
+     },
+     {
+      "title": "Nocturne No.4 In F, Op.15 No.1",
+      "tracks": [],
+      "range": "4"
+     },
+     {
+      "title": "Nocturne No.5 In F Sharp, Op.15 No.2",
+      "tracks": [],
+      "range": "5"
+     },
+     {
+      "title": "Nocturne No.6 In G Minor, Op.15 No.3",
+      "tracks": [],
+      "range": "6"
+     },
+     {
+      "title": "Nocturne No.7 In C Sharp Minor, Op.27 No.1",
+      "tracks": [],
+      "range": "7"
+     },
+     {
+      "title": "Nocturne No.8 In D Flat, Op.27 No.2",
+      "tracks": [],
+      "range": "8"
+     },
+     {
+      "title": "Nocturne No.9 In B, Op.32 No.1",
+      "tracks": [],
+      "range": "9"
+     },
+     {
+      "title": "Nocturne No.10 In A Flat, Op.32 No.2",
+      "tracks": [],
+      "range": "10"
+     },
+     {
+      "title": "Nocturne No.11 In G Minor, Op.37 No.1",
+      "tracks": [],
+      "range": "11"
+     }
+    ]
+   },
+   {
+    "disc": 6,
+    "items": [
+     {
+      "title": "Nocturne No.12 In G, Op.37 No.2",
+      "tracks": [],
+      "range": "1"
+     },
+     {
+      "title": "Nocturne No.13 In C Minor, Op.48 No.1",
+      "tracks": [],
+      "range": "2"
+     },
+     {
+      "title": "Nocturne No.14 In F Sharp Minor, Op.48 No.2",
+      "tracks": [],
+      "range": "3"
+     },
+     {
+      "title": "Nocturne No.15 In F Minor, Op.55 No.1",
+      "tracks": [],
+      "range": "4"
+     },
+     {
+      "title": "Nocturne No.16 In E Flat, Op.55 No.2",
+      "tracks": [],
+      "range": "5"
+     },
+     {
+      "title": "Nocturne No.17 In B, Op.62 No.1",
+      "tracks": [],
+      "range": "6"
+     },
+     {
+      "title": "Nocturne No.18 In E, Op.62 No.2",
+      "tracks": [],
+      "range": "7"
+     },
+     {
+      "title": "Nocturne No.19 In E Minor, Op.72 No.1",
+      "tracks": [],
+      "range": "8"
+     },
+     {
+      "title": "Nocturne No.20 In C Sharp Minor, Op.Posth.",
+      "tracks": [],
+      "range": "9"
+     },
+     {
+      "title": "Nocturne No.21 In C Minor, Op.Posth.",
+      "tracks": [],
+      "range": "10"
+     }
+    ]
+   },
+   {
+    "disc": 7,
+    "items": [
+     {
+      "title": "1. Allegro Maestoso",
+      "tracks": [],
+      "range": "1"
+     },
+     {
+      "title": "2. Romance (Larghetto)",
+      "tracks": [],
+      "range": "2"
+     },
+     {
+      "title": "3. Rondo (Vivace)",
+      "tracks": [],
+      "range": "3"
+     },
+     {
+      "title": "1. Maestoso",
+      "tracks": [],
+      "range": "4"
+     },
+     {
+      "title": "2. Larghetto",
+      "tracks": [],
+      "range": "5"
+     },
+     {
+      "title": "3. Allegro Vivace",
+      "tracks": [],
+      "range": "6"
+     }
+    ]
+   }
+  ],
   "credits": [
    "Arrau",
    "London Philharmonic Orchestra",
    "Inbal"
   ],
-  "tracktext": "",
+  "tracktext": "24 Préludes, Op.28  Prélude No.25 In C Sharp Minor, Op.45  Prélude No.26 In A Flat, Op.Posth.  Impromptu No.1 In A Flat, Op.29  Impromptu No.2 In F Sharp, Op.36  Impromptu No.3 In G Flat, Op.51  Impromptu No.4 In C Sharp Minor, Op.66 \"Fantaisie-Impromptu\"  Waltz No.1 In E Flat, Op.18 -\"Grande Valse Brillante\"  Waltz No.2 In A Flat, Op.34 No.1 - \"Valse Brillante\"  Waltz No.3 In A Minor, Op.34 No.2  Waltz No.4 In F, Op.34 No.3  Waltz No.5 In A Flat, Op.42 - \"Grande Valse\"  Waltz No.6 In D Flat, Op.64 No.1 -\"Minute\"  Waltz No.7 In C Sharp Minor, Op.64 No.2  Waltz No.8 In A Flat, Op.64 No.3  Waltz No.9 In A Flat, Op.69 No.1 -\"Farewell\"  Waltz No.10 In B Minor, Op.69 No.2  Waltz No.11 In G Flat, Op.70 No.1  Waltz No.12 In F Minor/A Flat, Op.70 No.2  Waltz No.13 In D Flat, Op.70 No.3  Waltz No.14 In E Minor, Op.Posth.  Waltz No.16 In A Flat, Op.Posth.  Waltz No.15 In E, Op.Posth.  Waltz No.19 In A Minor, Op.Posth.  Waltz No.18 In E Flat, Op.Posth.  Waltz No.17 In E Flat, Op.Posth.  No.1 In G Minor, Op.23  No.2 In F, Op.38  No.3 In A Flat, Op.47  No.4 In F Minor, Op.52  Barcarolle In F Sharp, Op.60  Fantaisie In F Minor, Op.49  No.1 In B Minor, Op.20  No.2 In B Flat Minor, Op.31  No.3 In C Sharp Minor, Op.39  No.4 In E, Op.54  Polonaise No.7 In A Flat, Op.61 Polonaise-Fantaisie  Nocturne No.1 In B Flat Minor, Op.9 No.1  Nocturne No.2 In E Flat, Op.9 No.2  Nocturne No.3 In B, Op.9 No.3  Nocturne No.4 In F, Op.15 No.1  Nocturne No.5 In F Sharp, Op.15 No.2  Nocturne No.6 In G Minor, Op.15 No.3  Nocturne No.7 In C Sharp Minor, Op.27 No.1  Nocturne No.8 In D Flat, Op.27 No.2  Nocturne No.9 In B, Op.32 No.1  Nocturne No.10 In A Flat, Op.32 No.2  Nocturne No.11 In G Minor, Op.37 No.1  Nocturne No.12 In G, Op.37 No.2  Nocturne No.13 In C Minor, Op.48 No.1  Nocturne No.14 In F Sharp Minor, Op.48 No.2  Nocturne No.15 In F Minor, Op.55 No.1  Nocturne No.16 In E Flat, Op.55 No.2  Nocturne No.17 In B, Op.62 No.1  Nocturne No.18 In E, Op.62 No.2  Nocturne No.19 In E Minor, Op.72 No.1  Nocturne No.20 In C Sharp Minor, Op.Posth.  Nocturne No.21 In C Minor, Op.Posth.  1. Allegro Maestoso  2. Romance (Larghetto)  3. Rondo (Vivace)  1. Maestoso  2. Larghetto  3. Allegro Vivace ",
   "back": false,
   "cover": true,
   "ocr": "PIano Works, Arrau, London Philharmonic Orchestra, Inbal, Philips 468 391-2",
@@ -122447,7 +125500,7 @@ window.ALBUMS = [
   "catalog": [
    "442 266-2"
   ],
-  "discs": null,
+  "discs": 2,
   "sound": "",
   "priceCode": "",
   "recorded": "",
@@ -122457,11 +125510,230 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Nocturnes",
+      "tracks": [
+       [
+        1,
+        "No. 1 In B Flat Minor = B-Moll = En Si Bémol Mineur, Op. 9 No. 1"
+       ],
+       [
+        2,
+        "No. 2 In E Flat = Es-Dur = En Mi Bémol Majeur, Op. 9 No. 2"
+       ],
+       [
+        3,
+        "No. 3 In B = H-Dur = En Si Majeur, Op. 9 No. 3"
+       ],
+       [
+        4,
+        "No. 4 In F = F-Dur = En Fa Majeur, Op. 15 No. 1"
+       ],
+       [
+        5,
+        "No. 5 In F Sharp = Fis-Dur = En Fa Dièse Majeur, Op. 15 No. 2"
+       ],
+       [
+        6,
+        "No. 6 In G Minor = G-Moll = En Sol Mineur, Op. 15 No. 3"
+       ],
+       [
+        7,
+        "No. 7 In C Sharp Minor = Cis-Moll = En Ut Dièse Mineur, Op. 27 No. 1"
+       ],
+       [
+        8,
+        "No. 8 In D Flat = Des-Dur = En Ré Bémol Majeur, Op. 27 No. 2"
+       ],
+       [
+        9,
+        "No. 9 In B = H-Dur = En Si Majeur, Op. 32 No. 1"
+       ],
+       [
+        10,
+        "No. 10 In A Flat = As-Dur = En La Bémol Majeur, Op. 32 No. 2"
+       ],
+       [
+        11,
+        "No. 11 In G Minor = G-Moll = En Sol Mineur, Op. 37 No. 1"
+       ],
+       [
+        12,
+        "No. 12 In G = G-Dur = En Sol Majeur, Op. 37 No. 2"
+       ],
+       [
+        13,
+        "No. 13 In C Minor = C-Moll = En Ut Mineur, Op. 48 No. 1"
+       ],
+       [
+        14,
+        "No. 14 In F Sharp Minor = Fis-Moll = En Fa Dièse Mineur, Op. 48 No. 2"
+       ],
+       [
+        15,
+        "No. 15 In F Minor = F-Moll = En Fa Mineur, Op. 55 No. 1"
+       ]
+      ],
+      "range": "1–15"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Nocturnes",
+      "tracks": [
+       [
+        1,
+        "No. 16 In E Flat = Es-Dur = En Mi Bémol Majeur, Op. 55 No. 2"
+       ],
+       [
+        2,
+        "No. 17 In B = H-Dur = En Si Majeur, Op. 62 No. 1"
+       ],
+       [
+        3,
+        "No. 18 In E = E-Dur = En Mi Majeur, Op. 62 No. 2"
+       ],
+       [
+        4,
+        "No. 19 In E Minor = E-Moll = En Mi Mineur, Op. 72 No. 1"
+       ],
+       [
+        5,
+        "No. 20 In C Sharp Minor = Cis-Moll = En Ut Dièse Mineur (1830)"
+       ],
+       [
+        6,
+        "No. 21 In C Minor = C-Moll = En Ut Mineur (1837)"
+       ]
+      ],
+      "range": "1–6"
+     },
+     {
+      "title": "Préludes, Op. 28",
+      "tracks": [
+       [
+        7,
+        "No. 1 In C = C-Dur = En Ut Majeur"
+       ],
+       [
+        8,
+        "No. 2 In A Minor = A-Moll = En La Mineur"
+       ],
+       [
+        9,
+        "No. 3 In G = G-Dur = En Sol Majeur"
+       ],
+       [
+        10,
+        "No. 4 In E Minor = E-Moll = En Mi Mineur"
+       ],
+       [
+        11,
+        "No. 5 In D = D-Dur = En Ré Majeur"
+       ],
+       [
+        12,
+        "No. 6 In B Minor = H-Moll = En Si Mineur"
+       ],
+       [
+        13,
+        "No. 7 In A = A-Dur = En La Majeur"
+       ],
+       [
+        14,
+        "No. 8 In F Sharp Minor = Fis-Moll = En Fa Dièse Mineur"
+       ],
+       [
+        15,
+        "No. 9 In E = E-Dur = En Mi Majeur"
+       ],
+       [
+        16,
+        "No. 10 In C Sharp Minor = Cis-Moll = En Ut Dièse Mineur"
+       ],
+       [
+        17,
+        "No. 11 In B = H-Dur = En Si Majeur"
+       ],
+       [
+        18,
+        "No. 12 In G Sharp Minor = Gis-Moll = En Sol Dièse Mineur"
+       ],
+       [
+        19,
+        "No. 13 In F Sharp = Fis-Dur = En Fa Dièse Majeur"
+       ],
+       [
+        20,
+        "No. 14 In E Flat Minor = Es-Moll = En Mi Bémol Mineur"
+       ],
+       [
+        21,
+        "No. 15 In D Flat = Des-Dur = En Ré Bémol Majeur"
+       ],
+       [
+        22,
+        "No. 16 In B Flat Minor = B-Moll = En Si Bémol Mineur"
+       ],
+       [
+        23,
+        "No. 17 In A Flat = As-Dur = En La Bémol Majeur"
+       ],
+       [
+        24,
+        "No. 18 In F Minor = F-Moll = En Fa Mineur"
+       ],
+       [
+        25,
+        "No. 19 In E Flat = Es-Dur = En Mi Bémol Majeur"
+       ],
+       [
+        26,
+        "No. 20 In C Minor = C-Moll = En Ut Mineur"
+       ],
+       [
+        27,
+        "No. 21 In B Flat = B-Dur = En Si Bémol Majeur"
+       ],
+       [
+        28,
+        "No. 22 In G Minor = G-Moll = En Sol Mineur"
+       ],
+       [
+        29,
+        "No. 23 In F = F-Dur = En Fa Majeur"
+       ],
+       [
+        30,
+        "No. 24 In D Minor = D-Moll = En Ré Mineur"
+       ]
+      ],
+      "range": "7–30"
+     },
+     {
+      "title": "Prélude No. 25 In C Sharp Minor = Cis-Moll = En Ut Dièse Mineur, Op. 45",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Prélude No. 26 In A Flat = As-Dur = En La Bémol Majeur",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Harasiewicz"
   ],
-  "tracktext": "",
+  "tracktext": "Nocturnes No. 1 In B Flat Minor = B-Moll = En Si Bémol Mineur, Op. 9 No. 1 No. 2 In E Flat = Es-Dur = En Mi Bémol Majeur, Op. 9 No. 2 No. 3 In B = H-Dur = En Si Majeur, Op. 9 No. 3 No. 4 In F = F-Dur = En Fa Majeur, Op. 15 No. 1 No. 5 In F Sharp = Fis-Dur = En Fa Dièse Majeur, Op. 15 No. 2 No. 6 In G Minor = G-Moll = En Sol Mineur, Op. 15 No. 3 No. 7 In C Sharp Minor = Cis-Moll = En Ut Dièse Mineur, Op. 27 No. 1 No. 8 In D Flat = Des-Dur = En Ré Bémol Majeur, Op. 27 No. 2 No. 9 In B = H-Dur = En Si Majeur, Op. 32 No. 1 No. 10 In A Flat = As-Dur = En La Bémol Majeur, Op. 32 No. 2 No. 11 In G Minor = G-Moll = En Sol Mineur, Op. 37 No. 1 No. 12 In G = G-Dur = En Sol Majeur, Op. 37 No. 2 No. 13 In C Minor = C-Moll = En Ut Mineur, Op. 48 No. 1 No. 14 In F Sharp Minor = Fis-Moll = En Fa Dièse Mineur, Op. 48 No. 2 No. 15 In F Minor = F-Moll = En Fa Mineur, Op. 55 No. 1 Nocturnes No. 16 In E Flat = Es-Dur = En Mi Bémol Majeur, Op. 55 No. 2 No. 17 In B = H-Dur = En Si Majeur, Op. 62 No. 1 No. 18 In E = E-Dur = En Mi Majeur, Op. 62 No. 2 No. 19 In E Minor = E-Moll = En Mi Mineur, Op. 72 No. 1 No. 20 In C Sharp Minor = Cis-Moll = En Ut Dièse Mineur (1830) No. 21 In C Minor = C-Moll = En Ut Mineur (1837) Préludes, Op. 28 No. 1 In C = C-Dur = En Ut Majeur No. 2 In A Minor = A-Moll = En La Mineur No. 3 In G = G-Dur = En Sol Majeur No. 4 In E Minor = E-Moll = En Mi Mineur No. 5 In D = D-Dur = En Ré Majeur No. 6 In B Minor = H-Moll = En Si Mineur No. 7 In A = A-Dur = En La Majeur No. 8 In F Sharp Minor = Fis-Moll = En Fa Dièse Mineur No. 9 In E = E-Dur = En Mi Majeur No. 10 In C Sharp Minor = Cis-Moll = En Ut Dièse Mineur No. 11 In B = H-Dur = En Si Majeur No. 12 In G Sharp Minor = Gis-Moll = En Sol Dièse Mineur No. 13 In F Sharp = Fis-Dur = En Fa Dièse Majeur No. 14 In E Flat Minor = Es-Moll = En Mi Bémol Mineur No. 15 In D Flat = Des-Dur = En Ré Bémol Majeur No. 16 In B Flat Minor = B-Moll = En Si Bémol Mineur No. 17 In A Flat = As-Dur = En La Bémol Majeur No. 18 In F Minor = F-Moll = En Fa Mineur No. 19 In E Flat = Es-Dur = En Mi Bémol Majeur No. 20 In C Minor = C-Moll = En Ut Mineur No. 21 In B Flat = B-Dur = En Si Bémol Majeur No. 22 In G Minor = G-Moll = En Sol Mineur No. 23 In F = F-Dur = En Fa Majeur No. 24 In D Minor = D-Moll = En Ré Mineur Prélude No. 25 In C Sharp Minor = Cis-Moll = En Ut Dièse Mineur, Op. 45  Prélude No. 26 In A Flat = As-Dur = En La Bémol Majeur ",
   "back": false,
   "cover": false,
   "ocr": "The 21 Nocturnes, The 26 Preludes, Harasiewicz, Philips 442 266-2",
@@ -122469,7 +125741,9 @@ window.ALBUMS = [
   "lines": [
    706
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/36016084"
+  ],
   "country": "",
   "desc": "Chopin: The 21 Nocturnes, The 26 Preludes, Harasiewicz.",
   "rip": "none",
@@ -122480,7 +125754,9 @@ window.ALBUMS = [
    "file": "442266-2",
    "back": false
   },
-  "shelfName": "CHPN · Chopin"
+  "shelfName": "CHPN · Chopin",
+  "match": "manual",
+  "barcode": "028944226621"
  },
  {
   "id": "CHPN-029",
@@ -124205,7 +127481,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1997,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -130419,7 +133695,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1997,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -130610,7 +133886,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1994,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -131052,7 +134328,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1984,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -132260,7 +135536,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1999,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -135444,7 +138720,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1995,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -136083,7 +139359,12 @@ window.ALBUMS = [
    "Claude Debussy"
   ],
   "performers": [
-   "Claude Debussy"
+   "Gérard Souzay",
+   "François Le Roux",
+   "Jean-Philippe Courtis",
+   "José Van Dam",
+   "Rudolf Mazzola",
+   "Choeurs De Lyon"
   ],
   "instruments": [
    "Piano",
@@ -137629,7 +140910,14 @@ window.ALBUMS = [
     ]
    }
   ],
-  "credits": [],
+  "credits": [
+   "Gérard Souzay",
+   "François Le Roux",
+   "Jean-Philippe Courtis",
+   "José Van Dam",
+   "Rudolf Mazzola",
+   "Choeurs De Lyon"
+  ],
   "tracktext": "Nocturnes Nuages Fêtes Sirènes Orchestral Works Première Rhapsodie Pour Clarinette Et Orchestre Jeux La Mer I De L'Aube À Midi Sur La Mer II Jeux De Vagues III Dialogue Du Vent Et De La Mer Orchestral Works Prélude À L'Après-Midi D'Un Faune Images Pour Orchestre I Gigues II Ibéria: 1. Par Les Rues Et Par Le Chemins II Ibéria: 2. Le Parfums De La Nuit II Ibéria: 3. Le Matin D'Un Jour De Fête III Rondes De Printemps Printemps I Très Modéré II Modéré Fantaisie Pour Piano Et Orchestre Andante Ma Non troppo - Allegro Giusto Lento E Molto Espressivo Deux Danses Pour Harpe Et Orchestre I Danse Sacrée II Danse Profane Orchestral Works Marche Écossaise Sur un Thème Populaire Berceuse Héroïque Khamma Danse (Tarentelle Styrienne) Préludes Ier Livre I Danseuses De Delphes II Voiles III Le Vent Dans La Plaine IV «Les Sons Et Les Parfums Tournent Dans L'Air Du Soir» V Le Collines D'Anacapri VI Des Pas Sur La Neige VII Ce Qu'A Vu Le Vent D'Ouest VIII La Fille Aux Cheveux De Lin IX La Sérénade Interrompue X La Cathédrale Engloutie XI La Danse De Puck XII Minstrels Préludes IIe Livre I Brouillards II Feuilles Mortes III La Puerta Del Vino IV Les Fées Sont D'Exquises Danseuses V Bruyères VI «General Lavine» - Eccentric VII La Terrasse Des Audiences Du Clair De Lune VIII Ondine IX Hommage À S.Pickwick, Esq. P.P.M.P.C. X Canope XI Les Tierces Alternées XII Feux D'Artifice Images Ière Série I Reflets Dans L'Eau II Hommage À Rameau III Mouvement Images IIe Série I Cloches À Travers Les Feuilles II Et La Lune Descend Sur Le Temple Qui Fut III Poissons D'Or Children's Corner I Doctor Gradus Ad Parnassum II Jimbo's Lullaby III Serenade For The Doll IV The Snow Is Dancing V The Little Shepherd VI Golliwogg's Cakewalk Douze Études I Pour Les «Cinq Doigts» - D'Après Monsieur Czerny II Pour Les Tierces III Pour Les Quartes IV Pour Les Sixtes V Pour Les Octaves VI Pour Les Huit Doights VII Pour Les Degrés Chromatiques VIII Pour Les Agréments IX Pour Les Notes Répétées X Pour Les Sonorités Opposées XI Pour Les Arpèges Composés XII Pour Les Accords Suite Bergamasque I Prélude II Menuet III Clair De Lune IV Passepied Images Oubliées I Lent (Mélancolique Et Doux) II Souvenir Du Louvre (Sarabande) III Quelques Aspects De «Nous N'Irons Plus Au Bois» Pour Le Piano I Prélude II Sarabande III Toccata Estampes I Pagodes II La Soirée Dans Grenade III Jardins Sous La Pluie Solo Piano Works D'Un Cahier D'Esquisses L'Isle Joyeuse Deux Arabesques I Andantino Con Moto II Allegretto Scherzando Solo Piano Works Hommage À Haydn Rêverie Page D'Album En Blanc Et Noir À Mon Ami A. [Sic] koussevitzky Au Lieutenant Jacques Charlot Tué À L'Ennemi En 1915, Le 3 Mars À Mon Ami Igor Stravinsky Petite Suite I En Bateau II Cortège III Menuet IV Ballet Works For Piano Duet & Two Pianos Lindaraja Cortège Et Air De Dance (L'Enfant Prodigue) Ballade Six Épigraphes Antiques I Pour Invoquer Pan, Dieu Du Vent D'Été II Pour Un Tombeau Sans Nom III Pour Que La Nuit Soit Propice IV Pour La Danseuse Aux Crotales V Pour L'Égyptienne VI Pour Remercier La Pluie Au Matin Works For Piano Duet & Two Pianos Symphonie En Si Mineur Quatuor À Cordes I Animé Et Très Décidé II Assez Vif Et Bien Rythmé III Andantino, Doucement Expressif IV Très Modéré Sonate Pour Violon Et Piano I Allegro vivo II Intermède. Fantasque Et Léger III Finale. Très Animé Sonate Pour Violoncelle Et Piano I Prologue II Sérénade III Finale Sonate En Trio I Pastorale II Interlude III Final Chamber Music Syrinx Ariettes Oubliées C'Est L'Extase Landoureuse Il Pleure Dans Mon Coeur L'Ombre Des Arbes Chevaux De Bois Green Spleen Cinq Poèmes De Baudelaire Le Balcon Harmonie Du Soir Le Jet D'Eau Recueillement La Mort Des Amants Mélodies Jane Caprice Fêtes Galantes Ier Recueil I En Sourdine II Fantoches III Clair De Lune Chansons De Bilitis I La Flûte De Pan II La Chevelure III Le Tombeau Des Naïades Mélodies Beau Soir Mandoline Deux Romances Romance («L'Âme Évaporée Et Souffrante») Les Cloches Mélodies Apparition Trois Poème De Stèphane Mallarmé I Soupir II Placet Futile III Éventail Mélodies Nuit D'Étoiles Paysage Sentimental La Demoiselle Élue Trois Mélodies De Verlaine La Mer Est Plus Belle Le Son du Cor S'Afflige L'Échelonnement Des Haies Mélodies La Belle Au Bois Dormant Proses Lyriques De Rêve De Grève De Fleurs De Soir Sept Poèmes De Banville Rêverie Souhait Triolet À Philis (Zéphyr) Le Lilas Aimons-Nous Et Dormons Sérénade Les Roses Mélodies Flots, Palmes, Sables L'Archet Tragédie En Sourdine (1ère Version) Clair De Lune (1ère Version) Fêtes Galantes IIe Recueil I Les Ingénus II Le Faune III Colloque Sentimental Mélodies Dans Le Jardin Romance («Voici Que Le Printemps» Les Angélus Madrid Les Papillons Romance («Silence Ineffable De L'Heure») Noël Des Enfants Qui N'Ont Plus De Maison Trois Chansons De France Rondel («Le Temps A Laissé Son Manteau») La Grotte Rondel («Pour Ce Que Plaisance Est Morte») Nuits Blanches I Nuit Sans Fin II Lorsqu'Elle Est Entrée Le Promenoir Des Deux Amants I Auprès De Cette Grotte Sombre II Crois Mon Conseil, Chère Chimène III Je Tremble En Voyant Ton Visage Mélodies Fête Galante Regret La Romance D'Ariel Il Dort Encore Trois Ballades De François Villon I Ballade De Villon À S'Amye II Ballade Que Villon Feit À La Requeste De Sa Mère Pour Prier Nostre-Dame III Ballade Des Femmes De Paris Premier Acte «Je Ne Pourrai Plus Sortir De Cette Forêt» (Golaud) «Pourquoi Pleures-Tu?» (Golaud, Mélisande) «Je Suis Perdu Aussi» (Golaud) «Voici Ce Qu'Il A Écrit À Son Frère Pelléas» (Geneviève) «Qu'en Dites-Vous?» (Geneviève, Arkel, Pelléas) Interlude «Il Fait Sombre Dans Les Jardins» (Mélisande, Geneviève, Pelléas) «Hoé! Hisse Hoé!» (Marins, Mélisande, Pelléas, Geneviève) Deuxième Acte «Vous Ne Savez Pas Où Je Vous Ai Menée?» (Pelléas, Mélisande) C'est Au Bord D'une Fontaine» (Pelléas, Mélisande) Interlude «Ah! Ah! Tout Va Bien» (Golaud, Mélisande) «Voyons, Donne-Moi Ta Main» (Golaud, Mélisande) Interlude «Oui, C'est Ici, Nous Y Sommes» (Pelléas, Mélisande) «Mes Longs Cheveux Descendent Jusqu'au Seuil De La Tour» (Mélisande, Pelléas) «Je Les Tiens Dans Les Mains» (Pelléas, Mélisande) «Que Faites-Vous Ici?» (Golaud, Pelléas) «Prenez Garde; Par Ici, Par Ici» (Golaud, Pelléas) Troisième Acte Interlude / «Ah! Je Respire Enfin!» (Pelléas, Golaud) Interlude «Viens, Nous Allons Nous Asseoir Ici, Yniold» (Golaud, Yniold) «Qu'ils S'Embrassent, Petit Père?» (Yniold, Golaud Quatrième Acte «Où Vas-Tu?» (Pelléas, Mélisande) «Maintenant Que Le Père De Pelléas Est Sauvé» (Arkel, Mélisande) «Pelléas Part Ce Soir» (Golaud, Arkel, Mélisande) «Ne Mettez Pas Ainsi Votre Main À La Gorge» (Golaud, Arkel, Mélisande) Interlude «Oh! Cette Pierre Est Lourde» (Yniold, Un Berger) «C'est Le Dernier Soir» (Pelléas, Mélisander) «Nous Sommes Venus Ici Il Y A Bien Longtemps» (Mélisande, Pelléas) «On Dirait Que Ta Voix A Passé Sur Le Mer Au Printemps» (Pelléas, Mélisande) «Quel Est Ce Bruit?» (Pelléas, Mélisande) Cinquième Acte «Ce N'est Pas De Cette Petite Blessure Qu'elle Peut Mourir» (Le Médecin, Arkel, Golaud) «Attention; Je Crois Qu'elle S'éveille» (Le Médecin, Mélisande, Arkel, Golaud]) «Mélisande, As-Tu Pitié De Moi Comme J'ai Pitié De Toi?» (Golaud, Mélisande) «Non, Non, Nous N'avons Pas Été Coupables» (Mélisande, Golaud) «Qu'avez-Vous Fait?» (Arkel, Golaud, Mélisande) «Qu'y A-t-il?» (Golaud, Le Médecin, Arkel) «Attention… Attention. Il Faut Parler À Voix Basse, Maintenant» (Arkel, Le Médecin, Golaud) Le Martyre De Saint Sébastien  I La Cour Des Lys II La Chambre Magique III Le Concile Des Faux Dieux IV Le Laurier Blessé V Le Paradis Trois Chansons De Charles D'Orléans I Dieu! Qu'Il La Fait Bon Regarder! II Quant J'Ai Ouy Le Tabourin III Yver, Vous N'Estes Qu'Un Villain La Boîte À Joujoux I Magasin De Jouets II Le Champ De Bataille III La Bergerie À Vendre IV Après Fortune Faite Bonus CD I'Isle Joyeuse Masques Valse Romantique Ballade The Little Nigar Mazurka Nocturne Danse Bohémienne Ballade Que Villon Feit À La Requeste De Sa Mère Pour Prier Nostre-Dame (Trois Ballades De François Villon) La Grotte (Trois Chansons De France) Mandoline Air De Lia «L'Année En Vain Chasse L'Année» (L'Enfant Prodigue)",
   "back": false,
   "cover": true,
@@ -137642,7 +140930,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/8760396"
   ],
   "country": "",
-  "desc": "Debussy: The Debussy Edition, Nocturnes, Premiere Rhapsodie pour clarinett et orchestre, Jeux, La Mer, Prelude a L’apres-midi d’un faune Images pour orchestre, Printemps, Fantaisie pour piano et orchestre, Danses pour harpe et orchestre, Marche ecossaise, Berceuse heroique, Khamma, Danse (Tarentella styrienne), Preludes I & II, Images I & II, Children’s Corner, 12 Etudes, Suite bergamasque, Images oubliees Pour le piano, Estampes, D’un cahier d’esquisses, L’lsle joyeuse 2 Arabesques, Hommage a Haydn Reverie, Page d’album, En blanc et noir, Petite Suite, Lindaraja Cortege et air de danse, Ballade 6 Epigraphes antiques, Symphonie en si mineur, String Quartet, Violin Sonata, Cell Sonata, Sonata for flute, viola and harp, Syrinx, etc, Boulez, Gibson, Badings, Haitink, Beinum, Chailly, Zimerman, Michelangeli, Uchida, Kocsis, Kontarsky, Quartett, Pires, Argerich, Schulz, Christ, Suss, etc..",
+  "desc": "Debussy: The Debussy Edition, Nocturnes, Premiere Rhapsodie pour clarinett et orchestre, Jeux, La Mer, Prelude a L’apres-midi d’un faune Images pour orchestre, Printemps, Fantaisie pour piano et orchestre, Danses pour harpe et orchestre, Marche ecossaise, Berceuse heroique, Khamma, Danse (Tarentella styrienne), Preludes I & II, Images I & II, Children’s Corner, 12 Etudes, Suite bergamasque, Images oubliees Pour le piano, Estampes, D’un cahier d’esquisses, L’lsle joyeuse 2 Arabesques, Hommage a Haydn Reverie, Page d’album, En blanc et noir, Petite Suite, Lindaraja Cortege et air de danse, Ballade 6 Epigraphes antiques, Symphonie en si mineur, String Quartet, Violin Sonata, Cell Sonata, Sonata for flute, viola and harp, Syrinx, etc, Boulez, Gibson, Badings, Haitink, Beinum, Chailly, Zimerman, Michelangeli, Uchida, Kocsis, Kontarsky, Quartett, Pires, Argerich, Schulz, Christ, Suss, etc., Gérard Souzay, François Le Roux, Jean-Philippe Courtis.",
   "rip": "none",
   "shelfName": "DBSY · Debussy",
   "match": "catno",
@@ -137838,7 +141126,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1988,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -140041,11 +143329,72 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1997,
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "La Mer (1905 Version)",
+      "tracks": [
+       [
+        1,
+        "De l'Aube à l'Après-midi sur la Mer"
+       ],
+       [
+        2,
+        "Jeux de Vagues"
+       ],
+       [
+        3,
+        "Dialogue du Vent et de la Mer"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Nocturnes",
+      "tracks": [
+       [
+        4,
+        "I. Nuages"
+       ],
+       [
+        5,
+        "II. Fetes"
+       ],
+       [
+        6,
+        "III. Sirenes"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Prelude A L'apres-midi D'un Faune",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Printemps",
+      "tracks": [
+       [
+        8,
+        "Part I"
+       ],
+       [
+        9,
+        "Part II"
+       ]
+      ],
+      "range": "8–9"
+     }
+    ]
+   }
+  ],
   "credits": [
    "Printemps",
    "Brasseur",
@@ -140054,19 +143403,23 @@ window.ALBUMS = [
    "Orchestre National de L’Ortf",
    "Martinon"
   ],
-  "tracktext": "",
-  "back": false,
-  "cover": false,
+  "tracktext": "La Mer (1905 Version) De l'Aube à l'Après-midi sur la Mer Jeux de Vagues Dialogue du Vent et de la Mer Nocturnes I. Nuages II. Fetes III. Sirenes Prelude A L'apres-midi D'un Faune  Printemps Part I Part II",
+  "back": true,
+  "cover": true,
   "ocr": "La Mer, Octurnes, Prelude a L’apres-midi D’un Faune, Printemps, Brasseur, Orchestre de la Societe des Concerts du Conservatoire, Silvestri, Orchestre National de L’Ortf, Martinon, Seraphim CDE 7243 5 69728 2 7, ADD,",
   "raw": "La Mer, Octurnes, Prelude a L’apres-midi D’un Faune, Printemps, Brasseur, Orchestre de la Societe des Concerts du Conservatoire, Silvestri, Orchestre National de L’Ortf, Martinon, Seraphim CDE 7243 5 69728 2 7, ADD,",
   "lines": [
    779
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/14461397"
+  ],
   "country": "",
   "desc": "Debussy: La Mer, Octurnes, Prelude a L’apres-midi D’un Faune, Printemps, Brasseur, Orchestre de la Societe des Concerts du Conservatoire.",
   "rip": "none",
-  "shelfName": "DBSY · Debussy"
+  "shelfName": "DBSY · Debussy",
+  "match": "manual",
+  "barcode": "724356972827"
  },
  {
   "id": "DBSY-035b",
@@ -140756,7 +144109,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1989,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -143218,7 +146571,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1995,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -143346,7 +146699,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1984,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -143431,7 +146784,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1995,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -144866,19 +148219,57 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Adagio - Allegro Molto",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Largo",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Scherzo",
+      "tracks": [
+       [
+        3,
+        "Molto Vivace"
+       ]
+      ],
+      "range": "3"
+     },
+     {
+      "title": "Allegro Con Fuoco",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "The Wood Dove, Op.110",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Eliahu Inbal"
   ],
-  "tracktext": "",
+  "tracktext": "Adagio - Allegro Molto  Largo  Scherzo Molto Vivace Allegro Con Fuoco  The Wood Dove, Op.110 ",
   "back": false,
-  "cover": false,
+  "cover": true,
   "ocr": "Symphony No. 9, Eliahu Inbal, Teldec 2292-46468-2, 1990 {P}",
   "raw": "Symphony No. 9, Eliahu Inbal, Teldec 2292-46468-2, 1990 {P}",
   "lines": [
    820
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/3326410"
+  ],
   "country": "",
   "desc": "Dvořák: Symphony No. 9, Eliahu Inbal.",
   "rip": "none",
@@ -145041,7 +148432,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1988,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -148467,7 +151858,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1995,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -149494,7 +152885,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1988,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -149574,8 +152965,8 @@ window.ALBUMS = [
    "Dutoit"
   ],
   "tracktext": "Requiem, Op. 48 Introït Et Kyrie Offertoire Sanctus Pie Jesu Agnus Dei Libera Me In Paradisum Pelléas Et Mélisande, Suite, Op. 80 Prélude. Quasi Adagio Andantino Quasi Allegretto Sicilienne: Allegro Molto Moderato Moto Adagio Pavane Pour Orchestre Avec Choeur, Op. 50 ",
-  "back": false,
-  "cover": false,
+  "back": true,
+  "cover": true,
   "ocr": "Requiem, Pelleas et Melisande, Pavane, Te Kanawa, Milnes, Orchestre symphonique de Montreal, Dutoit, Decca 421 440-2",
   "raw": "Requiem, Pelleas et Melisande, Pavane, Te Kanawa, Milnes, Orchestre symphonique de Montreal, Dutoit, Decca 421 440-2",
   "lines": [
@@ -153175,8 +156566,8 @@ window.ALBUMS = [
    "O’Rourke"
   ],
   "tracktext": "Sonata In E Flat Major, Op. 1 No. 1 (H8/1) I. Allegro Moderato II. Rondo [Allegretto] Sonata In A Major, Op. 1 No. 2 (H8/2) I. Allegro Moderato II. Allegro Vivace Sonata In C Minor, Op. 1 No. 3 (H8/3) I. Non Troppo Allegro, Ma Con Fuoco E Con Espressione II. Rondo (Allegretto Scherzando) Sonata In B Major (H17) I. Moderato II. Rondo (Moderato)",
-  "back": false,
-  "cover": false,
+  "back": true,
+  "cover": true,
   "ocr": "Four Piano Sonatas, O’Rourke, Chandos CHAN 8787, DDD, 1990 {R, M, P}",
   "raw": "Four Piano Sonatas, O’Rourke, Chandos CHAN 8787, DDD, 1990 {R, M, P}",
   "lines": [
@@ -154189,7 +157580,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2003,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -156323,8 +159714,8 @@ window.ALBUMS = [
    "Coombs"
   ],
   "tracktext": "Prelude And Two Mazurkas Op 25 Prelude Mazurka I Mazurka II Barcarolle Sur Les Touches Noires  Two Impromptus Op 54 Impromptu I Impromptu II Idylle Op 103  Triumphal March Op 40  Song Of The Volga Boatmen Op 97  In Modo Religioso Op 38  Pas De Caractère Op 68  Piano Sonata No 2 In E Minor Op 75 Moderato Scherzo Finale",
-  "back": false,
-  "cover": false,
+  "back": true,
+  "cover": true,
   "ocr": "The complete solo piano music Volume 4, Coombs, Helios CDH55224",
   "raw": "The complete solo piano music Volume 4, Coombs, Helios CDH55224",
   "lines": [
@@ -156660,7 +160051,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1992,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -158328,7 +161719,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1996,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -160091,8 +163482,10 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "BIS",
+  "catalog": [
+   "BIS-SACD-1491"
+  ],
   "discs": null,
   "sound": "DDD",
   "priceCode": "",
@@ -160103,23 +163496,115 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Holberg Suite, Op. 40",
+      "tracks": [
+       [
+        1,
+        "I. Prelude"
+       ],
+       [
+        2,
+        "II. Sarabande"
+       ],
+       [
+        3,
+        "III. Gavotte"
+       ],
+       [
+        4,
+        "IV. Air"
+       ],
+       [
+        5,
+        "V. Rigaudon"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Two Elegiac Melodies, Op. 34",
+      "tracks": [
+       [
+        6,
+        "I. The Wounded Heart"
+       ],
+       [
+        7,
+        "II. Last Spring"
+       ]
+      ],
+      "range": "6–7"
+     },
+     {
+      "title": "Two Melodies, Op. 53",
+      "tracks": [
+       [
+        8,
+        "I. Norwegian"
+       ],
+       [
+        9,
+        "II. The First Meeting"
+       ]
+      ],
+      "range": "8–9"
+     },
+     {
+      "title": "Two Nordic Melodies, Op. 63",
+      "tracks": [
+       [
+        10,
+        "I. Popular Song"
+       ],
+       [
+        11,
+        "II. Cow Keepers' Tune And Country Dance"
+       ]
+      ],
+      "range": "10–11"
+     },
+     {
+      "title": "Two Lyric Pieces, Op. 68",
+      "tracks": [
+       [
+        12,
+        "I. Evening In The Mountains"
+       ],
+       [
+        13,
+        "II. At The Cradle"
+       ]
+      ],
+      "range": "12–13"
+     }
+    ]
+   }
+  ],
   "credits": [
    "DSD"
   ],
-  "tracktext": "",
-  "back": false,
-  "cover": false,
+  "tracktext": "Holberg Suite, Op. 40 I. Prelude II. Sarabande III. Gavotte IV. Air V. Rigaudon Two Elegiac Melodies, Op. 34 I. The Wounded Heart II. Last Spring Two Melodies, Op. 53 I. Norwegian II. The First Meeting Two Nordic Melodies, Op. 63 I. Popular Song II. Cow Keepers' Tune And Country Dance Two Lyric Pieces, Op. 68 I. Evening In The Mountains II. At The Cradle",
+  "back": true,
+  "cover": true,
   "ocr": "Holberg Suite, Two Elegiac Melodies, Two Melodies, Two Nordic Melodies, Two Lyric Pieces, Bergen Philharmonic Orchestra, Ruud, BIS-SACD-1491, DDD, DSD, 2005 {R, M, P}",
   "raw": "Holberg Suite, Two Elegiac Melodies, Two Melodies, Two Nordic Melodies, Two Lyric Pieces, Bergen Philharmonic Orchestra, Ruud, BIS-SACD-1491, DDD, DSD, 2005 {R, M, P}",
   "lines": [
    909
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/1249335"
+  ],
   "country": "",
   "desc": "Grieg: Holberg Suite, Two Elegiac Melodies, Two Melodies, Two Nordic Melodies, Two Lyric Pieces, Bergen Philharmonic Orchestra, Ruud, BIS-SACD-1491, DSD.",
   "rip": "none",
-  "shelfName": "GRIG · Grieg"
+  "shelfName": "GRIG · Grieg",
+  "match": "manual",
+  "barcode": "7318599914916"
  },
  {
   "id": "GRIG-015",
@@ -160864,7 +164349,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1997,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -161230,12 +164715,33 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Suite in F Major",
+      "tracks": [],
+      "range": "1–11"
+     },
+     {
+      "title": "Suite in F Major",
+      "tracks": [],
+      "range": "12–15"
+     },
+     {
+      "title": "Suite in D Major",
+      "tracks": [],
+      "range": "16–20"
+     }
+    ]
+   }
+  ],
   "credits": [
    "Philharmonia Baroque Orchestra",
    "McGegan"
   ],
-  "tracktext": "",
+  "tracktext": "Suite in F Major  Suite in F Major  Suite in D Major ",
   "back": true,
   "cover": true,
   "ocr": "Water Music, Philharmonia Baroque Orchestra, McGegan, Harmonia Mundi HCX 3957010",
@@ -161480,8 +164986,10 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Madacy",
+  "catalog": [
+   "HM-2-1681/HM-2-1682"
+  ],
   "discs": 2,
   "sound": "",
   "priceCode": "",
@@ -165555,7 +169063,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1998,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -167381,7 +170889,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1987,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -168378,7 +171886,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1991,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -170798,21 +174306,25 @@ window.ALBUMS = [
    "George Frideric Handel"
   ],
   "performers": [
-   "Georg Friedrich Händel"
+   "Simon Preston",
+   "Menuhin Festival Orchestra",
+   "Yehudi Menuhin"
   ],
   "instruments": [
    "Organ"
   ],
   "genre": "Concerto",
-  "label": "",
-  "catalog": [],
-  "discs": null,
+  "label": "EMI",
+  "catalog": [
+   "7243 5 72676 2 5"
+  ],
+  "discs": 2,
   "sound": "",
   "priceCode": "",
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1998,
   "yearInferred": false,
   "original": "No.10, Preston, Aveling, Tilney, Menuhin Festival Orchestra, Menuhin, EMI 7243 5 72676 2 5, ADD, 1996 {M, P}",
   "extra": [],
@@ -170821,84 +174333,64 @@ window.ALBUMS = [
     "disc": 0,
     "items": [
      {
-      "title": "Organ Concerto Op. 7/1 In B Flat Major",
-      "tracks": [
-       [
-        1,
-        "Andante"
-       ],
-       [
-        2,
-        "Andante"
-       ],
-       [
-        3,
-        "Largo E Piano"
-       ],
-       [
-        4,
-        "Allegro"
-       ],
-       [
-        5,
-        "Organo Ad Libitum"
-       ],
-       [
-        6,
-        "Allegro"
-       ]
-      ],
-      "range": "1–6"
+      "title": "Organ Concerto No 1 In G Minor, Op. 4 No. 1",
+      "tracks": [],
+      "range": ""
      },
      {
-      "title": "Organ Concerto Op. 7/2 In A Major",
-      "tracks": [
-       [
-        7,
-        "Overture"
-       ],
-       [
-        8,
-        "A Tempo Ordinario"
-       ],
-       [
-        9,
-        "Organ Ad Libitum"
-       ],
-       [
-        10,
-        "Allegro"
-       ]
-      ],
-      "range": "7–10"
+      "title": "Organ Concerto No 2 In B Flat, Op. 4 No. 2",
+      "tracks": [],
+      "range": ""
      },
      {
-      "title": "Organ Concerto Op. 7/3 In B Flat Minor",
-      "tracks": [
-       [
-        11,
-        "Allegro"
-       ],
-       [
-        12,
-        "Organ Ad Libitum"
-       ],
-       [
-        13,
-        "Spiritoso"
-       ],
-       [
-        14,
-        "Menuet"
-       ]
-      ],
-      "range": "11–14"
+      "title": "Organ Concerto No 3 In G Minor, Op. 4 No. 3",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Organ Concerto No 4 In F, Op. 4 No. 4",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Organ Concerto No 5 In F, Op. 4 No. 5",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Organ Concerto No 6 In B Flat, Op. 4 No. 6",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Organ Concerto No 7 In B Flat, Op. 7 No. 1",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Organ Concerto No 8 In A, Op. 7 No. 2",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Organ Concerto No 9 in B Flat, Op. 7 No. 3",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Organ Concerto No 10 In D Minor, Op. 7 No. 4",
+      "tracks": [],
+      "range": ""
      }
     ]
    }
   ],
-  "credits": [],
-  "tracktext": "Organ Concerto Op. 7/1 In B Flat Major Andante Andante Largo E Piano Allegro Organo Ad Libitum Allegro Organ Concerto Op. 7/2 In A Major Overture A Tempo Ordinario Organ Ad Libitum Allegro Organ Concerto Op. 7/3 In B Flat Minor Allegro Organ Ad Libitum Spiritoso Menuet",
+  "credits": [
+   "Simon Preston",
+   "Menuhin Festival Orchestra",
+   "Yehudi Menuhin"
+  ],
+  "tracktext": "Organ Concerto No 1 In G Minor, Op. 4 No. 1  Organ Concerto No 2 In B Flat, Op. 4 No. 2  Organ Concerto No 3 In G Minor, Op. 4 No. 3  Organ Concerto No 4 In F, Op. 4 No. 4  Organ Concerto No 5 In F, Op. 4 No. 5  Organ Concerto No 6 In B Flat, Op. 4 No. 6  Organ Concerto No 7 In B Flat, Op. 7 No. 1  Organ Concerto No 8 In A, Op. 7 No. 2  Organ Concerto No 9 in B Flat, Op. 7 No. 3  Organ Concerto No 10 In D Minor, Op. 7 No. 4 ",
   "back": true,
   "cover": true,
   "ocr": "Organ concertos - I: No.1 ~ No.10, Preston, Aveling, Tilney, Menuhin Festival Orchestra, Menuhin, EMI 7243 5 72676 2 5, ADD, 1996 {M, P}",
@@ -170907,14 +174399,21 @@ window.ALBUMS = [
    945
   ],
   "discogs": [
-   "https://www.discogs.com/release/15266622"
+   "https://www.discogs.com/release/7828288"
   ],
   "country": "",
-  "desc": "Handel: Organ concertos - I: No.1.",
+  "desc": "Handel: Organ concertos - I: No.1, Simon Preston, Menuhin Festival Orchestra, Yehudi Menuhin.",
   "rip": "none",
   "shelfName": "HNDL · Handel",
-  "match": "text",
-  "barcode": "5028421910840"
+  "match": "manual",
+  "barcode": "724357267625",
+  "series": {
+   "dir": "double_forte_series",
+   "name": "EMI Double Forte",
+   "id": "5 72676 2",
+   "file": "72676",
+   "back": true
+  }
  },
  {
   "id": "HNDL-032",
@@ -175251,7 +178750,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1993,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -177190,7 +180689,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1992,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -177855,7 +181354,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2000,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -178523,7 +182022,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1992,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -178645,7 +182144,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1987,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -184519,7 +188018,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2001,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -184662,7 +188161,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2001,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -186180,7 +189679,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1997,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -187684,7 +191183,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2006,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -188686,7 +192185,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1992,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -189020,7 +192519,7 @@ window.ALBUMS = [
    "Fritz Kreisler"
   ],
   "performers": [
-   "Fritz Kreisler"
+   "The Kreisler String Quartet"
   ],
   "instruments": [
    "String quartet"
@@ -189163,7 +192662,9 @@ window.ALBUMS = [
     ]
    }
   ],
-  "credits": [],
+  "credits": [
+   "The Kreisler String Quartet"
+  ],
   "tracktext": "Original Compositions Caprice Viennois, Op. 2 Tambourin Chinois, Op. 3 Schön Rosmarin La Gitana Liebesleid LIebesfreud Polichinelle (Serenade) Original Compositions, In The Style Of... Rondino On A Theme By Beethoven La Précieuse (in The Style Of Couperin) Chanson Louis XIII & Pavane (in The Style Of Couperin) Scherzo Alla Dittersdorf Arrangements Gavotte (Partita No.3, BWV 1006) The Londonderry Air Ballet No.2 (\"Rosamunde\", D.797) The Old Refrain Poupée Valsante Andante Cantabile (String Quartet No.1) Humoresque, Op.101 No.7 Sérénade Espagnole, Op.20 No.2 Larghetto (Violin Sonata No.1) Midnight Bells (\"Der Opernball\") Chanson Hindoue (\"Sadko\" Lotus Land, Op.47 No.1 Danza Española (\"La Vida Breve\")",
   "back": true,
   "cover": true,
@@ -189176,7 +192677,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/28816723"
   ],
   "country": "",
-  "desc": "Kreisler: Original compositions, Kreisler, Rupp, Rauchelsein, Kreisler String Quartet, EMI Classics.",
+  "desc": "Kreisler: Original compositions, Kreisler, Rupp, Rauchelsein, Kreisler String Quartet, EMI Classics, The Kreisler String Quartet.",
   "rip": "none",
   "shelfName": "KRSL · Kreisler",
   "match": "catno",
@@ -197629,7 +201130,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2004,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -198155,7 +201656,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1999,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -198304,7 +201805,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1991,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -199241,11 +202742,57 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Franz Liszt, Harmonies poétiques et religieuses",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Franz Liszt, Saint Francois d'Assise",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Franz Liszt, Saint Francois de Paule marchant sur les flots",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Franz Liszt, Consolations",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Franz Liszt, Valse de Faust",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Franz Liszt, Réminiscences de Boccanegra",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Franz Liszt, Miserere du Trouvère",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Franz Liszt, Paraphrase de concert sur Rigoletto",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Ciccolini"
   ],
-  "tracktext": "",
+  "tracktext": "Franz Liszt, Harmonies poétiques et religieuses  Franz Liszt, Saint Francois d'Assise  Franz Liszt, Saint Francois de Paule marchant sur les flots  Franz Liszt, Consolations  Franz Liszt, Valse de Faust  Franz Liszt, Réminiscences de Boccanegra  Franz Liszt, Miserere du Trouvère  Franz Liszt, Paraphrase de concert sur Rigoletto ",
   "back": false,
   "cover": true,
   "ocr": "Harmonies Poetiques et Religieuses, Ciccolini, EMI 7243 5 75323 2 7",
@@ -200712,7 +204259,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1998,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -201701,7 +205248,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1988,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -201811,7 +205358,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1991,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -202130,7 +205677,11 @@ window.ALBUMS = [
    "Franz Liszt",
    "Ludwig van Beethoven"
   ],
-  "performers": [],
+  "performers": [
+   "Sviatoslav Richter",
+   "London Symphony Orchestra",
+   "Kiril Kondrashin"
+  ],
   "instruments": [
    "Piano"
   ],
@@ -202246,7 +205797,11 @@ window.ALBUMS = [
     ]
    }
   ],
-  "credits": [],
+  "credits": [
+   "Sviatoslav Richter",
+   "London Symphony Orchestra",
+   "Kiril Kondrashin"
+  ],
   "tracktext": "Piano Concerto No. 1 In E Flat I Allegro Maestoso II Quasi Adagio III Allegretto Vivace IV Allegro Marziale Animato Piano Concerto No. 2 In A Major I Adagio Sostenuto Assai II Allegro Moderato - Allegro Agitato Assai III Allegro Deciso - Marziale In Poco Menlo Allegro IV Allegro Animato Piano Sonata No. 10 In G Major, Op. 14 No. 2 I Allegro II Andante III Scherzo: Allegro Assai Piano Sonata No. 19 In G Minor, Op. 49 No. 1 I Andante II Rondo: Allegro Piano Sonata No. 20 In G Major, Op. 49 No. 2 I Allegro Ma Non Troppo II Tempo Di Menuetto",
   "back": false,
   "cover": false,
@@ -202256,11 +205811,10 @@ window.ALBUMS = [
    1067
   ],
   "discogs": [
-   "https://www.discogs.com/release/10443988",
-   "https://www.discogs.com/release/13612301"
+   "https://www.discogs.com/release/23807825"
   ],
   "country": "",
-  "desc": "Liszt / Beethoven: The Piano Concertos, Beethoven: Piano Sonatas 10, 19 & 20.",
+  "desc": "Liszt / Beethoven: The Piano Concertos, Beethoven: Piano Sonatas 10, 19 & 20, Sviatoslav Richter, London Symphony Orchestra, Kiril Kondrashin.",
   "rip": "none",
   "series": {
    "dir": "philips_greatest_50",
@@ -202269,7 +205823,8 @@ window.ALBUMS = [
    "file": "464710-2",
    "back": true
   },
-  "shelfName": "LSZT · Liszt"
+  "shelfName": "LSZT · Liszt",
+  "match": "manual"
  },
  {
   "id": "LSZT-027",
@@ -202411,11 +205966,11 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Orchestral",
-  "label": "",
+  "label": "Deutsche Grammophon",
   "catalog": [
    "289 453 130-2"
   ],
-  "discs": null,
+  "discs": 2,
   "sound": "",
   "priceCode": "",
   "recorded": "",
@@ -202490,9 +206045,7 @@ window.ALBUMS = [
    1069
   ],
   "discogs": [
-   "https://www.discogs.com/release/12655490",
-   "https://www.discogs.com/release/24652772",
-   "https://www.discogs.com/release/24693032"
+   "https://www.discogs.com/release/24652772"
   ],
   "country": "",
   "desc": "Liszt: Orchestral Works, Berliner Philharmoniker, Karajan.",
@@ -202504,7 +206057,9 @@ window.ALBUMS = [
    "file": "453130",
    "back": true
   },
-  "shelfName": "LSZT · Liszt"
+  "shelfName": "LSZT · Liszt",
+  "match": "manual",
+  "barcode": "028945313023"
  },
  {
   "id": "LSZT-029",
@@ -202520,7 +206075,7 @@ window.ALBUMS = [
   ],
   "instruments": [],
   "genre": "Instrumental",
-  "label": "",
+  "label": "Deutsche Grammophon",
   "catalog": [
    "471 447-2"
   ],
@@ -202726,7 +206281,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1988,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -203140,7 +206695,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1988,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -203405,7 +206960,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2005,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -204928,9 +208483,11 @@ window.ALBUMS = [
    "Piano"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
-  "discs": null,
+  "label": "EMI Classics",
+  "catalog": [
+   "7243 5 74512 2 2"
+  ],
+  "discs": 5,
   "sound": "ADD/DDD",
   "priceCode": "",
   "recorded": "1957-1986",
@@ -204940,23 +208497,269 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Rhapsodies Hongroises",
+      "tracks": [
+       [
+        1,
+        "No. 1 En Mi Majeur"
+       ],
+       [
+        2,
+        "No. 2 En Ut Dièse Mineur"
+       ],
+       [
+        3,
+        "No. 3 En Si Bémol Majeur"
+       ],
+       [
+        4,
+        "No. 4 En Mi Bémol Majeur"
+       ],
+       [
+        5,
+        "No. 5 En Mi Mineur"
+       ],
+       [
+        6,
+        "No. 6 En Ré Bémol Majeur"
+       ],
+       [
+        7,
+        "No. 7 En Ré Mineur"
+       ],
+       [
+        8,
+        "No. 8 En Fa Dièse Mineur"
+       ],
+       [
+        9,
+        "No. 9 En Mi Bémol Majeur \"Carnaval De Pesth\""
+       ]
+      ],
+      "range": "1–9"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Rhapsodies Hongroises",
+      "tracks": [
+       [
+        1,
+        "No. 10 En Mi Majeur \"Preludio\""
+       ],
+       [
+        2,
+        "No. 11 En La Mineur"
+       ],
+       [
+        3,
+        "No. 12 En Ut Dièse Mineur"
+       ],
+       [
+        4,
+        "No. 13 En La Mineur"
+       ],
+       [
+        5,
+        "No. 14 En Fa Mineur"
+       ],
+       [
+        6,
+        "No. 15 En La Mineur \"Marche De Rakoczy\""
+       ]
+      ],
+      "range": "1–6"
+     },
+     {
+      "title": "Rhapsodie Espagnole",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Douze Études D'Exécution Transcendante",
+      "tracks": [
+       [
+        1,
+        "No. 1 En Ut Majeur \"Preludio\""
+       ],
+       [
+        2,
+        "No. 2 En La Mineur \"Fusées\""
+       ],
+       [
+        3,
+        "No. 3 En Fa Majeur \"Paysage\""
+       ],
+       [
+        4,
+        "No. 4 En Ré Mineur \"Mazeppa\""
+       ],
+       [
+        5,
+        "No. 5 En Si Bémol Majeur \"Feux Follets\""
+       ],
+       [
+        6,
+        "No. 6 En Sol Mineur \"Vision\""
+       ],
+       [
+        7,
+        "No. 7 En Mi Bémol Majeur \"Eroica\""
+       ],
+       [
+        8,
+        "No. 8 En Ut Mineur \"Wilde Jagd\""
+       ],
+       [
+        9,
+        "No. 9 En La Bémol Majeur \"Ricordanza\""
+       ],
+       [
+        10,
+        "No. 10 En Fa Mineur \"Appassionata\""
+       ],
+       [
+        11,
+        "No. 11 En Ré Bémol Majeur \"Harmonies Du Soir\""
+       ],
+       [
+        12,
+        "No. 12 En Si Bémol Mineur \"Chasse Neige\""
+       ]
+      ],
+      "range": "1–12"
+     }
+    ]
+   },
+   {
+    "disc": 4,
+    "items": [
+     {
+      "title": "Méphisto Valse",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Les Jeux D'Eau À La Villa D'Este",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Valse Oubliée No. 1",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Valse-Impromptu",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Rêve D'Amour, Nocturne No. 3",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Grand Galop Chromatique",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "La Campanella (Grande Étude De Paganini No. 3)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "La Chasse (Grande Étude De Paganini No. 5)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "La Ronde Des Lutins (Étude De Concert No. 1)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Dans Les Bois (Étude De Concert No. 2)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Funérailles (Harmonies Poétiques Et Religieuses No. 7)",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 5,
+    "items": [
+     {
+      "title": "Ballade No. 2 En Si Mineur",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Polonaise No. 1 En Ut Mineur",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Saint François D'Assise",
+      "tracks": [
+       [
+        3,
+        "La Prédication Aux Oiseaux, Légende No. 1"
+       ]
+      ],
+      "range": "3"
+     },
+     {
+      "title": "Saint François De Paule Marchant Sur Les Flots, Légende No. 2",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Sonate En Si Mineur",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Cziffra"
   ],
-  "tracktext": "",
+  "tracktext": "Rhapsodies Hongroises No. 1 En Mi Majeur No. 2 En Ut Dièse Mineur No. 3 En Si Bémol Majeur No. 4 En Mi Bémol Majeur No. 5 En Mi Mineur No. 6 En Ré Bémol Majeur No. 7 En Ré Mineur No. 8 En Fa Dièse Mineur No. 9 En Mi Bémol Majeur \"Carnaval De Pesth\" Rhapsodies Hongroises No. 10 En Mi Majeur \"Preludio\" No. 11 En La Mineur No. 12 En Ut Dièse Mineur No. 13 En La Mineur No. 14 En Fa Mineur No. 15 En La Mineur \"Marche De Rakoczy\" Rhapsodie Espagnole  Douze Études D'Exécution Transcendante No. 1 En Ut Majeur \"Preludio\" No. 2 En La Mineur \"Fusées\" No. 3 En Fa Majeur \"Paysage\" No. 4 En Ré Mineur \"Mazeppa\" No. 5 En Si Bémol Majeur \"Feux Follets\" No. 6 En Sol Mineur \"Vision\" No. 7 En Mi Bémol Majeur \"Eroica\" No. 8 En Ut Mineur \"Wilde Jagd\" No. 9 En La Bémol Majeur \"Ricordanza\" No. 10 En Fa Mineur \"Appassionata\" No. 11 En Ré Bémol Majeur \"Harmonies Du Soir\" No. 12 En Si Bémol Mineur \"Chasse Neige\" Méphisto Valse  Les Jeux D'Eau À La Villa D'Este  Valse Oubliée No. 1  Valse-Impromptu  Rêve D'Amour, Nocturne No. 3  Grand Galop Chromatique  La Campanella (Grande Étude De Paganini No. 3)  La Chasse (Grande Étude De Paganini No. 5)  La Ronde Des Lutins (Étude De Concert No. 1)  Dans Les Bois (Étude De Concert No. 2)  Funérailles (Harmonies Poétiques Et Religieuses No. 7)  Ballade No. 2 En Si Mineur  Polonaise No. 1 En Ut Mineur  Saint François D'Assise La Prédication Aux Oiseaux, Légende No. 1 Saint François De Paule Marchant Sur Les Flots, Légende No. 2  Sonate En Si Mineur ",
   "back": false,
-  "cover": false,
-  "ocr": "Ceuvres pour piano, Cziffra, ADD/DDD, 1957-1986 {R} 1998, 2001 {M} 2001 {P}",
-  "raw": "Ceuvres pour piano, Cziffra, ADD/DDD, 1957-1986 {R} 1998, 2001 {M} 2001 {P}",
+  "cover": true,
+  "ocr": "Ceuvres pour piano, Cziffra, EMI Classics 7243 5 74512 2 2, ADD/DDD, 1957-1986 {R} 1998, 2001 {M} 2001 {P}",
+  "raw": "Ceuvres pour piano, Cziffra, EMI Classics 7243 5 74512 2 2, ADD/DDD, 1957-1986 {R} 1998, 2001 {M} 2001 {P}",
   "lines": [
    1091
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/1229771"
+  ],
   "country": "",
   "desc": "Liszt: Ceuvres pour piano, Cziffra.",
   "rip": "none",
-  "shelfName": "LSZT · Liszt"
+  "shelfName": "LSZT · Liszt",
+  "match": "manual",
+  "barcode": "724357451222"
  },
  {
   "id": "LSZT-048",
@@ -205540,7 +209343,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1998,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -206397,7 +210200,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1989,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -208480,7 +212283,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1990,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -209483,7 +213286,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1996,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -209825,7 +213628,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1991,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -210175,7 +213978,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1986,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -210551,7 +214354,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1995,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -211872,7 +215675,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1996,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -216580,7 +220383,12 @@ window.ALBUMS = [
    "Gustav Mahler"
   ],
   "performers": [
-   "Gustav Mahler"
+   "Symphonie-Orchester Des Bayerischen Rundfunks",
+   "Boston Symphony Orchestra",
+   "Wiener Staatsopernchor",
+   "Rafael Kubelik",
+   "Seiji Ozawa",
+   "Zubin Mehta"
   ],
   "instruments": [],
   "genre": "Instrumental",
@@ -217456,7 +221264,14 @@ window.ALBUMS = [
     ]
    }
   ],
-  "credits": [],
+  "credits": [
+   "Symphonie-Orchester Des Bayerischen Rundfunks",
+   "Boston Symphony Orchestra",
+   "Wiener Staatsopernchor",
+   "Rafael Kubelik",
+   "Seiji Ozawa",
+   "Zubin Mehta"
+  ],
   "tracktext": "Symphony No. 1 \"Titan\" 1. Langsam. Schleppend. Wie Ein Naturlaut. Im Anfang Sehr Gemächlich 2. Kräftig Bewegt, Doch Nich Zu Schnell – Trio. Recht Gemächlich 3. Feierlich Und Gemessen, Ohne Zu Schleppen 4. Stürmish Bewegt Blumine. Andante Allegretto (Original 2nd Movt. For Symphony No. 1)  Symphony No. 2 \"Resurrection\" = »Auferstehungs-Symphonie« = « Resurrection » 1. Allegro Maestoso. Mit Durchaus Ernstem Und Feierlichem Ausdruck 2. Andante Moderado. Sehr Gemächlich 3. In Ruhig Fliebender Bewegung 4. »Urlicht«. Sehr Feierlich, Aber Schlicht »O Röschen Rot!« (Contralto Solo) 5. Im Tempo Des Scherzos. Wild Herausfahrend – Maestoso. Sehr Zurückhaltend – Sehr Langsam Und Gedehnt – »Aufersteh’n, Ja Aufersteh’n Wirst Du«. Langsam. Misterioso – »O Glaube, Mein Herz, O Glaube« (Soprano & Contralto Solo, Chorus) Symphony No. 3 Part I = Erster Abteilung = Première Partie | 1. Kräftig. Entschieden Symphony No. 3 Part II = Zweiter Abteilung = Troisième Partie | 2. Tempo Di Menuetto. Sehr Mäßig 3. Comodo. Scherzando. Ohne Hast 4. Sehr Langsam. Misterioso. Durchaus Ppp. »O Mensch! Gib Acht!« (Contralto Solo) 5. Lustig Im Tempo Und Keck Im Ausdruck. »Bimm Bamm/Es Sungen Drei Engel« (Chorus, Contralto Solo) 6. Langsam. Ruhevoll. Empfunden Symphony No. 4 1. Bedächtig. Nicht Eilen 2. In Gemächlicher Bewegung. Ohne Hast 3. Ruhevoll. Poco Adagio Sehr Behaglich. »Wir Genieben Die Himmlischen Freuden« Totenfeier = Funeral Rite = Service Funèbre. Maestoso - Höchste Kraft - Zurückhaltend - Meno Mosso - Sehr Mäbig Beginnend Tempo I - Feierlich Und Langsam - Immer Etwas Langsamer - Allegro  Symphony No. 5 Part I = Erster Tell = Première Partie | 1. In Gemessenem Schritt. Streng. Wie Ein Kondukt 2. Stürmisch Bewegt. Mit Größter Vehemenz Part II = Zweiter Tell = Deuxième Partie | 3. Scherzo. Kräftig, Nicht Zu Schnell Part III = Dritter Teil = Troisième Partie| 4. Adagietto. Sehr Langsam 5. Rondo-Finale. Allegro – Allegro Giocoso. Frisch Symphony No. 6 1. Allegro Energico, Ma Non Troppo. Heftig, Aber Markig 2. Andante Moderato 3. Scherzo. Wuchtig 4. Finale. Allegro Moderato – Allegro Energico Applause Symphony No. 7 1. Langsam (Adagio). Nicht Schleppen – Allegro Risoluto, Ma Non Troppo 2. Nachtmusik. Allegro Moderato 3. Scherzo. Schattenhaft – Trio Symphony No. 7 4. Nachtmusik. Andante Amoroso 5. Rondo-Finale. Tempo I (Allegro Ordinario) – Tempo II (Allegro Moderato Ma Energico) Symphony No. 8 “Symphony Of A Thousand\" = »Symphonie Der Tausend« = « Symphonie Des Mille » Part I = Erster Tell = Première Partie (Hymnus »Veni, Creator Spiritus«) | »Veni, Creator Spiritus« »Imple Superna Gratia« »Infirma Nostri Corporis« »Accende Lumen Sensibus« »Veni, Creator Spiritus« »Gloria Sit Patri Domino« Part II = Zweiter Tell = Deuxième Partie (Final Scene From Goethe’s Faust, Part II = Schlussszene Aus Goethes Faust II = Scène Finale Du Faust II De Goethe) | Poco Adagio – Chor Und Echo: »Waldung, Sie Schwankt Heran« Pater Ecstaticus: »Ewiger Wonnebrand« Pater Profundus: »Wie Felsenabgrund Mir Zu Füben« Chor Der Engel: »Gerettet Ist Das Edle Glied« Chor Seliger Knaben: »Hände Verschlinget Euch« Chor Der Jüngeren Engel: »Jene Rosen Aus Den Händen« Die Vollendeteren Engel: »Uns Bleibt Ein Erdenrest« Die Jüngeren Engel: »Ich Spür' Soeben, Nebelnd Um Felsenhöh'« Chor Seliger Knaben: »Freudig Empfangen Wir« Doctor Marianus: »Hier Ist Die Aussicht Frei« Doctor Marianus: »Höchste Herrscherin Der Welt« Chor I/II: »Dir, Der Unberührbaren« Chor Der Büßerinnen Und Una Poenitentium: »Du Schwebst Zu Höhen Der Ewigen Reiche« Magna Peccatrix: »Bei Der Liebe, Die Den Füben« Mulier Samaritana: »Bei Dem Bronn, Zu Dem Schon Weiland« Maria Aegyptiaca: »Bei Dem Hochgeweihten Orte« Una Poenitentium: »Neige, Du Ohnegleiche« Selige Knabe: »Er überwächst Uns Schon« Una Poenientium: »Vom Edlen Geisterchor Umgeben« Mater Gloriosa: »Komm! Hebe Dich Zu Höher'n Sphären« Doctor Marianus: »Blicket Auf Zum Retterblick« Chorus Mysticus: »Alles Vergängliche Ist Nur Ein Gleichnis« Symphony No. 9 1. Andante Comodo Etwas Frischer (Horns = Hörner = Cors) Mit Wut. Allegro Risoluto (Brass = Blechbläser = Cuivres) Bewegter Wie von Anfang Plötzlich Beudeutend Langsamer (Lento) Und Leise 2. Im Tempo Eines Gemächlichen Ländlers. Etwas Täppisch Und Sehr Derb Poco Più Mosso Subito (Tempo Ii) Tempo III A Tempo II Tempo I Tempo II Tempo I. Subito Symphony No. 9 3. Rondo Burleske. Allegro Assai. Sehr Trotzig L'istesso Tempo Sempre L'istesso Tempo L'istesso Tempo (Clarinets = Klarinetten = Clarinettes) Tempo I. Subito Più Stretto 4. Adagio. Sehr Langsam Und Noch Zurückhaltend Plötzlich Wieder (Wie Zu Anfang) Und Etwas Zögernd Molto Adagio Subito A Tempo (Moto Adagio) Stets Sehr Gehalten Fließender, Doch Durchaus Nicht Eilend Tempo I. Molto Adagio Adagissimo Symphony No. 10 1. Adagio 2. Scherzo I 3. Purgatorio 4. Scherzo II 5. Finale Das Lied Von Der Erde = The Song Of The Earth = Le Chant De La Terre 1. Das Trinklied Vom Jammer Der Erde (Allegro Pesante) 2. Der Einsame Im Herbst (Etwas Schleichend. Ermüdet) 3. Von Der Jugend (Behaglich Heiter) 4.Von Der Schönheit. (Comodo. Dolcissimo) 5. Der Trunkene Im Frühling (Allegro) 6.Der Abschied (Schwer) Lieder Nach Gedichten Aus Des Knaben Wunderhorn = Lieder To Poems From The Youth’s Magic Horn = Lieder Survpoémes Tirés Du Cor Merveilleux de L’enfant  Revelge Rheinlegendchen Trost Im Unglück Verlorne Müh' Der Schildwache Nachtlied Das Irdische Leben Lied Des Verfolgten Im Turm Wer Hat Dies Liedlein Erdacht? Des Antonius Vom Padua Fischpredigt Los Des Hohen Verstandes Wo Die Schönen Trompeten Blasen Der Tamboursg'sell Urlicht Leider Eines Fahrenden Gesellen = Songs Of A Wayfarer = Chants D’un Compagnon Errant (Liederzyklus Nach Texten von = Song Cycle On Texts By = Cycle de Lieder Sur Textes de Gustav Mahler) 1. Wenn Mein Schatz Hochzeit Macht (Schneller - Sanft Bewegt) 2. Ging Heut' Morgen Übers Feld (In Gemälicher Bewegung) 3. Ich Hab'ein Glügend Messer (Stürmisch, Wild) 4. Die Zwei Blauen Augen [Alla Marcia.] (Mit Geheiminsvoll Schwermütigen Ausdruck - Ohne Sentimentalität) Kindertotenlieder = Songs On The Death Of Children = Chants Pour Des Enfants Morts (Liederzyklus Nach Gedichten von = Song Cycle On Poems By = Cycle de Lieder Sur Des Poémes de Friedrich Rückert) 1. Nun Will Die Sonn' So Gell Aufgehn (Langsam Und Schermütig; Nicht Schleppend) 2. Nun Seh' Ich Wohl, Warum So Dunkle Flammen (Ruhig, Nicht Schleppend) 3. Wenn Dein Mütterlein (Schwer, Dumpf) 4. Oft Denk' Ich, Sie Sind Nur Ausgegangen (Ruhig Bewegt, Ohne Zu Eilen) 5. In Diesem Wetter, In Diesem Braus (Mit Ruhelos Schmerzvollem Ausdruck) 5 Lieder (Nach Gedichten = On Poems By = Sur Des Poémes De Friedrich Rückert) 1. Liebst Du Um Schönheit (Innig) 2. Blicke Mir Nicht In Die Lieder (Sehr Lebhaft) 3. Ich Atmet' Einen Linden Duft (Sehr Zart Und Innig) 4. Um Mittenacht (Ruhig, Gleichmäßig) 5. Ich Bin Der Welt Abhanden Gekommen (Äußerst Langsam Und Zurückhaltend) Das Klagende Lied = The Songs Of Lament = Le Chant Plaintiff (Liederzyklus Nach Texten Von = Song Cycle On Texts By = Cycle De Lieder Sur Des Textes De Gustav Mahler) Waldmärchen (Langsam Und Träumerisch) Der Spielmann (Mit Sehr Geheimnisvollem Ausdruck) Hochzeitsstück. (Mit Höllischer Wildheit’) Lieder Und Gesänge Aus Der Jugendzeit (Texts From Des Knaben Wunderhorn Unless Otherwise Stated) Frühlingsmorgen Erinnerung Hans Und Grete Serenade Aus ‘Don Juan’ Phantasie Aus ‘Don Juan’ Um Schlimme Kinder Artig Zu Machen Ich Ging Mit Lust Durch Einen Grünen Wald Aus! Aus! Starke Einbildungskraft Zu Straßburg Auf Der Schanz Ablösung Im Sommer Scheiden Und Meiden Nicht Wiedersehen Selbstgefühl Im Lenz Winterlied Maitanz Im Grünen Klavierquartettsatz (1876) Nicht Zu Schnell. Entschlossen Die Drei Pintos Entr’acte",
   "back": false,
   "cover": true,
@@ -217469,7 +221284,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/16022617"
   ],
   "country": "",
-  "desc": "Mahler: Complete Edition.",
+  "desc": "Mahler: Complete Edition, Symphonie-Orchester Des Bayerischen Rundfunks, Boston Symphony Orchestra, Wiener Staatsopernchor.",
   "rip": "none",
   "shelfName": "MHLR · Mahler",
   "match": "catno",
@@ -220120,7 +223935,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1994,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -220459,7 +224274,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1994,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -223052,7 +226867,7 @@ window.ALBUMS = [
   ],
   "tracktext": "Lieder Eines Fahrenden Gesellen (Songs Of A Wayfarer) I. Wenn Mein Schatz Hochzeit Macht II. Ging Heut'  Morgen Uber's Field III. Ich Hab' Ein Gluhend Messer IV. Die Zwei Blauen Augen Kindertotenlieder (Songs On The Death Of Children) I. Nun Will Die Sonn' So Hell Aufgeh'n II. Nun Seh' Ich Wohl, Warum So Dunkle Flammen III. Wenn Dein Mutterlein IV. Oft Denk' Ich, Sie Sind Nur Ausgegangen V. In Diesem Wetter Vier Lieder Nach Gedichte Von Ruckert (Four Songs To Poems By Ruckert) Blicke Mir Nicht In Die Lieder! Ich Atmet' Einen Linden Duft! Ich Bin Der Welt Abhanden Gekommen Um Mitternacht",
   "back": false,
-  "cover": false,
+  "cover": true,
   "ocr": "Songs of a Wayfarer, Lieder eines fahrenden Gesellen, “Ruckert-Lieder” Kindertotenlieder, Schmidt, Cincinnati Symphony Orchestra, Lopez-Cobos, Telarc CD-80269, DDD, 1991 {R, M, P}",
   "raw": "Songs of a Wayfarer, Lieder eines fahrenden Gesellen, “Ruckert-Lieder” Kindertotenlieder, Schmidt, Cincinnati Symphony Orchestra, Lopez-Cobos, Telarc CD-80269, DDD, 1991 {R, M, P}",
   "lines": [
@@ -223398,12 +227213,23 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No. 7 \"Song Of The Night\"",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Atlanta Symphony Orchestra",
    "Levi"
   ],
-  "tracktext": "",
+  "tracktext": "Symphony No. 7 \"Song Of The Night\" ",
   "back": true,
   "cover": true,
   "ocr": "Symphony No. 7 “Song of the night”, Atlanta Symphony Orchestra, Levi, Telarc 2CD-80514, DDD, 1999 {R, M, P}",
@@ -224726,7 +228552,18 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No. 2 In C Minor, \"Resurrection\"",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Kathleen Battle",
    "Maureen Forrester",
@@ -224734,7 +228571,7 @@ window.ALBUMS = [
    "Saint Louis Symphony Chorus",
    "Leonard Slatkin"
   ],
-  "tracktext": "",
+  "tracktext": "Symphony No. 2 In C Minor, \"Resurrection\" ",
   "back": false,
   "cover": true,
   "ocr": "Symphony No. 2 In C Minor, \"Resurrection\", Kathleen Battle, Maureen Forrester, Saint Louis Symphony Orchestra, Saint Louis Symphony Chorus, Leonard Slatkin, Telarc 2 SACD-60081 (2)",
@@ -226480,7 +230317,28 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Acte I - Acte II (debut)",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Acte II (fin) - Actes III et IV",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Denize",
    "Blanc",
@@ -226488,7 +230346,7 @@ window.ALBUMS = [
    "Lyric Orchestra of Radio France",
    "Lloyd-Jones"
   ],
-  "tracktext": "",
+  "tracktext": "Acte I - Acte II (debut)  Acte II (fin) - Actes III et IV ",
   "back": false,
   "cover": true,
   "ocr": "Herodiade, Denize, Blanc, de Channes, Lyric Orchestra of Radio France, Lloyd-Jones, Opera D’Oro OPD 1336",
@@ -226804,7 +230662,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1987,
   "yearInferred": false,
   "original": "",
   "extra": [
@@ -228128,7 +231986,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1985,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -228234,7 +232092,7 @@ window.ALBUMS = [
   "catalog": [
    "442 302-2"
   ],
-  "discs": null,
+  "discs": 2,
   "sound": "",
   "priceCode": "",
   "recorded": "",
@@ -228244,7 +232102,142 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Ruy Blas, Op.95 - Overture To Victor Hugo's Play",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Symphony No.4 In A, Op.90 \"Italian\"",
+      "tracks": [
+       [
+        2,
+        "1. Allegro Vivace"
+       ],
+       [
+        3,
+        "2. Andante Con Moto"
+       ],
+       [
+        4,
+        "3. Con Moto Moderato"
+       ],
+       [
+        5,
+        "4. Saltarello (Presto)"
+       ]
+      ],
+      "range": "2–5"
+     },
+     {
+      "title": "Rondo Capriccioso, Op.14",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "A Midsummer Night's Dream",
+      "tracks": [
+       [
+        7,
+        "Overture, Op.21"
+       ],
+       [
+        8,
+        "Scherzo, Op.61 No.1"
+       ],
+       [
+        9,
+        "Notturno, Op.61 No.7"
+       ],
+       [
+        10,
+        "Wedding March, Op.61 No.9 . Marche Nuptiale"
+       ]
+      ],
+      "range": "7–10"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Variations Sérieuses, Op.54",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Songs Without Words",
+      "tracks": [
+       [
+        2,
+        "Op.19 No.1 In E \"Sweet Remembrance\""
+       ],
+       [
+        3,
+        "Op.19 No.2 In A Minor"
+       ],
+       [
+        4,
+        "Op.30 No.4 In B Minor"
+       ],
+       [
+        5,
+        "Op.30 No.6 In F Sharp Minor \"Venetian Gondola Song\""
+       ],
+       [
+        6,
+        "Op.62 No.1 In G \"May Breezes\""
+       ],
+       [
+        7,
+        "Op.62 No.6 In A \"Spring Song\""
+       ],
+       [
+        8,
+        "Op.67 No.4 In C \"The Bee's Wedding\""
+       ],
+       [
+        9,
+        "Op.67 No.5 In B Minor \"The Shepherd's Complaint\""
+       ],
+       [
+        10,
+        "Op.67 No.6 In E \"Cradle Song\""
+       ]
+      ],
+      "range": "2–10"
+     },
+     {
+      "title": "The Hebrides (Fingal's Cave) Overture",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Violin Concerto In E Minor, Op.64",
+      "tracks": [
+       [
+        12,
+        "1. Allegro Molto Appassionato"
+       ],
+       [
+        13,
+        "2. Andante"
+       ],
+       [
+        14,
+        "3. Allegretto Non Troppo - Allegro Molto Vivace"
+       ]
+      ],
+      "range": "12–14"
+     }
+    ]
+   }
+  ],
   "credits": [
    "A Midsummer Night’s Dream",
    "Accardo",
@@ -228257,7 +232250,7 @@ window.ALBUMS = [
    "London Philharmonic Orchestra",
    "Dutoit"
   ],
-  "tracktext": "",
+  "tracktext": "Ruy Blas, Op.95 - Overture To Victor Hugo's Play  Symphony No.4 In A, Op.90 \"Italian\" 1. Allegro Vivace 2. Andante Con Moto 3. Con Moto Moderato 4. Saltarello (Presto) Rondo Capriccioso, Op.14  A Midsummer Night's Dream Overture, Op.21 Scherzo, Op.61 No.1 Notturno, Op.61 No.7 Wedding March, Op.61 No.9 . Marche Nuptiale Variations Sérieuses, Op.54  Songs Without Words Op.19 No.1 In E \"Sweet Remembrance\" Op.19 No.2 In A Minor Op.30 No.4 In B Minor Op.30 No.6 In F Sharp Minor \"Venetian Gondola Song\" Op.62 No.1 In G \"May Breezes\" Op.62 No.6 In A \"Spring Song\" Op.67 No.4 In C \"The Bee's Wedding\" Op.67 No.5 In B Minor \"The Shepherd's Complaint\" Op.67 No.6 In E \"Cradle Song\" The Hebrides (Fingal's Cave) Overture  Violin Concerto In E Minor, Op.64 1. Allegro Molto Appassionato 2. Andante 3. Allegretto Non Troppo - Allegro Molto Vivace",
   "back": false,
   "cover": false,
   "ocr": "The Best of Mendelssohn, including Italian Symphony, Violin Concerto, A Midsummer Night’s Dream, Accardo, Haas, Boston Symphony Orchestra, BBC Symphony Orchestra, Davis, New Philharmonia Orchestra, Sawallisch, London Philharmonic Orchestra, Dutoit, Philips 442 302-2",
@@ -228265,7 +232258,9 @@ window.ALBUMS = [
   "lines": [
    1228
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/14202004"
+  ],
   "country": "",
   "desc": "Mendelssohn: The Best of Mendelssohn, including Italian Symphony, Violin Concerto, A Midsummer Night’s Dream, Accardo, Haas.",
   "rip": "none",
@@ -228276,7 +232271,9 @@ window.ALBUMS = [
    "file": "442302-2",
    "back": false
   },
-  "shelfName": "MDLS · Mendelssohn"
+  "shelfName": "MDLS · Mendelssohn",
+  "match": "manual",
+  "barcode": "028944230222"
  },
  {
   "id": "MDLS-007b",
@@ -230035,7 +234032,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2004,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -231023,7 +235020,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1990,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -238609,7 +242606,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2000,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -241265,12 +245262,38 @@ window.ALBUMS = [
   "extra": [
    "reissued as Hyperion Dyad CDD22005"
   ],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "String Quartet In C Major K515",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "String Quartet In D Major K593",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "String Quartet In G Minor K516",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "String Quartet In E Flat Major K614",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "The Salomon Quartet",
    "Whistler"
   ],
-  "tracktext": "",
+  "tracktext": "String Quartet In C Major K515  String Quartet In D Major K593  String Quartet In G Minor K516  String Quartet In E Flat Major K614 ",
   "back": true,
   "cover": true,
   "ocr": "String Quintets, K515 516 593 614, The Salomon Quartet, Whistler, Hyperion CDA66431, CDA66432, reissued as Hyperion Dyad CDD22005",
@@ -242154,7 +246177,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1989,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -242233,7 +246256,7 @@ window.ALBUMS = [
   ],
   "tracktext": "Symphony No. 31 In D Major, K.297 (300a) \"Paris\" I. Allegro Vivace II. Andante III. Andante (Alternate) III. Allegro Symphony No. 33 In B-flat Major, K.319 I. Allegro Assai II. Andante Moderato III. Menuet, Trio IV. Finale. Allegro Assai Symphony No. 34 In C Major, K.338 I. Allegro Vivace II. Andante Di Molto III. Allegro Vivace",
   "back": false,
-  "cover": false,
+  "cover": true,
   "ocr": "Symphony No. 31, 33, 34, Prague Chamber Orchestra, Mackerras, Telarc CD-80190",
   "raw": "Symphony No. 31, 33, 34, Prague Chamber Orchestra, Mackerras, Telarc CD-80190",
   "lines": [
@@ -242398,7 +246421,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1987,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -242498,7 +246521,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1986,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -246186,7 +250209,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1994,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -249598,7 +253621,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1984,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -250906,7 +254929,7 @@ window.ALBUMS = [
   "catalog": [
    "442 269-2"
   ],
-  "discs": null,
+  "discs": 2,
   "sound": "",
   "priceCode": "",
   "recorded": "",
@@ -250916,13 +254939,143 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Piano Concerto No. 19 In F, KV 459",
+      "tracks": [
+       [
+        1,
+        "I. Allegro Vivace"
+       ],
+       [
+        2,
+        "II. Allegretto"
+       ],
+       [
+        3,
+        "III. Allegro Assai"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Piano Concerto No. 20 In D Minor, KV 466",
+      "tracks": [
+       [
+        4,
+        "I. Allegro"
+       ],
+       [
+        5,
+        "II. Romance"
+       ],
+       [
+        6,
+        "III. Allegro Assai"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Rondo In D, KV 382",
+      "tracks": [
+       [
+        7,
+        "I. Allegretto Grazioso"
+       ],
+       [
+        8,
+        "II. Adagio"
+       ],
+       [
+        9,
+        "III. Allegro"
+       ]
+      ],
+      "range": "7–9"
+     },
+     {
+      "title": "Piano Concerto No. 23 In A, KV 488",
+      "tracks": [
+       [
+        10,
+        "I. Allegro"
+       ]
+      ],
+      "range": "10"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Piano Concerto No. 23 In A, KV 488",
+      "tracks": [
+       [
+        1,
+        "II. Adagio"
+       ],
+       [
+        2,
+        "III. Allegro Assai"
+       ]
+      ],
+      "range": "1–2"
+     },
+     {
+      "title": "Piano Concerto No. 21 In C, KV 467",
+      "tracks": [
+       [
+        3,
+        "I. Allegro"
+       ],
+       [
+        4,
+        "II. Andante"
+       ],
+       [
+        5,
+        "III. Allegro Vivace Assai"
+       ]
+      ],
+      "range": "3–5"
+     },
+     {
+      "title": "Piano Concerto No. 24 In C Minor, KV 491",
+      "tracks": [
+       [
+        6,
+        "I. Allegro"
+       ],
+       [
+        7,
+        "II. Larghetto"
+       ],
+       [
+        8,
+        "III. Allegretto"
+       ]
+      ],
+      "range": "6–8"
+     },
+     {
+      "title": "Rondo In A, KV 386",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Brendel",
    "Academy of St Martin in the Fields",
    "Marriner"
   ],
-  "tracktext": "",
+  "tracktext": "Piano Concerto No. 19 In F, KV 459 I. Allegro Vivace II. Allegretto III. Allegro Assai Piano Concerto No. 20 In D Minor, KV 466 I. Allegro II. Romance III. Allegro Assai Rondo In D, KV 382 I. Allegretto Grazioso II. Adagio III. Allegro Piano Concerto No. 23 In A, KV 488 I. Allegro Piano Concerto No. 23 In A, KV 488 II. Adagio III. Allegro Assai Piano Concerto No. 21 In C, KV 467 I. Allegro II. Andante III. Allegro Vivace Assai Piano Concerto No. 24 In C Minor, KV 491 I. Allegro II. Larghetto III. Allegretto Rondo In A, KV 386 ",
   "back": false,
   "cover": false,
   "ocr": "The Great Piano Concertos, Nos. 19, 20, 21, 23, 24, 2 Concert Rondos, Brendel, Academy of St Martin in the Fields, Marriner, Philips 442 269-2",
@@ -250930,7 +255083,9 @@ window.ALBUMS = [
   "lines": [
    1318
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/23495273"
+  ],
   "country": "",
   "desc": "Mozart: The Great Piano Concertos, Nos. 19, 20, 21, 23, 24, 2 Concert Rondos, Brendel, Academy of St Martin in the Fields, Marriner.",
   "rip": "none",
@@ -250941,7 +255096,9 @@ window.ALBUMS = [
    "file": "442269-2",
    "back": false
   },
-  "shelfName": "MZRT · Mozart"
+  "shelfName": "MZRT · Mozart",
+  "match": "manual",
+  "barcode": "028944226928"
  },
  {
   "id": "MZRT-060",
@@ -252314,7 +256471,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1985,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -252712,7 +256869,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1997,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -255367,7 +259524,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1994,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -257856,30 +262013,86 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1997,
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Einführung",
+      "tracks": [
+       [
+        1,
+        "Eine Musikalische Gattung So Ganz Nebenbei"
+       ]
+      ],
+      "range": "1"
+     },
+     {
+      "title": "Konzert Für Klavier Und Orchester Nr. 21 C-Dur KV 467",
+      "tracks": [
+       [
+        2,
+        "I. Allegro Maestoso"
+       ],
+       [
+        3,
+        "II. Andante"
+       ],
+       [
+        4,
+        "III. Allegro Vivace Assai"
+       ]
+      ],
+      "range": "2–4"
+     },
+     {
+      "title": "Konzert Für Klavier Und Orchester Nr. 27 B-Dur KV 595",
+      "tracks": [
+       [
+        5,
+        "I. Allegro"
+       ],
+       [
+        6,
+        "II. Larghetto"
+       ],
+       [
+        7,
+        "III. Allegro"
+       ]
+      ],
+      "range": "5–7"
+     }
+    ]
+   }
+  ],
   "credits": [
    "Symphonieorchester des Bayerischen Rundfunks",
    "Ziman",
    "Sinfonieorchester des Norddeutschen Rundfunks",
    "Wand"
   ],
-  "tracktext": "",
+  "tracktext": "Einführung Eine Musikalische Gattung So Ganz Nebenbei Konzert Für Klavier Und Orchester Nr. 21 C-Dur KV 467 I. Allegro Maestoso II. Andante III. Allegro Vivace Assai Konzert Für Klavier Und Orchester Nr. 27 B-Dur KV 595 I. Allegro II. Larghetto III. Allegro",
   "back": false,
-  "cover": false,
+  "cover": true,
   "ocr": "Great Music - Small Talk, Piano Concerto No.21 in C major, Piano Concerto No.27 in B major, Zacharias, Symphonieorchester des Bayerischen Rundfunks, Ziman, Sinfonieorchester des Norddeutschen Rundfunks, Wand, EMI Classics 7243 4 78368 2 4",
   "raw": "Great Music - Small Talk, Piano Concerto No.21 in C major, Piano Concerto No.27 in B major, Zacharias, Symphonieorchester des Bayerischen Rundfunks, Ziman, Sinfonieorchester des Norddeutschen Rundfunks, Wand, EMI Classics 7243 4 78368 2 4",
   "lines": [
    1354
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/23452007"
+  ],
   "country": "",
   "desc": "Mozart: Great Music - Small Talk, Piano Concerto No.21 in C major, Piano Concerto No.27 in B major, Zacharias, Symphonieorchester des Bayerischen Rundfunks, Ziman, Sinfonieorchester des Norddeutschen Rundfunks.",
   "rip": "none",
-  "shelfName": "MZRT · Mozart"
+  "shelfName": "MZRT · Mozart",
+  "match": "manual",
+  "barcode": "724347836824"
  },
  {
   "id": "MZRT-092",
@@ -258060,8 +262273,8 @@ window.ALBUMS = [
    "Zinman"
   ],
   "tracktext": "Klavierkonzert Nr. 20 D-Moll KV 466 Allegro Romanze Allegro Assai Klavierkonzert Nr. 21 C-Dur KV 467 Allegro Maestoso Andante Allegro Vivace Assai",
-  "back": false,
-  "cover": false,
+  "back": true,
+  "cover": true,
   "ocr": "Klavierkonzerte Nr. 20 & 21, Zacharias, Sinfonie-Orchester des Bayerischen Rundfunks, Zinman, EMI Classics 7243 5 74676 2 9",
   "raw": "Klavierkonzerte Nr. 20 & 21, Zacharias, Sinfonie-Orchester des Bayerischen Rundfunks, Zinman, EMI Classics 7243 5 74676 2 9",
   "lines": [
@@ -258089,8 +262302,10 @@ window.ALBUMS = [
   "performers": [],
   "instruments": [],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "289 477 5756"
+  ],
   "discs": null,
   "sound": "",
   "priceCode": "",
@@ -260306,11 +264521,113 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2005,
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Zaide, K. 344 (336b)",
+      "tracks": [
+       [
+        1,
+        "No. 3 Aria: \"Ruhe Sanft, Mein Holdes Leben\""
+       ]
+      ],
+      "range": "1"
+     },
+     {
+      "title": "Idomeneo, Re Di Creta, K366",
+      "tracks": [
+       [
+        2,
+        "Recitative And No. 1 Aria: \"Quando Avran Fine Omai - Padre, Germani, Addio!\""
+       ],
+       [
+        3,
+        "Recitative \"Qual Mi Conturba I Sensi\""
+       ],
+       [
+        4,
+        "No. 12b Aria: \"Fuor Del Mar\""
+       ],
+       [
+        5,
+        "No. 29 Recitative And Aria: \"Oh Smania! Oh Furie! - D'Oreste, D'Aiace\""
+       ],
+       [
+        6,
+        "No,. 30 Recitative: \"Popoli, A Voi L'ultima Legge\""
+       ],
+       [
+        7,
+        "No. 30a Aria: \"Torna La Pace Al Core\""
+       ]
+      ],
+      "range": "2–7"
+     },
+     {
+      "title": "Die Entführung Aus Dem Serail, K 384",
+      "tracks": [
+       [
+        8,
+        "No. 4 Recitative And Aria: \"Konstanze, Dich Wiederzusehen - O Wie Ängstlich, O Wie Feurig\""
+       ],
+       [
+        9,
+        "No. 8 Aria: \"Durch Zärtlichkeit Und Schmeicheln\""
+       ],
+       [
+        10,
+        "No. 11 Aria: \"Martern Aller Arten\""
+       ],
+       [
+        11,
+        "No. 14 Duet: \"Vivat Bacchus! Bacchus Lebe!\""
+       ],
+       [
+        12,
+        "No. 19 Aria: \"Ha! Wie Will Ich Triumphieren\""
+       ]
+      ],
+      "range": "8–12"
+     },
+     {
+      "title": "Die Zauberflöte, K620",
+      "tracks": [
+       [
+        13,
+        "No. 2 Aria: \"Der Vogelfänger Bin Ich Ja\""
+       ],
+       [
+        14,
+        "No. 3 Aria: \"Dies Bildnis Ist Bezaubernd Schön\""
+       ],
+       [
+        15,
+        "No. 4 Recitative And Aria: \"O Zittre Nicht, Mein Lieber Sohn! - Zum Leiden Bin Ich Auserkoren\""
+       ],
+       [
+        16,
+        "No. 10 Aria: \"O Isis Und Osiris\""
+       ],
+       [
+        17,
+        "No. 14 Aria: \"Der Hölle Rache ...\""
+       ],
+       [
+        18,
+        "No. 21 Finale (Excerpt): \"Pa-Pa-Papagena\""
+       ]
+      ],
+      "range": "13–18"
+     }
+    ]
+   }
+  ],
   "credits": [
    "Chung",
    "Davis",
@@ -260320,19 +264637,23 @@ window.ALBUMS = [
    "Pritchard",
    "Solti"
   ],
-  "tracktext": "",
-  "back": false,
-  "cover": false,
+  "tracktext": "Zaide, K. 344 (336b) No. 3 Aria: \"Ruhe Sanft, Mein Holdes Leben\" Idomeneo, Re Di Creta, K366 Recitative And No. 1 Aria: \"Quando Avran Fine Omai - Padre, Germani, Addio!\" Recitative \"Qual Mi Conturba I Sensi\" No. 12b Aria: \"Fuor Del Mar\" No. 29 Recitative And Aria: \"Oh Smania! Oh Furie! - D'Oreste, D'Aiace\" No,. 30 Recitative: \"Popoli, A Voi L'ultima Legge\" No. 30a Aria: \"Torna La Pace Al Core\" Die Entführung Aus Dem Serail, K 384 No. 4 Recitative And Aria: \"Konstanze, Dich Wiederzusehen - O Wie Ängstlich, O Wie Feurig\" No. 8 Aria: \"Durch Zärtlichkeit Und Schmeicheln\" No. 11 Aria: \"Martern Aller Arten\" No. 14 Duet: \"Vivat Bacchus! Bacchus Lebe!\" No. 19 Aria: \"Ha! Wie Will Ich Triumphieren\" Die Zauberflöte, K620 No. 2 Aria: \"Der Vogelfänger Bin Ich Ja\" No. 3 Aria: \"Dies Bildnis Ist Bezaubernd Schön\" No. 4 Recitative And Aria: \"O Zittre Nicht, Mein Lieber Sohn! - Zum Leiden Bin Ich Auserkoren\" No. 10 Aria: \"O Isis Und Osiris\" No. 14 Aria: \"Der Hölle Rache ...\" No. 21 Finale (Excerpt): \"Pa-Pa-Papagena\"",
+  "back": true,
+  "cover": true,
   "ocr": "Great Opera Moments I, including Zaide, Idomeneo, re di Creta, Die Entfuhrung aus dem Serail, Die Zauberflote, Bartoli, Domingo, Gruberova, Netrebko, Pavarotti, te Kanawa, Terfel, Wunderlich, etc. Bohm, Chung, Davis, Jochum, Levine, Noseda, Pritchard, Solti, Decca 00289 475 7056 (DMO)",
   "raw": "Great Opera Moments I, including Zaide, Idomeneo, re di Creta, Die Entfuhrung aus dem Serail, Die Zauberflote, Bartoli, Domingo, Gruberova, Netrebko, Pavarotti, te Kanawa, Terfel, Wunderlich, etc. Bohm, Chung, Davis, Jochum, Levine, Noseda, Pritchard, Solti, Decca 00289 475 7056 (DMO)",
   "lines": [
    1376
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/5619841"
+  ],
   "country": "",
   "desc": "Mozart: Great Opera Moments I, including Zaide, Idomeneo, re di Creta, Die Entfuhrung aus dem Serail, Die Zauberflote, Bartoli, Domingo, Gruberova, Netrebko, Pavarotti, te Kanawa, Terfel, Wunderlich, etc. Bohm, Chung, Davis, Jochum.",
   "rip": "none",
-  "shelfName": "MZRT · Mozart"
+  "shelfName": "MZRT · Mozart",
+  "match": "manual",
+  "barcode": "028947570561"
  },
  {
   "id": "MZRT-094s",
@@ -264002,11 +268323,11 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Concerto",
-  "label": "Serendades",
+  "label": "Deutsche Grammophon",
   "catalog": [
-   "K 375 & K 388: Orpheus; Divertimento K 334"
+   "00289 479 0059"
   ],
-  "discs": null,
+  "discs": 55,
   "sound": "",
   "priceCode": "",
   "recorded": "",
@@ -264036,21 +268357,456 @@ window.ALBUMS = [
    "Frantz; “Coronation” Mass: Pinnock; C minor Mass: Bernstein; Requiem: Abbado; Concert Arias: Janowitz: Idomeneo: Gardiner; Die Entfuhrung aus dem Serail: Bohm; Le nozze di Figaro: Harnoncourt; Don Giovanni: Abbado; Cosi fan tutte: Levine; Die Zauberflote: Bohm; A Little Light Music: Orpheus; Deutsche Grammophon 00289 479 0059 GB 55",
    "ADD|DDD"
   ],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Symphonies 25, 26 & 29 - Pinnock",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Symphonies 28, 31, 33 & 34 - Levine",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Symphonies 32, 35 & 36 - Karajan",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 4,
+    "items": [
+     {
+      "title": "Symphonies 38 & 39 - Pinnock",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 5,
+    "items": [
+     {
+      "title": "Symphonies 40 & 41 - Minkowski",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 6,
+    "items": [
+     {
+      "title": "Piano Concertos 6, 17 & 21 - Anda",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 7,
+    "items": [
+     {
+      "title": "Piano Concerto 27 / Concerto For 2 Pianos - Gilels",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 8,
+    "items": [
+     {
+      "title": "Piano Concertos 19 & 23 - Pollini",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 9,
+    "items": [
+     {
+      "title": "Piano Concertos 20 & 24 - Bilson",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 10,
+    "items": [
+     {
+      "title": "Piano Concertos 14 & 26 - Pires",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 11,
+    "items": [
+     {
+      "title": "Violin Concertos 3-5 - Perlman",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 12,
+    "items": [
+     {
+      "title": "Sinfonia Concertante - Perlman ・ Zukerman",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 13,
+    "items": [
+     {
+      "title": "Clarinet & Horn Concertos - Neidich ・ Jolley",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 14,
+    "items": [
+     {
+      "title": "Wind Concertos - Purvis ・ Morelli ・ Wolfgang",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 15,
+    "items": [
+     {
+      "title": "Flute & Harp Concertos - Palma ・ Allen",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 16,
+    "items": [
+     {
+      "title": "Serenade K 361 \"Gran Partita\"",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 17,
+    "items": [
+     {
+      "title": "Serenades K 375 & K 388 - Orpheus",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 18,
+    "items": [
+     {
+      "title": "Divertimento K 334 / Serenade K 239 - Karajan",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 19,
+    "items": [
+     {
+      "title": "\"Haffner\" Serenade - Böhm",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 20,
+    "items": [
+     {
+      "title": "\"Posthorn\" Serenade / Eine Kleine Nachtmusik - Levine",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 21,
+    "items": [
+     {
+      "title": "\"Haydn\" Quartets - Hagen",
+      "tracks": [],
+      "range": "23"
+     }
+    ]
+   },
+   {
+    "disc": 24,
+    "items": [
+     {
+      "title": "String Quintet K 515 / Divertimento K 563",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 25,
+    "items": [
+     {
+      "title": "String Quintets K 516 & K 593",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 26,
+    "items": [
+     {
+      "title": "Quartets & Quintets With Winds - Amadeus",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 27,
+    "items": [
+     {
+      "title": "Piano & Wind Chamber Music - Levine ・ Wien-Berlin",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 28,
+    "items": [
+     {
+      "title": "Piano Quartets - Fauré Quartett",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 29,
+    "items": [
+     {
+      "title": "Violin Sonatas K 301, 304, 378, 379 - Dumay ・ Pires",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 30,
+    "items": [
+     {
+      "title": "Violin Sonatas K 454, 481, 526 - Perlman ・ Barenboim",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 31,
+    "items": [
+     {
+      "title": "Piano Sonatas K 310, 332, 545 - Pires",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 32,
+    "items": [
+     {
+      "title": "Piano Sonatas K 281, 330, 333 - Horowitz",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 33,
+    "items": [
+     {
+      "title": "Piano Sonatas K 331, 457 - Gulda",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 34,
+    "items": [
+     {
+      "title": "Piano Duets - Eschenbach ・ Frantz",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 35,
+    "items": [
+     {
+      "title": "\"Coronation\" Mass - Pinnock",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 36,
+    "items": [
+     {
+      "title": "C Minor Mass - Bernstein",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 37,
+    "items": [
+     {
+      "title": "Requiem - Abbado",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 38,
+    "items": [
+     {
+      "title": "Concert Arias - Janowitz",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 39,
+    "items": [
+     {
+      "title": "Idomeneo - Gardiner",
+      "tracks": [],
+      "range": "41"
+     }
+    ]
+   },
+   {
+    "disc": 42,
+    "items": [
+     {
+      "title": "Die Entführung Aus Dem Serail - Böhm",
+      "tracks": [],
+      "range": "43"
+     }
+    ]
+   },
+   {
+    "disc": 44,
+    "items": [
+     {
+      "title": "Le Nozze Di Figaro - Harnoncourt",
+      "tracks": [],
+      "range": "46"
+     }
+    ]
+   },
+   {
+    "disc": 47,
+    "items": [
+     {
+      "title": "Don Giovanni - Abbado",
+      "tracks": [],
+      "range": "49"
+     }
+    ]
+   },
+   {
+    "disc": 50,
+    "items": [
+     {
+      "title": "Così Fan Tutte - Levine",
+      "tracks": [],
+      "range": "52"
+     }
+    ]
+   },
+   {
+    "disc": 53,
+    "items": [
+     {
+      "title": "Die Zauberflöte - Böhm",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 55,
+    "items": [
+     {
+      "title": "A Little Light Music - Orpheus",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [],
-  "tracktext": "",
+  "tracktext": "Symphonies 25, 26 & 29 - Pinnock  Symphonies 28, 31, 33 & 34 - Levine  Symphonies 32, 35 & 36 - Karajan  Symphonies 38 & 39 - Pinnock  Symphonies 40 & 41 - Minkowski  Piano Concertos 6, 17 & 21 - Anda  Piano Concerto 27 / Concerto For 2 Pianos - Gilels  Piano Concertos 19 & 23 - Pollini  Piano Concertos 20 & 24 - Bilson  Piano Concertos 14 & 26 - Pires  Violin Concertos 3-5 - Perlman  Sinfonia Concertante - Perlman ・ Zukerman  Clarinet & Horn Concertos - Neidich ・ Jolley  Wind Concertos - Purvis ・ Morelli ・ Wolfgang  Flute & Harp Concertos - Palma ・ Allen  Serenade K 361 \"Gran Partita\"  Serenades K 375 & K 388 - Orpheus  Divertimento K 334 / Serenade K 239 - Karajan  \"Haffner\" Serenade - Böhm  \"Posthorn\" Serenade / Eine Kleine Nachtmusik - Levine  \"Haydn\" Quartets - Hagen  String Quintet K 515 / Divertimento K 563  String Quintets K 516 & K 593  Quartets & Quintets With Winds - Amadeus  Piano & Wind Chamber Music - Levine ・ Wien-Berlin  Piano Quartets - Fauré Quartett  Violin Sonatas K 301, 304, 378, 379 - Dumay ・ Pires  Violin Sonatas K 454, 481, 526 - Perlman ・ Barenboim  Piano Sonatas K 310, 332, 545 - Pires  Piano Sonatas K 281, 330, 333 - Horowitz  Piano Sonatas K 331, 457 - Gulda  Piano Duets - Eschenbach ・ Frantz  \"Coronation\" Mass - Pinnock  C Minor Mass - Bernstein  Requiem - Abbado  Concert Arias - Janowitz  Idomeneo - Gardiner  Die Entführung Aus Dem Serail - Böhm  Le Nozze Di Figaro - Harnoncourt  Don Giovanni - Abbado  Così Fan Tutte - Levine  Die Zauberflöte - Böhm  A Little Light Music - Orpheus ",
   "back": false,
-  "cover": false,
+  "cover": true,
   "ocr": "Mozart 111 Masterworks, Symphnoies 25, 26 & 29: Pinnock; Symphony 28, 31, 33 & 34: Levine; Symphonies 32, 35 & 36: Karajan; Symphonies 38 & 39: Pinnock; Symphonies 40 & 41: Minkovski; Piano Concertos 6, 17 & 21: Anda, Piano Concerto 27, Concerto for 2 Pianos: Gilels; Piano Concertos 19 & 23: Pollini; Piano Concertos 20 & 24: Bilson; Piano Concertos 14 & 26: Pieres; Violin Concertos 3-5: perlman; Sinfonia concertante: Perlman, Zukerman; Clarinet & Horn Concrtos: Neidich, Jolley; Wind Concertos: Purvis, Morelli, Wolfgang; Flute & Harp Concertos: Palma, Allen; Serenade K 361 “Gran Partita”, Serendades K 375 & K 388: Orpheus; Divertimento K 334, Serenade K 239: Karajan; “Haffner” Sernade: Bohm; “Posthorn” Sereade, Eine Kleine Nachtmusik: Levine; “Haydn” Quartets: Hagen; String Quintet K 515, Divertimento K 563: Amadeus, String Quintets K 516 & K 593: Amadeus, Quartets & Quintets with Winds: Amadeus; Piano & Wind Chamber Music: Levine, Wien, Berlin; Piano Quartets: Faure Quartett; Violin Sonatas K 301, 304, 378 379: Dumay, Pires; Violin Sonatas K 454, 481, 526: Perlman, Barenboim; Piano Sonatas k 310, 332, 525: Pires; Piano Sonatas K 281 330, 33: Korowitz; Piano Sonatas K 331, 457: Gulda; Piano Duets: Eschenbach, Frantz; “Coronation” Mass: Pinnock; C minor Mass: Bernstein; Requiem: Abbado; Concert Arias: Janowitz: Idomeneo: Gardiner; Die Entfuhrung aus dem Serail: Bohm; Le nozze di Figaro: Harnoncourt; Don Giovanni: Abbado; Cosi fan tutte: Levine; Die Zauberflote: Bohm; A Little Light Music: Orpheus; Deutsche Grammophon 00289 479 0059 GB 55, ADD|DDD, 2012 {P}",
   "raw": "Mozart 111 Masterworks, Symphnoies 25, 26 & 29: Pinnock; Symphony 28, 31, 33 & 34: Levine; Symphonies 32, 35 & 36: Karajan; Symphonies 38 & 39: Pinnock; Symphonies 40 & 41: Minkovski; Piano Concertos 6, 17 & 21: Anda, Piano Concerto 27, Concerto for 2 Pianos: Gilels; Piano Concertos 19 & 23: Pollini; Piano Concertos 20 & 24: Bilson; Piano Concertos 14 & 26: Pieres; Violin Concertos 3-5: perlman; Sinfonia concertante: Perlman, Zukerman; Clarinet & Horn Concrtos: Neidich, Jolley; Wind Concertos: Purvis, Morelli, Wolfgang; Flute & Harp Concertos: Palma, Allen; Serenade K 361 “Gran Partita”, Serendades K 375 & K 388: Orpheus; Divertimento K 334, Serenade K 239: Karajan; “Haffner” Sernade: Bohm; “Posthorn” Sereade, Eine Kleine Nachtmusik: Levine; “Haydn” Quartets: Hagen; String Quintet K 515, Divertimento K 563: Amadeus, String Quintets K 516 & K 593: Amadeus, Quartets & Quintets with Winds: Amadeus; Piano & Wind Chamber Music: Levine, Wien, Berlin; Piano Quartets: Faure Quartett; Violin Sonatas K 301, 304, 378 379: Dumay, Pires; Violin Sonatas K 454, 481, 526: Perlman, Barenboim; Piano Sonatas k 310, 332, 525: Pires; Piano Sonatas K 281 330, 33: Korowitz; Piano Sonatas K 331, 457: Gulda; Piano Duets: Eschenbach, Frantz; “Coronation” Mass: Pinnock; C minor Mass: Bernstein; Requiem: Abbado; Concert Arias: Janowitz: Idomeneo: Gardiner; Die Entfuhrung aus dem Serail: Bohm; Le nozze di Figaro: Harnoncourt; Don Giovanni: Abbado; Cosi fan tutte: Levine; Die Zauberflote: Bohm; A Little Light Music: Orpheus; Deutsche Grammophon 00289 479 0059 GB 55, ADD|DDD, 2012 {P}",
   "lines": [
    1398
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/4396978"
+  ],
   "country": "",
   "desc": "Mozart: Mozart 111 Masterworks, Symphnoies 25, 26 & 29: Pinnock; Symphony 28, 31, 33 & 34: Levine; Symphonies 32, 35 & 36: Karajan; Symphonies 38 & 39: Pinnock; Symphonies 40 & 41: Minkovski; Piano Concertos 6, 17 & 21: Anda, Piano Concerto 27, Concerto for 2 Pianos: Gilels; Piano Concertos 19 & 23: Pollini; Piano Concertos 20 & 24: Bilson; Piano Concertos 14 & 26: Pieres; Violin Concertos 3-5: perlman; Sinfonia concertante: Perlman, Zukerman; Clarinet & Horn Concrtos: Neidich, Jolley; Wind Concertos: Purvis, Morelli, Wolfgang; Flute & Harp Concertos: Palma, Allen; Serenade K 361 “Gran Partita”.",
   "rip": "none",
-  "shelfName": "MZRT · Mozart"
+  "shelfName": "MZRT · Mozart",
+  "match": "manual",
+  "barcode": "028947900597"
  },
  {
   "id": "MZRT-114",
@@ -268224,7 +272980,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1997,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -268828,7 +273584,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1997,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -270471,8 +275227,8 @@ window.ALBUMS = [
    "Pletnev"
   ],
   "tracktext": "Pictures At An Exhibition Promenade Gnomus Promenade Il Vecchio Castello Promenade Tuileries Bydlo Promenade Ballet Of The Unhatched Chicks Samuel Goldberg And Schmuyle The Market-Place At Limoges Catacombae Con Mortuis In Lingua Mortua The Hut On Hen's Legs The Great Gate Of Kiev The Sleeping Beauty Introduction Danse des pages La vision Andante La féé d'argent Le chat Gavotte Le canarie Le chaperon Adagio Finale 6 Piano Pieces Op.21 I Prélude II Fugue À 4 Voix III Impromptu IV Marche Funèbre V Mazurque VI Scherzo The Seasons Op. 37b Janvier: Au Coin Du Feu Février: Carnaval Mars: Chant De L'Alouette Avril : Perce-neige Mai: Les nuits blanches Juin: Barcarolle Juillet: Chant de Moissonneurs Août: La Moisson Septembre: La chasse Octobre: Chant d'automne Novembre: Troika Décembre: Noël",
-  "back": false,
-  "cover": false,
+  "back": true,
+  "cover": true,
   "ocr": "Pictures at an exhibition, Tchaikovsky: The Sleeping Beauty, The Seasons, 6 Piano Pieces, Pletnev, Virgin Classics 7243 4 82055 2 0",
   "raw": "Pictures at an exhibition, Tchaikovsky: The Sleeping Beauty, The Seasons, 6 Piano Pieces, Pletnev, Virgin Classics 7243 4 82055 2 0",
   "lines": [
@@ -271473,7 +276229,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1986,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -271717,7 +276473,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1985,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -272192,11 +276948,62 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Theme And Variations",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Piano Concerto In A Minor, Op. 17 Mvt 1",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Piano Concerto In A Minor, Op. 17 Mvt 2",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Piano Concerto In A Minor, Op. 17 Mvt 3",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fantaisie Polonaise In G Minor, Op. 19",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Piano Concerto No. 1 In B Flat Minor, Op. 32 Mvt 1",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Piano Concerto No. 1 In B Flat Minor, Op. 32 Mvt 2",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Piano Concerto No. 1 In B Flat Minor, Op. 32 Mvt 3",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Polish Dance In E Flat Minor, Op. 3, No.1",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Leinsdorf"
   ],
-  "tracktext": "",
+  "tracktext": "Theme And Variations  Piano Concerto In A Minor, Op. 17 Mvt 1  Piano Concerto In A Minor, Op. 17 Mvt 2  Piano Concerto In A Minor, Op. 17 Mvt 3  Fantaisie Polonaise In G Minor, Op. 19  Piano Concerto No. 1 In B Flat Minor, Op. 32 Mvt 1  Piano Concerto No. 1 In B Flat Minor, Op. 32 Mvt 2  Piano Concerto No. 1 In B Flat Minor, Op. 32 Mvt 3  Polish Dance In E Flat Minor, Op. 3, No.1 ",
   "back": false,
   "cover": true,
   "ocr": "Theme and Variations, Piano Concerto in A, Fataisie Polonaise in G minor, Scharwenka: Piano Concerto No. 1 in B flat minor, Polish Dance, Wild, London Symphony Orchestra, Fiedler, Boston Symphony, Leinsdorf",
@@ -272239,7 +277046,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1991,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -272529,7 +277336,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1984,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -274021,7 +278828,58 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Rapsodie nègre - Le Bestiaire ou Cortège d'Orphée - Cocardes Quatre poèmes de Max Jacob - Cinq poèmes de Pierre de Ronsard Chansons gaillardes - Airs chantés - Epitaphe - Trois poèmes de Louise Lalanne - Quatre poèmes de Guillaume Apollinaire Cinq poèmes de Max Jacob",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Huit chansons polonaises - Cinq poèmes de Paul Éluard sa guitare - Tel jour telle nuit - Trois poèmes de Louise de Vilmorin Deux poèmes de Guillaume Apollinaire - Miroirs brûlants - Le Portrait La Grenouillère - Priez pour la paix - Ce doux petit visage - Bleuet Fiancailles pourpre",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Banalités - Métamorphoses - Deux poèmes de Louis Aragon Deux mélodies de Guillaume Apollinaire - Deux poèmes de Guillaume Apollinaire - Paul et Virginie - ...mais mourir - Hymne Trois chansons de Federico Garcia-Lorca - Le Disparu Main dominée par le cœur - Calligrammés",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 4,
+    "items": [
+     {
+      "title": "Mazurka - La Fraîcheur et le feu - Parisialexi - Rosemonde Le Travail du peintre - Deux mélodies - De'rnier poème - Une chanson de porcelaine - La Courte Paille - Toréador - Farcy Colloque - Les Chemins de l'amour - Vocee - Pierrot Nos souvenirs qui chantent - Vive Nadia",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 5,
+    "items": [
+     {
+      "title": "Chansons villageoises - Quatre chansons pour enfants Petites voix - Sept chansons - Chanson à boire Huit chansons françaises",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Ameling",
    "Berton",
@@ -274061,7 +278919,7 @@ window.ALBUMS = [
    "The Sixteen",
    "Christopher"
   ],
-  "tracktext": "",
+  "tracktext": "Rapsodie nègre - Le Bestiaire ou Cortège d'Orphée - Cocardes Quatre poèmes de Max Jacob - Cinq poèmes de Pierre de Ronsard Chansons gaillardes - Airs chantés - Epitaphe - Trois poèmes de Louise Lalanne - Quatre poèmes de Guillaume Apollinaire Cinq poèmes de Max Jacob  Huit chansons polonaises - Cinq poèmes de Paul Éluard sa guitare - Tel jour telle nuit - Trois poèmes de Louise de Vilmorin Deux poèmes de Guillaume Apollinaire - Miroirs brûlants - Le Portrait La Grenouillère - Priez pour la paix - Ce doux petit visage - Bleuet Fiancailles pourpre  Banalités - Métamorphoses - Deux poèmes de Louis Aragon Deux mélodies de Guillaume Apollinaire - Deux poèmes de Guillaume Apollinaire - Paul et Virginie - ...mais mourir - Hymne Trois chansons de Federico Garcia-Lorca - Le Disparu Main dominée par le cœur - Calligrammés  Mazurka - La Fraîcheur et le feu - Parisialexi - Rosemonde Le Travail du peintre - Deux mélodies - De'rnier poème - Une chanson de porcelaine - La Courte Paille - Toréador - Farcy Colloque - Les Chemins de l'amour - Vocee - Pierrot Nos souvenirs qui chantent - Vive Nadia  Chansons villageoises - Quatre chansons pour enfants Petites voix - Sept chansons - Chanson à boire Huit chansons françaises ",
   "back": true,
   "cover": true,
   "ocr": "Melodies & Chansons, Ameling, Berton, Devellereau, Mesple, Norman, Streich, Bacquier, Benoit, Bemac, Gedda, Fouchecourt, Le Roux, Parker, Rivenq, Senechal, Souzay, Van Dam, Baldwin, Collard, Fevrier, Gage, Parsons, Poulenc, Strosser, Tacchino, Ensemble de Solistes de I’Orchestre de la Garde Republicaine, Boulanger, Orchestre Philharmonique de Monte-Carlo, Nelson, Solistes de I’Orchestre de la Societe des Concerts du Conservatorie, Pretre, Maitrise de la Radiodiffusion Francaise, Besson, Choeur de Chambre de Stockholm, Ericson, The Sixteen, Christopher, EMI 7243 5 66849 2 8",
@@ -275313,19 +280171,390 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Concerto",
-  "label": "",
-  "catalog": [],
-  "discs": null,
+  "label": "RCA Red Seal",
+  "catalog": [
+   "88697809452"
+  ],
+  "discs": 6,
   "sound": "",
   "priceCode": "",
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2011,
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Symphony No. 2 In D Minor Op. 40",
+      "tracks": [
+       [
+        1,
+        "I Allegro Ben Articolato"
+       ],
+       [
+        2,
+        "II Thema Und Variationen | Thema. Andante"
+       ],
+       [
+        3,
+        "Variation 1. L'istesso Tempo"
+       ],
+       [
+        4,
+        "Variation 2. Allegro Non Troppo"
+       ],
+       [
+        5,
+        "Variation 3. Allegro"
+       ],
+       [
+        6,
+        "Variation 4. Larghetto"
+       ],
+       [
+        7,
+        "Theme And Variations: Variation 5. Allegro Con Brio"
+       ],
+       [
+        8,
+        "Theme And Variations: Variation 6. Allegro Moderato"
+       ]
+      ],
+      "range": "1–8"
+     },
+     {
+      "title": "Symphony No. 6 In E-flat Minor Op. 111",
+      "tracks": [
+       [
+        9,
+        "I Allegro Moderato"
+       ],
+       [
+        10,
+        "II Largo"
+       ],
+       [
+        11,
+        "III Vivace"
+       ]
+      ],
+      "range": "9–11"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Symphony No. 3 In C Minor Op. 44",
+      "tracks": [
+       [
+        1,
+        "I Moderato"
+       ],
+       [
+        2,
+        "II Andante"
+       ],
+       [
+        3,
+        "III Allegro agitato"
+       ],
+       [
+        4,
+        "IV Andante Mosso – Allegro Agitato"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No. 5 In B-flat Major Op. 100",
+      "tracks": [
+       [
+        5,
+        "I Andante"
+       ],
+       [
+        6,
+        "II Allegro marcato"
+       ],
+       [
+        7,
+        "III Adagio"
+       ],
+       [
+        8,
+        "IV Allegro Giocoso"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Piano Concerto No. 1 In D-flat Major Op. 10",
+      "tracks": [
+       [
+        1,
+        "I Allegro Brioso"
+       ],
+       [
+        2,
+        "II Andante Assai"
+       ],
+       [
+        3,
+        "III Allegro Scherzando"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Piano Concerto No. 2 In G Minor Op. 16",
+      "tracks": [
+       [
+        4,
+        "I Andantino – Allegretto – Andantino"
+       ],
+       [
+        5,
+        "II Scherzo. Vivace"
+       ],
+       [
+        6,
+        "III Intermezzo. Allegro Moderato"
+       ],
+       [
+        7,
+        "IV Finale. Allegro Tempestoso"
+       ]
+      ],
+      "range": "4–7"
+     },
+     {
+      "title": "Piano Concerto No. 3 In C Major Op. 26",
+      "tracks": [
+       [
+        8,
+        "I Andante – Allegro"
+       ],
+       [
+        9,
+        "II Tema Con Variazioni"
+       ],
+       [
+        10,
+        "III Allegro Ma Non Troppo"
+       ]
+      ],
+      "range": "8–10"
+     }
+    ]
+   },
+   {
+    "disc": 4,
+    "items": [
+     {
+      "title": "Piano Concerto No. 4 In B-flat Major Op. 53",
+      "tracks": [
+       [
+        1,
+        "I Vivace"
+       ],
+       [
+        2,
+        "II Andante"
+       ],
+       [
+        3,
+        "III Moderato"
+       ],
+       [
+        4,
+        "IV Vivace"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Piano Concerto No. 5 In G Major Op. 55",
+      "tracks": [
+       [
+        5,
+        "I Allegro Con Brio"
+       ],
+       [
+        6,
+        "II Moderato Ben Accentuato"
+       ],
+       [
+        7,
+        "III Toccata. Allegro Con Fuoco"
+       ],
+       [
+        8,
+        "IV Larghetto"
+       ],
+       [
+        9,
+        "V Vivo"
+       ]
+      ],
+      "range": "5–9"
+     }
+    ]
+   },
+   {
+    "disc": 5,
+    "items": [
+     {
+      "title": "Violin Concerto No. 1 In D Major Op. 19",
+      "tracks": [
+       [
+        1,
+        "I Andantino"
+       ],
+       [
+        2,
+        "II Scherzo. Vivacissimo"
+       ],
+       [
+        3,
+        "III Moderato"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Violin Concerto No. 2 In G Minor Op. 63",
+      "tracks": [
+       [
+        4,
+        "I Allegro Moderato"
+       ],
+       [
+        5,
+        "II Andante Assai"
+       ],
+       [
+        6,
+        "III Allegro Ben Marcato"
+       ]
+      ],
+      "range": "4–6"
+     }
+    ]
+   },
+   {
+    "disc": 6,
+    "items": [
+     {
+      "title": "Romeo And Juliet (Excerpts)",
+      "tracks": [
+       [
+        1,
+        "Introduction"
+       ],
+       [
+        2,
+        "No. 10 Juliet The Young Girl"
+       ],
+       [
+        3,
+        "No. 12 Masks (Romeo, Mercutio, And Benvolio)"
+       ],
+       [
+        4,
+        "No. 13 Dance Of The Knights"
+       ],
+       [
+        5,
+        "No. 18 Departure Of The Guests (Gavotte)"
+       ],
+       [
+        6,
+        "No. 20 Romeo's Variation"
+       ],
+       [
+        7,
+        "No. 21 Love Dance"
+       ],
+       [
+        8,
+        "No. 24 Dance Of The Five Couples"
+       ],
+       [
+        9,
+        "No. 30 The People Continue To Make Merry"
+       ],
+       [
+        10,
+        "No. 35 Romeo Resolves To Avenge Mercutio's Death"
+       ],
+       [
+        11,
+        "No. 36 Finale"
+       ],
+       [
+        12,
+        "No. 39 The Last Farewell"
+       ],
+       [
+        13,
+        "No. 48 Morning Serenade"
+       ],
+       [
+        14,
+        "No. 49: Dance Of The Girls With Lilies"
+       ],
+       [
+        15,
+        "Introduction"
+       ],
+       [
+        16,
+        "No. 51: Juliet's funeral"
+       ]
+      ],
+      "range": "1–16"
+     },
+     {
+      "title": "Lieutenant Kijé - Symphonic Suite Op. 60",
+      "tracks": [
+       [
+        17,
+        "I The Birth Of Kijé"
+       ],
+       [
+        18,
+        "II Romance"
+       ],
+       [
+        19,
+        "III The Wedding Of Kijé"
+       ],
+       [
+        20,
+        "IV Troika"
+       ],
+       [
+        21,
+        "V The Burial Of Kijé"
+       ]
+      ],
+      "range": "17–21"
+     }
+    ]
+   }
+  ],
   "credits": [
    "Romeo and Juliet",
    "Lieutenant Kije",
@@ -275335,19 +280564,23 @@ window.ALBUMS = [
    "Boston Symphony Orchestra",
    "Leinsdorf"
   ],
-  "tracktext": "",
+  "tracktext": "Symphony No. 2 In D Minor Op. 40 I Allegro Ben Articolato II Thema Und Variationen | Thema. Andante Variation 1. L'istesso Tempo Variation 2. Allegro Non Troppo Variation 3. Allegro Variation 4. Larghetto Theme And Variations: Variation 5. Allegro Con Brio Theme And Variations: Variation 6. Allegro Moderato Symphony No. 6 In E-flat Minor Op. 111 I Allegro Moderato II Largo III Vivace Symphony No. 3 In C Minor Op. 44 I Moderato II Andante III Allegro agitato IV Andante Mosso – Allegro Agitato Symphony No. 5 In B-flat Major Op. 100 I Andante II Allegro marcato III Adagio IV Allegro Giocoso Piano Concerto No. 1 In D-flat Major Op. 10 I Allegro Brioso II Andante Assai III Allegro Scherzando Piano Concerto No. 2 In G Minor Op. 16 I Andantino – Allegretto – Andantino II Scherzo. Vivace III Intermezzo. Allegro Moderato IV Finale. Allegro Tempestoso Piano Concerto No. 3 In C Major Op. 26 I Andante – Allegro II Tema Con Variazioni III Allegro Ma Non Troppo Piano Concerto No. 4 In B-flat Major Op. 53 I Vivace II Andante III Moderato IV Vivace Piano Concerto No. 5 In G Major Op. 55 I Allegro Con Brio II Moderato Ben Accentuato III Toccata. Allegro Con Fuoco IV Larghetto V Vivo Violin Concerto No. 1 In D Major Op. 19 I Andantino II Scherzo. Vivacissimo III Moderato Violin Concerto No. 2 In G Minor Op. 63 I Allegro Moderato II Andante Assai III Allegro Ben Marcato Romeo And Juliet (Excerpts) Introduction No. 10 Juliet The Young Girl No. 12 Masks (Romeo, Mercutio, And Benvolio) No. 13 Dance Of The Knights No. 18 Departure Of The Guests (Gavotte) No. 20 Romeo's Variation No. 21 Love Dance No. 24 Dance Of The Five Couples No. 30 The People Continue To Make Merry No. 35 Romeo Resolves To Avenge Mercutio's Death No. 36 Finale No. 39 The Last Farewell No. 48 Morning Serenade No. 49: Dance Of The Girls With Lilies Introduction No. 51: Juliet's funeral Lieutenant Kijé - Symphonic Suite Op. 60 I The Birth Of Kijé II Romance III The Wedding Of Kijé IV Troika V The Burial Of Kijé",
   "back": false,
-  "cover": false,
-  "ocr": "Erich Leinsdorf conducts Prokofiev, Symphonies, Piano Concertos, Violin Concertos, Romeo and Juliet, Lieutenant Kije, Browning, Friedman, Perlman, Boston Symphony Orchestra, Leinsdorf,",
-  "raw": "Erich Leinsdorf conducts Prokofiev, Symphonies, Piano Concertos, Violin Concertos, Romeo and Juliet, Lieutenant Kije, Browning, Friedman, Perlman, Boston Symphony Orchestra, Leinsdorf,",
+  "cover": true,
+  "ocr": "Erich Leinsdorf conducts Prokofiev, Symphonies, Piano Concertos, Violin Concertos, Romeo and Juliet, Lieutenant Kije, Browning, Friedman, Perlman, Boston Symphony Orchestra, Leinsdorf, RCA Red Seal 88697809452",
+  "raw": "Erich Leinsdorf conducts Prokofiev, Symphonies, Piano Concertos, Violin Concertos, Romeo and Juliet, Lieutenant Kije, Browning, Friedman, Perlman, Boston Symphony Orchestra, Leinsdorf, RCA Red Seal 88697809452",
   "lines": [
    1460
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/16353471"
+  ],
   "country": "",
   "desc": "Prokofiev: Erich Leinsdorf conducts Prokofiev, Symphonies, Piano Concertos, Violin Concertos, Romeo and Juliet, Lieutenant Kije, Browning.",
   "rip": "none",
-  "shelfName": "PKFV · Prokofiev"
+  "shelfName": "PKFV · Prokofiev",
+  "match": "manual",
+  "barcode": "886978094520"
  },
  {
   "id": "PKFV-011",
@@ -276443,7 +281676,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1987,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -277961,7 +283194,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1991,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -284634,7 +289867,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1985,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -287025,7 +292258,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1984,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -288612,17 +293845,58 @@ window.ALBUMS = [
   "catalog": [
    "69005-2-RG"
   ],
-  "discs": null,
+  "discs": 4,
   "sound": "",
   "priceCode": "",
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1989,
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Act I",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Act II",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Act III",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 4,
+    "items": [
+     {
+      "title": "Act IV",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Altmeyer",
    "Norman",
@@ -288633,19 +293907,23 @@ window.ALBUMS = [
    "Staatskapelle Dresden",
    "Janowski"
   ],
-  "tracktext": "",
-  "back": false,
-  "cover": false,
+  "tracktext": "Act I  Act II  Act III  Act IV ",
+  "back": true,
+  "cover": true,
   "ocr": "Die Walkure, Altmeyer, Norman, Moll, Minton, ADam, Jerusalem, Staatskapelle Dresden, Janowski, Eurodisc BMG Classics 69005-2-RG",
   "raw": "Die Walkure, Altmeyer, Norman, Moll, Minton, ADam, Jerusalem, Staatskapelle Dresden, Janowski, Eurodisc BMG Classics 69005-2-RG",
   "lines": [
    1527
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/10454652"
+  ],
   "country": "",
   "desc": "Rachmaninoff: Die Walkure, Altmeyer, Norman, Moll.",
   "rip": "none",
-  "shelfName": "RMNN · Rachmaninoff"
+  "shelfName": "RMNN · Rachmaninoff",
+  "match": "manual",
+  "barcode": "0035626900526"
  },
  {
   "id": "RMNN-033",
@@ -288681,7 +293959,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1996,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -288982,7 +294260,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1998,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -290262,7 +295540,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2004,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -293035,7 +298313,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1984,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -295881,7 +301159,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1993,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -299187,7 +304465,38 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "ACT: I No. 1-4",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "ACT: I No. 5 / ACT: II No. 6-8",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "ACT: II No. 9-11",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Anderson",
    "Zimmermann",
@@ -299198,7 +304507,7 @@ window.ALBUMS = [
    "Philharmonia Orchestra",
    "Scimone"
   ],
-  "tracktext": "",
+  "tracktext": "ACT: I No. 1-4  ACT: I No. 5 / ACT: II No. 6-8  ACT: II No. 9-11 ",
   "back": true,
   "cover": true,
   "ocr": "Maometto Secondo, Anderson, Zimmermann, Palacio, Ramey, Dale, Ambrosian Opera Chorus, Philharmonia Orchestra, Scimone, Philips 475 509-2",
@@ -301083,7 +306392,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2006,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -301939,7 +307248,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1999,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -306536,7 +311845,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1991,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -310317,7 +315626,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1993,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -312857,7 +318166,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1993,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -317203,7 +322512,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1997,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -317426,7 +322735,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1986,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -318134,7 +323443,7 @@ window.ALBUMS = [
   "catalog": [
    "438 700-2"
   ],
-  "discs": null,
+  "discs": 2,
   "sound": "",
   "priceCode": "",
   "recorded": "",
@@ -318144,12 +323453,119 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "String Trio In B Flat, D. 581",
+      "tracks": [
+       [
+        1,
+        "1. Allegro Moderato"
+       ],
+       [
+        2,
+        "2. Andante"
+       ],
+       [
+        3,
+        "3. Menuetto (Allegretto)"
+       ],
+       [
+        4,
+        "4. Rondo (Allegretto)"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "String Trio In B Flat, D. 471",
+      "tracks": [
+       [
+        5,
+        "Allegro"
+       ]
+      ],
+      "range": "5"
+     },
+     {
+      "title": "Piano Trio In B Flat, D. 898",
+      "tracks": [
+       [
+        6,
+        "1. Allegro Moderato"
+       ],
+       [
+        7,
+        "2. Andante Un Poco Mosso"
+       ],
+       [
+        8,
+        "3. Scherzo (Allegro)"
+       ],
+       [
+        9,
+        "4. Rondo (Allegro Vivace)"
+       ]
+      ],
+      "range": "6–9"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Piano Trio In E Flat, D. 929",
+      "tracks": [
+       [
+        1,
+        "1. Allegro"
+       ],
+       [
+        2,
+        "2. Andante Con Moto"
+       ],
+       [
+        3,
+        "3. Scherzo (Allegro Moderato)"
+       ],
+       [
+        4,
+        "4. Allegro Moderato"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Piano Trio In One Movement In B Flat, D. 28 \"Sonata\"",
+      "tracks": [
+       [
+        5,
+        "Allegro"
+       ]
+      ],
+      "range": "5"
+     },
+     {
+      "title": "Adagio In E Flat, D. 897 \"Notturno\"",
+      "tracks": [
+       [
+        6,
+        "Adagio"
+       ]
+      ],
+      "range": "6"
+     }
+    ]
+   }
+  ],
   "credits": [
    "Beaux Arts Trio",
    "Grumiaux Trio"
   ],
-  "tracktext": "",
+  "tracktext": "String Trio In B Flat, D. 581 1. Allegro Moderato 2. Andante 3. Menuetto (Allegretto) 4. Rondo (Allegretto) String Trio In B Flat, D. 471 Allegro Piano Trio In B Flat, D. 898 1. Allegro Moderato 2. Andante Un Poco Mosso 3. Scherzo (Allegro) 4. Rondo (Allegro Vivace) Piano Trio In E Flat, D. 929 1. Allegro 2. Andante Con Moto 3. Scherzo (Allegro Moderato) 4. Allegro Moderato Piano Trio In One Movement In B Flat, D. 28 \"Sonata\" Allegro Adagio In E Flat, D. 897 \"Notturno\" Adagio",
   "back": false,
   "cover": false,
   "ocr": "Complete Trios, Beaux Arts Trio, Grumiaux Trio, Philips 438 700-2",
@@ -318157,7 +323573,9 @@ window.ALBUMS = [
   "lines": [
    1691
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/13443694"
+  ],
   "country": "",
   "desc": "Schubert: Complete Trios, Beaux Arts Trio, Grumiaux Trio.",
   "rip": "none",
@@ -318168,7 +323586,9 @@ window.ALBUMS = [
    "file": "438700-2",
    "back": false
   },
-  "shelfName": "SCHB · Schubert"
+  "shelfName": "SCHB · Schubert",
+  "match": "manual",
+  "barcode": "028943870023"
  },
  {
   "id": "SCHB-024",
@@ -320335,7 +325755,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1989,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -320906,7 +326326,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2001,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -323997,7 +329417,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1997,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -324173,7 +329593,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1993,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -325482,7 +330902,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1984,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -325865,7 +331285,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1987,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -329681,140 +335101,41 @@ window.ALBUMS = [
   "composers": [
    "Alexander Scriabin"
   ],
-  "performers": [
-   "Emil Gilels",
-   "Ludwig van Beethoven",
-   "Alexander Scriabin",
-   "Maurice Ravel",
-   "Francis Poulenc"
-  ],
+  "performers": [],
   "instruments": [
    "Piano",
    "Harp"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "EMI",
+  "catalog": [
+   "7243 5 72652 2 5"
+  ],
   "discs": null,
   "sound": "",
   "priceCode": "",
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": 2009,
+  "year": 1998,
   "yearInferred": false,
   "original": "No.10, 2 Morceaux, Feuillet d’album, Vers la flamme, 5 Preludes, EMI 7243 5 72652 2 5, ADD, 1971 {R}, 1998 {M, P}",
   "extra": [],
-  "tracks": [
-   {
-    "disc": 0,
-    "items": [
-     {
-      "title": "Piano Sonata No.7 In D Major, Op.10 No.3",
-      "tracks": [
-       [
-        1,
-        "I Presto"
-       ],
-       [
-        2,
-        "II Largo E Mesto"
-       ],
-       [
-        3,
-        "III Menuetto: Allegro"
-       ],
-       [
-        4,
-        "IV Rondo: Allegro"
-       ]
-      ],
-      "range": "1–4"
-     },
-     {
-      "title": "Eroica Variations, Op. 35",
-      "tracks": [],
-      "range": ""
-     },
-     {
-      "title": "Etude No.2 In F Sharp Minor, Op.8",
-      "tracks": [],
-      "range": ""
-     },
-     {
-      "title": "Etude No.1 In C Sharp Minor, Op.2",
-      "tracks": [],
-      "range": ""
-     },
-     {
-      "title": "Five Preludes, Op.74",
-      "tracks": [
-       [
-        8,
-        "No.1"
-       ],
-       [
-        9,
-        "No.2"
-       ],
-       [
-        10,
-        "No.3"
-       ],
-       [
-        11,
-        "No.4"
-       ],
-       [
-        12,
-        "No.5"
-       ]
-      ],
-      "range": "8–12"
-     },
-     {
-      "title": "Jeux D'Eau",
-      "tracks": [],
-      "range": ""
-     },
-     {
-      "title": "Alborada Del Gracioso",
-      "tracks": [],
-      "range": ""
-     },
-     {
-      "title": "Pastourelle",
-      "tracks": [],
-      "range": ""
-     }
-    ]
-   }
-  ],
+  "tracks": [],
   "credits": [],
-  "tracktext": "Piano Sonata No.7 In D Major, Op.10 No.3 I Presto II Largo E Mesto III Menuetto: Allegro IV Rondo: Allegro Eroica Variations, Op. 35  Etude No.2 In F Sharp Minor, Op.8  Etude No.1 In C Sharp Minor, Op.2  Five Preludes, Op.74 No.1 No.2 No.3 No.4 No.5 Jeux D'Eau  Alborada Del Gracioso  Pastourelle ",
-  "back": true,
-  "cover": true,
+  "tracktext": "",
+  "back": false,
+  "cover": false,
   "ocr": "Piano Music: Etude in C sharp minor, Piano Sonata No.1 ~ No.10, 2 Morceaux, Feuillet d’album, Vers la flamme, 5 Preludes, EMI 7243 5 72652 2 5, ADD, 1971 {R}, 1998 {M, P}",
   "raw": "Piano Music: Etude in C sharp minor, Piano Sonata No.1 ~ No.10, 2 Morceaux, Feuillet d’album, Vers la flamme, 5 Preludes, EMI 7243 5 72652 2 5, ADD, 1971 {R}, 1998 {M, P}",
   "lines": [
    1762
   ],
-  "discogs": [
-   "https://www.discogs.com/release/14882369"
-  ],
+  "discogs": [],
   "country": "",
   "desc": "Scriabin: Piano Music: Etude in C sharp minor, Piano Sonata No.1.",
   "rip": "none",
-  "series": {
-   "dir": "bbc_legends_series",
-   "name": "BBC Legends",
-   "id": "BBCL 4250-2",
-   "file": "BBCL4250-2",
-   "back": true
-  },
-  "shelfName": "SCRB · Scriabin",
-  "match": "text",
-  "barcode": "684911425024"
+  "shelfName": "SCRB · Scriabin"
  },
  {
   "id": "SCRB-009",
@@ -335018,7 +340339,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1991,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -335760,7 +341081,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1993,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -338127,7 +343448,7 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Orchestral",
-  "label": "",
+  "label": "Deutsche Grammophon",
   "catalog": [
    "413 755-2"
   ],
@@ -338137,7 +343458,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1984,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -338193,8 +343514,8 @@ window.ALBUMS = [
    "Karajan"
   ],
   "tracktext": "Finlandia, Op. 26 Andante Sostenuto - Allegro Moderato - Allegro Der Schwan Von Tuonela. Op. 22 No. 3 Andante Molto Sostenuto Valse Triste, Op. 44/1 Lento Tapiola, Op. 112 Largamente - Allegro Moderato - Allegro - Allegro Moderato - Allegro - Allegro Moderato",
-  "back": false,
-  "cover": false,
+  "back": true,
+  "cover": true,
   "ocr": "Finlandia, Valse triste, Tapiola, The Swan of Tuonela, Berliner Philharmoniker, Karajan, 413 755-2",
   "raw": "Finlandia, Valse triste, Tapiola, The Swan of Tuonela, Berliner Philharmoniker, Karajan, 413 755-2",
   "lines": [
@@ -339772,7 +345093,7 @@ window.ALBUMS = [
   "catalog": [
    "7243 5 75673 2 9"
   ],
-  "discs": null,
+  "discs": 2,
   "sound": "DDD",
   "priceCode": "",
   "recorded": "1993/95",
@@ -339782,24 +345103,116 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Symphony No. 2 In D, Op.43",
+      "tracks": [
+       [
+        1,
+        "I: Allegretto"
+       ],
+       [
+        2,
+        "II: Tempo Andante, Ma Rubato"
+       ],
+       [
+        3,
+        "III: Vivacissimo"
+       ],
+       [
+        4,
+        "IV: Finale (Allegro Moderato)"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "The Swan Of Tuonela, Op.22 No.2",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Valse Triste, Op.44",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Andante Festivo",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Symphony No.3 In C, Op.52*",
+      "tracks": [
+       [
+        1,
+        "I: Allegro Moderato"
+       ],
+       [
+        2,
+        "II: Andantino Con Moto, Quasi Allegretto"
+       ],
+       [
+        3,
+        "III: Moderato - Allegro (Ma Non Tanto)"
+       ]
+      ],
+      "range": "1–3"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Symphony No.5 In E-flat, Op.82*",
+      "tracks": [
+       [
+        1,
+        "I: Tempo Molto Moderato -"
+       ],
+       [
+        2,
+        "Allegto Moderato - Presto"
+       ],
+       [
+        3,
+        "II: Andante Mosso, Quasi Allegretto"
+       ],
+       [
+        4,
+        "III: Allegretto Molto - Un Pochettino Largamente"
+       ]
+      ],
+      "range": "1–4"
+     }
+    ]
+   }
+  ],
   "credits": [
    "Oslo Philharmonic Orhcestra",
    "Jansons"
   ],
-  "tracktext": "",
+  "tracktext": "Symphony No. 2 In D, Op.43 I: Allegretto II: Tempo Andante, Ma Rubato III: Vivacissimo IV: Finale (Allegro Moderato) The Swan Of Tuonela, Op.22 No.2  Valse Triste, Op.44  Andante Festivo  Symphony No.3 In C, Op.52* I: Allegro Moderato II: Andantino Con Moto, Quasi Allegretto III: Moderato - Allegro (Ma Non Tanto) Symphony No.5 In E-flat, Op.82* I: Tempo Molto Moderato - Allegto Moderato - Presto II: Andante Mosso, Quasi Allegretto III: Allegretto Molto - Un Pochettino Largamente",
   "back": false,
-  "cover": false,
+  "cover": true,
   "ocr": "Sympnonies Nos. 2, 3 & 5, The Swan of Tuonela, Valse triste, Oslo Philharmonic Orhcestra, Jansons, EMI 7243 5 75673 2 9, DDD, 1993/95 {R} 2002 {M, P}",
   "raw": "Sympnonies Nos. 2, 3 & 5, The Swan of Tuonela, Valse triste, Oslo Philharmonic Orhcestra, Jansons, EMI 7243 5 75673 2 9, DDD, 1993/95 {R} 2002 {M, P}",
   "lines": [
    1802
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/8488249"
+  ],
   "country": "",
   "desc": "Sibelius: Sympnonies Nos. 2, 3 & 5, The Swan of Tuonela, Valse triste, Oslo Philharmonic Orhcestra, Jansons.",
   "rip": "none",
-  "shelfName": "SBLS · Sibelius"
+  "shelfName": "SBLS · Sibelius",
+  "match": "manual",
+  "barcode": "724357567329"
  },
  {
   "id": "SBLS-014",
@@ -341033,9 +346446,9 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Orchestral",
-  "label": "ARTE",
+  "label": "Arte Nova",
   "catalog": [
-   "NOVA 88697 29253 2"
+   "88697 29253 2"
   ],
   "discs": null,
   "sound": "",
@@ -342305,7 +347718,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1990,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -342559,7 +347972,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1992,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -344373,7 +349786,28 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Vier Letzte Lieder, Op. Posth.",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "12 Lieder",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Der Rosenkavalier",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Orchesterlieder",
    "Schwarzkopf",
@@ -344381,7 +349815,7 @@ window.ALBUMS = [
    "London Symphony Orchestra",
    "Szell"
   ],
-  "tracktext": "",
+  "tracktext": "Vier Letzte Lieder, Op. Posth.  12 Lieder  Der Rosenkavalier ",
   "back": true,
   "cover": true,
   "ocr": "Vier Letzte Lieder, Orchesterlieder, Schwarzkopf, Radio-Symphonie-Orchestra Berlin, London Symphony Orchestra, Szell, EMI 7243 5 57752 0 7, ADD, 1961 {R} 1997 {M} 2004 {P}",
@@ -344719,23 +350153,58 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Macbeth Op.23",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Aus Italien Op.16",
+      "tracks": [
+       [
+        2,
+        "Auf Der Campagna"
+       ],
+       [
+        3,
+        "In Rom's Ruinen"
+       ],
+       [
+        4,
+        "Am Strande Von Sorrent"
+       ],
+       [
+        5,
+        "Neapolitanisches Volksleben"
+       ]
+      ],
+      "range": "2–5"
+     }
+    ]
+   }
+  ],
   "credits": [
    "Norman Del Mar"
   ],
-  "tracktext": "",
-  "back": false,
-  "cover": false,
+  "tracktext": "Macbeth Op.23  Aus Italien Op.16 Auf Der Campagna In Rom's Ruinen Am Strande Von Sorrent Neapolitanisches Volksleben",
+  "back": true,
+  "cover": true,
   "ocr": "Macbeth, Op.23; Aus Italien, Op.16, Norman Del Mar, ASV CD DCA 750, 1991 {P}",
   "raw": "Macbeth, Op.23; Aus Italien, Op.16, Norman Del Mar, ASV CD DCA 750, 1991 {P}",
   "lines": [
    1835
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/14539976"
+  ],
   "country": "",
   "desc": "Strauss: Macbeth, Op.23; Aus Italien, Op.16, Norman Del Mar.",
   "rip": "none",
-  "match": "barcode",
+  "match": "manual",
   "barcode": "5011975075028",
   "added": {
    "on": "2026-12-28",
@@ -346846,7 +352315,393 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Introduction - Kashchei's Enchanted Garden - Appearance Of The Firebird Pursued By Ivan Tsarevich",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Dance Of The Firebird - Ivan Tsarevich Captures The Firebird - Supplications Of The Firebird - Appearance Of Thirteen Enchanted Princesses",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "The Princesses' Game With The Golden Apples (Scherzo)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Sudden Appearance of Ivan Tsarevich - The Princesses' Khorovod (Round Dance) - Daybreak - Ivan Tsarevich Enters Kaschei's Palace - Magic Carillon, Appearance Of Kashchei's Guardian Monsters And Capture Of Ivan Tsarevich - Arrival Of Kashchei The Immortal - Kashchei's Dialogue With Ivan Tsarevich - Intercession Of The Princesses - Appearance Of The Firebird",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Dance Of Kashchei's Retinue Under Firebird's Spell - Infernal Dance Of All Kashchei's Subjects",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Lullaby (Firebird) - Kashchei's Awakening - Kashchei's Death - Complete Darkness",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Disappearance Of The Palace And Dissolution Of Kashchei's Enchantments - Animation Of The Petrified Warriors. General Thanksgiving",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Scherzo À La Russe",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Danse",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Excentrique",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Cantique",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Madrid",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Scherzo À La Russe",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Naissance D'Apollon",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Variation D'Apollon (Apoloon Et Les Muses)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Pas D'Action (Apollon Et Les Muses: Callipoe, Polymnie Et Terpsichore)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Variation De Calliope (L'Alexandrin)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Variation De Polymnie",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Variation de Terpsichore",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Variation D'Apollon",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Pas De Deux (Apollon Et Terpsichore)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Coda (Apollon Et Les Muses)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Apothéose",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Introduction - Les Augures Printaniers - Danses Des Adolescentes - Jeu De Rapt",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Ronde Printanières - Jeu De Cités Rivales - Cortège Du Sage",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Le Sage - Danse De La Terre",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Introduction",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Cercles Mystérieux Des Adolescentes",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Glofication De L'Élue - Évocation Des Ancêtres- Action Rituelle Des Ancêtres",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Danse Sacrale (L'Élue)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fête Populaire De La Semaine Grasse",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Le Tour De Passe-Passe - Dance Russe",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Chez Petrushka",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Chez Le Maure - Danse De La Ballerine",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Valse: La Ballerine Et Le Maure",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fête Populaire De La Semaine Grasse",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Danse De Nounous",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Paysan Et L'Ours",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Bohémian Et Marchand Malhonnêtte",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Danse Des Cochers Et Des Palefreniers",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Les Déguisés",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Le Rixe: Le Maure Et Petrushka",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Mort De Petrushka",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Police Et L'Enchanteur - Vocifération Du Double De Petrushka",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "I. ♩= 160",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "II. Andante (♪ = 76) - Interlude (L'Istesso Tempo)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "III. Con Moto (♩ = 180)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Symphonies Of Wind Instruments",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Overture",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Mentre L'Erbetta Pasce L'Agnella (Tenor)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Contento Forse Vivere (Soprano)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Con Queste Paroline (Bass)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Sento Dire No'Nce Pace (Trio)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Una Te Falan Zemprece (Tenor)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Se Tu M'Ami (Soprano)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Gavotta",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Variation 1",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Variation 2",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Pupillette Fiamette (Trio)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "I. Andante",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "II. Napolitana",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "III. Española",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "IV. Balalaïka",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "I. Marche",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "II. Valse",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "III. Polka",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "IV. Galop",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Ragtime",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "I. Allegro Moderato",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "II. Andante",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "III. Moderato",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Gaillarde",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Coda",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Interlude",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Four Duos",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Four Trios",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "City of Birmingham Symphony Orchestra",
    "London Sinfonietta",
@@ -346854,7 +352709,7 @@ window.ALBUMS = [
    "Northern Sinfonia Orchestra",
    "Rattle"
   ],
-  "tracktext": "",
+  "tracktext": "Introduction - Kashchei's Enchanted Garden - Appearance Of The Firebird Pursued By Ivan Tsarevich  Dance Of The Firebird - Ivan Tsarevich Captures The Firebird - Supplications Of The Firebird - Appearance Of Thirteen Enchanted Princesses  The Princesses' Game With The Golden Apples (Scherzo)  Sudden Appearance of Ivan Tsarevich - The Princesses' Khorovod (Round Dance) - Daybreak - Ivan Tsarevich Enters Kaschei's Palace - Magic Carillon, Appearance Of Kashchei's Guardian Monsters And Capture Of Ivan Tsarevich - Arrival Of Kashchei The Immortal - Kashchei's Dialogue With Ivan Tsarevich - Intercession Of The Princesses - Appearance Of The Firebird  Dance Of Kashchei's Retinue Under Firebird's Spell - Infernal Dance Of All Kashchei's Subjects  Lullaby (Firebird) - Kashchei's Awakening - Kashchei's Death - Complete Darkness  Disappearance Of The Palace And Dissolution Of Kashchei's Enchantments - Animation Of The Petrified Warriors. General Thanksgiving  Scherzo À La Russe  Danse  Excentrique  Cantique  Madrid  Scherzo À La Russe  Naissance D'Apollon  Variation D'Apollon (Apoloon Et Les Muses)  Pas D'Action (Apollon Et Les Muses: Callipoe, Polymnie Et Terpsichore)  Variation De Calliope (L'Alexandrin)  Variation De Polymnie  Variation de Terpsichore  Variation D'Apollon  Pas De Deux (Apollon Et Terpsichore)  Coda (Apollon Et Les Muses)  Apothéose  Introduction - Les Augures Printaniers - Danses Des Adolescentes - Jeu De Rapt  Ronde Printanières - Jeu De Cités Rivales - Cortège Du Sage  Le Sage - Danse De La Terre  Introduction  Cercles Mystérieux Des Adolescentes  Glofication De L'Élue - Évocation Des Ancêtres- Action Rituelle Des Ancêtres  Danse Sacrale (L'Élue)  Fête Populaire De La Semaine Grasse  Le Tour De Passe-Passe - Dance Russe  Chez Petrushka  Chez Le Maure - Danse De La Ballerine  Valse: La Ballerine Et Le Maure  Fête Populaire De La Semaine Grasse  Danse De Nounous  Paysan Et L'Ours  Bohémian Et Marchand Malhonnêtte  Danse Des Cochers Et Des Palefreniers  Les Déguisés  Le Rixe: Le Maure Et Petrushka  Mort De Petrushka  Police Et L'Enchanteur - Vocifération Du Double De Petrushka  I. ♩= 160  II. Andante (♪ = 76) - Interlude (L'Istesso Tempo)  III. Con Moto (♩ = 180)  Symphonies Of Wind Instruments  Overture  Mentre L'Erbetta Pasce L'Agnella (Tenor)  Contento Forse Vivere (Soprano)  Con Queste Paroline (Bass)  Sento Dire No'Nce Pace (Trio)  Una Te Falan Zemprece (Tenor)  Se Tu M'Ami (Soprano)  Gavotta  Variation 1  Variation 2  Pupillette Fiamette (Trio)  I. Andante  II. Napolitana  III. Española  IV. Balalaïka  I. Marche  II. Valse  III. Polka  IV. Galop  Ragtime  I. Allegro Moderato  II. Andante  III. Moderato  Gaillarde  Coda  Interlude  Four Duos  Four Trios ",
   "back": false,
   "cover": true,
   "ocr": "Orchestral Works, City of Birmingham Symphony Orchestra, London Sinfonietta, Berliner Philharmoniker, Northern Sinfonia Orchestra, Rattle, EMI 50999 2 42754 2 2",
@@ -349210,9 +355065,9 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Sacred choral",
-  "label": "CHAN",
+  "label": "Chandos",
   "catalog": [
-   "9235/36/37/38/39/40"
+   "CHAN 9235/36/37/38/39/40"
   ],
   "discs": 2,
   "sound": "DDD",
@@ -349224,23 +355079,272 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Oedipus Rex",
+      "tracks": [
+       [
+        1,
+        "Prologue"
+       ],
+       [
+        2,
+        "Act I"
+       ],
+       [
+        11,
+        "Act II"
+       ]
+      ],
+      "range": "1–11"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Symphony In E Flat Op. 1",
+      "tracks": [
+       [
+        1,
+        "Allegro Moderato"
+       ],
+       [
+        2,
+        "Scherzo. Allegretto"
+       ],
+       [
+        3,
+        "Largo"
+       ],
+       [
+        4,
+        "Finale. Allegro Molto"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Violin Concerto",
+      "tracks": [
+       [
+        5,
+        "Toccata"
+       ],
+       [
+        6,
+        "Aria I"
+       ],
+       [
+        7,
+        "Aria II"
+       ],
+       [
+        8,
+        "Capriccio"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Petrushka",
+      "tracks": [
+       [
+        1,
+        "Tableau I"
+       ],
+       [
+        4,
+        "Tableau II"
+       ],
+       [
+        5,
+        "Tableau III"
+       ],
+       [
+        8,
+        "Tableau IV"
+       ]
+      ],
+      "range": "1–8"
+     },
+     {
+      "title": "Apollon Musagète",
+      "tracks": [
+       [
+        15,
+        "Tableau I"
+       ],
+       [
+        16,
+        "Tableau II"
+       ]
+      ],
+      "range": "15–16"
+     },
+     {
+      "title": "Circus Polka",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 4,
+    "items": [
+     {
+      "title": "Le Chant Du Rossignol",
+      "tracks": [
+       [
+        1,
+        "Presto"
+       ],
+       [
+        2,
+        "Marche Chinoise"
+       ],
+       [
+        3,
+        "Le Chant Du Rossignol"
+       ],
+       [
+        4,
+        "Le Jeu Du Rossignol Méchanique"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony In Three Movements",
+      "tracks": [
+       [
+        5,
+        "[Quarter Notes Equals] 160"
+       ],
+       [
+        6,
+        "Andante - Più Mosso - Tempo I"
+       ],
+       [
+        7,
+        "Con. Moto"
+       ]
+      ],
+      "range": "5–7"
+     },
+     {
+      "title": "Capriccio For PIano And Orchestra",
+      "tracks": [
+       [
+        8,
+        "Presto"
+       ],
+       [
+        9,
+        "Andante Rapsodico"
+       ],
+       [
+        10,
+        "Allegro Capriccioso Ma Sempre Giusto"
+       ]
+      ],
+      "range": "8–10"
+     }
+    ]
+   },
+   {
+    "disc": 5,
+    "items": [
+     {
+      "title": "Symphony Of Psalms",
+      "tracks": [
+       [
+        1,
+        "Exaudi Orationem Meam, Domine"
+       ],
+       [
+        2,
+        "Expectans Expectavi Dominum"
+       ],
+       [
+        3,
+        "Alleluja, Laudate Dominum"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Concerto For Piano And Wind Instruments",
+      "tracks": [
+       [
+        4,
+        "Largo - Allegro - Più Mosso - Maestoso (Largo Del Principo)"
+       ],
+       [
+        5,
+        "Largo - Più Mosso - Doppio Valore - Tempo Primo"
+       ],
+       [
+        6,
+        "Allegro - Agitato - Lento - Strigendo"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Symphony In C",
+      "tracks": [
+       [
+        7,
+        "Moderato Alla Breve - Tempo Agitato Senza Troppo Accelerare - Tempo I"
+       ],
+       [
+        8,
+        "Larghetto Concertante - Doppio Movimento - Doppio Valore"
+       ],
+       [
+        9,
+        "Allegretto"
+       ],
+       [
+        10,
+        "Largo - Tempo Giusto, Alla Breve"
+       ]
+      ],
+      "range": "7–10"
+     }
+    ]
+   }
+  ],
   "credits": [
    "Societe chorale du Brassus"
   ],
-  "tracktext": "",
+  "tracktext": "Oedipus Rex Prologue Act I Act II Symphony In E Flat Op. 1 Allegro Moderato Scherzo. Allegretto Largo Finale. Allegro Molto Violin Concerto Toccata Aria I Aria II Capriccio Petrushka Tableau I Tableau II Tableau III Tableau IV Apollon Musagète Tableau I Tableau II Circus Polka  Le Chant Du Rossignol Presto Marche Chinoise Le Chant Du Rossignol Le Jeu Du Rossignol Méchanique Symphony In Three Movements [Quarter Notes Equals] 160 Andante - Più Mosso - Tempo I Con. Moto Capriccio For PIano And Orchestra Presto Andante Rapsodico Allegro Capriccioso Ma Sempre Giusto Symphony Of Psalms Exaudi Orationem Meam, Domine Expectans Expectavi Dominum Alleluja, Laudate Dominum Concerto For Piano And Wind Instruments Largo - Allegro - Più Mosso - Maestoso (Largo Del Principo) Largo - Più Mosso - Doppio Valore - Tempo Primo Allegro - Agitato - Lento - Strigendo Symphony In C Moderato Alla Breve - Tempo Agitato Senza Troppo Accelerare - Tempo I Larghetto Concertante - Doppio Movimento - Doppio Valore Allegretto Largo - Tempo Giusto, Alla Breve",
   "back": false,
-  "cover": false,
+  "cover": true,
   "ocr": "Oedipus Rex, Symphony in E Flat, Violin Concerto, Petrushka, Apollon Musagete, Circus Polka, Le Chant du Rossignol, Symphony in Three Movements, Capriccio for Piano and Orchestra, Symphony of Psalms, Concerto for Piano and Wind Instruments, Symphony In C, Schnaut, Svensson, Amoretti, Grundhelber, Kannen, Rosen, Mordkovitch, Tozer, Berman, Orchestre de la Suisse Romande, Jarvi, Choeur de chambre romand, Choeur pro arte de lausanne, Societe chorale du Brassus, CHAN 9235/36/37/38/39/40, DDD, 1993 {R, M, P}",
   "raw": "Oedipus Rex, Symphony in E Flat, Violin Concerto, Petrushka, Apollon Musagete, Circus Polka, Le Chant du Rossignol, Symphony in Three Movements, Capriccio for Piano and Orchestra, Symphony of Psalms, Concerto for Piano and Wind Instruments, Symphony In C, Schnaut, Svensson, Amoretti, Grundhelber, Kannen, Rosen, Mordkovitch, Tozer, Berman, Orchestre de la Suisse Romande, Jarvi, Choeur de chambre romand, Choeur pro arte de lausanne, Societe chorale du Brassus, CHAN 9235/36/37/38/39/40, DDD, 1993 {R, M, P}",
   "lines": [
    1856
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/21546139"
+  ],
   "country": "",
   "desc": "Stravinsky: Oedipus Rex, Symphony in E Flat, Violin Concerto, Petrushka, Apollon Musagete, Circus Polka, Le Chant du Rossignol, Symphony in Three Movements, Capriccio for Piano and Orchestra, Symphony of Psalms, Concerto for Piano and Wind Instruments, Symphony In C, Schnaut, Svensson, Amoretti, Grundhelber, Kannen, Rosen, Mordkovitch, Tozer, Berman, Orchestre de la Suisse Romande, Jarvi, Choeur de chambre romand, Choeur pro arte de lausanne, Societe chorale du Brassus.",
   "rip": "none",
-  "shelfName": "STRV · Stravinsky"
+  "shelfName": "STRV · Stravinsky",
+  "match": "manual",
+  "barcode": "095115924020"
  },
  {
   "id": "VRDI-008",
@@ -353517,7 +359621,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1998,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -355600,7 +361704,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1987,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -356060,7 +362164,6 @@ window.ALBUMS = [
    "Pyotr Ilyich Tchaikovsky"
   ],
   "performers": [
-   "Pyotr Ilyich Tchaikovsky",
    "Victoria Postnikova",
    "Gennadi Rozhdestvensky"
   ],
@@ -356068,9 +362171,11 @@ window.ALBUMS = [
    "Piano"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
-  "discs": null,
+  "label": "Erato",
+  "catalog": [
+   "2564 69675-1"
+  ],
+  "discs": 7,
   "sound": "",
   "priceCode": "",
   "recorded": "",
@@ -356082,10 +362187,468 @@ window.ALBUMS = [
   "extra": [],
   "tracks": [
    {
-    "disc": 0,
+    "disc": 1,
     "items": [
      {
-      "title": "Cinquante Chants Populaires Russes Arrangés Pour Piano A Quatre Mains ",
+      "title": "2 Pieces, Op. 1",
+      "tracks": [
+       [
+        1,
+        "I. Scherzo À La Russe"
+       ],
+       [
+        2,
+        "II. Impromptu"
+       ]
+      ],
+      "range": "1–2"
+     },
+     {
+      "title": "Souvenir De Hapsal, Op. 2",
+      "tracks": [
+       [
+        3,
+        "I. Ruines D'un Château"
+       ],
+       [
+        4,
+        "II. Scherzo"
+       ],
+       [
+        5,
+        "III. Chant Sans Paroles"
+       ]
+      ],
+      "range": "3–5"
+     },
+     {
+      "title": "Early Piano Pieces",
+      "tracks": [
+       [
+        6,
+        "Valse-Caprice, Op.4"
+       ],
+       [
+        7,
+        "Romanze, Op.5"
+       ],
+       [
+        8,
+        "Valse-Scherzo, Op.7"
+       ],
+       [
+        9,
+        "Capriccio, Op.8"
+       ]
+      ],
+      "range": "6–9"
+     },
+     {
+      "title": "32 Pieces, Op. 9",
+      "tracks": [
+       [
+        10,
+        "I. Rêverie"
+       ],
+       [
+        11,
+        "II. Polka De Salon"
+       ],
+       [
+        12,
+        "III. Mazurka De Salon"
+       ]
+      ],
+      "range": "10–12"
+     },
+     {
+      "title": "2 Pieces, Op. 10",
+      "tracks": [
+       [
+        13,
+        "I. Nocturne"
+       ],
+       [
+        14,
+        "II. Humoresque"
+       ]
+      ],
+      "range": "13–14"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "6 Pieces, Op. 19",
+      "tracks": [
+       [
+        1,
+        "I. Rêverie Du Soir"
+       ],
+       [
+        2,
+        "II. Scherzo Humoristique"
+       ],
+       [
+        3,
+        "III. Feuillet D'Album"
+       ],
+       [
+        4,
+        "IV. Nocturne"
+       ],
+       [
+        5,
+        "V. Capriccioso"
+       ],
+       [
+        6,
+        "VI. Thème Original & Variations - Thème"
+       ],
+       [
+        7,
+        "VI. Thème Original & Variations - Variation I"
+       ],
+       [
+        8,
+        "VI. Thème Original & Variations - Variation II"
+       ],
+       [
+        9,
+        "VI. Thème Original & Variations - Variation III"
+       ],
+       [
+        10,
+        "VI. Thème Original & Variations - Variation IV"
+       ],
+       [
+        11,
+        "VI. Thème Original & Variations - Variation V"
+       ],
+       [
+        12,
+        "VI. Thème Original & Variations - Variation VI"
+       ],
+       [
+        13,
+        "VI. Thème Original & Variations - Variation VII"
+       ],
+       [
+        14,
+        "VI. Thème Original & Variations - Variation VIII"
+       ],
+       [
+        15,
+        "VI. Thème Original & Variations - Variation IX"
+       ],
+       [
+        16,
+        "VI. Thème Original & Variations - Variation X"
+       ],
+       [
+        17,
+        "VI. Thème Original & Variations - Variation XI"
+       ],
+       [
+        18,
+        "VI. Thème Original & Variations - Variation XII"
+       ],
+       [
+        19,
+        "VI. Thème Original & Variations - Coda"
+       ]
+      ],
+      "range": "1–19"
+     },
+     {
+      "title": "6 Pieces On A Single Theme, Op. 21",
+      "tracks": [
+       [
+        20,
+        "I. Prélude"
+       ],
+       [
+        21,
+        "II. Fugue à Quatre Voix"
+       ],
+       [
+        22,
+        "III. Impromptu"
+       ],
+       [
+        23,
+        "IV. Marche Funèbre"
+       ],
+       [
+        24,
+        "V. Mazurque"
+       ],
+       [
+        25,
+        "VI. Scherzo"
+       ]
+      ],
+      "range": "20–25"
+     },
+     {
+      "title": "Early Piano Pieces",
+      "tracks": [
+       [
+        26,
+        "The Volunteer Fleet March"
+       ],
+       [
+        27,
+        "Impromptu"
+       ],
+       [
+        28,
+        "Valse - Scherzo"
+       ],
+       [
+        29,
+        "Impromptu - Caprice"
+       ],
+       [
+        30,
+        "Aveu Passionné"
+       ],
+       [
+        31,
+        "Marche Militaire"
+       ]
+      ],
+      "range": "26–31"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Sonata No. 2 In G Major, Op. 37a \"Grand Sonata\"",
+      "tracks": [
+       [
+        1,
+        "I. Moderato E Risoluto"
+       ],
+       [
+        2,
+        "II. Andante Non Troppo Quasi Moderato"
+       ],
+       [
+        3,
+        "III. Scherzo: Allegro Giocoso"
+       ],
+       [
+        4,
+        "IV. Finale: Allegro Vivace"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Album For The Young, Op. 39",
+      "tracks": [
+       [
+        5,
+        "I. Morning Prayer"
+       ],
+       [
+        6,
+        "II. Winter Morning"
+       ],
+       [
+        7,
+        "III. Playing Hobby-Horses"
+       ],
+       [
+        8,
+        "IV. Little Mother"
+       ],
+       [
+        9,
+        "V. March Of The Wooden Soldier"
+       ],
+       [
+        10,
+        "VI. The Sick Doll"
+       ],
+       [
+        11,
+        "VII. The Doll's Funeral"
+       ],
+       [
+        12,
+        "VIII. Waltz"
+       ],
+       [
+        13,
+        "IX. The New Doll"
+       ],
+       [
+        14,
+        "X. Mazurka"
+       ],
+       [
+        15,
+        "XI. Russian Song"
+       ],
+       [
+        16,
+        "XII. The Peasant Plays His Harmonica"
+       ],
+       [
+        17,
+        "XIII. Folk Song: Kamarinskaya"
+       ],
+       [
+        18,
+        "XIV. Polka"
+       ],
+       [
+        19,
+        "XV. Italian Song"
+       ],
+       [
+        20,
+        "XVI. Old French Song"
+       ],
+       [
+        21,
+        "XVII. German Song"
+       ],
+       [
+        22,
+        "XVIII. Neapolitan Song"
+       ],
+       [
+        23,
+        "XIX. Nursery Tale"
+       ],
+       [
+        24,
+        "XX. The Witch"
+       ],
+       [
+        25,
+        "XXI. Sweet Dream"
+       ],
+       [
+        26,
+        "XXII. Lark Song"
+       ],
+       [
+        27,
+        "XXIII. The Organ-Grinder Sings"
+       ],
+       [
+        28,
+        "XXIV. In Church"
+       ]
+      ],
+      "range": "5–28"
+     },
+     {
+      "title": "Early Piano Pieces",
+      "tracks": [
+       [
+        29,
+        "Dumka, Russian Rustic Scene, Op. 59"
+       ]
+      ],
+      "range": "29"
+     }
+    ]
+   },
+   {
+    "disc": 4,
+    "items": [
+     {
+      "title": "The Seasons, Op. 37b",
+      "tracks": [
+       [
+        1,
+        "I. January - By The Fireside"
+       ],
+       [
+        2,
+        "II. February - Carnival"
+       ],
+       [
+        3,
+        "III. March - Song Of The Lark"
+       ],
+       [
+        4,
+        "IV. April - Snowdrop"
+       ],
+       [
+        5,
+        "V. May - May Nights"
+       ],
+       [
+        6,
+        "VI. June - Barcarolle"
+       ],
+       [
+        7,
+        "VII. July - Song Of The Reaper"
+       ],
+       [
+        8,
+        "VIII. August - The Harvest"
+       ],
+       [
+        9,
+        "IX. September - The Hunt"
+       ],
+       [
+        10,
+        "X. October - Autumn Song"
+       ],
+       [
+        11,
+        "XI. November - On The Troika"
+       ],
+       [
+        12,
+        "XII. December - Christmas"
+       ]
+      ],
+      "range": "1–12"
+     },
+     {
+      "title": "Sonata No. 1 In C Sharp Minor, Op. 80",
+      "tracks": [
+       [
+        13,
+        "I. Allegro Con Fuoco"
+       ],
+       [
+        14,
+        "II. Andante"
+       ],
+       [
+        15,
+        "III. Scherzo: Allegro Vivo"
+       ],
+       [
+        16,
+        "IV. Allegro Vivo"
+       ]
+      ],
+      "range": "13–16"
+     }
+    ]
+   },
+   {
+    "disc": 5,
+    "items": [
+     {
+      "title": "Fifty Russian Folksongs (arranged For Piano Duet)",
       "tracks": [
        [
         1,
@@ -356131,12 +362694,17 @@ window.ALBUMS = [
       "range": "1–10"
      },
      {
-      "title": "Potpourri On Themes From \"The Voyevoda\"",
-      "tracks": [],
-      "range": ""
+      "title": "Early Piano Pieces",
+      "tracks": [
+       [
+        11,
+        "Potpourri On Themes From \"The Voyevoda\""
+       ]
+      ],
+      "range": "11"
      },
      {
-      "title": "Trois Romances (Arranged For Piano From Op. 16 Nos 1, 4 & 5)",
+      "title": "Trois Romances (Arranged For Piano from Op. 16 Nos 1, 4 & 5)",
       "tracks": [
        [
         12,
@@ -356154,7 +362722,7 @@ window.ALBUMS = [
       "range": "12–14"
      },
      {
-      "title": "Romances Thème & Variations",
+      "title": "Theme And Variations In A Minor",
       "tracks": [
        [
         15,
@@ -356200,11 +362768,196 @@ window.ALBUMS = [
       "range": "15–24"
      }
     ]
+   },
+   {
+    "disc": 6,
+    "items": [
+     {
+      "title": "12 Pieces Of Moderate Difficulty, Op. 40",
+      "tracks": [
+       [
+        1,
+        "I. Étude (Allegro Giusto)"
+       ],
+       [
+        2,
+        "II. Chanson Triste (Allegro Non Troppo)"
+       ],
+       [
+        3,
+        "III. Marche Funèbre (Tempo Di Marcia Funebre)"
+       ],
+       [
+        4,
+        "IV. Mazurka (Tempo Di Marcia)"
+       ],
+       [
+        5,
+        "V. Mazurka (Tempo Di Marcia)"
+       ],
+       [
+        6,
+        "VI. Chant Sans Paroles (Allegro Moderato)"
+       ],
+       [
+        7,
+        "VII. Au Village (Andante Sostenuto Espressivo)"
+       ],
+       [
+        8,
+        "VIII. Valse (Tempo Di Valse)"
+       ],
+       [
+        9,
+        "IX. Valse (Tempo Di Valse)"
+       ],
+       [
+        10,
+        "X. Danse Russe (Andantino)"
+       ],
+       [
+        11,
+        "XI. Scherzo (Allegro Vivacissimo)"
+       ],
+       [
+        12,
+        "XII. Rêverie Interrompue (Andante Un Poco Rubato E Con Molto Espressione)"
+       ]
+      ],
+      "range": "1–12"
+     },
+     {
+      "title": "6 Pieces, Op.51",
+      "tracks": [
+       [
+        13,
+        "I. Valse De Salon (Allegro)"
+       ],
+       [
+        14,
+        "II. Polka Peu Dansante (Allegro Moderato)"
+       ],
+       [
+        15,
+        "III. Menuetto Scherzoso (Moderato Assai)"
+       ],
+       [
+        16,
+        "IV. Natha-Valse"
+       ],
+       [
+        17,
+        "V. Romance (Andante Cantabile)"
+       ],
+       [
+        18,
+        "VI. Valse Sentimentale (Tempo Di Valse)"
+       ]
+      ],
+      "range": "13–18"
+     }
+    ]
+   },
+   {
+    "disc": 7,
+    "items": [
+     {
+      "title": "18 Pieces, Op. 72",
+      "tracks": [
+       [
+        1,
+        "I. Impromptu"
+       ],
+       [
+        2,
+        "II. Berceuse"
+       ],
+       [
+        3,
+        "III. Tendres Reproches"
+       ],
+       [
+        4,
+        "IV. Danse Caractéristique"
+       ],
+       [
+        5,
+        "V. Méditation"
+       ],
+       [
+        6,
+        "VI. Mazurque Pour Danser"
+       ],
+       [
+        7,
+        "VII. Polacca De Concert"
+       ],
+       [
+        8,
+        "VIII. Dialogue"
+       ],
+       [
+        9,
+        "IX. Un Poco Di Schumann"
+       ],
+       [
+        10,
+        "X. Scherzo-Fantaisie"
+       ],
+       [
+        11,
+        "XI. Valse Bluette"
+       ],
+       [
+        12,
+        "XII. L'Espiègle"
+       ],
+       [
+        13,
+        "XIII. Écho Rustique"
+       ],
+       [
+        14,
+        "XIV. Chanson Élégiaque"
+       ],
+       [
+        15,
+        "XV. Un Poco Di Chopin"
+       ],
+       [
+        16,
+        "XVI. Valse À Cinq Temps"
+       ],
+       [
+        17,
+        "XVII. Passé Lointain"
+       ],
+       [
+        18,
+        "XVIII. Scène Dansante (Invitation Au Trépak)"
+       ]
+      ],
+      "range": "1–18"
+     },
+     {
+      "title": "Early Piano Pieces",
+      "tracks": [
+       [
+        19,
+        "Impromptu (Momento Lirico)"
+       ]
+      ],
+      "range": "19"
+     }
+    ]
    }
   ],
-  "credits": [],
-  "tracktext": "Cinquante Chants Populaires Russes Arrangés Pour Piano A Quatre Mains  Nos. 1-5 Nos. 6-10 Nos. 11-15 Nos. 16-20 Nos. 21-25 Nos. 26-30 Nos. 31-35 Nos. 36-40 Nos. 41-45 Nos. 46-50 Potpourri On Themes From \"The Voyevoda\"  Trois Romances (Arranged For Piano From Op. 16 Nos 1, 4 & 5) I. Cradle Song II. O Sing Again III. So What? Romances Thème & Variations Thème Variation I Variation II Variation III Variation IV Variation V Variation VI Variation VII Variation VIII Variation IX",
-  "back": true,
+  "credits": [
+   "Victoria Postnikova",
+   "Gennadi Rozhdestvensky"
+  ],
+  "tracktext": "2 Pieces, Op. 1 I. Scherzo À La Russe II. Impromptu Souvenir De Hapsal, Op. 2 I. Ruines D'un Château II. Scherzo III. Chant Sans Paroles Early Piano Pieces Valse-Caprice, Op.4 Romanze, Op.5 Valse-Scherzo, Op.7 Capriccio, Op.8 32 Pieces, Op. 9 I. Rêverie II. Polka De Salon III. Mazurka De Salon 2 Pieces, Op. 10 I. Nocturne II. Humoresque 6 Pieces, Op. 19 I. Rêverie Du Soir II. Scherzo Humoristique III. Feuillet D'Album IV. Nocturne V. Capriccioso VI. Thème Original & Variations - Thème VI. Thème Original & Variations - Variation I VI. Thème Original & Variations - Variation II VI. Thème Original & Variations - Variation III VI. Thème Original & Variations - Variation IV VI. Thème Original & Variations - Variation V VI. Thème Original & Variations - Variation VI VI. Thème Original & Variations - Variation VII VI. Thème Original & Variations - Variation VIII VI. Thème Original & Variations - Variation IX VI. Thème Original & Variations - Variation X VI. Thème Original & Variations - Variation XI VI. Thème Original & Variations - Variation XII VI. Thème Original & Variations - Coda 6 Pieces On A Single Theme, Op. 21 I. Prélude II. Fugue à Quatre Voix III. Impromptu IV. Marche Funèbre V. Mazurque VI. Scherzo Early Piano Pieces The Volunteer Fleet March Impromptu Valse - Scherzo Impromptu - Caprice Aveu Passionné Marche Militaire Sonata No. 2 In G Major, Op. 37a \"Grand Sonata\" I. Moderato E Risoluto II. Andante Non Troppo Quasi Moderato III. Scherzo: Allegro Giocoso IV. Finale: Allegro Vivace Album For The Young, Op. 39 I. Morning Prayer II. Winter Morning III. Playing Hobby-Horses IV. Little Mother V. March Of The Wooden Soldier VI. The Sick Doll VII. The Doll's Funeral VIII. Waltz IX. The New Doll X. Mazurka XI. Russian Song XII. The Peasant Plays His Harmonica XIII. Folk Song: Kamarinskaya XIV. Polka XV. Italian Song XVI. Old French Song XVII. German Song XVIII. Neapolitan Song XIX. Nursery Tale XX. The Witch XXI. Sweet Dream XXII. Lark Song XXIII. The Organ-Grinder Sings XXIV. In Church Early Piano Pieces Dumka, Russian Rustic Scene, Op. 59 The Seasons, Op. 37b I. January - By The Fireside II. February - Carnival III. March - Song Of The Lark IV. April - Snowdrop V. May - May Nights VI. June - Barcarolle VII. July - Song Of The Reaper VIII. August - The Harvest IX. September - The Hunt X. October - Autumn Song XI. November - On The Troika XII. December - Christmas Sonata No. 1 In C Sharp Minor, Op. 80 I. Allegro Con Fuoco II. Andante III. Scherzo: Allegro Vivo IV. Allegro Vivo Fifty Russian Folksongs (arranged For Piano Duet) Nos. 1-5 Nos. 6-10 Nos. 11-15 Nos. 16-20 Nos. 21-25 Nos. 26-30 Nos. 31-35 Nos. 36-40 Nos. 41-45 Nos. 46-50 Early Piano Pieces Potpourri On Themes From \"The Voyevoda\" Trois Romances (Arranged For Piano from Op. 16 Nos 1, 4 & 5) I. Cradle Song II. O Sing Again III. So What? Theme And Variations In A Minor Thème Variation I Variation II Variation III Variation IV Variation V Variation VI Variation VII Variation VIII Variation IX 12 Pieces Of Moderate Difficulty, Op. 40 I. Étude (Allegro Giusto) II. Chanson Triste (Allegro Non Troppo) III. Marche Funèbre (Tempo Di Marcia Funebre) IV. Mazurka (Tempo Di Marcia) V. Mazurka (Tempo Di Marcia) VI. Chant Sans Paroles (Allegro Moderato) VII. Au Village (Andante Sostenuto Espressivo) VIII. Valse (Tempo Di Valse) IX. Valse (Tempo Di Valse) X. Danse Russe (Andantino) XI. Scherzo (Allegro Vivacissimo) XII. Rêverie Interrompue (Andante Un Poco Rubato E Con Molto Espressione) 6 Pieces, Op.51 I. Valse De Salon (Allegro) II. Polka Peu Dansante (Allegro Moderato) III. Menuetto Scherzoso (Moderato Assai) IV. Natha-Valse V. Romance (Andante Cantabile) VI. Valse Sentimentale (Tempo Di Valse) 18 Pieces, Op. 72 I. Impromptu II. Berceuse III. Tendres Reproches IV. Danse Caractéristique V. Méditation VI. Mazurque Pour Danser VII. Polacca De Concert VIII. Dialogue IX. Un Poco Di Schumann X. Scherzo-Fantaisie XI. Valse Bluette XII. L'Espiègle XIII. Écho Rustique XIV. Chanson Élégiaque XV. Un Poco Di Chopin XVI. Valse À Cinq Temps XVII. Passé Lointain XVIII. Scène Dansante (Invitation Au Trépak) Early Piano Pieces Impromptu (Momento Lirico)",
+  "back": false,
   "cover": true,
   "ocr": "Complete Piano Works, Postnikova, Rozhdestvensky, Erato / Warner Classics & Jazz 2564 69675-1",
   "raw": "Complete Piano Works, Postnikova, Rozhdestvensky, Erato / Warner Classics & Jazz 2564 69675-1",
@@ -356212,14 +362965,14 @@ window.ALBUMS = [
    1903
   ],
   "discogs": [
-   "https://www.discogs.com/release/13251891"
+   "https://www.discogs.com/release/13314878"
   ],
   "country": "",
-  "desc": "Tchaikovsky: Complete Piano Works, Postnikova, Rozhdestvensky, Erato / Warner Classics & Jazz 2564 69675-1.",
+  "desc": "Tchaikovsky: Complete Piano Works, Postnikova, Rozhdestvensky, Erato / Warner Classics & Jazz 2564 69675-1, Victoria Postnikova, Gennadi Rozhdestvensky.",
   "rip": "none",
   "shelfName": "TCHK · Tchaikovsky",
-  "match": "text",
-  "barcode": "022924596827"
+  "match": "manual",
+  "barcode": "825646967513"
  },
  {
   "id": "TCHK-030",
@@ -357075,8 +363828,8 @@ window.ALBUMS = [
    "Jansons"
   ],
   "tracktext": "Manfred Symphony, Op. 58 (In Four Scenes) I: Lento Lugubre - Moderato Con Moto II: Vivace Con Spirito III: Andante Con Moto IV: Allegro Con Fuoco",
-  "back": false,
-  "cover": false,
+  "back": true,
+  "cover": true,
   "ocr": "Manfred Symphony in Four Scenes Op.58, Oslo Philharmonic Orchestra, Jansons, Chandos CHAN 8535, DDD, 1988 {R, M, P}",
   "raw": "Manfred Symphony in Four Scenes Op.58, Oslo Philharmonic Orchestra, Jansons, Chandos CHAN 8535, DDD, 1988 {R, M, P}",
   "lines": [
@@ -358097,7 +364850,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1988,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -358292,7 +365045,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1992,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -358401,7 +365154,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2001,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -359206,7 +365959,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1995,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -360998,7 +367751,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1987,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -361510,7 +368263,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1985,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -362395,12 +369148,33 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "O Quam Gloriosum Est Regnum - Motet",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Missa O Quam Gloriosum",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Missa Ave Maris Stella",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "The Choir of Westminster Cathedral",
    "Hill"
   ],
-  "tracktext": "",
+  "tracktext": "O Quam Gloriosum Est Regnum - Motet  Missa O Quam Gloriosum  Missa Ave Maris Stella ",
   "back": true,
   "cover": true,
   "ocr": "O Quam Gloriosum, Ave Maris Stella, The Choir of Westminster Cathedral, Hill, Hyperion CDA66114",
@@ -365761,7 +372535,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1999,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -366936,7 +373710,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1985,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -369085,7 +375859,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1986,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -369890,7 +376664,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1988,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -370278,7 +377052,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1997,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -370563,12 +377337,38 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Das Rheingold",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Die Walküre",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Siegfried",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Götterdämmerung",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Chor und Orchester der Bayreuther Festspiele",
    "Barenboim"
   ],
-  "tracktext": "",
+  "tracktext": "Das Rheingold  Die Walküre  Siegfried  Götterdämmerung ",
   "back": false,
   "cover": true,
   "ocr": "Der Ring des Nibelungen, Chor und Orchester der Bayreuther Festspiele, Barenboim, Teldec 2564 67714-0",
@@ -375246,7 +382046,48 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Act 1 - Part 1",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Act 1 - Part 2 / Act 2",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Act 3 - Part 1",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 4,
+    "items": [
+     {
+      "title": "Act 3 - Part 2",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Bailey",
    "Weikl",
@@ -375259,7 +382100,7 @@ window.ALBUMS = [
    "Wiener Philharmoniker",
    "Solti"
   ],
-  "tracktext": "",
+  "tracktext": "Act 1 - Part 1  Act 1 - Part 2 / Act 2  Act 3 - Part 1  Act 3 - Part 2 ",
   "back": true,
   "cover": true,
   "ocr": "Die Meistersinger von Nurnberg, Bailey, Weikl, Kollo, Bode, Dallapozza, Hamari, Moll, Wiener Staatsopernchor, Wiener Philharmoniker, Solti, Decca 417 497-2 [D|H|4] ADD/1975",
@@ -375287,16 +382128,17 @@ window.ALBUMS = [
    "Richard Wagner"
   ],
   "performers": [
-   "Richard Wagner",
-   "Otto Klemperer",
-   "Philharmonia Orchestra"
+   "Philharmonia Orchestra",
+   "Otto Klemperer"
   ],
   "instruments": [
    "Orchestra"
   ],
   "genre": "Opera",
-  "label": "",
-  "catalog": [],
+  "label": "EMI Classics",
+  "catalog": [
+   "7243 5 66806 2 3"
+  ],
   "discs": 2,
   "sound": "",
   "priceCode": "",
@@ -375309,118 +382151,57 @@ window.ALBUMS = [
   "extra": [],
   "tracks": [
    {
-    "disc": 1,
+    "disc": 0,
     "items": [
      {
-      "title": "Rienzi",
+      "title": "Tristan und Isolde",
       "tracks": [
        [
         1,
-        "Overture"
-       ]
-      ],
-      "range": "1"
-     },
-     {
-      "title": "Tannhäuser",
-      "tracks": [
-       [
-        2,
-        "Overture"
-       ],
-       [
-        3,
-        "Prelude (Act III)"
-       ]
-      ],
-      "range": "2–3"
-     },
-     {
-      "title": "Lohengrin",
-      "tracks": [
-       [
-        4,
-        "Prelude (Act I)"
-       ],
-       [
-        5,
-        "Prelude (Act III)"
-       ]
-      ],
-      "range": "4–5"
-     },
-     {
-      "title": "Die Meistersinger Von Nürnberg",
-      "tracks": [
-       [
-        6,
         "Prelude"
-       ],
-       [
-        7,
-        "Dance Of The Apprentices & Entry Of The Masters (Act 3)"
-       ]
-      ],
-      "range": "6–7"
-     },
-     {
-      "title": "Parsifal",
-      "tracks": [
-       [
-        8,
-        "Prelude (Act I)"
-       ]
-      ],
-      "range": "8"
-     }
-    ]
-   },
-   {
-    "disc": 2,
-    "items": [
-     {
-      "title": "Der Fliegende Holländer",
-      "tracks": [
-       [
-        1,
-        "Overture"
        ]
       ],
       "range": "1"
      },
      {
-      "title": "Das Rheingold",
+      "title": "Götterdämmerung",
       "tracks": [
        [
         2,
-        "Entrance Of The Gods Into Valhalla (Scene 4)"
+        "Siegfried's Funeral March"
        ]
       ],
       "range": "2"
      },
      {
-      "title": "Die Walküre",
+      "title": "Das Rheingold",
       "tracks": [
        [
         3,
-        "Ride Of The Valkyries (Act III)"
+        "Entry Of The Gods Into Valhalla"
        ]
       ],
       "range": "3"
      },
      {
-      "title": "Siegfried",
+      "title": "Die Walküre",
       "tracks": [
        [
         4,
-        "Idyll"
-       ],
-       [
-        5,
-        "Forest Murmurs"
+        "Ride Of The Valkyries"
        ]
       ],
-      "range": "4–5"
+      "range": "4"
+     },
+     {
+      "title": "Siegfried",
+      "tracks": [
+       [
+        5,
+        "Forest Murmers"
+       ]
+      ],
+      "range": "5"
      },
      {
       "title": "Götterdämmerung",
@@ -375428,20 +382209,26 @@ window.ALBUMS = [
        [
         6,
         "Siegfried's Rhine Journey"
-       ],
-       [
-        7,
-        "Siegfried's Funeral March (Act III)"
        ]
       ],
-      "range": "6–7"
+      "range": "6"
      },
      {
-      "title": "Tristan Und Isolde",
+      "title": "Tannhäuser",
+      "tracks": [
+       [
+        7,
+        "Act III Prelude"
+       ]
+      ],
+      "range": "7"
+     },
+     {
+      "title": "Parsifal",
       "tracks": [
        [
         8,
-        "Prelude And Liebestod"
+        "Act I Prelude"
        ]
       ],
       "range": "8"
@@ -375449,8 +382236,11 @@ window.ALBUMS = [
     ]
    }
   ],
-  "credits": [],
-  "tracktext": "Rienzi Overture Tannhäuser Overture Prelude (Act III) Lohengrin Prelude (Act I) Prelude (Act III) Die Meistersinger Von Nürnberg Prelude Dance Of The Apprentices & Entry Of The Masters (Act 3) Parsifal Prelude (Act I) Der Fliegende Holländer Overture Das Rheingold Entrance Of The Gods Into Valhalla (Scene 4) Die Walküre Ride Of The Valkyries (Act III) Siegfried Idyll Forest Murmurs Götterdämmerung Siegfried's Rhine Journey Siegfried's Funeral March (Act III) Tristan Und Isolde Prelude And Liebestod",
+  "credits": [
+   "Philharmonia Orchestra",
+   "Otto Klemperer"
+  ],
+  "tracktext": "Tristan und Isolde Prelude Götterdämmerung Siegfried's Funeral March Das Rheingold Entry Of The Gods Into Valhalla Die Walküre Ride Of The Valkyries Siegfried Forest Murmers Götterdämmerung Siegfried's Rhine Journey Tannhäuser Act III Prelude Parsifal Act I Prelude",
   "back": true,
   "cover": true,
   "ocr": "Overture of Tristan und Isolde, Siegfrieds Trauermarsch, Einzug der Gotter in Valhal, Walkurenritt, Waldeben, Siegfieds Rheinfahrt, Tannhauser Act III prelude, Parsifal Act I prelude, Philharmonia Orchestra, Klemperer, 7243 5 66806 2 3 EMI Classics ADD 1960/1963",
@@ -375459,14 +382249,14 @@ window.ALBUMS = [
    1998
   ],
   "discogs": [
-   "https://www.discogs.com/release/15229222"
+   "https://www.discogs.com/release/28535674"
   ],
   "country": "",
-  "desc": "Wagner: Overture of Tristan und Isolde, Siegfrieds Trauermarsch, Einzug der Gotter in Valhal, Walkurenritt, Waldeben, Siegfieds Rheinfahrt, Tannhauser Act III prelude, Parsifal Act I prelude, Philharmonia Orchestra, Klemperer, 7243 5 66806 2 3 EMI Classics ADD 1960/1963.",
+  "desc": "Wagner: Overture of Tristan und Isolde, Siegfrieds Trauermarsch, Einzug der Gotter in Valhal, Walkurenritt, Waldeben, Siegfieds Rheinfahrt, Tannhauser Act III prelude, Parsifal Act I prelude, Philharmonia Orchestra, Klemperer, 7243 5 66806 2 3 EMI Classics ADD 1960/1963, Philharmonia Orchestra, Otto Klemperer.",
   "rip": "none",
   "shelfName": "WGNR · Wagner",
-  "match": "text",
-  "barcode": "0825646075904"
+  "match": "manual",
+  "barcode": "724356680623"
  },
  {
   "id": "WGNR-027",
@@ -378058,7 +384848,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1994,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -379787,7 +386577,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1985,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -381909,7 +388699,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1987,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -385287,15 +392077,17 @@ window.ALBUMS = [
   "shelf": "MISC",
   "section": "MISC",
   "title": "Violin Sonatas",
-  "composers": [],
+  "composers": [
+   "Johannes Brahms",
+   "Sergei Prokofiev",
+   "Franz Schubert",
+   "Richard Strauss",
+   "Gabriel Fauré",
+   "Robert Schumann"
+  ],
   "performers": [
-   "Brahms",
-   "Prokofiev",
-   "Schubert",
-   "Strauss",
-   "Schumann",
-   "Mordkovitch",
-   "Oppitz"
+   "Lydia Mordkovitch",
+   "Gerhard Oppitz"
   ],
   "instruments": [
    "Violin"
@@ -385315,18 +392107,54 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
-  "credits": [
-   "Brahms",
-   "Prokofiev",
-   "Schubert",
-   "Strauss",
-   "Schumann",
-   "Mordkovitch",
-   "Oppitz"
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Sonata No. 1 In G Major Op. 78, Sonata No. 2 In A Major Op. 100, Sonata No. 3 In D Minor Op. 108",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Sonata No. 1 In F Minor Op. 80, Sonata No. 2 In D Major Op 94.a",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Sonata In A Major For Violin And Piano Op. Post. 162 D574, Fantaise In C Major For Violin And Piano Op. Post. 159 D934, Sonata In E Flat Major Op. 18",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 4,
+    "items": [
+     {
+      "title": "Sonata No. 1 In A Minor Op. 105, Sonata No. 2 In D Minor Op. 121, Sonata No. 1 In A Major Op. 13",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
   ],
-  "tracktext": "",
-  "back": true,
+  "credits": [
+   "Lydia Mordkovitch",
+   "Gerhard Oppitz"
+  ],
+  "tracktext": "Sonata No. 1 In G Major Op. 78, Sonata No. 2 In A Major Op. 100, Sonata No. 3 In D Minor Op. 108  Sonata No. 1 In F Minor Op. 80, Sonata No. 2 In D Major Op 94.a  Sonata In A Major For Violin And Piano Op. Post. 162 D574, Fantaise In C Major For Violin And Piano Op. Post. 159 D934, Sonata In E Flat Major Op. 18  Sonata No. 1 In A Minor Op. 105, Sonata No. 2 In D Minor Op. 121, Sonata No. 1 In A Major Op. 13 ",
+  "back": false,
   "cover": true,
   "ocr": "Violin Sonatas, Brahms, Prokofiev, Schubert, Strauss, Schumann, Mordkovitch, Oppitz, Chandos 6659(4)",
   "raw": "Violin Sonatas, Brahms, Prokofiev, Schubert, Strauss, Schumann, Mordkovitch, Oppitz, Chandos 6659(4)",
@@ -385334,13 +392162,13 @@ window.ALBUMS = [
    2055
   ],
   "discogs": [
-   "https://www.discogs.com/release/9452035"
+   "https://www.discogs.com/release/16760979"
   ],
   "country": "",
-  "desc": "Various: Violin Sonatas, Brahms, Prokofiev, Schubert.",
+  "desc": "Brahms / Prokofiev / Schubert: Violin Sonatas, Lydia Mordkovitch, Gerhard Oppitz.",
   "rip": "none",
-  "match": "text",
-  "barcode": ""
+  "match": "manual",
+  "barcode": "095115665923"
  },
  {
   "id": "MISC-024",
@@ -389809,7 +396637,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2008,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -392246,11 +399074,82 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Domenico Scarlatti (1685 - 1757) Sonata In E Flat Major K.193 - Sonata In B Minor, K.87 - Wolfgang Amadeus Mozart (1756 - 1791) Nine Variations In D, K.573 On A Minuet By J.P. Duport - Piano Sonata No.10 In C Major, K.330 - Maurice Ravel (1875 - 1937) Sonatine, M. 40 For Piano - Robert Schumann (1810 - 1856) Bunte Blätter, Op.99 -",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Robert Schumann (1810 - 1856) Kinderszenen, Op. 15 - Waldszenen, Op.82 - Ludwig van Beethoven (1770 - 1827) Piano Sonata No. 17 In D Minor, Op. 31 No. 2 \"The Tempest\" - Piano Sonata No. 18 In E Flat Major, Op. 31, No. 3 -\"The Hunt\"",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Franz Schubert (1797 - 1828) Piano Sonata No. 21 In B-Flat Major, D. 960 - Ludwig van Beethoven (1770 - 1827) Piano Sonata No. 17 In D Minor, Op. 31 No. 2 \"The Tempest\" - Piano Sonata No. 18 In E Flat Major, Op. 31, No. 3 -\"The Hunt\"",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 4,
+    "items": [
+     {
+      "title": "Wolfgang Amadeus Mozart (1756 - 1791) Piano Concerto No. 9 In E Flat Major, K.271 - \"Jeunehomme\" - Piano Concerto No. 20 In D Minor, K. 466",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 5,
+    "items": [
+     {
+      "title": "Wolfgang Amadeus Mozart (1756 - 1791) Piano Concerto No. 20 In D Minor, K. 466 - Piano Concerto No.24 In C Minor, K.491 - Ludwig van Beethoven (1770 - 1827) Piano Concerto No. 3 In C Minor, Op. 37",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 6,
+    "items": [
+     {
+      "title": "Ludwig van Beethoven (1770 - 1827) Piano Concerto No. 3 In C Minor, Op. 37 - Wolfgang Amadeus Mozart (1756 - 1791) Piano Concerto No. 23 In A Major, K.488 - Robert Schumann (1810 - 1856) Piano Concerto In A Minor, Op. 54",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 7,
+    "items": [
+     {
+      "title": "Manuel de Falla Matheu (1876 - 1946) Noches En Los Jardines de España - Frédéric Chopin (1810 - 1849) Piano Concerto No.2 In F Minor, Op.21",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Haskil"
   ],
-  "tracktext": "",
+  "tracktext": "Domenico Scarlatti (1685 - 1757) Sonata In E Flat Major K.193 - Sonata In B Minor, K.87 - Wolfgang Amadeus Mozart (1756 - 1791) Nine Variations In D, K.573 On A Minuet By J.P. Duport - Piano Sonata No.10 In C Major, K.330 - Maurice Ravel (1875 - 1937) Sonatine, M. 40 For Piano - Robert Schumann (1810 - 1856) Bunte Blätter, Op.99 -  Robert Schumann (1810 - 1856) Kinderszenen, Op. 15 - Waldszenen, Op.82 - Ludwig van Beethoven (1770 - 1827) Piano Sonata No. 17 In D Minor, Op. 31 No. 2 \"The Tempest\" - Piano Sonata No. 18 In E Flat Major, Op. 31, No. 3 -\"The Hunt\"  Franz Schubert (1797 - 1828) Piano Sonata No. 21 In B-Flat Major, D. 960 - Ludwig van Beethoven (1770 - 1827) Piano Sonata No. 17 In D Minor, Op. 31 No. 2 \"The Tempest\" - Piano Sonata No. 18 In E Flat Major, Op. 31, No. 3 -\"The Hunt\"  Wolfgang Amadeus Mozart (1756 - 1791) Piano Concerto No. 9 In E Flat Major, K.271 - \"Jeunehomme\" - Piano Concerto No. 20 In D Minor, K. 466  Wolfgang Amadeus Mozart (1756 - 1791) Piano Concerto No. 20 In D Minor, K. 466 - Piano Concerto No.24 In C Minor, K.491 - Ludwig van Beethoven (1770 - 1827) Piano Concerto No. 3 In C Minor, Op. 37  Ludwig van Beethoven (1770 - 1827) Piano Concerto No. 3 In C Minor, Op. 37 - Wolfgang Amadeus Mozart (1756 - 1791) Piano Concerto No. 23 In A Major, K.488 - Robert Schumann (1810 - 1856) Piano Concerto In A Minor, Op. 54  Manuel de Falla Matheu (1876 - 1946) Noches En Los Jardines de España - Frédéric Chopin (1810 - 1849) Piano Concerto No.2 In F Minor, Op.21 ",
   "back": false,
   "cover": true,
   "ocr": "Philips Recordings 1951 - 1960, Haskil, Philips 475 7739",
@@ -395375,7 +402274,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1990,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -398360,7 +405259,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1983,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -398771,7 +405670,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1993,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -403035,129 +409934,4356 @@ window.ALBUMS = [
   "extra": [],
   "tracks": [
    {
-    "disc": 0,
+    "disc": 1,
     "items": [
      {
-      "title": "Piece One",
+      "title": "Pictures At An Exhibition",
       "tracks": [
        [
         1,
-        "Endecha"
+        "Promenade"
+       ],
+       [
+        2,
+        "Gnomus"
+       ],
+       [
+        3,
+        "Promenade"
+       ],
+       [
+        4,
+        "Il Vecchio Castello"
+       ],
+       [
+        5,
+        "Promenade"
+       ],
+       [
+        6,
+        "Tuileries"
+       ],
+       [
+        7,
+        "Bydlo"
+       ],
+       [
+        8,
+        "Promenade"
+       ],
+       [
+        9,
+        "Ballet Des Poussins Dans Leurs Coques"
+       ],
+       [
+        10,
+        "Samuel Goldenberg And Schmuyle"
+       ],
+       [
+        11,
+        "Limoges—Le Marche"
+       ],
+       [
+        12,
+        "Catacombae (Sepulchrum Romanum)"
+       ],
+       [
+        13,
+        "Cum Mortis In Lingua Mortua"
+       ],
+       [
+        14,
+        "La Cabane Sur Des Pattes De Poule"
+       ],
+       [
+        15,
+        "La Grande Porte De Kiev"
+       ]
+      ],
+      "range": "1–15"
+     },
+     {
+      "title": "Music For Strings, Percussion, And Celesta",
+      "tracks": [
+       [
+        16,
+        "1. Andante Tranquillo"
+       ],
+       [
+        17,
+        "2. Allegro"
+       ],
+       [
+        18,
+        "3. Adagio"
+       ],
+       [
+        19,
+        "4. Allegro Molto"
+       ]
+      ],
+      "range": "16–19"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Má Vlast (\"My Country\"), Symphonic Cycle",
+      "tracks": [
+       [
+        1,
+        "Vyingšhrad \"The High Castle\""
+       ],
+       [
+        2,
+        "Vltava \"The Moldau\""
+       ],
+       [
+        3,
+        "Šárka"
+       ],
+       [
+        4,
+        "Z Českých Luhů A Hájů \"From Bohemia's Meadows And Forests\""
+       ],
+       [
+        5,
+        "Tábor"
+       ],
+       [
+        6,
+        "Blaník"
+       ]
+      ],
+      "range": "1–6"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Hanson - Fiesta In Hi-Fi",
+      "tracks": [
+       [
+        1,
+        "Mexican Rhapsody"
+       ],
+       [
+        2,
+        "Savannah River Holiday"
+       ]
+      ],
+      "range": "1–2"
+     },
+     {
+      "title": "Kentucky Mountain Portraits",
+      "tracks": [
+       [
+        3,
+        "1. Cindy"
+       ],
+       [
+        4,
+        "2. Ballad"
+       ],
+       [
+        5,
+        "3. Shivaree"
+       ]
+      ],
+      "range": "3–5"
+     },
+     {
+      "title": "Hanson - Fiesta In Hi-Fi",
+      "tracks": [
+       [
+        6,
+        "Joe Clark Steps Out"
+       ]
+      ],
+      "range": "6"
+     },
+     {
+      "title": "Sahdji (Ballet) ",
+      "tracks": [
+       [
+        7,
+        "Part 1"
+       ],
+       [
+        8,
+        "Part 2"
+       ]
+      ],
+      "range": "7–8"
+     },
+     {
+      "title": "Hanson - Fiesta In Hi-Fi",
+      "tracks": [
+       [
+        9,
+        "Overture To The Creole (Faust)"
+       ]
+      ],
+      "range": "9"
+     }
+    ]
+   },
+   {
+    "disc": 4,
+    "items": [
+     {
+      "title": "\"Háry János\" Suite",
+      "tracks": [
+       [
+        1,
+        "1. Prelude: The Fairy Tale Begins"
+       ],
+       [
+        2,
+        "2. Viennese Musical Clock"
+       ],
+       [
+        3,
+        "3. Song"
+       ],
+       [
+        4,
+        "4. The Battle And Defeat Of Napoleon"
+       ],
+       [
+        5,
+        "5. Intermezzo"
+       ],
+       [
+        6,
+        "6. Entrance Of The Emperor And His Court"
+       ]
+      ],
+      "range": "1–6"
+     },
+     {
+      "title": "Hungarian Sketches",
+      "tracks": [
+       [
+        7,
+        "1. An Evening In The Village"
+       ],
+       [
+        7,
+        "2. Bear Dance"
+       ],
+       [
+        7,
+        "3. Melody"
+       ],
+       [
+        7,
+        "4. Slightly Tipsy"
+       ],
+       [
+        7,
+        "5. Swineherd's Dance"
+       ]
+      ],
+      "range": "7–7"
+     },
+     {
+      "title": "Roumanian Folk Dances",
+      "tracks": [
+       [
+        8,
+        "1. Stick Dance"
+       ],
+       [
+        8,
+        "2. Sash Dance"
+       ],
+       [
+        8,
+        "3. In One Spot"
+       ],
+       [
+        8,
+        "4. Horn Dance"
+       ],
+       [
+        8,
+        "5. Roumanian Polka"
+       ],
+       [
+        8,
+        "6. Fast Dance"
+       ],
+       [
+        8,
+        "7. Fast Dance"
+       ]
+      ],
+      "range": "8–8"
+     },
+     {
+      "title": "Doráti - Kodály • Bartók",
+      "tracks": [
+       [
+        9,
+        "Marosszék Dances"
+       ],
+       [
+        10,
+        "Dances Of Galánta"
+       ]
+      ],
+      "range": "9–10"
+     }
+    ]
+   },
+   {
+    "disc": 5,
+    "items": [
+     {
+      "title": "Violin Concerto No. 2",
+      "tracks": [
+       [
+        1,
+        "1. Allegro Ma Non Troppo"
+       ],
+       [
+        2,
+        "2. Andante Tranquillo"
+       ],
+       [
+        3,
+        "3. Allegro Molto"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Second Suite (Revised 1943 Version)",
+      "tracks": [
+       [
+        4,
+        "1. Comodo"
+       ],
+       [
+        5,
+        "2. Allegro Scherzando"
+       ],
+       [
+        6,
+        "3. Andante"
+       ],
+       [
+        7,
+        "4. Comodo"
+       ]
+      ],
+      "range": "4–7"
+     }
+    ]
+   },
+   {
+    "disc": 6,
+    "items": [
+     {
+      "title": "Hi-Fi A La Española",
+      "tracks": [
+       [
+        1,
+        "Brazilian Sleigh Bells"
+       ],
+       [
+        2,
+        "Andalucia"
+       ],
+       [
+        3,
+        "Malaguena"
+       ],
+       [
+        4,
+        "Intermezzo (From \"Goyescas\")"
+       ],
+       [
+        5,
+        "Jamaican Rumba"
+       ],
+       [
+        6,
+        "Batuque"
+       ],
+       [
+        7,
+        "Amparito Roca"
+       ],
+       [
+        8,
+        "Ritual Fire Dance (From \"El Amor Brujo\")"
+       ],
+       [
+        9,
+        "The Bullfighter's Prayer"
+       ],
+       [
+        10,
+        "Brazilian Dance"
+       ]
+      ],
+      "range": "1–10"
+     },
+     {
+      "title": "Popovers",
+      "tracks": [
+       [
+        11,
+        "Hora Staccato"
+       ],
+       [
+        12,
+        "Liebestraum"
+       ],
+       [
+        13,
+        "Love's Dream After The Ball"
+       ],
+       [
+        14,
+        "Finlandia"
+       ],
+       [
+        15,
+        "Clair De Lune"
+       ],
+       [
+        16,
+        "Polka (From \"The Golden Age\")"
+       ]
+      ],
+      "range": "11–16"
+     }
+    ]
+   },
+   {
+    "disc": 7,
+    "items": [
+     {
+      "title": "Scythian Suite, Op. 20",
+      "tracks": [
+       [
+        1,
+        "1. Invocation To Veles And Ala"
+       ],
+       [
+        2,
+        "2. The Evil God And Dance Of The Pagan Monsters"
+       ],
+       [
+        3,
+        "3. Night"
+       ],
+       [
+        4,
+        "4. Lolli's Pursuit Of The Evil God, And Sunrise"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Suite From \"The Love For Three Oranges,\" Op. 33a",
+      "tracks": [
+       [
+        5,
+        "1. Les Ridicules"
+       ],
+       [
+        6,
+        "2. Scène Infernale"
+       ],
+       [
+        7,
+        "3. Marche"
+       ],
+       [
+        8,
+        "4. Scherzo"
+       ],
+       [
+        9,
+        "5. Le Prince Et La Princesse"
+       ],
+       [
+        10,
+        "6. La Fuite"
+       ]
+      ],
+      "range": "5–10"
+     },
+     {
+      "title": "Symphony No. 5, Op. 100",
+      "tracks": [
+       [
+        11,
+        "1. Andante"
+       ],
+       [
+        12,
+        "2. Allegro Marcato"
+       ],
+       [
+        13,
+        "3. Adagio"
+       ],
+       [
+        14,
+        "4. Allegro Giocoso"
+       ]
+      ],
+      "range": "11–14"
+     }
+    ]
+   },
+   {
+    "disc": 8,
+    "items": [
+     {
+      "title": "Merry Mount Suite",
+      "tracks": [
+       [
+        1,
+        "1. Overture"
+       ],
+       [
+        2,
+        "2. Children's Dance"
+       ],
+       [
+        3,
+        "3. Love Duet"
+       ],
+       [
+        4,
+        "4. Prelude To Act II And Maypole Dances"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Hanson: The Composer And His Orchestra",
+      "tracks": [
+       [
+        5,
+        "Mosaics"
+       ]
+      ],
+      "range": "5"
+     },
+     {
+      "title": "For The First Time",
+      "tracks": [
+       [
+        6,
+        "1. Bells"
+       ],
+       [
+        7,
+        "2. Tamara And Peter Bolshoi"
+       ],
+       [
+        8,
+        "3. Deserted House"
+       ],
+       [
+        9,
+        "4. Eccentric Clock"
+       ],
+       [
+        10,
+        "5. Deep Forest"
+       ],
+       [
+        11,
+        "6. Clowns"
+       ],
+       [
+        12,
+        "7. Dance"
+       ],
+       [
+        13,
+        "8. Serious Conversations"
+       ],
+       [
+        14,
+        "9. Kikimora"
+       ],
+       [
+        15,
+        "10. Mist"
+       ],
+       [
+        16,
+        "11. Fireworks"
+       ],
+       [
+        17,
+        "12. Dreams"
+       ]
+      ],
+      "range": "6–17"
+     },
+     {
+      "title": "Concerto For Piano And Orchestra, Op. 36",
+      "tracks": [
+       [
+        18,
+        "1. Molto Tranquillo"
+       ],
+       [
+        19,
+        "2. Allegro Molto Ritmico"
+       ],
+       [
+        20,
+        "3. Andante Molto Espressivo"
+       ],
+       [
+        21,
+        "4. Allegro Giocoso"
+       ]
+      ],
+      "range": "18–21"
+     }
+    ]
+   },
+   {
+    "disc": 9,
+    "items": [
+     {
+      "title": "Doráti - Tchaikovsky: 1812 Overture • Capriccio Italien • Beethoven: Wellington's Victory",
+      "tracks": [
+       [
+        1,
+        "1812 Festival Overture, Op. 49 (Original Scoring)"
+       ],
+       [
+        2,
+        "Commentary By Deems Taylor"
+       ],
+       [
+        3,
+        "Capriccio Italien, Op. 45"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Wellington's Victory (\"The Battle Of Vitoria\"). Op. 91",
+      "tracks": [
+       [
+        4,
+        "1. First Part: Battle"
+       ],
+       [
+        5,
+        "2. Second Part: Victory Symphony"
+       ]
+      ],
+      "range": "4–5"
+     },
+     {
+      "title": "Doráti - Tchaikovsky: 1812 Overture • Capriccio Italien • Beethoven: Wellington's Victory",
+      "tracks": [
+       [
+        6,
+        "Commentary By Deems Taylor"
+       ]
+      ],
+      "range": "6"
+     }
+    ]
+   },
+   {
+    "disc": 10,
+    "items": [
+     {
+      "title": "Slavonic Dances, Op. 46",
+      "tracks": [
+       [
+        1,
+        "No. 1 In C Major: Presto (Furiant)"
+       ],
+       [
+        2,
+        "No. 2 In E Minor: Allegretto Scherzando (Dumka)"
+       ],
+       [
+        3,
+        "No. 3 In A-flat Major: Poco Allegro (Polka)"
+       ],
+       [
+        4,
+        "No. 4 In F Major: Tempo Di Minuetto (Sousedská)"
+       ],
+       [
+        5,
+        "No. 5 In A Major: Allegro Vivace (Skočná)"
+       ],
+       [
+        6,
+        "No. 6 In D Major: Allegretto Scherzando (Sousedská)"
+       ],
+       [
+        7,
+        "No. 7 In C Minor: Allegro Assai (Skočná)"
+       ],
+       [
+        8,
+        "No. 8 In G Minor: Presto (Furiant)"
+       ]
+      ],
+      "range": "1–8"
+     },
+     {
+      "title": "Slavonic Dances, Op. 72",
+      "tracks": [
+       [
+        9,
+        "No. 1 In B Major: Molto Vivace (Odzemek)"
+       ],
+       [
+        10,
+        "No. 2 In E Minor: Allegretto Grazioso (Dumka)"
+       ],
+       [
+        11,
+        "No. 3 In F Major: Allegro (Skočná)"
+       ],
+       [
+        12,
+        "No. 4 In D-flat Major: Allegretto Grazioso (Dumka)"
+       ],
+       [
+        13,
+        "No. 5 In B-flat Minor: Poco Adagio (Špacírka)"
+       ],
+       [
+        14,
+        "No. 6 In B-flat Major: Moderato, Quasi Minuetto (Mazur)"
+       ],
+       [
+        15,
+        "No. 7 In C Major: Allegro Vivace (Kolo)"
+       ],
+       [
+        16,
+        "No. 8 In A-flat Major: Grazioso E Lento, Ma Non Troppo, Quasi Tempo Di Valse (Sousedská)"
+       ]
+      ],
+      "range": "9–16"
+     }
+    ]
+   },
+   {
+    "disc": 11,
+    "items": [
+     {
+      "title": "Grand Canyon Suite",
+      "tracks": [
+       [
+        1,
+        "1. Sunrise"
+       ],
+       [
+        2,
+        "2. The Painted Desert"
+       ],
+       [
+        3,
+        "3. On The Trail"
+       ],
+       [
+        4,
+        "4. Sunset"
+       ],
+       [
+        5,
+        "5. Cloudburst"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Mississippi Suite",
+      "tracks": [
+       [
+        6,
+        "1. Father Of Waters"
+       ],
+       [
+        7,
+        "2. Huckleberry Finn"
+       ],
+       [
+        8,
+        "3. Old Creole Days"
+       ],
+       [
+        9,
+        "4. Mardi Gras"
+       ]
+      ],
+      "range": "6–9"
+     },
+     {
+      "title": "Concerto No. 2 In E Minor For Cello And Orchestra, Op. 30",
+      "tracks": [
+       [
+        10,
+        "1. Allegro Impetuoso"
+       ],
+       [
+        11,
+        "2. Lento – Andante Tranquillo"
+       ],
+       [
+        12,
+        "3. Allegro"
+       ]
+      ],
+      "range": "10–12"
+     }
+    ]
+   },
+   {
+    "disc": 12,
+    "items": [
+     {
+      "title": "Suite William Byrd",
+      "tracks": [
+       [
+        1,
+        "1. The Earle Of Oxford's Marche"
+       ],
+       [
+        2,
+        "2. Pavana"
+       ],
+       [
+        3,
+        "3. Jhon Come Kisse Me Now"
+       ],
+       [
+        4,
+        "4. The Mayden's Song"
+       ],
+       [
+        5,
+        "5. Wolsey's Wilde"
+       ],
+       [
+        6,
+        "6. The Bells"
+       ]
+      ],
+      "range": "1–6"
+     },
+     {
+      "title": "Fennell - British And American Band Classics",
+      "tracks": [
+       [
+        7,
+        "Crown Imperial - A Coronation March"
+       ],
+       [
+        8,
+        "Hammersmith - Prelude And Scherzo, Op. 52"
+       ]
+      ],
+      "range": "7–8"
+     },
+     {
+      "title": "Symphonic Songs For Band",
+      "tracks": [
+       [
+        9,
+        "1. Serenade"
+       ],
+       [
+        10,
+        "2. Spiritual"
+       ],
+       [
+        11,
+        "3. Celebration"
+       ]
+      ],
+      "range": "9–11"
+     },
+     {
+      "title": "Fennell - British And American Band Classics",
+      "tracks": [
+       [
+        12,
+        "Fanfare And Allegro"
+       ]
+      ],
+      "range": "12"
+     }
+    ]
+   },
+   {
+    "disc": 13,
+    "items": [
+     {
+      "title": "Petrouchka (Complete)",
+      "tracks": [
+       [
+        1,
+        "Scene I: The Shrovetide Fair"
+       ],
+       [
+        2,
+        "Scene II: : Petrouchka's Room"
+       ],
+       [
+        3,
+        "Scene III: The Moor's Room"
+       ],
+       [
+        4,
+        "Scene IV: The Shrovetide Fair (Toward Evening)"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Le Sacre Du Printemps = The Rite Of Spring - Pictures Of Pagan Russia",
+      "tracks": [
+       [
+        5,
+        "Part 1: The Adoration Of The Earth"
+       ],
+       [
+        6,
+        "Part 2: The Sacrifice"
+       ]
+      ],
+      "range": "5–6"
+     },
+     {
+      "title": "Four Etudes For Orchestra",
+      "tracks": [
+       [
+        7,
+        "Danse"
+       ],
+       [
+        8,
+        "Excentrique"
+       ],
+       [
+        9,
+        "Cantique"
+       ],
+       [
+        10,
+        "Madrid"
+       ]
+      ],
+      "range": "7–10"
+     }
+    ]
+   },
+   {
+    "disc": 14,
+    "items": [
+     {
+      "title": "Paray - Overtures By Suppé And Auber",
+      "tracks": [
+       [
+        1,
+        "The Beautiful Galatea"
+       ],
+       [
+        2,
+        "Pique Dame"
+       ],
+       [
+        3,
+        "Light Cavaly"
+       ],
+       [
+        4,
+        "Poet And Peasant"
+       ],
+       [
+        5,
+        "Morning Noon And Night In Vienna"
+       ],
+       [
+        6,
+        "Boccaccio"
+       ],
+       [
+        7,
+        "The Bronze Horse"
+       ],
+       [
+        8,
+        "Fra Diavolo"
+       ],
+       [
+        9,
+        "Masaniello"
+       ]
+      ],
+      "range": "1–9"
+     }
+    ]
+   },
+   {
+    "disc": 15,
+    "items": [
+     {
+      "title": "Symphonie Fantastique, Op.14",
+      "tracks": [
+       [
+        1,
+        "1. Reveries And Passions. Largo. Allegro Agitato E Appassionato Assai"
+       ],
+       [
+        2,
+        "2. A Ball. Valse. Allegro Non Troppo"
+       ],
+       [
+        3,
+        "3. Scene In The Country. Adagio"
+       ],
+       [
+        4,
+        "4. March To The Scaffold. Allegretto Non Troppo"
+       ],
+       [
+        5,
+        "5. Dream Of A Witches' Sabbath. Larghetto. Allegro."
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Paray - Berlioz: Symphonie Fantastique • Marches • Overtures",
+      "tracks": [
+       [
+        6,
+        "Hungarian March"
+       ],
+       [
+        7,
+        "Trojan March"
+       ],
+       [
+        8,
+        "The Corsair, Overture"
+       ],
+       [
+        9,
+        "The Roman Carnival, Overture"
+       ]
+      ],
+      "range": "6–9"
+     }
+    ]
+   },
+   {
+    "disc": 16,
+    "items": [
+     {
+      "title": "Fennell - Sousa: 24 Favorite Marches",
+      "tracks": [
+       [
+        1,
+        "Sound Off"
+       ],
+       [
+        2,
+        "Nobles Of The Mystic Shrine"
+       ],
+       [
+        3,
+        "Sabre And Spurs"
+       ],
+       [
+        4,
+        "The Picadore"
+       ],
+       [
+        5,
+        "Our Flirtation"
+       ],
+       [
+        6,
+        "The High School Cadets"
+       ],
+       [
+        7,
+        "The Invincible Eagle"
+       ],
+       [
+        8,
+        "Bullets And Bayonets"
+       ],
+       [
+        9,
+        "The Liberty Bell"
+       ],
+       [
+        10,
+        "Riders For The Flag"
+       ],
+       [
+        11,
+        "Solid Men To The Front!"
+       ],
+       [
+        12,
+        "The Gallant Seventh"
+       ],
+       [
+        13,
+        "The Rifle Regiment"
+       ],
+       [
+        14,
+        "The Pride Of The Wolverines"
+       ],
+       [
+        15,
+        "Golden Jubilee"
+       ],
+       [
+        16,
+        "The Gridiron Club"
+       ],
+       [
+        17,
+        "New Mexico"
+       ],
+       [
+        18,
+        "Sesqui-Centennnial Exposition"
+       ],
+       [
+        19,
+        "The Black Horse Troop"
+       ],
+       [
+        20,
+        "The Kansas Wildcats"
+       ],
+       [
+        21,
+        "Manhattan Beach"
+       ],
+       [
+        22,
+        "Ancient And Honorable Artillery Company"
+       ],
+       [
+        23,
+        "The National Game"
+       ],
+       [
+        24,
+        "The Glory Of The Yankee Navy"
+       ]
+      ],
+      "range": "1–24"
+     }
+    ]
+   },
+   {
+    "disc": 17,
+    "items": [
+     {
+      "title": "Doráti - Enesco: Roumanian Rhapsody 1 • Liszt: Hungarian Rhapsodies 1-6",
+      "tracks": [
+       [
+        1,
+        "Roumanian Rhapsody No 1 Op 11"
+       ],
+       [
+        2,
+        "Hungarian Rhapsody No 1 In F Minor"
+       ],
+       [
+        3,
+        "Hungarian Rhapsody No 2 In D Minor"
+       ],
+       [
+        4,
+        "Hungarian Rhapsody No 3 In D Major"
+       ],
+       [
+        5,
+        "Hungarian Rhapsody No 4 In D Minor"
+       ],
+       [
+        6,
+        "Hungarian Rhapsody No 5 In E Minor (\"Héroïde Elégaique\")"
+       ],
+       [
+        7,
+        "Hungarian Rhapsody No 6 In D Major (\"Carnival In Pesth\")"
+       ]
+      ],
+      "range": "1–7"
+     }
+    ]
+   },
+   {
+    "disc": 18,
+    "items": [
+     {
+      "title": "Gayane Ballet",
+      "tracks": [
+       [
+        1,
+        "1. Sabre Dance"
+       ],
+       [
+        2,
+        "2. Ayesha's Dance"
+       ],
+       [
+        3,
+        "3. Dance Of The Rose Maidens"
+       ],
+       [
+        4,
+        "4. Dance Of The Kurds"
+       ],
+       [
+        5,
+        "5. Lullaby"
+       ],
+       [
+        6,
+        "6. Dance Of The Young Kurds"
+       ],
+       [
+        7,
+        "7. Armen's Variation"
+       ],
+       [
+        8,
+        "8. Lezghinka"
+       ]
+      ],
+      "range": "1–8"
+     },
+     {
+      "title": "Symphony No. 5 In D Minor, Op. 47",
+      "tracks": [
+       [
+        9,
+        "1. Moderato"
+       ],
+       [
+        10,
+        "2. Allegretto"
+       ],
+       [
+        11,
+        "3. Largo"
+       ],
+       [
+        12,
+        "4. Allegro Non Troppo"
+       ]
+      ],
+      "range": "9–12"
+     }
+    ]
+   },
+   {
+    "disc": 19,
+    "items": [
+     {
+      "title": "Doráti - Enesco: Roumanian Rhapsody 2 • Brahms: Hungarian Dances • Haydn Variations",
+      "tracks": [
+       [
+        1,
+        "Roumanian Rhapsody No. 2"
        ]
       ],
       "range": "1"
      },
      {
-      "title": "Piece Two",
+      "title": "Hungarian Dances",
       "tracks": [
        [
         2,
-        "Adelita"
+        "No. 5 In G Minor"
+       ],
+       [
+        3,
+        "No. 6 In D"
+       ],
+       [
+        4,
+        "No. 7 In A"
+       ],
+       [
+        5,
+        "No. 21 In E Minor"
+       ],
+       [
+        6,
+        "No. 11 In C"
+       ],
+       [
+        7,
+        "No. 2 In D Minor"
+       ],
+       [
+        8,
+        "No. 1 In G Minor"
+       ],
+       [
+        9,
+        "No. 10 In F"
+       ],
+       [
+        10,
+        "No. 3 In F"
+       ],
+       [
+        11,
+        "No. 18 In D"
+       ],
+       [
+        12,
+        "No. 17 In F-Sharp Minor"
+       ],
+       [
+        13,
+        "No. 19 In B Minor"
+       ],
+       [
+        14,
+        "No. 20 In E Minor"
+       ],
+       [
+        15,
+        "No. 12 In D Minor"
+       ],
+       [
+        16,
+        "No. 15 In B-Flat"
+       ],
+       [
+        17,
+        "No. 4 In F-Sharp Minor"
        ]
       ],
-      "range": "2"
+      "range": "2–17"
      },
      {
-      "title": "Piece Three",
+      "title": "Variations On A Theme Of Haydn, Op. 56a",
+      "tracks": [
+       [
+        18,
+        "Theme (Chorale: St. Antoni)"
+       ],
+       [
+        19,
+        "Variation I - Poco Più Animato"
+       ],
+       [
+        20,
+        "Variation II - Più Vivace"
+       ],
+       [
+        21,
+        "Variation III - Con Moto"
+       ],
+       [
+        22,
+        "Variation IV - Andante Con Moto"
+       ],
+       [
+        23,
+        "Variation V - Vivace"
+       ],
+       [
+        24,
+        "Variation VI - Vivace"
+       ],
+       [
+        25,
+        "Variation VII - Grazioso"
+       ],
+       [
+        26,
+        "Variation VIII - Presto Non Troppo"
+       ],
+       [
+        27,
+        "Finale: Andante"
+       ]
+      ],
+      "range": "18–27"
+     }
+    ]
+   },
+   {
+    "disc": 20,
+    "items": [
+     {
+      "title": "Band Music Of The Union Troops",
+      "tracks": [
+       [
+        1,
+        "Hail To The Chief"
+       ],
+       [
+        2,
+        "Listen To The Mocking Bird"
+       ],
+       [
+        3,
+        "Palmyra Schottische"
+       ],
+       [
+        4,
+        "Hail Columbia"
+       ],
+       [
+        5,
+        "Freischütz Quickstep"
+       ],
+       [
+        6,
+        "Parade"
+       ],
+       [
+        7,
+        "Port Royal Galop"
+       ],
+       [
+        8,
+        "Nightingale Waltz"
+       ],
+       [
+        9,
+        "La Marseillaise"
+       ]
+      ],
+      "range": "1–9"
+     },
+     {
+      "title": "Band Music Of The Confederate Troops",
+      "tracks": [
+       [
+        10,
+        "Dixie And Bonnie Blue Flag"
+       ],
+       [
+        11,
+        "Cheer Boys Cheer"
+       ],
+       [
+        12,
+        "Luto Quickstep"
+       ],
+       [
+        13,
+        "Old North State"
+       ],
+       [
+        14,
+        "Easter Galop"
+       ],
+       [
+        15,
+        "Come, Dearest, The Daylight Is Gone"
+       ],
+       [
+        16,
+        "Maryland, My Maryland"
+       ],
+       [
+        17,
+        "Waltz"
+       ],
+       [
+        18,
+        "Old Hundredth"
+       ]
+      ],
+      "range": "10–18"
+     },
+     {
+      "title": "Camp, Garrison And Field Calls For Fifes And Drums",
+      "tracks": [
+       [
+        19,
+        "The Girl I Left Behind Me"
+       ],
+       [
+        20,
+        "The Recruiting Sergeant"
+       ],
+       [
+        21,
+        "Jefferson And Liberty"
+       ],
+       [
+        22,
+        "Old 1812"
+       ],
+       [
+        23,
+        "Carry Me Back"
+       ],
+       [
+        24,
+        "Liverpool Hornpipe"
+       ],
+       [
+        25,
+        "Newport"
+       ],
+       [
+        26,
+        "Gary Owen"
+       ]
+      ],
+      "range": "19–26"
+     },
+     {
+      "title": "Cavalry Bugle Signals",
+      "tracks": [
+       [
+        27,
+        "The General"
+       ],
+       [
+        27,
+        "Boots And Saddles"
+       ],
+       [
+        27,
+        "To Horse"
+       ],
+       [
+        27,
+        "Assembly"
+       ],
+       [
+        27,
+        "To Arms"
+       ],
+       [
+        27,
+        "To The Standard"
+       ],
+       [
+        27,
+        "March"
+       ],
+       [
+        27,
+        "The Charge"
+       ],
+       [
+        27,
+        "Rally"
+       ],
+       [
+        27,
+        "Reveille"
+       ],
+       [
+        27,
+        "Stable Call"
+       ],
+       [
+        27,
+        "Watering Call"
+       ],
+       [
+        27,
+        "Breakfast"
+       ],
+       [
+        27,
+        "Assembly Of Guard"
+       ],
+       [
+        27,
+        "Orders"
+       ],
+       [
+        27,
+        "Assembly Of Buglers"
+       ],
+       [
+        27,
+        "Retreat"
+       ],
+       [
+        27,
+        "Fatigue Call"
+       ],
+       [
+        27,
+        "Dinner Call"
+       ],
+       [
+        27,
+        "Distributions"
+       ],
+       [
+        27,
+        "Drill Call"
+       ],
+       [
+        27,
+        "Officers Call"
+       ],
+       [
+        27,
+        "Common Step"
+       ],
+       [
+        27,
+        "Cease Firing"
+       ],
+       [
+        27,
+        "Officers Take Place"
+       ],
+       [
+        27,
+        "Sick Call"
+       ],
+       [
+        27,
+        "Tattoo"
+       ],
+       [
+        27,
+        "Quick March"
+       ]
+      ],
+      "range": "27–27"
+     },
+     {
+      "title": "Field Music Of Union And Confederate Troops",
+      "tracks": [
+       [
+        28,
+        "The Sounds Of Conflict: Fort Sumter To Gettysburg"
+       ]
+      ],
+      "range": "28"
+     }
+    ]
+   },
+   {
+    "disc": 21,
+    "items": [
+     {
+      "title": "The Civil War (Its Music And Its Sounds) - Part 2 [Volume II: Gettysburg To Appomattox]",
+      "tracks": [
+       [
+        1,
+        "Narration"
+       ]
+      ],
+      "range": "1"
+     },
+     {
+      "title": "Band Music Of The Union Troops",
+      "tracks": [
+       [
+        2,
+        "Twinkling Stars Quickstep"
+       ],
+       [
+        3,
+        "O Kentucky, Kentucky"
+       ],
+       [
+        4,
+        "Come Where My Love Lies Dreaming"
+       ],
+       [
+        5,
+        "Un Ballo In Maschera Quickstep"
+       ],
+       [
+        6,
+        "St. Patrick's Day In The Morning"
+       ],
+       [
+        7,
+        "Grafulla's Quickstep"
+       ],
+       [
+        8,
+        "Gary Owen"
+       ],
+       [
+        9,
+        "Cavalry Quickstep"
+       ],
+       [
+        10,
+        "Storm Galop"
+       ]
+      ],
+      "range": "2–10"
+     },
+     {
+      "title": "Band Music Of The Confederate Troops",
+      "tracks": [
+       [
+        11,
+        "26th Regiment Quickstep"
+       ],
+       [
+        12,
+        "Lulu's Gone"
+       ],
+       [
+        13,
+        "Tramp, Tramp"
+       ],
+       [
+        14,
+        "Juanita"
+       ],
+       [
+        15,
+        "Carry Me Back (To Old Virginny's Shore)"
+       ]
+      ],
+      "range": "11–15"
+     },
+     {
+      "title": "Bugle Signals For The Service Of Skirmishers",
+      "tracks": [
+       [
+        16,
+        "Forward"
+       ],
+       [
+        16,
+        "Halt"
+       ],
+       [
+        16,
+        "To The Left"
+       ],
+       [
+        16,
+        "To The Right"
+       ],
+       [
+        16,
+        "About"
+       ],
+       [
+        16,
+        "Rally On Chief"
+       ],
+       [
+        16,
+        "Trot"
+       ],
+       [
+        16,
+        "Gallop"
+       ],
+       [
+        16,
+        "Commence Fire"
+       ],
+       [
+        16,
+        "Diperse"
+       ],
+       [
+        16,
+        "Charge-Right"
+       ],
+       [
+        16,
+        "Charge-Left"
+       ],
+       [
+        16,
+        "Recall"
+       ],
+       [
+        16,
+        "Retreat (short)"
+       ]
+      ],
+      "range": "16–16"
+     },
+     {
+      "title": "Drum Calls",
+      "tracks": [
+       [
+        17,
+        "Drummer's Call (I)"
+       ],
+       [
+        17,
+        "Drummer's Call (II)"
+       ],
+       [
+        17,
+        "Assembly"
+       ],
+       [
+        17,
+        "Long Roll"
+       ]
+      ],
+      "range": "17–17"
+     },
+     {
+      "title": "Camp And Field Duty Calls For Fifes And Drums",
+      "tracks": [
+       [
+        18,
+        "Drill Call"
+       ],
+       [
+        18,
+        "Guard Mount"
+       ],
+       [
+        18,
+        "Retreat"
+       ],
+       [
+        18,
+        "Surgeon's Call"
+       ],
+       [
+        18,
+        "Adjutant's Call"
+       ],
+       [
+        18,
+        "Tattoo"
+       ],
+       [
+        18,
+        "Assembly"
+       ],
+       [
+        18,
+        "Fatigue"
+       ]
+      ],
+      "range": "18–18"
+     },
+     {
+      "title": "The Appomattox Bugle",
+      "tracks": [
+       [
+        19,
+        "Charge"
+       ],
+       [
+        19,
+        "Assembly"
+       ],
+       [
+        19,
+        "Taps"
+       ]
+      ],
+      "range": "19–19"
+     },
+     {
+      "title": "Songs Of The Union And Confederate Soldiers",
+      "tracks": [
+       [
+        20,
+        "We Are Coming, Father Abra'am"
+       ],
+       [
+        21,
+        "Tenting Tonight On The Old Camp Ground"
+       ],
+       [
+        22,
+        "Goober Peas"
+       ],
+       [
+        23,
+        "Tramp. Tramp, Tramp"
+       ],
+       [
+        24,
+        "When Johnny Comes Marching Home"
+       ],
+       [
+        25,
+        "The Battle Hymn Of The Republic"
+       ]
+      ],
+      "range": "20–25"
+     },
+     {
+      "title": "The Civil War (Its Music And Its Sounds) - Part 2 [Volume II: Gettysburg To Appomattox]",
+      "tracks": [
+       [
+        26,
+        "Firearms Of The Civil War"
+       ],
+       [
+        27,
+        "The Sounds Of Conflict: Gettysburg To Appomattox"
+       ]
+      ],
+      "range": "26–27"
+     }
+    ]
+   },
+   {
+    "disc": 22,
+    "items": [
+     {
+      "title": "Piano Concerto No. 3 In D Minor, Op. 30",
+      "tracks": [
+       [
+        1,
+        "1. Allegro Ma Non Troppo"
+       ],
+       [
+        2,
+        "2. Intermezzo: Adagio"
+       ],
+       [
+        3,
+        "3. Finale: Alla Breve"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Piano Concerto No. 2 In C Minor, Op. 18",
+      "tracks": [
+       [
+        4,
+        "1. Moderato"
+       ],
+       [
+        5,
+        "2. Adagio Sostenuto"
+       ],
+       [
+        6,
+        "3. Allegro Scherzando"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Janis - Rachmaninoff: Piano Concertos 2 & 3",
+      "tracks": [
+       [
+        7,
+        "Prelude In E Flat Major, Op. 23 No. 6"
+       ],
+       [
+        8,
+        "Prelude In C Sharp Minor, Op. 3 No. 2"
+       ]
+      ],
+      "range": "7–8"
+     }
+    ]
+   },
+   {
+    "disc": 23,
+    "items": [
+     {
+      "title": "Appalacian Spring (1945 Suite)",
+      "tracks": [
+       [
+        1,
+        "1. Very Slowly"
+       ],
+       [
+        2,
+        "2. Allegro"
+       ],
+       [
+        3,
+        "3. Moderato: The Bride And Her Intended"
+       ],
+       [
+        4,
+        "4. Fast: The Revivalist And His Flock"
+       ],
+       [
+        5,
+        "5. Allegro: Solo Dance Of The Bride"
+       ],
+       [
+        6,
+        "6. Meno Mosso"
+       ],
+       [
+        7,
+        "7. Doppio Movimento: Variations On A Shaker Hymn"
+       ],
+       [
+        8,
+        "8. Moderato: Coda"
+       ]
+      ],
+      "range": "1–8"
+     },
+     {
+      "title": "Billy The Kid (Complete Ballet)",
+      "tracks": [
+       [
+        9,
+        "Introduction: The Open Prairie"
+       ],
+       [
+        10,
+        "Street In A Frontier Town"
+       ],
+       [
+        11,
+        "Mexican Dance And Finale"
+       ],
+       [
+        12,
+        "Prairie Night (Card Game At Night)"
+       ],
+       [
+        13,
+        "Gun Battle"
+       ],
+       [
+        14,
+        "Celebration (After Billy's Capture)"
+       ],
+       [
+        15,
+        "Waltz From Billy The Kid"
+       ],
+       [
+        16,
+        "Billy's Death"
+       ],
+       [
+        17,
+        "The Open Prairie Again"
+       ]
+      ],
+      "range": "9–17"
+     },
+     {
+      "title": "Doráti - Copland: Appalachian Spring • Billy The Kid",
+      "tracks": [
+       [
+        18,
+        "Danzón Cubano"
+       ],
+       [
+        19,
+        "El Salón México"
+       ]
+      ],
+      "range": "18–19"
+     }
+    ]
+   },
+   {
+    "disc": 24,
+    "items": [
+     {
+      "title": "Pictures At An Exhibition (For The Piano) - First Release",
+      "tracks": [
+       [
+        1,
+        "Promenade"
+       ],
+       [
+        2,
+        "Gnomus"
+       ],
+       [
+        3,
+        "Promenade"
+       ],
+       [
+        4,
+        "Il Vecchio Castello"
+       ],
+       [
+        5,
+        "Promenade"
+       ],
+       [
+        6,
+        "Tuileries"
+       ],
+       [
+        7,
+        "Bydlo"
+       ],
+       [
+        8,
+        "Promenade"
+       ],
+       [
+        9,
+        "Ballet Of The Chicks In Their Shells"
+       ],
+       [
+        10,
+        "Two Polish Jews, One Rich, The Other Poor"
+       ],
+       [
+        11,
+        "Limoges, The Market Place"
+       ],
+       [
+        12,
+        "Catacombae (Sepulcrum Romanum)"
+       ],
+       [
+        13,
+        "Cum Mortuis In Lingua Mortua"
+       ],
+       [
+        14,
+        "The Hut On Fowl's Legs (Baba-Yaga)"
+       ],
+       [
+        15,
+        "The Great Gate Of Kiev"
+       ]
+      ],
+      "range": "1–15"
+     },
+     {
+      "title": "Janis • Doráti - Moussorgsky: Pictures At An Exhibition",
+      "tracks": [
+       [
+        16,
+        "Etude In F Major"
+       ],
+       [
+        17,
+        "Waltz In A Minor"
+       ]
+      ],
+      "range": "16–17"
+     },
+     {
+      "title": "Pictures At An Exhibition",
+      "tracks": [
+       [
+        18,
+        "Promenade"
+       ],
+       [
+        19,
+        "Gnomus"
+       ],
+       [
+        20,
+        "Promenade"
+       ],
+       [
+        21,
+        "Il Vecchio Castello"
+       ],
+       [
+        22,
+        "Promenade"
+       ],
+       [
+        23,
+        "Tuileries"
+       ],
+       [
+        24,
+        "Bydlo"
+       ],
+       [
+        25,
+        "Promenade"
+       ],
+       [
+        26,
+        "Ballet Des Poussins Dans Leurs Coques"
+       ],
+       [
+        27,
+        "Samuel Goldenberg And Schmuyle"
+       ],
+       [
+        28,
+        "Limoges - Le Marché"
+       ],
+       [
+        29,
+        "Catacombae (Sepulcrum Romanum)"
+       ],
+       [
+        30,
+        "Cum Mortuis In Lingua Mortua"
+       ],
+       [
+        31,
+        "La Cabane Sur Des Pattes De Poule"
+       ],
+       [
+        32,
+        "La Grande Porte De Kiev"
+       ]
+      ],
+      "range": "18–32"
+     }
+    ]
+   },
+   {
+    "disc": 25,
+    "items": [
+     {
+      "title": "Romeo And Juliet - Suite No. 1",
+      "tracks": [
+       [
+        1,
+        "1. Folk Dance"
+       ],
+       [
+        2,
+        "2. Scene"
+       ],
+       [
+        3,
+        "3. Madrigal"
+       ],
+       [
+        4,
+        "4. Minuet"
+       ],
+       [
+        5,
+        "5. Masks"
+       ],
+       [
+        6,
+        "6. Romeo And Juliet"
+       ],
+       [
+        7,
+        "7. Death Of Tybalt"
+       ]
+      ],
+      "range": "1–7"
+     },
+     {
+      "title": "Romeo And Juliet - Suite No. 2",
+      "tracks": [
+       [
+        8,
+        "1. The Montagues And The Capulets"
+       ],
+       [
+        9,
+        "2. Juliet - The Little Girl"
+       ],
+       [
+        10,
+        "3. Dance"
+       ],
+       [
+        11,
+        "4. Romeo And Juliet Before Parting"
+       ],
+       [
+        12,
+        "5. Dance Of The Antilles Maidens"
+       ],
+       [
+        13,
+        "6. Romeo At Juliet's Tomb"
+       ]
+      ],
+      "range": "8–13"
+     },
+     {
+      "title": "Skrowaczewski - Prokofiev: Romeo & Juliet Suites 1 & 2",
+      "tracks": [
+       [
+        14,
+        "A Night On Bald Mountain"
+       ]
+      ],
+      "range": "14"
+     }
+    ]
+   },
+   {
+    "disc": 26,
+    "items": [
+     {
+      "title": "Piano Concerto In A Minor, Op. 54",
+      "tracks": [
+       [
+        1,
+        "1. Allegro Affettuoso"
+       ],
+       [
+        2,
+        "2. Intermezzo – Andantino Grazioso"
+       ],
+       [
+        3,
+        "3. Allegro Vivace"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Janis - Schumann • Tchaikovsky: Piano Concertos",
+      "tracks": [
+       [
+        4,
+        "Arabeske, Op. 18"
+       ]
+      ],
+      "range": "4"
+     },
+     {
+      "title": "Piano Concerto No. 1 In B-flat Minor, Op. 23",
+      "tracks": [
+       [
+        5,
+        "1. Allegro Non Troppo E Molto Maestoso – Allegro Con Spirito"
+       ],
+       [
+        6,
+        "2. Andantino Simplice – Prestissimo – Tempo I"
+       ],
+       [
+        7,
+        "3. Allegro Con Fuoco"
+       ]
+      ],
+      "range": "5–7"
+     }
+    ]
+   },
+   {
+    "disc": 27,
+    "items": [
+     {
+      "title": "Romero - Flamenco!",
+      "tracks": [
+       [
+        1,
+        "Fiesta En Jerez"
+       ],
+       [
+        2,
+        "Fandangos Por Verdiales"
+       ],
+       [
+        3,
+        "Garrotin"
+       ],
+       [
+        4,
+        "Tanguillos"
+       ],
+       [
+        5,
+        "Peteneras"
+       ],
+       [
+        6,
+        "Jota"
+       ],
+       [
+        7,
+        "Carabana Gitana"
+       ],
+       [
+        8,
+        "Farruca Y Rumba"
+       ],
+       [
+        9,
+        "Lamento Andaluz"
+       ],
+       [
+        10,
+        "Zorongo"
+       ],
+       [
+        11,
+        "Spanish Dance No. 6"
+       ],
+       [
+        12,
+        "Recuerdos De La Alhambra"
+       ],
+       [
+        13,
+        "Vidalita"
+       ]
+      ],
+      "range": "1–13"
+     }
+    ]
+   },
+   {
+    "disc": 28,
+    "items": [
+     {
+      "title": "The Romeros - The Royal Family Of Guitar Music",
+      "tracks": [
+       [
+        1,
+        "Sevillanas"
+       ],
+       [
+        2,
+        "Intermezzo From Goyescas"
+       ],
+       [
+        3,
+        "Llamada"
+       ],
+       [
+        4,
+        "Sevilla From Suite Española"
+       ],
+       [
+        5,
+        "Obligato On Etude In B Minor"
+       ],
+       [
+        6,
+        "Noche En Málaga"
+       ],
+       [
+        7,
+        "Lágrima (Preludio)"
+       ],
+       [
+        8,
+        "Romantic Prelude"
+       ],
+       [
+        9,
+        "Allegretto From Sonatina In A Major"
+       ],
+       [
+        10,
+        "Prelude No. 3 In A Minor"
+       ]
+      ],
+      "range": "1–10"
+     },
+     {
+      "title": "Suite In D Minor",
+      "tracks": [
+       [
+        11,
+        "Prelude"
+       ],
+       [
+        11,
+        "Minuet I"
+       ],
+       [
+        11,
+        "Minuet II"
+       ],
+       [
+        11,
+        "Gavotte"
+       ]
+      ],
+      "range": "11–11"
+     },
+     {
+      "title": "The Romeros - The Royal Family Of Guitar Music",
+      "tracks": [
+       [
+        12,
+        "Cuatro Diferencias Sobre - Guárdame Las Vacas"
+       ],
+       [
+        13,
+        "Suite Of Six Dances"
+       ]
+      ],
+      "range": "12–13"
+     },
+     {
+      "title": "Three Pavanas",
+      "tracks": [
+       [
+        14,
+        "No. 6"
+       ],
+       [
+        14,
+        "No. 4"
+       ],
+       [
+        14,
+        "No. 3"
+       ]
+      ],
+      "range": "14–14"
+     },
+     {
+      "title": "The Romeros - The Royal Family Of Guitar Music",
+      "tracks": [
+       [
+        15,
+        "Minuet"
+       ],
+       [
+        16,
+        "Bourrée"
+       ],
+       [
+        17,
+        "Gavottes I And II"
+       ],
+       [
+        18,
+        "King Of Denmark's Galliard"
+       ],
+       [
+        19,
+        "Gavotte En Rondeau"
+       ],
+       [
+        20,
+        "Españoleta"
+       ]
+      ],
+      "range": "15–20"
+     }
+    ]
+   },
+   {
+    "disc": 29,
+    "items": [
+     {
+      "title": "Fennell - Screamers • March Time",
+      "tracks": [
+       [
+        1,
+        "In Storm And Sunshine"
+       ],
+       [
+        2,
+        "Whip And Spur"
+       ],
+       [
+        3,
+        "Invictus"
+       ],
+       [
+        4,
+        "The Big Cage"
+       ],
+       [
+        5,
+        "Bones Trombone"
+       ],
+       [
+        6,
+        "Them Basses"
+       ],
+       [
+        7,
+        "The Circus Bee"
+       ],
+       [
+        8,
+        "The Screamer"
+       ],
+       [
+        9,
+        "Thunder And Blazes"
+       ],
+       [
+        10,
+        "Robinson's Grand Entree"
+       ],
+       [
+        11,
+        "Circus Days"
+       ],
+       [
+        12,
+        "Bombasto"
+       ],
+       [
+        13,
+        "The Squealer"
+       ],
+       [
+        14,
+        "Rolling Thunder"
+       ],
+       [
+        15,
+        "Bennett's Triumphal"
+       ],
+       [
+        16,
+        "Bravura"
+       ],
+       [
+        17,
+        "Bugles And Drum"
+       ],
+       [
+        18,
+        "Illinois March"
+       ],
+       [
+        19,
+        "Children's March"
+       ],
+       [
+        20,
+        "The Interlochen Bowl"
+       ],
+       [
+        21,
+        "Onward-Upward"
+       ],
+       [
+        22,
+        "Boy Scouts Of America"
+       ],
+       [
+        23,
+        "Americans We"
+       ],
+       [
+        24,
+        "Officer Of The Day"
+       ],
+       [
+        25,
+        "March \"Grandioso\""
+       ],
+       [
+        26,
+        "Second Regiment, Connecticut National Guard March"
+       ],
+       [
+        27,
+        "The Mad Major"
+       ],
+       [
+        28,
+        "Guadalcanal March From \"Victory At Sea\""
+       ]
+      ],
+      "range": "1–28"
+     }
+    ]
+   },
+   {
+    "disc": 30,
+    "items": [
+     {
+      "title": "Osipov State Russian Folk Orchestra - Balalaika Favorites",
+      "tracks": [
+       [
+        1,
+        "Fantasy On Two Folk Songs"
+       ],
+       [
+        2,
+        "At Sunrise"
+       ],
+       [
+        3,
+        "The Linden Tree"
+       ],
+       [
+        4,
+        "Kamarinskaya"
+       ],
+       [
+        5,
+        "Fantasy On Volga Melodies"
+       ],
+       [
+        6,
+        "In The Moonlight"
+       ],
+       [
+        7,
+        "Midnight In Moscow"
+       ],
+       [
+        8,
+        "Under The Apple Tree"
+       ],
+       [
+        9,
+        "Dance Of The Comedians"
+       ],
+       [
+        10,
+        "The Living Room"
+       ],
+       [
+        11,
+        "Evening Bells"
+       ],
+       [
+        12,
+        "My Dear Old Friend, Please Visit Me"
+       ],
+       [
+        13,
+        "Waltz Of The Faun"
+       ],
+       [
+        14,
+        "Flight Of The Bumble-Bee"
+       ]
+      ],
+      "range": "1–14"
+     }
+    ]
+   },
+   {
+    "disc": 31,
+    "items": [
+     {
+      "title": "Piano Concerto No. 1 In E Flat",
+      "tracks": [
+       [
+        1,
+        "Allegro Maestoso"
+       ],
+       [
+        2,
+        "Quasi Adagio; Allegretto Vivace; Allegro Animato"
+       ],
+       [
+        3,
+        "Allegro Marziale Animato"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Piano Concerto No. 2 In A",
+      "tracks": [
+       [
+        4,
+        "Adagio Sostenuto Assai"
+       ],
+       [
+        5,
+        "Allegro Agitato Assai"
+       ],
+       [
+        6,
+        "Allegro Moderato"
+       ],
+       [
+        7,
+        "Allegro Deciso"
+       ],
+       [
+        8,
+        "Marziale Un Poco Meno Allegro"
+       ],
+       [
+        9,
+        "Allegro Animato"
+       ]
+      ],
+      "range": "4–9"
+     },
+     {
+      "title": "Janis - Liszt: Piano Concertos 1 & 2 • Encores",
+      "tracks": [
+       [
+        10,
+        "Hungarian Rhapsody No. 6"
+       ],
+       [
+        11,
+        "Valse Oubliée"
+       ],
+       [
+        12,
+        "Romance In F Sharp Minor"
+       ],
+       [
+        13,
+        "Novellette In F"
+       ],
+       [
+        14,
+        "The Miller´s Dance, From The Three Cornered Hat"
+       ],
+       [
+        15,
+        "Sonetto Del Petrarco CIV"
+       ],
+       [
+        16,
+        "The Harmonica Player"
+       ]
+      ],
+      "range": "10–16"
+     }
+    ]
+   },
+   {
+    "disc": 32,
+    "items": [
+     {
+      "title": "Piano Concerto No. 3 In C Major, Opus 26",
+      "tracks": [
+       [
+        1,
+        "1. Andante - Allegro"
+       ],
+       [
+        2,
+        "2. Tema Con Variazione"
+       ],
+       [
+        3,
+        "3. Allegro Ma Non Troppo"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Piano Concerto No. 1 In F Sharp Minor, Opus 1",
+      "tracks": [
+       [
+        4,
+        "1. Vivace"
+       ],
+       [
+        5,
+        "2. Andante"
+       ],
+       [
+        6,
+        "3. Allegro Vivace"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Janis - Prokofiev • Rachmaninoff: Piano Concertos",
+      "tracks": [
+       [
+        7,
+        "Toccata"
+       ],
+       [
+        8,
+        "Variations On A Theme By Clara Wieck (\"Quasi Variazioni\")"
+       ],
+       [
+        9,
+        "Song Without Words, Opus 62 No 1"
+       ]
+      ],
+      "range": "7–9"
+     },
+     {
+      "title": "Three Scenes From Childhood",
+      "tracks": [
+       [
+        10,
+        "1. Run, Run"
+       ],
+       [
+        11,
+        "2. March"
+       ],
+       [
+        12,
+        "3. Hobby-Horse"
+       ]
+      ],
+      "range": "10–12"
+     }
+    ]
+   },
+   {
+    "disc": 33,
+    "items": [
+     {
+      "title": "Concerto In B Minor, Op. 104 For Violoncello And Orchestra",
+      "tracks": [
+       [
+        1,
+        "1. Allegro"
+       ],
+       [
+        2,
+        "2. Adagio Ma Non Troppo"
+       ],
+       [
+        3,
+        "3. Finale – Allegro Moderato"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Starker - Dvořák: Cello Concerto • Bruch: Kol Nidrei • Tchaikovsky: Rococo Variations",
+      "tracks": [
+       [
+        4,
+        "Kol Nidrei Op. 47"
+       ],
+       [
+        5,
+        "Variations On A Rococo Theme, Op. 33"
+       ]
+      ],
+      "range": "4–5"
+     }
+    ]
+   },
+   {
+    "disc": 34,
+    "items": [
+     {
+      "title": "Cello Concerto In A Minor, Op.129",
+      "tracks": [
+       [
+        1,
+        "1. Nich Zu Schell"
+       ],
+       [
+        2,
+        "2. Langsam"
+       ],
+       [
+        3,
+        "3. Sehr Lebhaft"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Cello Concerto In D Minor",
+      "tracks": [
+       [
+        4,
+        "1. Prelude: Lento; Allegro Maestoso"
+       ],
+       [
+        5,
+        "2. Intermezzo: Andantino Con Moto; Allegro Presto"
+       ],
+       [
+        6,
+        "3. Introduction: Andante; Allegro Vivace"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Cello Concerto No.1 In A Minor",
+      "tracks": [
+       [
+        7,
+        "1. Allegro Non Troppo"
+       ],
+       [
+        8,
+        "2. Allegretto Con Moto"
+       ],
+       [
+        9,
+        "3. Un Peu Moins Vite"
+       ]
+      ],
+      "range": "7–9"
+     }
+    ]
+   },
+   {
+    "disc": 35,
+    "items": [
+     {
+      "title": "The Nutcracker (Complete Ballet)",
+      "tracks": [
+       [
+        1,
+        "Overture"
+       ],
+       [
+        2,
+        "Act I | Tableau I: 1. Decorating And Lighting The Christmas Tree"
+       ],
+       [
+        3,
+        "Tableau I: 2. March"
+       ],
+       [
+        4,
+        "Tableau I: 3. Dance Scene: Galop And Dance Of The Parents"
+       ],
+       [
+        5,
+        "Tableau I: 4. Scene: Presents For The Children"
+       ],
+       [
+        6,
+        "Tableau I: 5. Scene And The Grandfather Dance"
+       ],
+       [
+        7,
+        "Tableau I: 6. Scene: The Guests Depart – The Children Go To Bed – The Magic Spell Begins"
+       ],
+       [
+        8,
+        "Tableau I: 7. The Nutcracker Battles The Army Of The Mouse King – He Wins And Is Transformed Into Prince Charming"
+       ],
+       [
+        9,
+        "Tableau II: 8. Journey Through The Snow"
+       ],
+       [
+        10,
+        "Tableau II: 9. Waltz Of The Snowflakes"
+       ]
+      ],
+      "range": "1–10"
+     }
+    ]
+   },
+   {
+    "disc": 36,
+    "items": [
+     {
+      "title": "The Nutcracker (Complete Ballet)",
+      "tracks": [
+       [
+        1,
+        "Act II | 10. Scene: Arrival In Fairyland"
+       ],
+       [
+        2,
+        "11. Scene: Festival In Honor Of The Children And Prince Charming"
+       ],
+       [
+        3,
+        "12. Character Dances: a) Chocolate (Spanish Dance)"
+       ],
+       [
+        4,
+        "Character Dances: b) Coffee (Arabian Dance)"
+       ],
+       [
+        5,
+        "Character Dances: c) Tea (Chinese Dance)"
+       ],
+       [
+        6,
+        "Character Dances: d) Trépak (Russian Dance)"
+       ],
+       [
+        7,
+        "Character Dances: e) Dance Of The Toy Flutes"
+       ],
+       [
+        8,
+        "Character Dances: f) Polchinelle (Dance Of The Clowns)"
+       ],
+       [
+        9,
+        "13. Waltz Of The Flowers"
+       ],
+       [
+        10,
+        "14. Pas De Deux"
+       ],
+       [
+        11,
+        "Pas De Deux: a) Dance Of Prince Charming"
+       ],
+       [
+        12,
+        "Pas De Deux: b) Dance Of The Sugar Plum Fairy"
+       ],
+       [
+        13,
+        "Pas De Deux: c) Coda"
+       ],
+       [
+        14,
+        "15. Waltz Finale And"
+       ],
+       [
+        15,
+        "Apotheosis"
+       ]
+      ],
+      "range": "1–15"
+     },
+     {
+      "title": "Serenade For Strings, Op. 48",
+      "tracks": [
+       [
+        16,
+        "1. Andante Non Troppo – Allegro Moderato"
+       ],
+       [
+        17,
+        "2. Walzer: Moderato (Tempo di Valse)"
+       ],
+       [
+        18,
+        "3. Elégie: Larghetto Elegiaco"
+       ],
+       [
+        19,
+        "4. Finale (Tema Russo) Andante – Allegro Con Spirito"
+       ]
+      ],
+      "range": "16–19"
+     }
+    ]
+   },
+   {
+    "disc": 37,
+    "items": [
+     {
+      "title": "Concerto For Violin And Orchestra In D Major, Op. 77",
+      "tracks": [
+       [
+        1,
+        "1. Allegro Non Troppo"
+       ],
+       [
+        2,
+        "2. Adagio"
+       ],
+       [
+        3,
+        "3. Allegro Giocoso, Man Non Troppo Vivace"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Violin Concerto (1940)",
+      "tracks": [
+       [
+        4,
+        "1. Allegro Con Fermezza"
+       ],
+       [
+        5,
+        "2. Andante Sostenuto"
+       ],
+       [
+        6,
+        "3. Allegro Vivace"
+       ]
+      ],
+      "range": "4–6"
+     }
+    ]
+   },
+   {
+    "disc": 38,
+    "items": [
+     {
+      "title": "Bluebeard's Castle, Op. 11 (Complete Opera)",
+      "tracks": [
+       [
+        1,
+        "Opening"
+       ],
+       [
+        2,
+        "Door 1"
+       ],
+       [
+        3,
+        "Door 2"
+       ],
+       [
+        4,
+        "Door 3"
+       ],
+       [
+        5,
+        "Door 4"
+       ],
+       [
+        6,
+        "Door 5"
+       ],
+       [
+        7,
+        "Door 6"
+       ],
+       [
+        8,
+        "Door 7"
+       ]
+      ],
+      "range": "1–8"
+     },
+     {
+      "title": "Wozzeck, Three Excerpts",
+      "tracks": [
+       [
+        9,
+        "Act I, Scenes 2 And 3"
+       ],
+       [
+        10,
+        "Act III, Scene 1"
+       ],
+       [
+        11,
+        "Act III, Scenes 4 And 5"
+       ]
+      ],
+      "range": "9–11"
+     }
+    ]
+   },
+   {
+    "disc": 39,
+    "items": [
+     {
+      "title": "Piano Concerto No. 2 In B-flat, Op. 83",
+      "tracks": [
+       [
+        1,
+        "1. Allegro No Troppo"
+       ],
+       [
+        2,
+        "2. Allegro Appassionato"
+       ],
+       [
+        3,
+        "3. Andante"
+       ],
+       [
+        4,
+        "4. Allegretto Grazioso"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Bachauer - Brahms: Piano Concerto 2 • Solo Works By Brahms • Liszt • Beethoven",
+      "tracks": [
+       [
+        5,
+        "Variations On A Theme By Paganini, Op. 35 (Book II)"
+       ],
+       [
+        6,
+        "Hungarian Rhapsody No. 12 In C-sharp Minor"
+       ]
+      ],
+      "range": "5–6"
+     },
+     {
+      "title": "Piano Sonata No. 9 In E Major, Op. 14, No. 1",
+      "tracks": [
+       [
+        7,
+        "1. Allegro"
+       ],
+       [
+        8,
+        "2. Allegretto"
+       ],
+       [
+        9,
+        "3. Rondo: Allegro Comodo"
+       ]
+      ],
+      "range": "7–9"
+     }
+    ]
+   },
+   {
+    "disc": 40,
+    "items": [
+     {
+      "title": "Szeryng Plays Kreisler And Other Treasures For The Violin",
+      "tracks": [
+       [
+        1,
+        "Caprice Viennois"
+       ],
+       [
+        2,
+        "Schon Rosmarin"
+       ],
+       [
+        3,
+        "Liebesleid"
+       ],
+       [
+        4,
+        "Liebesfreud"
+       ],
+       [
+        5,
+        "Recitativo And Scherzo Solo"
+       ],
+       [
+        6,
+        "Tempo Di Minuetto"
+       ],
+       [
+        7,
+        "Praeludium And Allegro"
+       ],
+       [
+        8,
+        "Chanson Louis XIII Pavane"
+       ],
+       [
+        9,
+        "Tambourin Chinois"
+       ],
+       [
+        10,
+        "Menuet"
+       ],
+       [
+        11,
+        "The Old Refrain"
+       ],
+       [
+        12,
+        "Rondino On A Theme By Beethoven"
+       ],
+       [
+        13,
+        "Allegretto In The Style Of Boccherini"
+       ]
+      ],
+      "range": "1–13"
+     },
+     {
+      "title": "Sonata No. 3 In D Major",
+      "tracks": [
+       [
+        14,
+        "a. Andante"
+       ],
+       [
+        15,
+        "b. Allegro"
+       ],
+       [
+        16,
+        "c. Sarabande (Largo)"
+       ],
+       [
+        17,
+        "d. Tambourin (Presto)"
+       ]
+      ],
+      "range": "14–17"
+     },
+     {
+      "title": "Szeryng Plays Kreisler And Other Treasures For The Violin",
+      "tracks": [
+       [
+        18,
+        "Melodie"
+       ],
+       [
+        19,
+        "The Labyrinth"
+       ]
+      ],
+      "range": "18–19"
+     }
+    ]
+   },
+   {
+    "disc": 41,
+    "items": [
+     {
+      "title": "Suite No. 1 In G Major",
+      "tracks": [
+       [
+        1,
+        "Praeludium"
+       ],
+       [
+        2,
+        "Allemande"
+       ],
+       [
+        3,
+        "Courante"
+       ],
+       [
+        4,
+        "Sarabande"
+       ],
+       [
+        5,
+        "Menuets"
+       ],
+       [
+        6,
+        "Gigue"
+       ]
+      ],
+      "range": "1–6"
+     },
+     {
+      "title": "Suite No. 2 In D Minor",
+      "tracks": [
+       [
+        7,
+        "Praeludium"
+       ],
+       [
+        8,
+        "Allemande"
+       ],
+       [
+        9,
+        "Courante"
+       ],
+       [
+        10,
+        "Sarabande"
+       ],
+       [
+        11,
+        "Menuets"
+       ],
+       [
+        12,
+        "Gigue"
+       ]
+      ],
+      "range": "7–12"
+     },
+     {
+      "title": "Suite No. 3 In C Major",
+      "tracks": [
+       [
+        13,
+        "Praeludium"
+       ],
+       [
+        14,
+        "Allemande"
+       ],
+       [
+        15,
+        "Courante"
+       ],
+       [
+        16,
+        "Sarabande"
+       ],
+       [
+        17,
+        "Bourrées"
+       ],
+       [
+        18,
+        "Gigue"
+       ]
+      ],
+      "range": "13–18"
+     },
+     {
+      "title": "Suite No. 4 In E-flat Major",
+      "tracks": [
+       [
+        19,
+        "Praeludium"
+       ],
+       [
+        20,
+        "Allemande"
+       ],
+       [
+        21,
+        "Courante"
+       ],
+       [
+        22,
+        "Sarabande"
+       ],
+       [
+        23,
+        "Bourrées"
+       ],
+       [
+        24,
+        "Gigue"
+       ]
+      ],
+      "range": "19–24"
+     }
+    ]
+   },
+   {
+    "disc": 42,
+    "items": [
+     {
+      "title": "Suite No. 5 In C Minor",
+      "tracks": [
+       [
+        1,
+        "Praeludium"
+       ],
+       [
+        2,
+        "Allemande"
+       ],
+       [
+        3,
+        "Courante"
+       ],
+       [
+        4,
+        "Sarabande"
+       ],
+       [
+        5,
+        "Gavottes"
+       ],
+       [
+        6,
+        "Gigue"
+       ]
+      ],
+      "range": "1–6"
+     },
+     {
+      "title": "Suite No. 6 In D Major",
+      "tracks": [
+       [
+        7,
+        "Praeludium"
+       ],
+       [
+        8,
+        "Allemande"
+       ],
+       [
+        9,
+        "Courante"
+       ],
+       [
+        10,
+        "Sarabande"
+       ],
+       [
+        11,
+        "Gavottes"
+       ],
+       [
+        12,
+        "Gigue"
+       ]
+      ],
+      "range": "7–12"
+     },
+     {
+      "title": "Sonata In G Major, BWV 1027",
+      "tracks": [
+       [
+        13,
+        "Adagio"
+       ],
+       [
+        14,
+        "Allegro Ma Non Tanto"
+       ],
+       [
+        15,
+        "Andante"
+       ],
+       [
+        16,
+        "Allegro Moderato"
+       ]
+      ],
+      "range": "13–16"
+     },
+     {
+      "title": "Sonata In D Major, BWV 1028",
+      "tracks": [
+       [
+        17,
+        "Adagio"
+       ],
+       [
+        18,
+        "Allegro"
+       ],
+       [
+        19,
+        "Andante"
+       ],
+       [
+        20,
+        "Allegro"
+       ]
+      ],
+      "range": "17–20"
+     }
+    ]
+   },
+   {
+    "disc": 43,
+    "items": [
+     {
+      "title": "Piano Concerto No. 4 In G Major, Op. 58",
+      "tracks": [
+       [
+        1,
+        "1. Allegro Moderato"
+       ],
+       [
+        2,
+        "2. Andante Con Moto"
+       ],
+       [
+        3,
+        "3. Rondo. Vivace"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Piano Concerto No. 5 In E-Flat Major, Op. 73 (\"Emperor\")",
+      "tracks": [
+       [
+        4,
+        "1. Allegro"
+       ],
+       [
+        5,
+        "2. Adagio Un Poco Mosso"
+       ],
+       [
+        6,
+        "3. Rondo. Allegro"
+       ]
+      ],
+      "range": "4–6"
+     }
+    ]
+   },
+   {
+    "disc": 44,
+    "items": [
+     {
+      "title": "Piano Concerto No. 1 In E Minor, Op. 11",
+      "tracks": [
+       [
+        1,
+        "1. Allegro Maestoso"
+       ],
+       [
+        2,
+        "2. Romanze. Larghetto"
+       ],
+       [
+        3,
+        "3. Rondo. Vivace"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Piano Concerto No. 2 In F Minor, Op. 21",
+      "tracks": [
+       [
+        4,
+        "1. Maestoso"
+       ],
+       [
+        5,
+        "2. Larghetto"
+       ],
+       [
+        6,
+        "3. Allegro Vivace"
+       ]
+      ],
+      "range": "4–6"
+     }
+    ]
+   },
+   {
+    "disc": 45,
+    "items": [
+     {
+      "title": "Gaspard De La Nuit",
+      "tracks": [
+       [
+        1,
+        "Ondine (Poem)"
+       ],
+       [
+        2,
+        "Music"
+       ],
+       [
+        3,
+        "Le Gibet (Poem)"
+       ],
+       [
+        4,
+        "Music"
+       ],
+       [
+        5,
+        "Scarbo (Poem)"
+       ],
+       [
+        6,
+        "Music"
+       ]
+      ],
+      "range": "1–6"
+     },
+     {
+      "title": "Pour Le Piano",
+      "tracks": [
+       [
+        7,
+        "1. Prélude"
+       ],
+       [
+        8,
+        "2. Sarabande"
+       ],
+       [
+        9,
+        "3. Toccata"
+       ]
+      ],
+      "range": "7–9"
+     },
+     {
+      "title": "Bachauer - Ravel • Debussy • Stravinsky",
+      "tracks": [
+       [
+        10,
+        "La Cathédrale Engloutie (Préludes, Book I, No. 10)"
+       ],
+       [
+        11,
+        "Bruyères (Préludes, Book II, No. 5)"
+       ],
+       [
+        12,
+        "Les Danseuses De Delphe (Préludes, Book I, No. 1)"
+       ]
+      ],
+      "range": "10–12"
+     },
+     {
+      "title": "Three Movements From \"Petrouchka\"",
+      "tracks": [
+       [
+        13,
+        "1. Russian Dance"
+       ],
+       [
+        14,
+        "2. In Petrouchka's Room"
+       ],
+       [
+        15,
+        "3. Shrovetide Fair"
+       ]
+      ],
+      "range": "13–15"
+     }
+    ]
+   },
+   {
+    "disc": 46,
+    "items": [
+     {
+      "title": "Cello Sonata No. 1 In E Minor, Op. 38",
+      "tracks": [
+       [
+        1,
+        "1. Allegro Non Troppo"
+       ],
+       [
+        2,
+        "2. Allegretto Quasi Menuetto"
+       ],
+       [
+        3,
+        "3. Allegro"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Cello Sonata No. 2 In F Major, Op. 99",
+      "tracks": [
+       [
+        4,
+        "1. Allegro Vivace"
+       ],
+       [
+        5,
+        "2. Adagio Affetuoso"
+       ],
+       [
+        6,
+        "3. Allegro Passionato"
+       ],
+       [
+        7,
+        "4. Allegro Molto"
+       ]
+      ],
+      "range": "4–7"
+     },
+     {
+      "title": "Sonata No. 2 In D Major, Op. 58",
+      "tracks": [
+       [
+        8,
+        "1.Allegro Assai Vivace"
+       ],
+       [
+        9,
+        "2. Allegretto Scherzando"
+       ],
+       [
+        10,
+        "3. Adagio"
+       ],
+       [
+        11,
+        "4. Molto Allegro E Vivace"
+       ]
+      ],
+      "range": "8–11"
+     }
+    ]
+   },
+   {
+    "disc": 47,
+    "items": [
+     {
+      "title": "Violin Concerto In D Minor",
+      "tracks": [
+       [
+        1,
+        "1. In Kräftigem, Nicht Zu Schnellem Tempo"
+       ],
+       [
+        2,
+        "2. Langsam"
+       ],
+       [
+        3,
+        "3. Lebhaft, Doch Nicht Schnell"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Violin Concerto In E Minor, Op. 64",
+      "tracks": [
+       [
+        4,
+        "1. Allegro Molto Appassionato"
+       ],
+       [
+        5,
+        "2. Andante"
+       ],
+       [
+        6,
+        "3. Allegretto Non Troppo – Allegro Molto Vivace"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Szeryng - Schumann • Mendelssohn: Violin Concertos",
+      "tracks": [
+       [
+        7,
+        "Roumanian Dances"
+       ],
+       [
+        8,
+        "La Plus Que Lente"
+       ],
+       [
+        9,
+        "Moto Perpetuo"
+       ],
+       [
+        10,
+        "Hungarian Dance"
+       ],
+       [
+        11,
+        "Mexican Lullaby"
+       ],
+       [
+        12,
+        "Flight Of The Bumblebee"
+       ]
+      ],
+      "range": "7–12"
+     }
+    ]
+   },
+   {
+    "disc": 48,
+    "items": [
+     {
+      "title": "Doráti - Stravinsky: The Firebird",
+      "tracks": [
+       [
+        1,
+        "Fireworks, Fantasy For Orchestra"
+       ]
+      ],
+      "range": "1"
+     },
+     {
+      "title": "The Firebird (Complete Ballet)",
+      "tracks": [
+       [
+        2,
+        "Introduction"
+       ],
+       [
+        3,
+        "Tableau I: The Enchanted Garden Of Katschei"
+       ],
+       [
+        4,
+        "Tableau I: Appearance Of The Firebird, Pursued By Prince Ivan"
+       ],
+       [
+        5,
+        "Tableau I: Dance Of The Firebird"
+       ],
+       [
+        6,
+        "Tableau I: Capture Of The Firebird By Prince Ivan"
+       ],
+       [
+        7,
+        "Tableau I: Supplication Of The Firebird"
+       ],
+       [
+        8,
+        "Tableau I: Appearance Of The Enchanted Princesses"
+       ],
+       [
+        9,
+        "Tableau I: The Princesses' Game With The Golden Apples (Scherzo)"
+       ],
+       [
+        10,
+        "Tableau I: Sudden Appearance Of Prince Ivan"
+       ],
+       [
+        11,
+        "Tableau I: Khorovod (Round Dance) Of The Princesses"
+       ],
+       [
+        12,
+        "Tableau I: Daybreak"
+       ],
+       [
+        13,
+        "Tableau I: Magic Carillon, Appearance Of Kastchei's Monster Guardians, And Capture Of Prince Ivan"
+       ],
+       [
+        14,
+        "Tableau I: Arrival Of Kastchei The Immortal"
+       ],
+       [
+        15,
+        "Tableau I: Dialogue Of Kastchei And Prince Ivan"
+       ],
+       [
+        16,
+        "Tableau I: Intercession Of The Princesses"
+       ],
+       [
+        17,
+        "Tableau I: Appearance Of The Firebird"
+       ],
+       [
+        18,
+        "Tableau I: Dance Of Kastchei's Retinue, Enchanted By The Firebird"
+       ],
+       [
+        19,
+        "Tableau I: Infernal Dance Of All Kastchei's Subjects"
+       ],
+       [
+        20,
+        "Tableau I: Lullaby (Firebird)"
+       ],
+       [
+        21,
+        "Tableau I: Kastchei's Awakening"
+       ],
+       [
+        22,
+        "Tableau I: Kastchei's Death; Profound Darkness"
+       ],
+       [
+        23,
+        "Tableau II: Disappearance Of Kastchei's Palace And Magical Creations, Return To Life Of The Petrified Knights, General Rejoicing"
+       ]
+      ],
+      "range": "2–23"
+     },
+     {
+      "title": "Doráti - Stravinsky: The Firebird",
+      "tracks": [
+       [
+        24,
+        "Tango"
+       ],
+       [
+        25,
+        "Scherzo Á La Russe"
+       ]
+      ],
+      "range": "24–25"
+     },
+     {
+      "title": "Song Of The Nightingale",
+      "tracks": [
+       [
+        26,
+        "Introduction"
+       ],
+       [
+        27,
+        "Chinese March"
+       ],
+       [
+        28,
+        "Song Of The Nightingale"
+       ],
+       [
+        29,
+        "The Mechanical Nightingale's Game"
+       ]
+      ],
+      "range": "26–29"
+     }
+    ]
+   },
+   {
+    "disc": 49,
+    "items": [
+     {
+      "title": "From Sonata In A Major",
+      "tracks": [
+       [
+        1,
+        "1. Adagio"
+       ],
+       [
+        2,
+        "2. Allegro"
+       ]
+      ],
+      "range": "1–2"
+     },
+     {
+      "title": "Sonata In E Minor",
       "tracks": [
        [
         3,
-        "Lagrima"
+        "1. Largo"
+       ],
+       [
+        4,
+        "2. Allegro"
+       ],
+       [
+        5,
+        "3. Largo"
+       ],
+       [
+        6,
+        "4. Allegro"
        ]
       ],
-      "range": "3"
+      "range": "3–6"
      },
      {
-      "title": "Carnival Of Venice",
-      "tracks": [],
-      "range": ""
+      "title": "Sonata In D Minor",
+      "tracks": [
+       [
+        7,
+        "1. Preludio"
+       ],
+       [
+        8,
+        "2. Allemanda"
+       ],
+       [
+        9,
+        "3. Sarabanda"
+       ],
+       [
+        10,
+        "4. Giga"
+       ]
+      ],
+      "range": "7–10"
      },
      {
-      "title": "Sevilla",
-      "tracks": [],
-      "range": ""
+      "title": "Sonata In D Major",
+      "tracks": [
+       [
+        11,
+        "1. Allegro"
+       ],
+       [
+        12,
+        "2. Adagio"
+       ],
+       [
+        13,
+        "3. Minuetto"
+       ]
+      ],
+      "range": "11–13"
      },
      {
-      "title": "Tango",
-      "tracks": [],
-      "range": ""
+      "title": "Sonata In E Major",
+      "tracks": [
+       [
+        14,
+        "1. Grave"
+       ],
+       [
+        15,
+        "2. Allegro"
+       ],
+       [
+        16,
+        "3. Allegro (Tempo Di Gavotta)"
+       ],
+       [
+        17,
+        "4. Largo"
+       ],
+       [
+        18,
+        "5. Allegro"
+       ]
+      ],
+      "range": "14–18"
      },
      {
-      "title": "Andante (2nd Movement) From Sonatina",
-      "tracks": [],
-      "range": ""
+      "title": "Sonata In G Minor, BWV 1029",
+      "tracks": [
+       [
+        19,
+        "1. Vivace"
+       ],
+       [
+        20,
+        "2. Adagio"
+       ],
+       [
+        21,
+        "3. Allegro"
+       ]
+      ],
+      "range": "19–21"
+     }
+    ]
+   },
+   {
+    "disc": 50,
+    "items": [
+     {
+      "title": "Concierto de Aranjuez For Guitar And Orchestra",
+      "tracks": [
+       [
+        1,
+        "1. Allegro Con Spirito"
+       ],
+       [
+        2,
+        "2. Adagio"
+       ],
+       [
+        3,
+        "3. Allegro Gentile"
+       ]
+      ],
+      "range": "1–3"
      },
      {
-      "title": "Serenata Espanola",
-      "tracks": [],
-      "range": ""
+      "title": "Concierto Andaluz For Four Guitars And Orchestra",
+      "tracks": [
+       [
+        4,
+        "1. Tempo De Bolero"
+       ],
+       [
+        5,
+        "2. Adagio"
+       ],
+       [
+        6,
+        "3. Allegretto"
+       ]
+      ],
+      "range": "4–6"
      },
      {
-      "title": "The Miller's Dance From The Three Cornered Hat",
-      "tracks": [],
-      "range": ""
+      "title": "Concerto In B Minor For Four Guitars And Orchestra (Transcribed From The Concerto For Four Violins And Orchestra, Op. 3, No 10 \"L'Estro Armonico\")",
+      "tracks": [
+       [
+        7,
+        "1. Allegro"
+       ],
+       [
+        8,
+        "2. Largo – Larghetto"
+       ],
+       [
+        9,
+        "3. Allegro"
+       ]
+      ],
+      "range": "7–9"
      },
      {
-      "title": "Homenaje \"Le Tombeau De Claude Debussy\"",
-      "tracks": [],
-      "range": ""
+      "title": "Concerto In C For Guitar And Orchestra (Transcribed From The Concerto In C For Mandolin And Orchestra)",
+      "tracks": [
+       [
+        10,
+        "1. Allegro"
+       ],
+       [
+        11,
+        "2. Largo"
+       ],
+       [
+        12,
+        "3. Allegro"
+       ]
+      ],
+      "range": "10–12"
      },
      {
-      "title": "Danza Espanola No.5 \"Andaluza\"",
-      "tracks": [],
-      "range": ""
-     },
+      "title": "Concerto In G For Two Guitars And Orchestra (Transcribed From The Concerto In G For Two Mandolins And Orchestra)",
+      "tracks": [
+       [
+        13,
+        "1. Allegro"
+       ],
+       [
+        14,
+        "2. Andante"
+       ],
+       [
+        15,
+        "3.,Allegro"
+       ]
+      ],
+      "range": "13–15"
+     }
+    ]
+   },
+   {
+    "disc": 51,
+    "items": [
      {
-      "title": "Cadiz",
-      "tracks": [],
-      "range": ""
-     },
-     {
-      "title": "Memories Of The Alhambra",
-      "tracks": [],
-      "range": ""
-     },
-     {
-      "title": "Guitar Concerto",
-      "tracks": [],
-      "range": ""
-     },
-     {
-      "title": "Andante From 3 Mexican Songs",
-      "tracks": [],
-      "range": ""
-     },
-     {
-      "title": "Sonata A La Espanola",
-      "tracks": [],
-      "range": ""
-     },
-     {
-      "title": "Nocturnal After John Downland",
-      "tracks": [],
-      "range": ""
-     },
-     {
-      "title": "Five Bagatelles",
-      "tracks": [],
-      "range": ""
-     },
-     {
-      "title": "Sentimental Melody",
-      "tracks": [],
-      "range": ""
-     },
-     {
-      "title": "Fantasia Para Un Gentilhombre",
-      "tracks": [],
-      "range": ""
+      "title": "Bonus CD: Recording Pictures At An Exhibition And Ma Vlast / An Interview With Wilma Cozart Fine",
+      "tracks": [
+       [
+        1,
+        "Pictures At An Exhibition - The Ballet Of The Unhatched Chicks"
+       ],
+       [
+        2,
+        "Interview With Wilma Cozart Fine"
+       ],
+       [
+        3,
+        "Má Vlast (My Country) - 4. From Bohemia's Meadows And Forests"
+       ]
+      ],
+      "range": "1–3"
      }
     ]
    }
   ],
   "credits": [],
-  "tracktext": "Piece One Endecha Piece Two Adelita Piece Three Lagrima Carnival Of Venice  Sevilla  Tango  Andante (2nd Movement) From Sonatina  Serenata Espanola  The Miller's Dance From The Three Cornered Hat  Homenaje \"Le Tombeau De Claude Debussy\"  Danza Espanola No.5 \"Andaluza\"  Cadiz  Memories Of The Alhambra  Guitar Concerto  Andante From 3 Mexican Songs  Sonata A La Espanola  Nocturnal After John Downland  Five Bagatelles  Sentimental Melody  Fantasia Para Un Gentilhombre ",
-  "back": false,
+  "tracktext": "Pictures At An Exhibition Promenade Gnomus Promenade Il Vecchio Castello Promenade Tuileries Bydlo Promenade Ballet Des Poussins Dans Leurs Coques Samuel Goldenberg And Schmuyle Limoges—Le Marche Catacombae (Sepulchrum Romanum) Cum Mortis In Lingua Mortua La Cabane Sur Des Pattes De Poule La Grande Porte De Kiev Music For Strings, Percussion, And Celesta 1. Andante Tranquillo 2. Allegro 3. Adagio 4. Allegro Molto Má Vlast (\"My Country\"), Symphonic Cycle Vyingšhrad \"The High Castle\" Vltava \"The Moldau\" Šárka Z Českých Luhů A Hájů \"From Bohemia's Meadows And Forests\" Tábor Blaník Hanson - Fiesta In Hi-Fi Mexican Rhapsody Savannah River Holiday Kentucky Mountain Portraits 1. Cindy 2. Ballad 3. Shivaree Hanson - Fiesta In Hi-Fi Joe Clark Steps Out Sahdji (Ballet)  Part 1 Part 2 Hanson - Fiesta In Hi-Fi Overture To The Creole (Faust) \"Háry János\" Suite 1. Prelude: The Fairy Tale Begins 2. Viennese Musical Clock 3. Song 4. The Battle And Defeat Of Napoleon 5. Intermezzo 6. Entrance Of The Emperor And His Court Hungarian Sketches 1. An Evening In The Village 2. Bear Dance 3. Melody 4. Slightly Tipsy 5. Swineherd's Dance Roumanian Folk Dances 1. Stick Dance 2. Sash Dance 3. In One Spot 4. Horn Dance 5. Roumanian Polka 6. Fast Dance 7. Fast Dance Doráti - Kodály • Bartók Marosszék Dances Dances Of Galánta Violin Concerto No. 2 1. Allegro Ma Non Troppo 2. Andante Tranquillo 3. Allegro Molto Second Suite (Revised 1943 Version) 1. Comodo 2. Allegro Scherzando 3. Andante 4. Comodo Hi-Fi A La Española Brazilian Sleigh Bells Andalucia Malaguena Intermezzo (From \"Goyescas\") Jamaican Rumba Batuque Amparito Roca Ritual Fire Dance (From \"El Amor Brujo\") The Bullfighter's Prayer Brazilian Dance Popovers Hora Staccato Liebestraum Love's Dream After The Ball Finlandia Clair De Lune Polka (From \"The Golden Age\") Scythian Suite, Op. 20 1. Invocation To Veles And Ala 2. The Evil God And Dance Of The Pagan Monsters 3. Night 4. Lolli's Pursuit Of The Evil God, And Sunrise Suite From \"The Love For Three Oranges,\" Op. 33a 1. Les Ridicules 2. Scène Infernale 3. Marche 4. Scherzo 5. Le Prince Et La Princesse 6. La Fuite Symphony No. 5, Op. 100 1. Andante 2. Allegro Marcato 3. Adagio 4. Allegro Giocoso Merry Mount Suite 1. Overture 2. Children's Dance 3. Love Duet 4. Prelude To Act II And Maypole Dances Hanson: The Composer And His Orchestra Mosaics For The First Time 1. Bells 2. Tamara And Peter Bolshoi 3. Deserted House 4. Eccentric Clock 5. Deep Forest 6. Clowns 7. Dance 8. Serious Conversations 9. Kikimora 10. Mist 11. Fireworks 12. Dreams Concerto For Piano And Orchestra, Op. 36 1. Molto Tranquillo 2. Allegro Molto Ritmico 3. Andante Molto Espressivo 4. Allegro Giocoso Doráti - Tchaikovsky: 1812 Overture • Capriccio Italien • Beethoven: Wellington's Victory 1812 Festival Overture, Op. 49 (Original Scoring) Commentary By Deems Taylor Capriccio Italien, Op. 45 Wellington's Victory (\"The Battle Of Vitoria\"). Op. 91 1. First Part: Battle 2. Second Part: Victory Symphony Doráti - Tchaikovsky: 1812 Overture • Capriccio Italien • Beethoven: Wellington's Victory Commentary By Deems Taylor Slavonic Dances, Op. 46 No. 1 In C Major: Presto (Furiant) No. 2 In E Minor: Allegretto Scherzando (Dumka) No. 3 In A-flat Major: Poco Allegro (Polka) No. 4 In F Major: Tempo Di Minuetto (Sousedská) No. 5 In A Major: Allegro Vivace (Skočná) No. 6 In D Major: Allegretto Scherzando (Sousedská) No. 7 In C Minor: Allegro Assai (Skočná) No. 8 In G Minor: Presto (Furiant) Slavonic Dances, Op. 72 No. 1 In B Major: Molto Vivace (Odzemek) No. 2 In E Minor: Allegretto Grazioso (Dumka) No. 3 In F Major: Allegro (Skočná) No. 4 In D-flat Major: Allegretto Grazioso (Dumka) No. 5 In B-flat Minor: Poco Adagio (Špacírka) No. 6 In B-flat Major: Moderato, Quasi Minuetto (Mazur) No. 7 In C Major: Allegro Vivace (Kolo) No. 8 In A-flat Major: Grazioso E Lento, Ma Non Troppo, Quasi Tempo Di Valse (Sousedská) Grand Canyon Suite 1. Sunrise 2. The Painted Desert 3. On The Trail 4. Sunset 5. Cloudburst Mississippi Suite 1. Father Of Waters 2. Huckleberry Finn 3. Old Creole Days 4. Mardi Gras Concerto No. 2 In E Minor For Cello And Orchestra, Op. 30 1. Allegro Impetuoso 2. Lento – Andante Tranquillo 3. Allegro Suite William Byrd 1. The Earle Of Oxford's Marche 2. Pavana 3. Jhon Come Kisse Me Now 4. The Mayden's Song 5. Wolsey's Wilde 6. The Bells Fennell - British And American Band Classics Crown Imperial - A Coronation March Hammersmith - Prelude And Scherzo, Op. 52 Symphonic Songs For Band 1. Serenade 2. Spiritual 3. Celebration Fennell - British And American Band Classics Fanfare And Allegro Petrouchka (Complete) Scene I: The Shrovetide Fair Scene II: : Petrouchka's Room Scene III: The Moor's Room Scene IV: The Shrovetide Fair (Toward Evening) Le Sacre Du Printemps = The Rite Of Spring - Pictures Of Pagan Russia Part 1: The Adoration Of The Earth Part 2: The Sacrifice Four Etudes For Orchestra Danse Excentrique Cantique Madrid Paray - Overtures By Suppé And Auber The Beautiful Galatea Pique Dame Light Cavaly Poet And Peasant Morning Noon And Night In Vienna Boccaccio The Bronze Horse Fra Diavolo Masaniello Symphonie Fantastique, Op.14 1. Reveries And Passions. Largo. Allegro Agitato E Appassionato Assai 2. A Ball. Valse. Allegro Non Troppo 3. Scene In The Country. Adagio 4. March To The Scaffold. Allegretto Non Troppo 5. Dream Of A Witches' Sabbath. Larghetto. Allegro. Paray - Berlioz: Symphonie Fantastique • Marches • Overtures Hungarian March Trojan March The Corsair, Overture The Roman Carnival, Overture Fennell - Sousa: 24 Favorite Marches Sound Off Nobles Of The Mystic Shrine Sabre And Spurs The Picadore Our Flirtation The High School Cadets The Invincible Eagle Bullets And Bayonets The Liberty Bell Riders For The Flag Solid Men To The Front! The Gallant Seventh The Rifle Regiment The Pride Of The Wolverines Golden Jubilee The Gridiron Club New Mexico Sesqui-Centennnial Exposition The Black Horse Troop The Kansas Wildcats Manhattan Beach Ancient And Honorable Artillery Company The National Game The Glory Of The Yankee Navy Doráti - Enesco: Roumanian Rhapsody 1 • Liszt: Hungarian Rhapsodies 1-6 Roumanian Rhapsody No 1 Op 11 Hungarian Rhapsody No 1 In F Minor Hungarian Rhapsody No 2 In D Minor Hungarian Rhapsody No 3 In D Major Hungarian Rhapsody No 4 In D Minor Hungarian Rhapsody No 5 In E Minor (\"Héroïde Elégaique\") Hungarian Rhapsody No 6 In D Major (\"Carnival In Pesth\") Gayane Ballet 1. Sabre Dance 2. Ayesha's Dance 3. Dance Of The Rose Maidens 4. Dance Of The Kurds 5. Lullaby 6. Dance Of The Young Kurds 7. Armen's Variation 8. Lezghinka Symphony No. 5 In D Minor, Op. 47 1. Moderato 2. Allegretto 3. Largo 4. Allegro Non Troppo Doráti - Enesco: Roumanian Rhapsody 2 • Brahms: Hungarian Dances • Haydn Variations Roumanian Rhapsody No. 2 Hungarian Dances No. 5 In G Minor No. 6 In D No. 7 In A No. 21 In E Minor No. 11 In C No. 2 In D Minor No. 1 In G Minor No. 10 In F No. 3 In F No. 18 In D No. 17 In F-Sharp Minor No. 19 In B Minor No. 20 In E Minor No. 12 In D Minor No. 15 In B-Flat No. 4 In F-Sharp Minor Variations On A Theme Of Haydn, Op. 56a Theme (Chorale: St. Antoni) Variation I - Poco Più Animato Variation II - Più Vivace Variation III - Con Moto Variation IV - Andante Con Moto Variation V - Vivace Variation VI - Vivace Variation VII - Grazioso Variation VIII - Presto Non Troppo Finale: Andante Band Music Of The Union Troops Hail To The Chief Listen To The Mocking Bird Palmyra Schottische Hail Columbia Freischütz Quickstep Parade Port Royal Galop Nightingale Waltz La Marseillaise Band Music Of The Confederate Troops Dixie And Bonnie Blue Flag Cheer Boys Cheer Luto Quickstep Old North State Easter Galop Come, Dearest, The Daylight Is Gone Maryland, My Maryland Waltz Old Hundredth Camp, Garrison And Field Calls For Fifes And Drums The Girl I Left Behind Me The Recruiting Sergeant Jefferson And Liberty Old 1812 Carry Me Back Liverpool Hornpipe Newport Gary Owen Cavalry Bugle Signals The General Boots And Saddles To Horse Assembly To Arms To The Standard March The Charge Rally Reveille Stable Call Watering Call Breakfast Assembly Of Guard Orders Assembly Of Buglers Retreat Fatigue Call Dinner Call Distributions Drill Call Officers Call Common Step Cease Firing Officers Take Place Sick Call Tattoo Quick March Field Music Of Union And Confederate Troops The Sounds Of Conflict: Fort Sumter To Gettysburg The Civil War (Its Music And Its Sounds) - Part 2 [Volume II: Gettysburg To Appomattox] Narration Band Music Of The Union Troops Twinkling Stars Quickstep O Kentucky, Kentucky Come Where My Love Lies Dreaming Un Ballo In Maschera Quickstep St. Patrick's Day In The Morning Grafulla's Quickstep Gary Owen Cavalry Quickstep Storm Galop Band Music Of The Confederate Troops 26th Regiment Quickstep Lulu's Gone Tramp, Tramp Juanita Carry Me Back (To Old Virginny's Shore) Bugle Signals For The Service Of Skirmishers Forward Halt To The Left To The Right About Rally On Chief Trot Gallop Commence Fire Diperse Charge-Right Charge-Left Recall Retreat (short) Drum Calls Drummer's Call (I) Drummer's Call (II) Assembly Long Roll Camp And Field Duty Calls For Fifes And Drums Drill Call Guard Mount Retreat Surgeon's Call Adjutant's Call Tattoo Assembly Fatigue The Appomattox Bugle Charge Assembly Taps Songs Of The Union And Confederate Soldiers We Are Coming, Father Abra'am Tenting Tonight On The Old Camp Ground Goober Peas Tramp. Tramp, Tramp When Johnny Comes Marching Home The Battle Hymn Of The Republic The Civil War (Its Music And Its Sounds) - Part 2 [Volume II: Gettysburg To Appomattox] Firearms Of The Civil War The Sounds Of Conflict: Gettysburg To Appomattox Piano Concerto No. 3 In D Minor, Op. 30 1. Allegro Ma Non Troppo 2. Intermezzo: Adagio 3. Finale: Alla Breve Piano Concerto No. 2 In C Minor, Op. 18 1. Moderato 2. Adagio Sostenuto 3. Allegro Scherzando Janis - Rachmaninoff: Piano Concertos 2 & 3 Prelude In E Flat Major, Op. 23 No. 6 Prelude In C Sharp Minor, Op. 3 No. 2 Appalacian Spring (1945 Suite) 1. Very Slowly 2. Allegro 3. Moderato: The Bride And Her Intended 4. Fast: The Revivalist And His Flock 5. Allegro: Solo Dance Of The Bride 6. Meno Mosso 7. Doppio Movimento: Variations On A Shaker Hymn 8. Moderato: Coda Billy The Kid (Complete Ballet) Introduction: The Open Prairie Street In A Frontier Town Mexican Dance And Finale Prairie Night (Card Game At Night) Gun Battle Celebration (After Billy's Capture) Waltz From Billy The Kid Billy's Death The Open Prairie Again Doráti - Copland: Appalachian Spring • Billy The Kid Danzón Cubano El Salón México Pictures At An Exhibition (For The Piano) - First Release Promenade Gnomus Promenade Il Vecchio Castello Promenade Tuileries Bydlo Promenade Ballet Of The Chicks In Their Shells Two Polish Jews, One Rich, The Other Poor Limoges, The Market Place Catacombae (Sepulcrum Romanum) Cum Mortuis In Lingua Mortua The Hut On Fowl's Legs (Baba-Yaga) The Great Gate Of Kiev Janis • Doráti - Moussorgsky: Pictures At An Exhibition Etude In F Major Waltz In A Minor Pictures At An Exhibition Promenade Gnomus Promenade Il Vecchio Castello Promenade Tuileries Bydlo Promenade Ballet Des Poussins Dans Leurs Coques Samuel Goldenberg And Schmuyle Limoges - Le Marché Catacombae (Sepulcrum Romanum) Cum Mortuis In Lingua Mortua La Cabane Sur Des Pattes De Poule La Grande Porte De Kiev Romeo And Juliet - Suite No. 1 1. Folk Dance 2. Scene 3. Madrigal 4. Minuet 5. Masks 6. Romeo And Juliet 7. Death Of Tybalt Romeo And Juliet - Suite No. 2 1. The Montagues And The Capulets 2. Juliet - The Little Girl 3. Dance 4. Romeo And Juliet Before Parting 5. Dance Of The Antilles Maidens 6. Romeo At Juliet's Tomb Skrowaczewski - Prokofiev: Romeo & Juliet Suites 1 & 2 A Night On Bald Mountain Piano Concerto In A Minor, Op. 54 1. Allegro Affettuoso 2. Intermezzo – Andantino Grazioso 3. Allegro Vivace Janis - Schumann • Tchaikovsky: Piano Concertos Arabeske, Op. 18 Piano Concerto No. 1 In B-flat Minor, Op. 23 1. Allegro Non Troppo E Molto Maestoso – Allegro Con Spirito 2. Andantino Simplice – Prestissimo – Tempo I 3. Allegro Con Fuoco Romero - Flamenco! Fiesta En Jerez Fandangos Por Verdiales Garrotin Tanguillos Peteneras Jota Carabana Gitana Farruca Y Rumba Lamento Andaluz Zorongo Spanish Dance No. 6 Recuerdos De La Alhambra Vidalita The Romeros - The Royal Family Of Guitar Music Sevillanas Intermezzo From Goyescas Llamada Sevilla From Suite Española Obligato On Etude In B Minor Noche En Málaga Lágrima (Preludio) Romantic Prelude Allegretto From Sonatina In A Major Prelude No. 3 In A Minor Suite In D Minor Prelude Minuet I Minuet II Gavotte The Romeros - The Royal Family Of Guitar Music Cuatro Diferencias Sobre - Guárdame Las Vacas Suite Of Six Dances Three Pavanas No. 6 No. 4 No. 3 The Romeros - The Royal Family Of Guitar Music Minuet Bourrée Gavottes I And II King Of Denmark's Galliard Gavotte En Rondeau Españoleta Fennell - Screamers • March Time In Storm And Sunshine Whip And Spur Invictus The Big Cage Bones Trombone Them Basses The Circus Bee The Screamer Thunder And Blazes Robinson's Grand Entree Circus Days Bombasto The Squealer Rolling Thunder Bennett's Triumphal Bravura Bugles And Drum Illinois March Children's March The Interlochen Bowl Onward-Upward Boy Scouts Of America Americans We Officer Of The Day March \"Grandioso\" Second Regiment, Connecticut National Guard March The Mad Major Guadalcanal March From \"Victory At Sea\" Osipov State Russian Folk Orchestra - Balalaika Favorites Fantasy On Two Folk Songs At Sunrise The Linden Tree Kamarinskaya Fantasy On Volga Melodies In The Moonlight Midnight In Moscow Under The Apple Tree Dance Of The Comedians The Living Room Evening Bells My Dear Old Friend, Please Visit Me Waltz Of The Faun Flight Of The Bumble-Bee Piano Concerto No. 1 In E Flat Allegro Maestoso Quasi Adagio; Allegretto Vivace; Allegro Animato Allegro Marziale Animato Piano Concerto No. 2 In A Adagio Sostenuto Assai Allegro Agitato Assai Allegro Moderato Allegro Deciso Marziale Un Poco Meno Allegro Allegro Animato Janis - Liszt: Piano Concertos 1 & 2 • Encores Hungarian Rhapsody No. 6 Valse Oubliée Romance In F Sharp Minor Novellette In F The Miller´s Dance, From The Three Cornered Hat Sonetto Del Petrarco CIV The Harmonica Player Piano Concerto No. 3 In C Major, Opus 26 1. Andante - Allegro 2. Tema Con Variazione 3. Allegro Ma Non Troppo Piano Concerto No. 1 In F Sharp Minor, Opus 1 1. Vivace 2. Andante 3. Allegro Vivace Janis - Prokofiev • Rachmaninoff: Piano Concertos Toccata Variations On A Theme By Clara Wieck (\"Quasi Variazioni\") Song Without Words, Opus 62 No 1 Three Scenes From Childhood 1. Run, Run 2. March 3. Hobby-Horse Concerto In B Minor, Op. 104 For Violoncello And Orchestra 1. Allegro 2. Adagio Ma Non Troppo 3. Finale – Allegro Moderato Starker - Dvořák: Cello Concerto • Bruch: Kol Nidrei • Tchaikovsky: Rococo Variations Kol Nidrei Op. 47 Variations On A Rococo Theme, Op. 33 Cello Concerto In A Minor, Op.129 1. Nich Zu Schell 2. Langsam 3. Sehr Lebhaft Cello Concerto In D Minor 1. Prelude: Lento; Allegro Maestoso 2. Intermezzo: Andantino Con Moto; Allegro Presto 3. Introduction: Andante; Allegro Vivace Cello Concerto No.1 In A Minor 1. Allegro Non Troppo 2. Allegretto Con Moto 3. Un Peu Moins Vite The Nutcracker (Complete Ballet) Overture Act I | Tableau I: 1. Decorating And Lighting The Christmas Tree Tableau I: 2. March Tableau I: 3. Dance Scene: Galop And Dance Of The Parents Tableau I: 4. Scene: Presents For The Children Tableau I: 5. Scene And The Grandfather Dance Tableau I: 6. Scene: The Guests Depart – The Children Go To Bed – The Magic Spell Begins Tableau I: 7. The Nutcracker Battles The Army Of The Mouse King – He Wins And Is Transformed Into Prince Charming Tableau II: 8. Journey Through The Snow Tableau II: 9. Waltz Of The Snowflakes The Nutcracker (Complete Ballet) Act II | 10. Scene: Arrival In Fairyland 11. Scene: Festival In Honor Of The Children And Prince Charming 12. Character Dances: a) Chocolate (Spanish Dance) Character Dances: b) Coffee (Arabian Dance) Character Dances: c) Tea (Chinese Dance) Character Dances: d) Trépak (Russian Dance) Character Dances: e) Dance Of The Toy Flutes Character Dances: f) Polchinelle (Dance Of The Clowns) 13. Waltz Of The Flowers 14. Pas De Deux Pas De Deux: a) Dance Of Prince Charming Pas De Deux: b) Dance Of The Sugar Plum Fairy Pas De Deux: c) Coda 15. Waltz Finale And Apotheosis Serenade For Strings, Op. 48 1. Andante Non Troppo – Allegro Moderato 2. Walzer: Moderato (Tempo di Valse) 3. Elégie: Larghetto Elegiaco 4. Finale (Tema Russo) Andante – Allegro Con Spirito Concerto For Violin And Orchestra In D Major, Op. 77 1. Allegro Non Troppo 2. Adagio 3. Allegro Giocoso, Man Non Troppo Vivace Violin Concerto (1940) 1. Allegro Con Fermezza 2. Andante Sostenuto 3. Allegro Vivace Bluebeard's Castle, Op. 11 (Complete Opera) Opening Door 1 Door 2 Door 3 Door 4 Door 5 Door 6 Door 7 Wozzeck, Three Excerpts Act I, Scenes 2 And 3 Act III, Scene 1 Act III, Scenes 4 And 5 Piano Concerto No. 2 In B-flat, Op. 83 1. Allegro No Troppo 2. Allegro Appassionato 3. Andante 4. Allegretto Grazioso Bachauer - Brahms: Piano Concerto 2 • Solo Works By Brahms • Liszt • Beethoven Variations On A Theme By Paganini, Op. 35 (Book II) Hungarian Rhapsody No. 12 In C-sharp Minor Piano Sonata No. 9 In E Major, Op. 14, No. 1 1. Allegro 2. Allegretto 3. Rondo: Allegro Comodo Szeryng Plays Kreisler And Other Treasures For The Violin Caprice Viennois Schon Rosmarin Liebesleid Liebesfreud Recitativo And Scherzo Solo Tempo Di Minuetto Praeludium And Allegro Chanson Louis XIII Pavane Tambourin Chinois Menuet The Old Refrain Rondino On A Theme By Beethoven Allegretto In The Style Of Boccherini Sonata No. 3 In D Major a. Andante b. Allegro c. Sarabande (Largo) d. Tambourin (Presto) Szeryng Plays Kreisler And Other Treasures For The Violin Melodie The Labyrinth Suite No. 1 In G Major Praeludium Allemande Courante Sarabande Menuets Gigue Suite No. 2 In D Minor Praeludium Allemande Courante Sarabande Menuets Gigue Suite No. 3 In C Major Praeludium Allemande Courante Sarabande Bourrées Gigue Suite No. 4 In E-flat Major Praeludium Allemande Courante Sarabande Bourrées Gigue Suite No. 5 In C Minor Praeludium Allemande Courante Sarabande Gavottes Gigue Suite No. 6 In D Major Praeludium Allemande Courante Sarabande Gavottes Gigue Sonata In G Major, BWV 1027 Adagio Allegro Ma Non Tanto Andante Allegro Moderato Sonata In D Major, BWV 1028 Adagio Allegro Andante Allegro Piano Concerto No. 4 In G Major, Op. 58 1. Allegro Moderato 2. Andante Con Moto 3. Rondo. Vivace Piano Concerto No. 5 In E-Flat Major, Op. 73 (\"Emperor\") 1. Allegro 2. Adagio Un Poco Mosso 3. Rondo. Allegro Piano Concerto No. 1 In E Minor, Op. 11 1. Allegro Maestoso 2. Romanze. Larghetto 3. Rondo. Vivace Piano Concerto No. 2 In F Minor, Op. 21 1. Maestoso 2. Larghetto 3. Allegro Vivace Gaspard De La Nuit Ondine (Poem) Music Le Gibet (Poem) Music Scarbo (Poem) Music Pour Le Piano 1. Prélude 2. Sarabande 3. Toccata Bachauer - Ravel • Debussy • Stravinsky La Cathédrale Engloutie (Préludes, Book I, No. 10) Bruyères (Préludes, Book II, No. 5) Les Danseuses De Delphe (Préludes, Book I, No. 1) Three Movements From \"Petrouchka\" 1. Russian Dance 2. In Petrouchka's Room 3. Shrovetide Fair Cello Sonata No. 1 In E Minor, Op. 38 1. Allegro Non Troppo 2. Allegretto Quasi Menuetto 3. Allegro Cello Sonata No. 2 In F Major, Op. 99 1. Allegro Vivace 2. Adagio Affetuoso 3. Allegro Passionato 4. Allegro Molto Sonata No. 2 In D Major, Op. 58 1.Allegro Assai Vivace 2. Allegretto Scherzando 3. Adagio 4. Molto Allegro E Vivace Violin Concerto In D Minor 1. In Kräftigem, Nicht Zu Schnellem Tempo 2. Langsam 3. Lebhaft, Doch Nicht Schnell Violin Concerto In E Minor, Op. 64 1. Allegro Molto Appassionato 2. Andante 3. Allegretto Non Troppo – Allegro Molto Vivace Szeryng - Schumann • Mendelssohn: Violin Concertos Roumanian Dances La Plus Que Lente Moto Perpetuo Hungarian Dance Mexican Lullaby Flight Of The Bumblebee Doráti - Stravinsky: The Firebird Fireworks, Fantasy For Orchestra The Firebird (Complete Ballet) Introduction Tableau I: The Enchanted Garden Of Katschei Tableau I: Appearance Of The Firebird, Pursued By Prince Ivan Tableau I: Dance Of The Firebird Tableau I: Capture Of The Firebird By Prince Ivan Tableau I: Supplication Of The Firebird Tableau I: Appearance Of The Enchanted Princesses Tableau I: The Princesses' Game With The Golden Apples (Scherzo) Tableau I: Sudden Appearance Of Prince Ivan Tableau I: Khorovod (Round Dance) Of The Princesses Tableau I: Daybreak Tableau I: Magic Carillon, Appearance Of Kastchei's Monster Guardians, And Capture Of Prince Ivan Tableau I: Arrival Of Kastchei The Immortal Tableau I: Dialogue Of Kastchei And Prince Ivan Tableau I: Intercession Of The Princesses Tableau I: Appearance Of The Firebird Tableau I: Dance Of Kastchei's Retinue, Enchanted By The Firebird Tableau I: Infernal Dance Of All Kastchei's Subjects Tableau I: Lullaby (Firebird) Tableau I: Kastchei's Awakening Tableau I: Kastchei's Death; Profound Darkness Tableau II: Disappearance Of Kastchei's Palace And Magical Creations, Return To Life Of The Petrified Knights, General Rejoicing Doráti - Stravinsky: The Firebird Tango Scherzo Á La Russe Song Of The Nightingale Introduction Chinese March Song Of The Nightingale The Mechanical Nightingale's Game From Sonata In A Major 1. Adagio 2. Allegro Sonata In E Minor 1. Largo 2. Allegro 3. Largo 4. Allegro Sonata In D Minor 1. Preludio 2. Allemanda 3. Sarabanda 4. Giga Sonata In D Major 1. Allegro 2. Adagio 3. Minuetto Sonata In E Major 1. Grave 2. Allegro 3. Allegro (Tempo Di Gavotta) 4. Largo 5. Allegro Sonata In G Minor, BWV 1029 1. Vivace 2. Adagio 3. Allegro Concierto de Aranjuez For Guitar And Orchestra 1. Allegro Con Spirito 2. Adagio 3. Allegro Gentile Concierto Andaluz For Four Guitars And Orchestra 1. Tempo De Bolero 2. Adagio 3. Allegretto Concerto In B Minor For Four Guitars And Orchestra (Transcribed From The Concerto For Four Violins And Orchestra, Op. 3, No 10 \"L'Estro Armonico\") 1. Allegro 2. Largo – Larghetto 3. Allegro Concerto In C For Guitar And Orchestra (Transcribed From The Concerto In C For Mandolin And Orchestra) 1. Allegro 2. Largo 3. Allegro Concerto In G For Two Guitars And Orchestra (Transcribed From The Concerto In G For Two Mandolins And Orchestra) 1. Allegro 2. Andante 3.,Allegro Bonus CD: Recording Pictures At An Exhibition And Ma Vlast / An Interview With Wilma Cozart Fine Pictures At An Exhibition - The Ballet Of The Unhatched Chicks Interview With Wilma Cozart Fine Má Vlast (My Country) - 4. From Bohemia's Meadows And Forests",
+  "back": true,
   "cover": true,
   "ocr": "Celebrating a groundbreaking label, MERCURY LIVING PRESENCE: THE COLLECTOR’S EDITION (50 CDs), Mercury 478 3566",
   "raw": "Celebrating a groundbreaking label, MERCURY LIVING PRESENCE: THE COLLECTOR’S EDITION (50 CDs), Mercury 478 3566",
@@ -403165,13 +414291,13 @@ window.ALBUMS = [
    2104
   ],
   "discogs": [
-   "https://www.discogs.com/release/27711723"
+   "https://www.discogs.com/release/3427556"
   ],
   "country": "",
   "desc": "Various: Celebrating a groundbreaking label, MERCURY LIVING PRESENCE: THE COLLECTOR’S EDITION (50 CDs).",
   "rip": "none",
-  "match": "catno",
-  "barcode": "724356647824"
+  "match": "manual",
+  "barcode": "028947835660"
  },
  {
   "id": "MISC-073",
@@ -403184,35 +414310,201 @@ window.ALBUMS = [
    "Johannes Brahms",
    "Antonín Dvořák"
   ],
-  "performers": [],
+  "performers": [
+   "Kalichstein-Laredo-Robinson Trio"
+  ],
   "instruments": [],
   "genre": "Chamber",
-  "label": "",
-  "catalog": [],
-  "discs": null,
+  "label": "VoxBox",
+  "catalog": [
+   "CD3X 3029"
+  ],
+  "discs": 3,
   "sound": "",
   "priceCode": "",
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1994,
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
-  "credits": [],
-  "tracktext": "",
-  "back": false,
-  "cover": false,
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Trio No. 2 In C Major, Op. 87",
+      "tracks": [
+       [
+        1,
+        "I. Allegro"
+       ],
+       [
+        2,
+        "II. Andante Con Moto"
+       ],
+       [
+        3,
+        "III. Scherzo: Presto"
+       ],
+       [
+        4,
+        "IV. Finale: Allegro"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Trio No. 4 In E Minor, Op. 90 \"Dumky\"",
+      "tracks": [
+       [
+        5,
+        "Mvt. I In E Minor"
+       ],
+       [
+        6,
+        "Mvt. II IN C-Sharp Minor"
+       ],
+       [
+        7,
+        "Mvt. III In A Minor"
+       ],
+       [
+        8,
+        "Mvt. IV In D Minor"
+       ],
+       [
+        9,
+        "Mvt. V In E-Flat Major"
+       ],
+       [
+        10,
+        "Mvt. VI In C Minor"
+       ]
+      ],
+      "range": "5–10"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Trio No. 1 In B Major, Op. 8",
+      "tracks": [
+       [
+        1,
+        "I. Allegro"
+       ],
+       [
+        2,
+        "II. Scherzo: Allegro Molto"
+       ],
+       [
+        3,
+        "III. Adagio"
+       ],
+       [
+        4,
+        "IV. Allegro"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Trio No. 3 In C Minor, Op. 101",
+      "tracks": [
+       [
+        5,
+        "I. Allegro Energico"
+       ],
+       [
+        6,
+        "II. Presto Non Assai"
+       ],
+       [
+        7,
+        "III. Andante Grazioso"
+       ],
+       [
+        8,
+        "IV. Allegro Molto"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Trio No. 1 In D Minor, Op. 49",
+      "tracks": [
+       [
+        1,
+        "I. Molto Allegro Ed Agitato"
+       ],
+       [
+        2,
+        "II. Andante Con Moto Tranquillo"
+       ],
+       [
+        3,
+        "III. Scherzo: Leggiero E Vivace"
+       ],
+       [
+        4,
+        "IV. Finale: Allegro Assai Appassionato"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Trio No. 2 In C Minor, Op. 66",
+      "tracks": [
+       [
+        5,
+        "I. Allegro Energico E Con Fuoco"
+       ],
+       [
+        6,
+        "II. Andante Espressivo"
+       ],
+       [
+        7,
+        "III. Scherzo: Molto Allegro Quasi Presto"
+       ],
+       [
+        8,
+        "IV. Finale: Allegro Appassionato"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Kalichstein-Laredo-Robinson Trio"
+  ],
+  "tracktext": "Trio No. 2 In C Major, Op. 87 I. Allegro II. Andante Con Moto III. Scherzo: Presto IV. Finale: Allegro Trio No. 4 In E Minor, Op. 90 \"Dumky\" Mvt. I In E Minor Mvt. II IN C-Sharp Minor Mvt. III In A Minor Mvt. IV In D Minor Mvt. V In E-Flat Major Mvt. VI In C Minor Trio No. 1 In B Major, Op. 8 I. Allegro II. Scherzo: Allegro Molto III. Adagio IV. Allegro Trio No. 3 In C Minor, Op. 101 I. Allegro Energico II. Presto Non Assai III. Andante Grazioso IV. Allegro Molto Trio No. 1 In D Minor, Op. 49 I. Molto Allegro Ed Agitato II. Andante Con Moto Tranquillo III. Scherzo: Leggiero E Vivace IV. Finale: Allegro Assai Appassionato Trio No. 2 In C Minor, Op. 66 I. Allegro Energico E Con Fuoco II. Andante Espressivo III. Scherzo: Molto Allegro Quasi Presto IV. Finale: Allegro Appassionato",
+  "back": true,
+  "cover": true,
   "ocr": "Mendelssohn, Brahms & Dvorak Trios, Kalichstein-Laredo-Robinson Trio, VoxBox CD3X 3029",
   "raw": "Mendelssohn, Brahms & Dvorak Trios, Kalichstein-Laredo-Robinson Trio, VoxBox CD3X 3029",
   "lines": [
    2105
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/2899681"
+  ],
   "country": "",
-  "desc": "Mendelssohn / Brahms / Dvořák: Mendelssohn, Brahms & Dvorak Trios, Kalichstein-Laredo-Robinson Trio, VoxBox CD3X 3029.",
-  "rip": "none"
+  "desc": "Mendelssohn / Brahms / Dvořák: Mendelssohn, Brahms & Dvorak Trios, Kalichstein-Laredo-Robinson Trio, VoxBox CD3X 3029, Kalichstein-Laredo-Robinson Trio.",
+  "rip": "none",
+  "match": "manual",
+  "barcode": "047163302923"
  },
  {
   "id": "MISC-074",
@@ -403240,7 +414532,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1985,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -403379,7 +414671,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1987,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -404545,7 +415837,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1986,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -404710,7 +416002,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1993,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -410352,7 +421644,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2009,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -410902,7 +422194,98 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Beethoven: Piano Sonatas No. 7 . No. 14 ''Moonlight'' . No.22 . No.23 ''Appassionata''",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Chopin: Études, Opp. 10 & 25 3 Nouvelles Études",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Chopin: Préludes, Op.28 Ballades 3 & 4 . Noctures, Op.27 No.2, Op. 48 No.1 & Op.62 No. 2",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 4,
+    "items": [
+     {
+      "title": "Chopin: Cello Sonata Rachmaninov: Cello Sonata Vocalise, Op. 34 No.14",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 5,
+    "items": [
+     {
+      "title": "Rachmaninov: Préludes, Op.3 No.2 & Op.23 Moments Musicaux",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 6,
+    "items": [
+     {
+      "title": "Rachmaninov: Piano Concertos 1-4",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 7,
+    "items": [
+     {
+      "title": "Rachmaninov: Piano Concertos 1-4",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 8,
+    "items": [
+     {
+      "title": "Rachmaninov: Rhapsody On A Theme Of Paganini",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 9,
+    "items": [
+     {
+      "title": "Prokofiev: Piano Sonatas $ & 6 Pieces From Romeo And Juliet",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Rachmaninov",
    "Beethoven",
@@ -410911,7 +422294,7 @@ window.ALBUMS = [
    "Ctiy of Birmingham Symphony Orchestra",
    "Oramo"
   ],
-  "tracktext": "",
+  "tracktext": "Beethoven: Piano Sonatas No. 7 . No. 14 ''Moonlight'' . No.22 . No.23 ''Appassionata''  Chopin: Études, Opp. 10 & 25 3 Nouvelles Études  Chopin: Préludes, Op.28 Ballades 3 & 4 . Noctures, Op.27 No.2, Op. 48 No.1 & Op.62 No. 2  Chopin: Cello Sonata Rachmaninov: Cello Sonata Vocalise, Op. 34 No.14  Rachmaninov: Préludes, Op.3 No.2 & Op.23 Moments Musicaux  Rachmaninov: Piano Concertos 1-4  Rachmaninov: Piano Concertos 1-4  Rachmaninov: Rhapsody On A Theme Of Paganini  Prokofiev: Piano Sonatas $ & 6 Pieces From Romeo And Juliet ",
   "back": false,
   "cover": true,
   "ocr": "Nikolai Lugansky: Chopin, Rachmaninov, Beethoven, Prokofiev, Lugansky, Ctiy of Birmingham Symphony Orchestra, Oramo, Erato 2564 66618-9",
@@ -410945,12 +422328,7 @@ window.ALBUMS = [
    "Sergei Prokofiev"
   ],
   "performers": [
-   "Ludwig van Beethoven",
-   "Wolfgang Amadeus Mozart",
-   "Franz Anton Schubert",
-   "Robert Schumann",
-   "Georg Friedrich Händel",
-   "Johannes Brahms"
+   "Sviatoslav Richter"
   ],
   "instruments": [],
   "genre": "Anthology",
@@ -410964,7 +422342,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2008,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -411815,7 +423193,9 @@ window.ALBUMS = [
     ]
    }
   ],
-  "credits": [],
+  "credits": [
+   "Sviatoslav Richter"
+  ],
   "tracktext": "Piano Sonata No. 1 In F Minor, Op. 2/1 I. Allegro II. Adagio III. Menuetto. Allegretto IV. Prestissimo Piano Sonata No. 7 In D Major, Op. 10/3 I. Presto II. Largo E Mesto III. Menuetto. Allegro IV. Rondo. Allegro Piano Sonata No. 17 In D Minor, Op. 31 No. 2 “Tempest” I. Largo – Allegro II. Adagio III. Allegretto Andante For Piano In F Major, WoO 57 \"Andante Favori\"  Piano Sonata In A Major D664, Op. 120 I. Allegro Moderato II. Andante III. Allegro Fantasy In C, D. 760 “Wanderer” I. Allegro Con Fuoco II. Adagio III. Presto IV. Allegro Fantasy In C, Op. 17 I. Durchaus Phantastisch Und Leidenschaftlich Vorzutragen II. Mäßig – Durchaus Energisch III. Langsam Getragen – Durcweg Leise Zu Halten Papillons, Op. 2  Piano Sonata No. 2 In G Minor, Op. 22 I. Vivacissimo II. Andantino III. Scherzo IV. Rondo (Presto) Faschingsschwank Aus Wien, Op. 26 I. Allegro II. Romanze III. Scherzino IV. Intermezzo V. Finale Violin Sonata No. 5 In F Major, Op. 24 \"Spring\" I. Allegro II. Adagio Molto Espressivo III. Scherzo (Allegro Molto) & Trio IV. Rondo (Allegro Ma Non Troppo) Piano Quintet In A, D.667 'Trout' I. Allegro Vivace II. Andante III. Scherzo (Presto) Quintet For Piano, Violin, Viola, Cello & Double Bass In A Major (\"Trout\"), D. 667 (Op. Posth. 114) 4. Theme & Variations Piano Quintet In A, D.667 'Trout' V. Finale (Allegro Giusto) Violin Sonata No. 23 In D Major, K. 306 I. Allegro Con Spirito II. Andantino Cantabile III. Allegretto Violin Sonata No. 26 In B-flat Major, K. 378 I. Allegro Moderato II. Andantino Sostenuto E Cantabile III. Rondo (Allegro) Andante & Allegretto In C Major, K. 404/385d I. Andante II. Allegretto Violin Sonata In B-flat Major, K. 372 'Unfinished'  Keyboard Suite No.2 In F Major, HWV 427 I. Adagio II. Allegro III. Adagio IV. Fuga: Allegro Keyboard Suite No.3 In D Minor, HWV 428 I. Prélude (Presto) II. Fuga (Allegro) III. Allemande (Andantino Quasi Allegretto) IV. Courante V. Air (Lento Non Troppo) VI. Presto Keyboard Suite No.5 In E Major, HWV 430 'The Harmonious Blacksmith' I. Prélude (Allegro Moderato) II. Allemande (Andantino) III. Courante (Allegro) IV. Air Con Variazioni (Andantino) Keyboard Suite No.8 In F Minor, HWV 433 I. Prélude (Allegro) II. Fuga (Allegro) III. Allemande (Allegro Moderato) IV. Courante (Allegro) V. Gigue (Presto) Suite No. 9 In G Minor I. Allemande. Allegro Con Fuoco II. Courante. Allegro Vivace III. Gigue. Presto Suite No. 12 In E Minor I. Allemande. Andante II. Sarabande. Allegro Moderato III. Gigue. Vivo Suite No. 14 In G Major I. Allemande. Allegro II. Allegro III. Courante. Allegro Vivace IV. Air. Presto V. Menuet. Vivace VI. Gavotte. Allegro VII. Gigue. Presto Suite No. 16 In G Minor I. Allemande. Andantino Quasi Allegretto II. Courante. Allegro Assai III. Sarabande. Andante IV. Gigue. Presto Die Schöne Magelone, Op. 33 I. Keinen Hat Es Noch Gereut II. Traun! Bogen Und Pfeil III. Sind Es Schmerzen, Sind Es Freuden IV. Liebe Kam Aus Fernen Landen V. So Willsdt Du Des Armen VI. Wie Soll Ich Die Freude VII. War Es Dir, Dem Diese Lippen Bebten VIII. Wir Müssen Uns Trennen IX. Ruhe, Süßliebchen, Im Schatten X. Verzweiflung XI. Wie Schnell Verschwindet XII. Muß Es Eine Trennung Geben XIII. Geliebter, Wo Zaudert XIV. Wie Froh Und Frisch Mein Sinn Sich Hebt XV. Treue Liebe Dauert Lange Piano Concerto No. 22 In E-flat Major, K. 482 I. Allegro II. Andante III. Allegro Piano Concerto No. 3 In C Minor, Op. 37 I. Allegro Con Bro II. Largo III. Allegro Triple Concerto In C, Op. 56 I. Allegro II. Largo III. Rondo Alla Polacca Violin Sonata No. 4 In A Minor, Op. 23 I. Presto II. Andante Scherzoso Più Allegretto III. Allegro Molto Piano Concerto No. 2 In B-flat Major, Op. 83 I. Allegro Non Troppo II. Allegro Appassionato III. Andante IV. Allegretto Grazioso Violin Sonata No. 27 In G Major, K. 379 I. Adagio - Allegretto II. Theme (Andante Cantabile) And Variations I-V Piano Concerto In G Minor, Op.33 I. Allegro Agitato II. Andante Sostenuto III. Allegro Con Fuoco Piano Concerto No. 2 In G Major, Sz. 95 I. Allegro II. Adagio III. Allegro Molto Piano Concerto In A Minor, Op. 16 I. Allegro Molto Moderato II. Adagio III. Allegro Moderato Molto E Marcato Piano Concerto In A Minor, Op. 54 I. Allegro Affettuoso II. Intermezzo. Andantino Grazioso III. Allegro Vivace Piano Concerto No. 5 In G Major, Op. 55 I. Allegro Con Brio II. Moderato Ben Accentuato III. Toccata (Allegro Con Fuoco) IV. Larghetto V. Vivo Chamber Concerto I. Tema Scherzoso Con Variationi II. Adagio III. Rondo Ritmico Con Introduzione",
   "back": false,
   "cover": true,
@@ -411828,7 +423208,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/15496510"
   ],
   "country": "",
-  "desc": "Beethoven / Mozart / Schubert: Sviatoslav Richter: The Master Pianist Plays Beethoven, Mozart, Schubert, Schumann, Handel, Brahms, Grieg, Prokofiev, The Complete EMI Recordings.",
+  "desc": "Beethoven / Mozart / Schubert: Sviatoslav Richter: The Master Pianist Plays Beethoven, Mozart, Schubert, Schumann, Handel, Brahms, Grieg, Prokofiev, The Complete EMI Recordings, Sviatoslav Richter.",
   "rip": "none",
   "match": "catno",
   "barcode": "5099921741128"
@@ -411862,7 +423242,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1984,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -413120,7 +424500,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1990,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -413295,14 +424675,515 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "L'Orfeo 1",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "L'Orfeo 2",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Vespro Della Beata Vergine 1",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 4,
+    "items": [
+     {
+      "title": "Vespro Della Beata Vergine 2",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 5,
+    "items": [
+     {
+      "title": "Madrigali Erotici",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 6,
+    "items": [
+     {
+      "title": "Music For San Rocco",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 7,
+    "items": [
+     {
+      "title": "Motets And Songs",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 8,
+    "items": [
+     {
+      "title": "First Vespers Of The Annunciation Of The Blessed Virgin 1",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 9,
+    "items": [
+     {
+      "title": "First Vespers Of The Annunciation Of The Blessed Virgin 2",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 10,
+    "items": [
+     {
+      "title": "Missa Salisburgensis · Ein Langer Und Schöner Aufzug · Ein Schöner Aufzug",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 11,
+    "items": [
+     {
+      "title": "Le Roi Danse",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 12,
+    "items": [
+     {
+      "title": "Te Deum · Messe De Minuit",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 13,
+    "items": [
+     {
+      "title": "Dido And Aeneas",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 14,
+    "items": [
+     {
+      "title": "Ode For St. Cecilia's Day · Verse Anthems",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 15,
+    "items": [
+     {
+      "title": "Concerti Grossi Op. 6 Nos. 1-6",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 16,
+    "items": [
+     {
+      "title": "Concerti Grossi Op. 6 Nos. 7-12",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 17,
+    "items": [
+     {
+      "title": "Pièces De Clavecin",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 18,
+    "items": [
+     {
+      "title": "Cantatas",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 19,
+    "items": [
+     {
+      "title": "Canon & Gigue · Sonatas · Suites",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 20,
+    "items": [
+     {
+      "title": "L'Estro Armonico Op. 3 Nos. 1-9",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 21,
+    "items": [
+     {
+      "title": "L'Estro Armonico Op. 3 Nos. 10-12 · Le Quattro Stagioni",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 22,
+    "items": [
+     {
+      "title": "Gloria · Stabat Mater · Nisi Dominus",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 23,
+    "items": [
+     {
+      "title": "Wind Concertos",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 24,
+    "items": [
+     {
+      "title": "Dardanus · Prologue, Acts 1-2",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 25,
+    "items": [
+     {
+      "title": "Dardanus · Acts 3-5",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 26,
+    "items": [
+     {
+      "title": "Une Symphonie Imaginaire",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 27,
+    "items": [
+     {
+      "title": "Dresden Concertos",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 28,
+    "items": [
+     {
+      "title": "Organ Toccatas & Fugues",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 29,
+    "items": [
+     {
+      "title": "Chromatic Fantasia & Fugue · Preludes & Fugues · Suites",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 30,
+    "items": [
+     {
+      "title": "Goldberg Variations",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 31,
+    "items": [
+     {
+      "title": "Sonatas & Partitas For Violin Solo I",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 32,
+    "items": [
+     {
+      "title": "Sonatas & Partitas For Violin Solo II",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 33,
+    "items": [
+     {
+      "title": "Six Suites For Violoncello Solo I",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 34,
+    "items": [
+     {
+      "title": "Six Suites For Violoncello Solo II",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 35,
+    "items": [
+     {
+      "title": "Brandenburg Concertos Nos. 1-5",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 36,
+    "items": [
+     {
+      "title": "Brandenburg Concertos No. 6 · Violin Concertos BWV 1041-1043",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 37,
+    "items": [
+     {
+      "title": "Cantatas BWV 82, 140, 147",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 38,
+    "items": [
+     {
+      "title": "St. Matthew Passion Part I, Part II Nos. 30-35",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 39,
+    "items": [
+     {
+      "title": "St. Matthew Passion Part II Nos. 36-68",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 40,
+    "items": [
+     {
+      "title": "Mass In B Minor · Kyrie, Gloria",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 41,
+    "items": [
+     {
+      "title": "Mass In B Minor · Credo, Sanctus, Agnus Dei",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 42,
+    "items": [
+     {
+      "title": "Giulio Cesare · Act I Nos. 1-15",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 43,
+    "items": [
+     {
+      "title": "Giulio Cesare · Act I No. 16, Act II",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 44,
+    "items": [
+     {
+      "title": "Giulio Cesare · Act III",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 45,
+    "items": [
+     {
+      "title": "Messiah · Part I, Part II Nos. 19-20",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 46,
+    "items": [
+     {
+      "title": "Messiah · Part II Nos. 21-39, Part III",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 47,
+    "items": [
+     {
+      "title": "Water Music · Music For The Royal Fireworks",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 48,
+    "items": [
+     {
+      "title": "Dixit Dominus · Coronation Anthems",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 49,
+    "items": [
+     {
+      "title": "Sonatas",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 50,
+    "items": [
+     {
+      "title": "Stabat Mater · Salve Regina · Miserere",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Goebel // Gabrieli Consort & Players",
    "McCreesh // Les Musiciens du Louvre",
    "Minkowski // The English Concert & Choir",
    "Pinnock"
   ],
-  "tracktext": "",
+  "tracktext": "L'Orfeo 1  L'Orfeo 2  Vespro Della Beata Vergine 1  Vespro Della Beata Vergine 2  Madrigali Erotici  Music For San Rocco  Motets And Songs  First Vespers Of The Annunciation Of The Blessed Virgin 1  First Vespers Of The Annunciation Of The Blessed Virgin 2  Missa Salisburgensis · Ein Langer Und Schöner Aufzug · Ein Schöner Aufzug  Le Roi Danse  Te Deum · Messe De Minuit  Dido And Aeneas  Ode For St. Cecilia's Day · Verse Anthems  Concerti Grossi Op. 6 Nos. 1-6  Concerti Grossi Op. 6 Nos. 7-12  Pièces De Clavecin  Cantatas  Canon & Gigue · Sonatas · Suites  L'Estro Armonico Op. 3 Nos. 1-9  L'Estro Armonico Op. 3 Nos. 10-12 · Le Quattro Stagioni  Gloria · Stabat Mater · Nisi Dominus  Wind Concertos  Dardanus · Prologue, Acts 1-2  Dardanus · Acts 3-5  Une Symphonie Imaginaire  Dresden Concertos  Organ Toccatas & Fugues  Chromatic Fantasia & Fugue · Preludes & Fugues · Suites  Goldberg Variations  Sonatas & Partitas For Violin Solo I  Sonatas & Partitas For Violin Solo II  Six Suites For Violoncello Solo I  Six Suites For Violoncello Solo II  Brandenburg Concertos Nos. 1-5  Brandenburg Concertos No. 6 · Violin Concertos BWV 1041-1043  Cantatas BWV 82, 140, 147  St. Matthew Passion Part I, Part II Nos. 30-35  St. Matthew Passion Part II Nos. 36-68  Mass In B Minor · Kyrie, Gloria  Mass In B Minor · Credo, Sanctus, Agnus Dei  Giulio Cesare · Act I Nos. 1-15  Giulio Cesare · Act I No. 16, Act II  Giulio Cesare · Act III  Messiah · Part I, Part II Nos. 19-20  Messiah · Part II Nos. 21-39, Part III  Water Music · Music For The Royal Fireworks  Dixit Dominus · Coronation Anthems  Sonatas  Stabat Mater · Salve Regina · Miserere ",
   "back": false,
   "cover": true,
   "ocr": "The All-Baroque Box, Monteverdi: L’Orfeo // Vespers of the Blessed // Virgin (1610) // Madrials, G. Gabrieli: Music for San Rocco, Schutz: Musikalische Exequien, Monteverdi // Rigatti // Grandi // Cavalli: Venetian Vespers (1643), Biber: Missa Salisburgensis, Lully // Cordier // Lambert // Cambert: Le Roi danse, Charpentier: Te Deum // Messe de minuit, Purcell: Dido and Aeneas // Ode for St. Celilia’s Day, Corelli: Concerti grossi op. 6, Couperin Family: Pieces de clavecin, Gasparini // A. Scarlatti // Pasquini // Marcello: Cantatas, Pachelbel: Canon & Gigue etc., Vivaldi: The four seasons // L’estro armonico // Gloria etc., Telemann: Wind Concertos, Rameau: Dardanus // Une symphonie imaginaire, Heinichen: Dresden Concertos, J. S. Bach: Goldberg variations // Keyboard Music // Violin Sonatas & Partitas // Cello Suites // Brandenburg Concertos // Violin Concertos // Cantatas // St. Mathew Passion // Mass in B minor etc, Handel: Giulio Cesare // Messiah // Wather Music // Fireworks Music // Dixit Dominus // Coronation Anthems, D. Scarlatti: Sonatas, Pergolesi: Stabat Mater // Salve Regina // Allegri Miserere, The English Baroque Solists, The Monteverdi Choir, Gardiner // Musica Antiqua Koln, Goebel // Gabrieli Consort & Players, McCreesh // Les Musiciens du Louvre, Minkowski // The English Concert & Choir, Pinnock, Archiv Produktion 00289 479 0441 [A|B50]",
@@ -420010,7 +431891,7 @@ window.ALBUMS = [
   ],
   "tracktext": "Sonata For Clarinet And Piano Op.167 I. Allegretto II. Allegro Animato III. Lento IV. Molto Allegro Première Rhapsodie  Sonata For Clarinet And Piano I. Allegro Tristamente II. Romanza (Très Calme) III. Allegro Con Fuoco (Très Animé) Andantino Op. 30 No. 1  Pièce En Forme De Habanera  Arabesque No.2  The Girl With Flaxen Hair (Preludes Book I, No.8)  Canzonetta Op. 19 ",
   "back": false,
-  "cover": false,
+  "cover": true,
   "ocr": "French music for clarinet and piano: Saint-Saens: Sonata for Clarinet and Piano, Debussy: Premiere Rhapsodie, Poulenc: Sonata for Clarinet and Piano, Schmitt: Andantino, Ravel: Piece en forme de habanera, Debussy: Arabesque, The girl with flaxen hair, Pierene: Canzonetta, Peyer, Pryor, Chandos CHAN 8526, DDD, 1987 {R, M, P}",
   "raw": "French music for clarinet and piano: Saint-Saens: Sonata for Clarinet and Piano, Debussy: Premiere Rhapsodie, Poulenc: Sonata for Clarinet and Piano, Schmitt: Andantino, Ravel: Piece en forme de habanera, Debussy: Arabesque, The girl with flaxen hair, Pierene: Canzonetta, Peyer, Pryor, Chandos CHAN 8526, DDD, 1987 {R, M, P}",
   "lines": [
@@ -422546,17 +434427,18 @@ window.ALBUMS = [
    "Franz Liszt"
   ],
   "performers": [
-   "Wolfgang Amadeus Mozart",
-   "Ludwig van Beethoven",
-   "Franz Schubert",
-   "Frédéric Chopin",
-   "Robert Schumann",
-   "Johannes Brahms"
+   "Arturo Benedetti Michelangeli",
+   "Orchestra Sinfonica Di Roma Della RAI",
+   "Yomiuri Nippon Symphony Orchestra",
+   "Jindřich Rohan",
+   "Mario Rossi"
   ],
   "instruments": [],
   "genre": "Anthology",
-  "label": "",
-  "catalog": [],
+  "label": "Aura Music",
+  "catalog": [
+   "223500"
+  ],
   "discs": 10,
   "sound": "ADD",
   "priceCode": "",
@@ -422572,45 +434454,74 @@ window.ALBUMS = [
     "disc": 1,
     "items": [
      {
-      "title": "Applause",
-      "tracks": [],
-      "range": ""
-     },
-     {
-      "title": "Piano Concerto No. 13 In C Major, K. 415 (K. 387b)",
+      "title": "Piano Sonata No 3 In C Major Op 2 No 3",
       "tracks": [
        [
+        1,
+        "I Allegretto Con Brio"
+       ],
+       [
         2,
-        "Allegro"
+        "II Adagio"
        ],
        [
         3,
-        "Andante"
+        "III Scherzo"
        ],
        [
         4,
-        "Rondeau.  Allegro"
+        "IV Allegro Assai"
        ]
       ],
-      "range": "2–4"
+      "range": "1–4"
      },
      {
-      "title": "Piano Concerto No. 15 In B Flat Major, K. 450",
+      "title": "-",
       "tracks": [
        [
         5,
-        "Allegro"
+        "Mazurka No 47 In A Minor, Op 68 No 2"
        ],
        [
         6,
-        "Andante"
+        "Mazurka No 25 In B Minor, Op 33 No 4"
        ],
        [
         7,
-        "Allegro"
+        "Andante Spianato Et Grande Polonaise Brillante, Op 22"
        ]
       ],
       "range": "5–7"
+     },
+     {
+      "title": "Lyric Pieces",
+      "tracks": [
+       [
+        8,
+        "At The Cradle, Op 68 No 5"
+       ]
+      ],
+      "range": "8"
+     },
+     {
+      "title": "Sonata No 5 In C Major",
+      "tracks": [
+       [
+        9,
+        "Presto"
+       ]
+      ],
+      "range": "9"
+     },
+     {
+      "title": "Lyric Pieces",
+      "tracks": [
+       [
+        10,
+        "Melancholy, Op 47 No 5"
+       ]
+      ],
+      "range": "10"
      }
     ]
    },
@@ -422618,55 +434529,50 @@ window.ALBUMS = [
     "disc": 2,
     "items": [
      {
-      "title": "Applause",
-      "tracks": [],
-      "range": ""
-     },
-     {
-      "title": "Piano Concerto No. 20 In D Minor, K. 466",
+      "title": "Piano Concerto No 15 In B Flat Major, KV 450",
       "tracks": [
        [
+        1,
+        "I Allegro"
+       ],
+       [
         2,
-        "Allegro"
+        "II Andante"
        ],
        [
         3,
-        "Romance"
-       ],
-       [
-        4,
-        "Allegro Assai"
+        "III Allegro"
        ]
       ],
-      "range": "2–4"
+      "range": "1–3"
      },
      {
-      "title": "Applause",
-      "tracks": [],
-      "range": ""
-     },
-     {
-      "title": "Piano Concerto No. 25 In C Major, K. 503",
+      "title": "Symphony In B Flat Major, KV Anh 8",
       "tracks": [
        [
+        4,
+        "Allegro"
+       ]
+      ],
+      "range": "4"
+     },
+     {
+      "title": "Piano Concerto In A Minor, Op 54",
+      "tracks": [
+       [
+        5,
+        "I Allegro Affettuoso"
+       ],
+       [
         6,
-        "Allegro Maestoso"
+        "II Intermezzo: Andantino Grazioso"
        ],
        [
         7,
-        "Andante"
-       ],
-       [
-        8,
-        "Allegretto"
+        "III Allegro Vivace"
        ]
       ],
-      "range": "6–8"
-     },
-     {
-      "title": "Applause",
-      "tracks": [],
-      "range": ""
+      "range": "5–7"
      }
     ]
    },
@@ -422674,40 +434580,32 @@ window.ALBUMS = [
     "disc": 3,
     "items": [
      {
-      "title": "Piano Concerto No. 1 In C Major, Op. 15",
+      "title": "PIano Concerto No 5 In E Flat Major, Op 73 \"Emperor\"",
       "tracks": [
        [
         1,
-        "Allegro Con Brio"
+        "I Allegro"
        ],
        [
         2,
-        "Largo"
+        "II Adagio Un Poco Mosso"
        ],
        [
         3,
-        "Rondo. Allegro"
+        "III Rondo: Allegro"
        ]
       ],
       "range": "1–3"
      },
      {
-      "title": "Piano Concerto No. 3 In C Minor, Op. 37",
+      "title": "Fontane Di Roma (Fountains Of Rome)",
       "tracks": [
        [
         4,
-        "Allegro Con Brio"
-       ],
-       [
-        5,
-        "Largo"
-       ],
-       [
-        6,
-        "Rondo. Allegro"
+        "La Fontana De Valle Giulia All'Alba/La Fontana Del Tritone Al Mattino/La Fontana Di Trevi Al Meriggio/La Fontana Di Villa Medici Al Tramonto"
        ]
       ],
-      "range": "4–6"
+      "range": "4"
      }
     ]
    },
@@ -422715,44 +434613,92 @@ window.ALBUMS = [
     "disc": 4,
     "items": [
      {
-      "title": "Piano Concerto No. 5 In E Flat Major (\"Emperor\"), Op. 73",
+      "title": "-",
       "tracks": [
        [
         1,
-        "Allegro"
+        "Piano Sonata In C Minor, K 11"
        ],
        [
         2,
-        "Adagio Un Poco Mosso - Attaca"
+        "Piano Sonata In C Major, K 159"
        ],
        [
         3,
-        "Rondo. Allegro"
-       ]
-      ],
-      "range": "1–3"
-     },
-     {
-      "title": "Piano Sonata No. 4 In E Flat Major (\"Grand Sonata\"), Op. 7",
-      "tracks": [
+        "Piano Sonata In A Major, K 322"
+       ],
        [
         4,
-        "Allegro Molto E Con Brio"
+        "Piano Sonata In D Minor, K 9"
        ],
        [
         5,
-        "Largo, Con Gran Espressione"
-       ],
+        "Piano Sonata In B Minor, K 27"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Faschingsschwank Aus Wien, Op 26",
+      "tracks": [
        [
         6,
-        "Allegro - Minore - Allegro"
+        "I Allegro: Sehr Lebhaft"
        ],
        [
         7,
-        "Rondo. Pocco Allegretto E Grazioso"
+        "II Romanze: Ziemlich Langsam"
+       ],
+       [
+        8,
+        "III Scherzino"
+       ],
+       [
+        9,
+        "IV Intermezzo: Mit Größter Energie"
+       ],
+       [
+        10,
+        "V Finale: Höchst Lebhaft"
        ]
       ],
-      "range": "4–7"
+      "range": "6–10"
+     },
+     {
+      "title": "Images I",
+      "tracks": [
+       [
+        11,
+        "I Reflets Dans L'Eau"
+       ],
+       [
+        12,
+        "II Hommages À Rameau"
+       ],
+       [
+        13,
+        "III Mouvements"
+       ]
+      ],
+      "range": "11–13"
+     },
+     {
+      "title": "Images II",
+      "tracks": [
+       [
+        14,
+        "I Cloches À Travers Les Feuilles"
+       ],
+       [
+        15,
+        "II Et La Lune Descend Sur Le Temple, Qui Fut"
+       ],
+       [
+        16,
+        "III Poissons D'Or"
+       ]
+      ],
+      "range": "14–16"
      }
     ]
    },
@@ -422760,83 +434706,58 @@ window.ALBUMS = [
     "disc": 5,
     "items": [
      {
-      "title": "Piano Sonata No. 4 In A Minor, D. 537 (Op. Posth. 164)",
+      "title": "Préludes, Livre I",
       "tracks": [
        [
         1,
-        "Allegro, Ma Non Troppo"
+        "I Danseuses Des Delphs: Lent Et Grave"
        ],
        [
         2,
-        "Allegretto, Quasi Andantino"
+        "II Voiles: Modéré"
        ],
        [
         3,
-        "Allegro Vivace"
-       ]
-      ],
-      "range": "1–3"
-     },
-     {
-      "title": "10 Mazurkas",
-      "tracks": [
+        "III Le Vent Dans La Peine: Animé"
+       ],
        [
         4,
-        "Mazurka For Piano No. 43 In G Minor, Op. 67/2, Ct. 93"
+        "IV Les Sons Et Les Parfums Tournent Dans L'Air Du Soir: Modéré"
        ],
        [
         5,
-        "Mazurka For Piano No. 34 In C Major, Op. 56/2, Ct. 84"
+        "V Les Collines D'Anacapri: Très Modéré"
        ],
        [
         6,
-        "Mazurka For Piano No. 45 In A Minor, Op. 67/4. Ct. 95"
+        "VI Des Pas Sur La Neige: Triste Et Lent"
        ],
        [
         7,
-        "Mazurka For Piano No. 47 In A Minor, Op. 68/2, Ct. 97"
+        "VII Ce Qu'A Vu Lent De L'Ouest: Animé Tumultueux"
        ],
        [
         8,
-        "Mazurka For Piano No. 46 In C Major, Op. 68/1, Ct. 96"
+        "VIII La Fille Aux Cheveuz De Lin: Très Calme Et Doucement Expressif"
        ],
        [
         9,
-        "Mazurka For Piano No. 22 In G Sharp Minor, Op. 33/1, Ct.72"
+        "IX La Sérénade Interrompou: Modérément Animé"
        ],
        [
         10,
-        "Mazurka For Piano No. 20 In D Flat Major, Op. 30/3, Ct. 70"
+        "X La Cathédrale Engloutie: Profondémente Calme"
        ],
        [
         11,
-        "Mazurka For Piano No. 19 In B Minor, Op. 30/2, Ct. 69"
+        "XI La Danse De Puck: Capricieux Et Léger"
        ],
        [
         12,
-        "Mazurka For Piano No. 25 In B Minor, Op. 33/4, Ct. 75"
-       ],
-       [
-        13,
-        "Mazurka For Piano No. 49 In F Minor, Op. 68/4, Ct. 99"
+        "XII Minstrels: Modéré"
        ]
       ],
-      "range": "4–13"
-     },
-     {
-      "title": "Prelude For Piano No. 25 In C Sharp Minor, Op. 45, Ct. 190",
-      "tracks": [],
-      "range": ""
-     },
-     {
-      "title": "Ballade For Piano No. 1 In G Minor, Op. 23, Ct. 2",
-      "tracks": [],
-      "range": ""
-     },
-     {
-      "title": "Scherzo For Piano No. 2 In B Flat Minor, Op. 31, Ct. 198",
-      "tracks": [],
-      "range": ""
+      "range": "1–12"
      }
     ]
    },
@@ -422844,142 +434765,48 @@ window.ALBUMS = [
     "disc": 6,
     "items": [
      {
-      "title": "Carnaval For Piano, Op. 9",
+      "title": "Four Ballades, Op 10",
       "tracks": [
        [
         1,
-        "1. Préambule. Quasi Maestoso - Più Moto - Animato - Vivo - Presto"
+        "I Andante. Allegro. Andante"
        ],
        [
         2,
-        "2. Pierrot. Moderato"
+        "II Andante. Allegro No Troppo. Molto Staccato E Leggiero. Andante"
        ],
        [
         3,
-        "3. Arlequin. Vivo"
+        "III Intermezzo: Allegro"
        ],
        [
         4,
-        "4. Valse Noble. Un Poco Maestoso"
-       ],
+        "IV Andante Con Moto"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Piano Sonata No 2 In B Flat Minor, Op 35",
+      "tracks": [
        [
         5,
-        "5. Eusebius. Adagio"
+        "I Grave. Doppio Movimento"
        ],
        [
         6,
-        "6. Florestan. Passionato"
+        "II Scherzo"
        ],
        [
         7,
-        "7. Coquette. Vivo"
+        "III Marche Funèbre: Lento"
        ],
        [
         8,
-        "8. Réplique. L'istesso Tempo - (Sphinxes)"
-       ],
-       [
-        9,
-        "9. Papillons. Prestissimo"
-       ],
-       [
-        10,
-        "10. A.S.C.H. - S.C.H.A. (Lettres Dansantes) - Presto"
-       ],
-       [
-        11,
-        "11. Chiarina. Passionato"
-       ],
-       [
-        12,
-        "12. Chopin. Agitato"
-       ],
-       [
-        13,
-        "13. Estrella. Con Affetto"
-       ],
-       [
-        14,
-        "14. Reconnaissance. Animato"
-       ],
-       [
-        15,
-        "15. Pantalon Et Colombine. Presto"
-       ],
-       [
-        16,
-        "16. Valse Allemande. Molto Vivace"
-       ],
-       [
-        17,
-        "17. Paganini. Intermezzo. Presto"
-       ],
-       [
-        18,
-        "18. Aveu. Passionato"
-       ],
-       [
-        19,
-        "19. Promenade. Comodo"
-       ],
-       [
-        20,
-        "20. Pause. Vivo"
-       ],
-       [
-        21,
-        "21. Marche Des \"Davidsbündler\" Contre Les Philistins"
+        "IV Finale: Presto"
        ]
       ],
-      "range": "1–21"
-     },
-     {
-      "title": "Faschingsschwank Aus Wien (\"Phantasiebilder\"), For Piano, Op. 26",
-      "tracks": [
-       [
-        22,
-        "I. Allegro. Sehr Lebhaft"
-       ],
-       [
-        23,
-        "II. Romanze. Ziemlich Langsam"
-       ],
-       [
-        24,
-        "III. Scherzino"
-       ],
-       [
-        25,
-        "IV. Intermezzo. Mit Größter Energie"
-       ],
-       [
-        26,
-        "V. Finale. Höchst Lebhaft"
-       ]
-      ],
-      "range": "22–26"
-     },
-     {
-      "title": "Ballades (4) For Piano, Op. 10",
-      "tracks": [
-       [
-        27,
-        "1. Andante - Allegro - Andante (after The Scottish Ballad \"Edward\" From Herder's \"Stimmen Der Völker\")"
-       ],
-       [
-        28,
-        "2. Andante - Allegro Non Troppo - Molto Staccato E Leggiero - Andante"
-       ],
-       [
-        29,
-        "3. Intermezzo. Allegro"
-       ],
-       [
-        30,
-        "4. Andante Con Moto"
-       ]
-      ],
-      "range": "27–30"
+      "range": "5–8"
      }
     ]
    },
@@ -422987,88 +434814,68 @@ window.ALBUMS = [
     "disc": 7,
     "items": [
      {
-      "title": "Préludes 1° Livre, L. 117",
+      "title": "Préludes, Livre II",
       "tracks": [
        [
         1,
-        "I. Danseuses de Delphes. Lent Et Grave"
+        "I Brouillards: Modéré Éxtrêmement Égal Et Léger"
        ],
        [
         2,
-        "II. Voiles. Modéré"
+        "II Feuilles Mortes: Lent Et Mélancolique"
        ],
        [
         3,
-        "III. Le Vent Dans La Plaine. Animé"
+        "III La Puerta Del Vino: Mouvement De Habanera Avec De Brusques Oppositions D'ExtrIeme Violence Et De Passionée Douceur"
        ],
        [
         4,
-        "IV. Les Sons Et Les Parfums Tournent Dans L'air Du Soir. Modéré"
+        "IV Les Fées Sont D'Exquises Danseuses: Rapide Et Léger"
        ],
        [
         5,
-        "V. Les Collines D'Anacapri. Très Modéré"
+        "V Bruyères: Calme, Doucement Expressif"
        ],
        [
         6,
-        "VI. Des Pas Sur la Neige. Triste Et Lent"
+        "VI General Lavine - Eccentric: Dans Le Style Et Le Mouvement D'Un Cake-Walk"
        ],
        [
         7,
-        "VII. Ce Qu'a Vu Le Vent D'Ouest. Animé Et Tumultueux"
+        "VII La Terrasse Des Audiences Du Clair De Lune: Lent"
        ],
        [
         8,
-        "VIII. La Fille Aux Cheveux de Lin. Très Calme Et Doucement Expressif"
+        "VIII Ondine: Scherzando"
        ],
        [
         9,
-        "IX. La Sérénade Interrompue. Modérément Animé"
+        "IX Homage À Pickwick Esq. P.P.M.P.C.: Grave"
        ],
        [
         10,
-        "X. La Cathédrale Engloutie. Profondément Calme"
+        "X Canope: Très Calme Et Doucement Triste"
        ],
        [
         11,
-        "XI. La Danse de Puck. Capricieux Et Léger"
+        "Les Tierces Alternées: Modérément Animé"
        ],
        [
         12,
-        "XII. Minstrels. Modéré"
+        "XII Fuex D'Artifice: Modérément Animé"
        ]
       ],
       "range": "1–12"
      },
      {
-      "title": "Children's Corner,  L. 113",
+      "title": "Années De Pèlerinage I (Suisse)",
       "tracks": [
        [
         13,
-        "I. Doctor Gradus Ad Parnassum. Modérément Animé"
-       ],
-       [
-        14,
-        "II. Jimbo's Lullaby. Assez Modéré"
-       ],
-       [
-        15,
-        "III. Serenade For The Doll. Allegretto Ma Non Troppo"
-       ],
-       [
-        16,
-        "IV. The Snow Is Dancing. Modérément Animé"
-       ],
-       [
-        17,
-        "V. The Little Shepherd. Très Modéré"
-       ],
-       [
-        18,
-        "VI. Golliwogg's Cake-walk. Allegro Giusto"
+        "Eglogue"
        ]
       ],
-      "range": "13–18"
+      "range": "13"
      }
     ]
    },
@@ -423076,100 +434883,150 @@ window.ALBUMS = [
     "disc": 8,
     "items": [
      {
-      "title": "Préludes 2° Livre, L. 125",
+      "title": "Partita No 2 In D Minor",
       "tracks": [
        [
         1,
-        "I. Brouillards. Modéré Extrêmement Ègal Et Léger"
+        "Chaconne"
        ],
        [
         2,
-        "II. Feuilles Mortes. Lent Et Mélancolique"
+        "Variations On A Theme By Paganini, Op 35"
        ],
        [
         3,
-        "III. La Puerta Del Vino. Mouvement de Habanera Avec de Brusques Oppositions D'extrême Violence  Et De Passionnee Douceur"
+        "Waltz No 3 In A Minor, Op 34 No 2"
        ],
        [
         4,
-        "IV. \"Les Fées Sont D'exquises Danseuses\". Rapide Et Léger"
+        "Scherzo No 1 In B  Minor, Op 20"
+       ]
+      ],
+      "range": "1–4"
+     }
+    ]
+   },
+   {
+    "disc": 9,
+    "items": [
+     {
+      "title": "Piano Sonata IN A Minor, D 537",
+      "tracks": [
+       [
+        1,
+        "I Allegro, Ma Non Troppo"
+       ],
+       [
+        2,
+        "II Allegretto, Quasi Andantino"
+       ],
+       [
+        3,
+        "III Allegro Vivace"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Gaspard De La Nuit",
+      "tracks": [
+       [
+        4,
+        "I Ondine"
        ],
        [
         5,
-        "V. Bruyères. Calme - Doucement Expressif"
+        "II Le Gibet"
        ],
        [
         6,
-        "VI. \"General Lavine\" - Eccentric. Dans Le Style Et Le Mouvement D'un Cake-Walk"
+        "III Scarbo"
+       ]
+      ],
+      "range": "4–6"
+     }
+    ]
+   },
+   {
+    "disc": 10,
+    "items": [
+     {
+      "title": "PIano Sonata No 32 In C Minor, Op 111",
+      "tracks": [
+       [
+        1,
+        "I Maestoso. Allegro Con Brio Ed Appassionato"
+       ],
+       [
+        2,
+        "II Arietta: Adagio Molto Semplice E Cantabile"
+       ]
+      ],
+      "range": "1–2"
+     },
+     {
+      "title": "-",
+      "tracks": [
+       [
+        3,
+        "Mazurka No 49 In F Minor, Op 68 No 4"
+       ],
+       [
+        4,
+        "Mazurka No 29 In A Flat Major, Op 41 No 4"
+       ],
+       [
+        5,
+        "Mazurka No 22 In G Sharp Minor, Op 33 No 1"
+       ],
+       [
+        6,
+        "Mazurka No 20 In D Flat Major, Op 30 No 3"
        ],
        [
         7,
-        "VII. La Terrasse Des Audiences Du Clair de Lune. Lent"
+        "Mazurka No 38 In F Sharp Minor, Op 59 No 3"
        ],
        [
         8,
-        "VIII. Ondine. Scherzando"
+        "Mazurka No 25 In B Minor, Op 33 No 4"
        ],
        [
         9,
-        "IX. Hommage à S. Pickwick Esq. P.P.M.P.C. Grave"
-       ],
+        "Ballade No 1 In G Minor, Op 23"
+       ]
+      ],
+      "range": "3–9"
+     },
+     {
+      "title": "Piano Concerto No 1 In E Flat Major",
+      "tracks": [
        [
         10,
-        "X. Canope. Très Calme Et Doucement Triste"
+        "I Allegro Maestoso"
        ],
        [
         11,
-        "XI. Les Tierces Alternées. Modérément Animé"
+        "II Quasi Adagio"
        ],
        [
         12,
-        "XII. Feux D'artifice. Modérément Animé"
+        "III Allegretto Vivace"
        ]
       ],
-      "range": "1–12"
-     },
-     {
-      "title": "Images  I, L. 110",
-      "tracks": [
-       [
-        13,
-        "I. Reflets Dans L'eau. Andantino Molto"
-       ],
-       [
-        14,
-        "II. Hommage à Rameau. Lent Et Grave"
-       ],
-       [
-        15,
-        "III. Mouvement. Animé"
-       ]
-      ],
-      "range": "13–15"
-     },
-     {
-      "title": "Images II,  L. 111",
-      "tracks": [
-       [
-        16,
-        "I. Cloches À Travers Les Feuilles. Lent"
-       ],
-       [
-        17,
-        "II. Et la Lune Descend Sur Le Temple Qui Fut. Lent"
-       ],
-       [
-        18,
-        "III. Poissons D'or. Animé"
-       ]
-      ],
-      "range": "16–18"
+      "range": "10–12"
      }
     ]
    }
   ],
-  "credits": [],
-  "tracktext": "Applause  Piano Concerto No. 13 In C Major, K. 415 (K. 387b) Allegro Andante Rondeau.  Allegro Piano Concerto No. 15 In B Flat Major, K. 450 Allegro Andante Allegro Applause  Piano Concerto No. 20 In D Minor, K. 466 Allegro Romance Allegro Assai Applause  Piano Concerto No. 25 In C Major, K. 503 Allegro Maestoso Andante Allegretto Applause  Piano Concerto No. 1 In C Major, Op. 15 Allegro Con Brio Largo Rondo. Allegro Piano Concerto No. 3 In C Minor, Op. 37 Allegro Con Brio Largo Rondo. Allegro Piano Concerto No. 5 In E Flat Major (\"Emperor\"), Op. 73 Allegro Adagio Un Poco Mosso - Attaca Rondo. Allegro Piano Sonata No. 4 In E Flat Major (\"Grand Sonata\"), Op. 7 Allegro Molto E Con Brio Largo, Con Gran Espressione Allegro - Minore - Allegro Rondo. Pocco Allegretto E Grazioso Piano Sonata No. 4 In A Minor, D. 537 (Op. Posth. 164) Allegro, Ma Non Troppo Allegretto, Quasi Andantino Allegro Vivace 10 Mazurkas Mazurka For Piano No. 43 In G Minor, Op. 67/2, Ct. 93 Mazurka For Piano No. 34 In C Major, Op. 56/2, Ct. 84 Mazurka For Piano No. 45 In A Minor, Op. 67/4. Ct. 95 Mazurka For Piano No. 47 In A Minor, Op. 68/2, Ct. 97 Mazurka For Piano No. 46 In C Major, Op. 68/1, Ct. 96 Mazurka For Piano No. 22 In G Sharp Minor, Op. 33/1, Ct.72 Mazurka For Piano No. 20 In D Flat Major, Op. 30/3, Ct. 70 Mazurka For Piano No. 19 In B Minor, Op. 30/2, Ct. 69 Mazurka For Piano No. 25 In B Minor, Op. 33/4, Ct. 75 Mazurka For Piano No. 49 In F Minor, Op. 68/4, Ct. 99 Prelude For Piano No. 25 In C Sharp Minor, Op. 45, Ct. 190  Ballade For Piano No. 1 In G Minor, Op. 23, Ct. 2  Scherzo For Piano No. 2 In B Flat Minor, Op. 31, Ct. 198  Carnaval For Piano, Op. 9 1. Préambule. Quasi Maestoso - Più Moto - Animato - Vivo - Presto 2. Pierrot. Moderato 3. Arlequin. Vivo 4. Valse Noble. Un Poco Maestoso 5. Eusebius. Adagio 6. Florestan. Passionato 7. Coquette. Vivo 8. Réplique. L'istesso Tempo - (Sphinxes) 9. Papillons. Prestissimo 10. A.S.C.H. - S.C.H.A. (Lettres Dansantes) - Presto 11. Chiarina. Passionato 12. Chopin. Agitato 13. Estrella. Con Affetto 14. Reconnaissance. Animato 15. Pantalon Et Colombine. Presto 16. Valse Allemande. Molto Vivace 17. Paganini. Intermezzo. Presto 18. Aveu. Passionato 19. Promenade. Comodo 20. Pause. Vivo 21. Marche Des \"Davidsbündler\" Contre Les Philistins Faschingsschwank Aus Wien (\"Phantasiebilder\"), For Piano, Op. 26 I. Allegro. Sehr Lebhaft II. Romanze. Ziemlich Langsam III. Scherzino IV. Intermezzo. Mit Größter Energie V. Finale. Höchst Lebhaft Ballades (4) For Piano, Op. 10 1. Andante - Allegro - Andante (after The Scottish Ballad \"Edward\" From Herder's \"Stimmen Der Völker\") 2. Andante - Allegro Non Troppo - Molto Staccato E Leggiero - Andante 3. Intermezzo. Allegro 4. Andante Con Moto Préludes 1° Livre, L. 117 I. Danseuses de Delphes. Lent Et Grave II. Voiles. Modéré III. Le Vent Dans La Plaine. Animé IV. Les Sons Et Les Parfums Tournent Dans L'air Du Soir. Modéré V. Les Collines D'Anacapri. Très Modéré VI. Des Pas Sur la Neige. Triste Et Lent VII. Ce Qu'a Vu Le Vent D'Ouest. Animé Et Tumultueux VIII. La Fille Aux Cheveux de Lin. Très Calme Et Doucement Expressif IX. La Sérénade Interrompue. Modérément Animé X. La Cathédrale Engloutie. Profondément Calme XI. La Danse de Puck. Capricieux Et Léger XII. Minstrels. Modéré Children's Corner,  L. 113 I. Doctor Gradus Ad Parnassum. Modérément Animé II. Jimbo's Lullaby. Assez Modéré III. Serenade For The Doll. Allegretto Ma Non Troppo IV. The Snow Is Dancing. Modérément Animé V. The Little Shepherd. Très Modéré VI. Golliwogg's Cake-walk. Allegro Giusto Préludes 2° Livre, L. 125 I. Brouillards. Modéré Extrêmement Ègal Et Léger II. Feuilles Mortes. Lent Et Mélancolique III. La Puerta Del Vino. Mouvement de Habanera Avec de Brusques Oppositions D'extrême Violence  Et De Passionnee Douceur IV. \"Les Fées Sont D'exquises Danseuses\". Rapide Et Léger V. Bruyères. Calme - Doucement Expressif VI. \"General Lavine\" - Eccentric. Dans Le Style Et Le Mouvement D'un Cake-Walk VII. La Terrasse Des Audiences Du Clair de Lune. Lent VIII. Ondine. Scherzando IX. Hommage à S. Pickwick Esq. P.P.M.P.C. Grave X. Canope. Très Calme Et Doucement Triste XI. Les Tierces Alternées. Modérément Animé XII. Feux D'artifice. Modérément Animé Images  I, L. 110 I. Reflets Dans L'eau. Andantino Molto II. Hommage à Rameau. Lent Et Grave III. Mouvement. Animé Images II,  L. 111 I. Cloches À Travers Les Feuilles. Lent II. Et la Lune Descend Sur Le Temple Qui Fut. Lent III. Poissons D'or. Animé",
+  "credits": [
+   "Arturo Benedetti Michelangeli",
+   "Orchestra Sinfonica Di Roma Della RAI",
+   "Yomiuri Nippon Symphony Orchestra",
+   "Jindřich Rohan",
+   "Mario Rossi"
+  ],
+  "tracktext": "Piano Sonata No 3 In C Major Op 2 No 3 I Allegretto Con Brio II Adagio III Scherzo IV Allegro Assai - Mazurka No 47 In A Minor, Op 68 No 2 Mazurka No 25 In B Minor, Op 33 No 4 Andante Spianato Et Grande Polonaise Brillante, Op 22 Lyric Pieces At The Cradle, Op 68 No 5 Sonata No 5 In C Major Presto Lyric Pieces Melancholy, Op 47 No 5 Piano Concerto No 15 In B Flat Major, KV 450 I Allegro II Andante III Allegro Symphony In B Flat Major, KV Anh 8 Allegro Piano Concerto In A Minor, Op 54 I Allegro Affettuoso II Intermezzo: Andantino Grazioso III Allegro Vivace PIano Concerto No 5 In E Flat Major, Op 73 \"Emperor\" I Allegro II Adagio Un Poco Mosso III Rondo: Allegro Fontane Di Roma (Fountains Of Rome) La Fontana De Valle Giulia All'Alba/La Fontana Del Tritone Al Mattino/La Fontana Di Trevi Al Meriggio/La Fontana Di Villa Medici Al Tramonto - Piano Sonata In C Minor, K 11 Piano Sonata In C Major, K 159 Piano Sonata In A Major, K 322 Piano Sonata In D Minor, K 9 Piano Sonata In B Minor, K 27 Faschingsschwank Aus Wien, Op 26 I Allegro: Sehr Lebhaft II Romanze: Ziemlich Langsam III Scherzino IV Intermezzo: Mit Größter Energie V Finale: Höchst Lebhaft Images I I Reflets Dans L'Eau II Hommages À Rameau III Mouvements Images II I Cloches À Travers Les Feuilles II Et La Lune Descend Sur Le Temple, Qui Fut III Poissons D'Or Préludes, Livre I I Danseuses Des Delphs: Lent Et Grave II Voiles: Modéré III Le Vent Dans La Peine: Animé IV Les Sons Et Les Parfums Tournent Dans L'Air Du Soir: Modéré V Les Collines D'Anacapri: Très Modéré VI Des Pas Sur La Neige: Triste Et Lent VII Ce Qu'A Vu Lent De L'Ouest: Animé Tumultueux VIII La Fille Aux Cheveuz De Lin: Très Calme Et Doucement Expressif IX La Sérénade Interrompou: Modérément Animé X La Cathédrale Engloutie: Profondémente Calme XI La Danse De Puck: Capricieux Et Léger XII Minstrels: Modéré Four Ballades, Op 10 I Andante. Allegro. Andante II Andante. Allegro No Troppo. Molto Staccato E Leggiero. Andante III Intermezzo: Allegro IV Andante Con Moto Piano Sonata No 2 In B Flat Minor, Op 35 I Grave. Doppio Movimento II Scherzo III Marche Funèbre: Lento IV Finale: Presto Préludes, Livre II I Brouillards: Modéré Éxtrêmement Égal Et Léger II Feuilles Mortes: Lent Et Mélancolique III La Puerta Del Vino: Mouvement De Habanera Avec De Brusques Oppositions D'ExtrIeme Violence Et De Passionée Douceur IV Les Fées Sont D'Exquises Danseuses: Rapide Et Léger V Bruyères: Calme, Doucement Expressif VI General Lavine - Eccentric: Dans Le Style Et Le Mouvement D'Un Cake-Walk VII La Terrasse Des Audiences Du Clair De Lune: Lent VIII Ondine: Scherzando IX Homage À Pickwick Esq. P.P.M.P.C.: Grave X Canope: Très Calme Et Doucement Triste Les Tierces Alternées: Modérément Animé XII Fuex D'Artifice: Modérément Animé Années De Pèlerinage I (Suisse) Eglogue Partita No 2 In D Minor Chaconne Variations On A Theme By Paganini, Op 35 Waltz No 3 In A Minor, Op 34 No 2 Scherzo No 1 In B  Minor, Op 20 Piano Sonata IN A Minor, D 537 I Allegro, Ma Non Troppo II Allegretto, Quasi Andantino III Allegro Vivace Gaspard De La Nuit I Ondine II Le Gibet III Scarbo PIano Sonata No 32 In C Minor, Op 111 I Maestoso. Allegro Con Brio Ed Appassionato II Arietta: Adagio Molto Semplice E Cantabile - Mazurka No 49 In F Minor, Op 68 No 4 Mazurka No 29 In A Flat Major, Op 41 No 4 Mazurka No 22 In G Sharp Minor, Op 33 No 1 Mazurka No 20 In D Flat Major, Op 30 No 3 Mazurka No 38 In F Sharp Minor, Op 59 No 3 Mazurka No 25 In B Minor, Op 33 No 4 Ballade No 1 In G Minor, Op 23 Piano Concerto No 1 In E Flat Major I Allegro Maestoso II Quasi Adagio III Allegretto Vivace",
   "back": false,
   "cover": true,
   "ocr": "Michelangeli Edition (10 CD-set), Beethoven, Chopin, Grieg, Galuppi, Mozart, Schumann, Respighi, Scarlatti, Schumann, Debussy, Brahms, Bach, Brahms, Ravel, Liszt, Michelangeli, aura music 223500, ADD, 1940s - 1970s {R}",
@@ -423178,13 +435035,13 @@ window.ALBUMS = [
    2209
   ],
   "discogs": [
-   "https://www.discogs.com/release/6428266"
+   "https://www.discogs.com/release/1361960"
   ],
   "country": "",
-  "desc": "Beethoven / Chopin / Grieg: Michelangeli Edition (10 CD-set), Beethoven, Chopin, Grieg, Galuppi, Mozart, Schumann, Respighi, Scarlatti, Schumann, Debussy, Brahms, Bach, Brahms, Ravel, Liszt, Michelangeli, aura music 223500.",
+  "desc": "Beethoven / Chopin / Grieg: Michelangeli Edition (10 CD-set), Beethoven, Chopin, Grieg, Galuppi, Mozart, Schumann, Respighi, Scarlatti, Schumann, Debussy, Brahms, Bach, Brahms, Ravel, Liszt, Michelangeli, aura music 223500, Arturo Benedetti Michelangeli, Orchestra Sinfonica Di Roma Della RAI, Yomiuri Nippon Symphony Orchestra.",
   "rip": "none",
-  "match": "text",
-  "barcode": "028946982020"
+  "match": "manual",
+  "barcode": "4011222235008"
  },
  {
   "id": "MISC-126",
@@ -423205,17 +435062,14 @@ window.ALBUMS = [
    "César Franck"
   ],
   "performers": [
-   "Wolfgang Amadeus Mozart",
-   "Ludwig van Beethoven",
-   "Franz Schubert",
-   "Frédéric Chopin",
-   "Robert Schumann",
-   "Johannes Brahms"
+   "Arturo Benedetti Michelangeli"
   ],
   "instruments": [],
   "genre": "Anthology",
-  "label": "",
-  "catalog": [],
+  "label": "Aura Music",
+  "catalog": [
+   "223042"
+  ],
   "discs": 10,
   "sound": "ADD",
   "priceCode": "",
@@ -423231,139 +435085,37 @@ window.ALBUMS = [
     "disc": 1,
     "items": [
      {
-      "title": "Applause",
-      "tracks": [],
-      "range": ""
-     },
-     {
-      "title": "Piano Concerto No. 13 In C Major, K. 415 (K. 387b)",
-      "tracks": [
-       [
-        2,
-        "Allegro"
-       ],
-       [
-        3,
-        "Andante"
-       ],
-       [
-        4,
-        "Rondeau.  Allegro"
-       ]
-      ],
-      "range": "2–4"
-     },
-     {
-      "title": "Piano Concerto No. 15 In B Flat Major, K. 450",
-      "tracks": [
-       [
-        5,
-        "Allegro"
-       ],
-       [
-        6,
-        "Andante"
-       ],
-       [
-        7,
-        "Allegro"
-       ]
-      ],
-      "range": "5–7"
-     }
-    ]
-   },
-   {
-    "disc": 2,
-    "items": [
-     {
-      "title": "Applause",
-      "tracks": [],
-      "range": ""
-     },
-     {
-      "title": "Piano Concerto No. 20 In D Minor, K. 466",
-      "tracks": [
-       [
-        2,
-        "Allegro"
-       ],
-       [
-        3,
-        "Romance"
-       ],
-       [
-        4,
-        "Allegro Assai"
-       ]
-      ],
-      "range": "2–4"
-     },
-     {
-      "title": "Applause",
-      "tracks": [],
-      "range": ""
-     },
-     {
-      "title": "Piano Concerto No. 25 In C Major, K. 503",
-      "tracks": [
-       [
-        6,
-        "Allegro Maestoso"
-       ],
-       [
-        7,
-        "Andante"
-       ],
-       [
-        8,
-        "Allegretto"
-       ]
-      ],
-      "range": "6–8"
-     },
-     {
-      "title": "Applause",
-      "tracks": [],
-      "range": ""
-     }
-    ]
-   },
-   {
-    "disc": 3,
-    "items": [
-     {
-      "title": "Piano Concerto No. 1 In C Major, Op. 15",
+      "title": "Concerto For Piano And Orchestra No 15 In B Flat Major KV 450",
       "tracks": [
        [
         1,
-        "Allegro Con Brio"
+        "I Allegro"
        ],
        [
         2,
-        "Largo"
+        "II Andante"
        ],
        [
         3,
-        "Rondo. Allegro"
+        "III Allegro"
        ]
       ],
       "range": "1–3"
      },
      {
-      "title": "Piano Concerto No. 3 In C Minor, Op. 37",
+      "title": "Piano Quartet In E Flat Major KV 493",
       "tracks": [
        [
         4,
-        "Allegro Con Brio"
+        "I Allegro"
        ],
        [
         5,
-        "Largo"
+        "II Larghetto"
        ],
        [
         6,
-        "Rondo. Allegro"
+        "III Allegretto"
        ]
       ],
       "range": "4–6"
@@ -423371,47 +435123,249 @@ window.ALBUMS = [
     ]
    },
    {
-    "disc": 4,
+    "disc": 2,
     "items": [
      {
-      "title": "Piano Concerto No. 5 In E Flat Major (\"Emperor\"), Op. 73",
+      "title": "-",
       "tracks": [
        [
         1,
-        "Allegro"
+        "Scherzo No 2 In B Flat Major Op 31"
        ],
        [
         2,
-        "Adagio Un Poco Mosso - Attaca"
+        "Ballade No 1 In G Minor Op 23"
        ],
        [
         3,
-        "Rondo. Allegro"
-       ]
-      ],
-      "range": "1–3"
-     },
-     {
-      "title": "Piano Sonata No. 4 In E Flat Major (\"Grand Sonata\"), Op. 7",
-      "tracks": [
-       [
-        4,
-        "Allegro Molto E Con Brio"
+        "Andante Spinato Et Grande Polonaise Brillante In E Flat Major Op 22"
        ],
        [
+        4,
+        "Berceuse In D Flat Major Op 57"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Piano Sonata No 2 In B Flat Minor Op 35 \"Marche Funèbre\"",
+      "tracks": [
+       [
         5,
-        "Largo, Con Gran Espressione"
+        "I Grave, Doppio Movimento"
        ],
        [
         6,
-        "Allegro - Minore - Allegro"
+        "II Scherzo"
        ],
        [
         7,
-        "Rondo. Pocco Allegretto E Grazioso"
+        "III Marche Funèbre. Lento"
+       ],
+       [
+        8,
+        "IV Finale. Presto"
        ]
       ],
-      "range": "4–7"
+      "range": "5–8"
+     },
+     {
+      "title": "-",
+      "tracks": [
+       [
+        9,
+        "Mazurka In F Sharp Minor Op 59 No 3"
+       ],
+       [
+        10,
+        "Valse In E Flat Major Op Posth"
+       ]
+      ],
+      "range": "9–10"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Carnaval Op 9 - Scènes Mignonnes Sur Quatre Notes",
+      "tracks": [
+       [
+        1,
+        "I Préambule"
+       ],
+       [
+        2,
+        "II Pierrot"
+       ],
+       [
+        3,
+        "III Arlequin"
+       ],
+       [
+        4,
+        "IV Valse Noble"
+       ],
+       [
+        5,
+        "V Eusebius"
+       ],
+       [
+        6,
+        "VI Florestan"
+       ],
+       [
+        7,
+        "VII Coquette"
+       ],
+       [
+        8,
+        "VIII Réplique"
+       ],
+       [
+        9,
+        "IX Papillons"
+       ],
+       [
+        10,
+        "X A.S.C.H. - S.C.H. (Lettres Dansantes)"
+       ],
+       [
+        11,
+        "XI Chiarina"
+       ],
+       [
+        12,
+        "XII Chopin"
+       ],
+       [
+        13,
+        "XIII Estrella"
+       ],
+       [
+        14,
+        "XIV Reconnaissance"
+       ],
+       [
+        15,
+        "XV Pantalon Et Colombine"
+       ],
+       [
+        16,
+        "XVI Valse Allemande"
+       ],
+       [
+        17,
+        "XVII Paganini"
+       ],
+       [
+        18,
+        "XVIII Aveu"
+       ],
+       [
+        19,
+        "XIX Promenade"
+       ],
+       [
+        20,
+        "XX Pause"
+       ],
+       [
+        21,
+        "XXI Marche Des \"Davidsbündler\" Contre Le Philistins"
+       ]
+      ],
+      "range": "1–21"
+     },
+     {
+      "title": "Faschingsschwank Aus Wien",
+      "tracks": [
+       [
+        22,
+        "I Allegro Sehr Lebhaft"
+       ],
+       [
+        23,
+        "II Romanze Ziemlich Langsam"
+       ],
+       [
+        24,
+        "III Scherzino"
+       ],
+       [
+        25,
+        "IV Intermezzo Mit Größter Energie"
+       ],
+       [
+        26,
+        "V Finale Höchst Lebhaft"
+       ]
+      ],
+      "range": "22–26"
+     }
+    ]
+   },
+   {
+    "disc": 4,
+    "items": [
+     {
+      "title": "Piano Sonata No 11 In B Flat Major Op 22",
+      "tracks": [
+       [
+        1,
+        "I Allegro Con Brio"
+       ],
+       [
+        2,
+        "II Adagio Con Molto Espressione"
+       ],
+       [
+        3,
+        "III Minuetto"
+       ],
+       [
+        4,
+        "IV Rondo. Allegretto"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Piano Sonata No 12 In A Flat Major Op 26",
+      "tracks": [
+       [
+        5,
+        "I Andante Con Variazioni"
+       ],
+       [
+        6,
+        "II Scherzo Molto"
+       ],
+       [
+        7,
+        "IIII Marcia Funebre Sulla Morte D'Un Eroe"
+       ],
+       [
+        8,
+        "IV Allegro"
+       ]
+      ],
+      "range": "5–8"
+     },
+     {
+      "title": "Piano Sonata No 32 In C Minor Op 111",
+      "tracks": [
+       [
+        9,
+        "I Maestoso. Allegro Con Brio E Appassionato"
+       ],
+       [
+        10,
+        "II Arietta. Adagio Molto, Semplice E Cantabile"
+       ]
+      ],
+      "range": "9–10"
      }
     ]
    },
@@ -423419,83 +435373,136 @@ window.ALBUMS = [
     "disc": 5,
     "items": [
      {
-      "title": "Piano Sonata No. 4 In A Minor, D. 537 (Op. Posth. 164)",
+      "title": "4 Ballades Op 10",
       "tracks": [
        [
         1,
-        "Allegro, Ma Non Troppo"
+        "I Andante, Allegro, Andante"
        ],
        [
         2,
-        "Allegretto, Quasi Andantino"
+        "II Andante, Allegro Non Troppo, Molto Staccato E Leggiero, Andante"
        ],
        [
         3,
-        "Allegro Vivace"
-       ]
-      ],
-      "range": "1–3"
-     },
-     {
-      "title": "10 Mazurkas",
-      "tracks": [
-       [
-        4,
-        "Mazurka For Piano No. 43 In G Minor, Op. 67/2, Ct. 93"
+        "III Intermezzo Allegro"
        ],
        [
+        4,
+        "IV Andante Con Moto"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Variations On A Theme By Paganini Op 35",
+      "tracks": [
+       [
         5,
-        "Mazurka For Piano No. 34 In C Major, Op. 56/2, Ct. 84"
+        "Theme Non Troppo Presto"
        ],
        [
         6,
-        "Mazurka For Piano No. 45 In A Minor, Op. 67/4. Ct. 95"
+        "Variation 1, Book 1"
        ],
        [
         7,
-        "Mazurka For Piano No. 47 In A Minor, Op. 68/2, Ct. 97"
+        "Variation 2, Book 1"
        ],
        [
         8,
-        "Mazurka For Piano No. 46 In C Major, Op. 68/1, Ct. 96"
+        "Variation 3, Book 1"
        ],
        [
         9,
-        "Mazurka For Piano No. 22 In G Sharp Minor, Op. 33/1, Ct.72"
+        "Variation 4, Book 1"
        ],
        [
         10,
-        "Mazurka For Piano No. 20 In D Flat Major, Op. 30/3, Ct. 70"
+        "Variation 5, Book 1"
        ],
        [
         11,
-        "Mazurka For Piano No. 19 In B Minor, Op. 30/2, Ct. 69"
+        "Variation 6, Book 1"
        ],
        [
         12,
-        "Mazurka For Piano No. 25 In B Minor, Op. 33/4, Ct. 75"
+        "Variation 7, Book 1"
        ],
        [
         13,
-        "Mazurka For Piano No. 49 In F Minor, Op. 68/4, Ct. 99"
+        "Variation 8, Book 1"
+       ],
+       [
+        14,
+        "Variation 9, Book 1"
+       ],
+       [
+        15,
+        "Variation 10, Book 1"
+       ],
+       [
+        16,
+        "Variation 11, Book 1 Andante"
+       ],
+       [
+        17,
+        "Variation 12, Book 1"
+       ],
+       [
+        18,
+        "Variation 1, Book 2"
+       ],
+       [
+        19,
+        "Variation 2, Book 2 Poco Animato"
+       ],
+       [
+        20,
+        "Variation 5, Book 2"
+       ],
+       [
+        21,
+        "Variation 6, Book 2 Poco Più Vivace"
+       ],
+       [
+        22,
+        "Variation 7, Book 2"
+       ],
+       [
+        23,
+        "Variation 8, Book 2 Allegro"
+       ],
+       [
+        24,
+        "Variation 10, Book 2 Feroce, Energico"
+       ],
+       [
+        25,
+        "Variation 12, Book 2 Un Poco Andante"
+       ],
+       [
+        26,
+        "Variation 13, Book 2"
+       ],
+       [
+        27,
+        "Variation 3, Book 2"
+       ],
+       [
+        28,
+        "Variation 4, Book 2 Poco Allegretto"
+       ],
+       [
+        29,
+        "Variation 13, Book 1"
+       ],
+       [
+        30,
+        "Variation 14, Book 1 Presto, Ma Non Troppo"
        ]
       ],
-      "range": "4–13"
-     },
-     {
-      "title": "Prelude For Piano No. 25 In C Sharp Minor, Op. 45, Ct. 190",
-      "tracks": [],
-      "range": ""
-     },
-     {
-      "title": "Ballade For Piano No. 1 In G Minor, Op. 23, Ct. 2",
-      "tracks": [],
-      "range": ""
-     },
-     {
-      "title": "Scherzo For Piano No. 2 In B Flat Minor, Op. 31, Ct. 198",
-      "tracks": [],
-      "range": ""
+      "range": "5–30"
      }
     ]
    },
@@ -423503,142 +435510,112 @@ window.ALBUMS = [
     "disc": 6,
     "items": [
      {
-      "title": "Carnaval For Piano, Op. 9",
+      "title": "Chilrden's Corner",
       "tracks": [
        [
         1,
-        "1. Préambule. Quasi Maestoso - Più Moto - Animato - Vivo - Presto"
+        "I Doctor Gradus Ad Parnassum"
        ],
        [
         2,
-        "2. Pierrot. Moderato"
+        "II Jimbo's Lullaby"
        ],
        [
         3,
-        "3. Arlequin. Vivo"
+        "III Serenade For The Doll"
        ],
        [
         4,
-        "4. Valse Noble. Un Poco Maestoso"
+        "IV The Snow Is Dancing"
        ],
        [
         5,
-        "5. Eusebius. Adagio"
+        "V The Little Shepherd"
        ],
        [
         6,
-        "6. Florestan. Passionato"
-       ],
+        "VI Golliwogg's Cake-Walk"
+       ]
+      ],
+      "range": "1–6"
+     },
+     {
+      "title": "Images I",
+      "tracks": [
        [
         7,
-        "7. Coquette. Vivo"
+        "I Reflets Dans L'Eau"
        ],
        [
         8,
-        "8. Réplique. L'istesso Tempo - (Sphinxes)"
+        "II Hommages À Rameau"
        ],
        [
         9,
-        "9. Papillons. Prestissimo"
-       ],
+        "III Mouvements"
+       ]
+      ],
+      "range": "7–9"
+     },
+     {
+      "title": "Images II",
+      "tracks": [
        [
         10,
-        "10. A.S.C.H. - S.C.H.A. (Lettres Dansantes) - Presto"
+        "I Cloches À Travers Les Feuilles"
        ],
        [
         11,
-        "11. Chiarina. Passionato"
+        "II Et La Lune Descend Sur Le Temple, Qui Fut"
        ],
        [
         12,
-        "12. Chopin. Agitato"
-       ],
+        "III Poissons D'Or"
+       ]
+      ],
+      "range": "10–12"
+     },
+     {
+      "title": "Préludes, Livre I (Excerpts)",
+      "tracks": [
        [
         13,
-        "13. Estrella. Con Affetto"
+        "I Danseuses De Delphes - Lent Et Grave"
        ],
        [
         14,
-        "14. Reconnaissance. Animato"
+        "II Voiles - Moderé"
        ],
        [
         15,
-        "15. Pantalon Et Colombine. Presto"
+        "IV Les Sons Et Les Parfums Tournent Dans L'Air Du Soir - Moderé"
        ],
        [
         16,
-        "16. Valse Allemande. Molto Vivace"
+        "VII Ce Qu'A Vu Le Vent De L'Ouest - Animé Et Tumultueux"
        ],
        [
         17,
-        "17. Paganini. Intermezzo. Presto"
+        "VIII La Fille Aux Cheveux De Lin - Très Calme Et Doucement Expressif"
        ],
        [
         18,
-        "18. Aveu. Passionato"
+        "IX La Sérénade Interrompue - Modérément Animé"
        ],
        [
         19,
-        "19. Promenade. Comodo"
+        "X La Cathédrale Engloutie - Profondément Calme"
        ],
        [
         20,
-        "20. Pause. Vivo"
+        "XI La Dane De Puck - Capricieux Et Léger"
        ],
        [
         21,
-        "21. Marche Des \"Davidsbündler\" Contre Les Philistins"
+        "XII Minstrels - Modéré"
        ]
       ],
-      "range": "1–21"
-     },
-     {
-      "title": "Faschingsschwank Aus Wien (\"Phantasiebilder\"), For Piano, Op. 26",
-      "tracks": [
-       [
-        22,
-        "I. Allegro. Sehr Lebhaft"
-       ],
-       [
-        23,
-        "II. Romanze. Ziemlich Langsam"
-       ],
-       [
-        24,
-        "III. Scherzino"
-       ],
-       [
-        25,
-        "IV. Intermezzo. Mit Größter Energie"
-       ],
-       [
-        26,
-        "V. Finale. Höchst Lebhaft"
-       ]
-      ],
-      "range": "22–26"
-     },
-     {
-      "title": "Ballades (4) For Piano, Op. 10",
-      "tracks": [
-       [
-        27,
-        "1. Andante - Allegro - Andante (after The Scottish Ballad \"Edward\" From Herder's \"Stimmen Der Völker\")"
-       ],
-       [
-        28,
-        "2. Andante - Allegro Non Troppo - Molto Staccato E Leggiero - Andante"
-       ],
-       [
-        29,
-        "3. Intermezzo. Allegro"
-       ],
-       [
-        30,
-        "4. Andante Con Moto"
-       ]
-      ],
-      "range": "27–30"
+      "range": "13–21"
      }
     ]
    },
@@ -423646,88 +435623,94 @@ window.ALBUMS = [
     "disc": 7,
     "items": [
      {
-      "title": "Préludes 1° Livre, L. 117",
+      "title": "-",
       "tracks": [
        [
         1,
-        "I. Danseuses de Delphes. Lent Et Grave"
-       ],
+        "Chaconne From Violin Partita No 2 In D Minor BWV 1004"
+       ]
+      ],
+      "range": "1"
+     },
+     {
+      "title": "Italian Concerto In F Major BWV 971",
+      "tracks": [
        [
         2,
-        "II. Voiles. Modéré"
+        "I Allegro"
        ],
        [
         3,
-        "III. Le Vent Dans La Plaine. Animé"
+        "II Adagio"
        ],
        [
         4,
-        "IV. Les Sons Et Les Parfums Tournent Dans L'air Du Soir. Modéré"
-       ],
+        "III Presto"
+       ]
+      ],
+      "range": "2–4"
+     },
+     {
+      "title": "Seven Sonatas",
+      "tracks": [
        [
         5,
-        "V. Les Collines D'Anacapri. Très Modéré"
+        "D Major K 96 (L 465)"
        ],
        [
         6,
-        "VI. Des Pas Sur la Neige. Triste Et Lent"
+        "D Major K 29 (L 461)"
        ],
        [
         7,
-        "VII. Ce Qu'a Vu Le Vent D'Ouest. Animé Et Tumultueux"
+        "C Minor K 11 (L 352)"
        ],
        [
         8,
-        "VIII. La Fille Aux Cheveux de Lin. Très Calme Et Doucement Expressif"
+        "C Major K 159 (L 104)"
        ],
        [
         9,
-        "IX. La Sérénade Interrompue. Modérément Animé"
+        "A Major K 322 (L 483)"
        ],
        [
         10,
-        "X. La Cathédrale Engloutie. Profondément Calme"
+        "D Minor K 9 (L 413)"
        ],
        [
         11,
-        "XI. La Danse de Puck. Capricieux Et Léger"
-       ],
-       [
-        12,
-        "XII. Minstrels. Modéré"
+        "B Minor K 27 (L 449)"
        ]
       ],
-      "range": "1–12"
+      "range": "5–11"
      },
      {
-      "title": "Children's Corner,  L. 113",
+      "title": "-",
+      "tracks": [
+       [
+        12,
+        "Presto In B Flat Major"
+       ]
+      ],
+      "range": "12"
+     },
+     {
+      "title": "Sonata V In C Major",
       "tracks": [
        [
         13,
-        "I. Doctor Gradus Ad Parnassum. Modérément Animé"
+        "I Andante"
        ],
        [
         14,
-        "II. Jimbo's Lullaby. Assez Modéré"
+        "II Allegro"
        ],
        [
         15,
-        "III. Serenade For The Doll. Allegretto Ma Non Troppo"
-       ],
-       [
-        16,
-        "IV. The Snow Is Dancing. Modérément Animé"
-       ],
-       [
-        17,
-        "V. The Little Shepherd. Très Modéré"
-       ],
-       [
-        18,
-        "VI. Golliwogg's Cake-walk. Allegro Giusto"
+        "III Allegro Assai"
        ]
       ],
-      "range": "13–18"
+      "range": "13–15"
      }
     ]
    },
@@ -423735,100 +435718,160 @@ window.ALBUMS = [
     "disc": 8,
     "items": [
      {
-      "title": "Préludes 2° Livre, L. 125",
+      "title": "-",
       "tracks": [
        [
         1,
-        "I. Brouillards. Modéré Extrêmement Ègal Et Léger"
+        "Scherzo No 1 In B Minor, Op 20"
        ],
        [
         2,
-        "II. Feuilles Mortes. Lent Et Mélancolique"
+        "Fantaisie In F Minor, Op 49"
        ],
        [
         3,
-        "III. La Puerta Del Vino. Mouvement de Habanera Avec de Brusques Oppositions D'extrême Violence  Et De Passionnee Douceur"
+        "Valse In A Minor, Op 34 No 2"
        ],
        [
         4,
-        "IV. \"Les Fées Sont D'exquises Danseuses\". Rapide Et Léger"
+        "Valse In A Flat Major, Op 34 No 1"
        ],
        [
         5,
-        "V. Bruyères. Calme - Doucement Expressif"
+        "Valse In A Flat Major, Op 69 No 1"
        ],
        [
         6,
-        "VI. \"General Lavine\" - Eccentric. Dans Le Style Et Le Mouvement D'un Cake-Walk"
+        "Mazurka In A Minor, Op 68 No 2"
        ],
        [
         7,
-        "VII. La Terrasse Des Audiences Du Clair de Lune. Lent"
+        "Mazurka In F Minor, Op 69 No 4"
        ],
        [
         8,
-        "VIII. Ondine. Scherzando"
+        "Mazurka In A Flat Major, Op 41 No 4"
        ],
        [
         9,
-        "IX. Hommage à S. Pickwick Esq. P.P.M.P.C. Grave"
+        "Mazurka In G Sharp Minor, Op 33 No 1"
        ],
        [
         10,
-        "X. Canope. Très Calme Et Doucement Triste"
+        "Mazurka In D Flat Major, Op 30 No 2"
        ],
        [
         11,
-        "XI. Les Tierces Alternées. Modérément Animé"
+        "Mazurka In G Minor, Op 67 No 2"
        ],
        [
         12,
-        "XII. Feux D'artifice. Modérément Animé"
+        "Mazurka In B Minor, Op 33 No 4"
        ]
       ],
       "range": "1–12"
-     },
+     }
+    ]
+   },
+   {
+    "disc": 9,
+    "items": [
      {
-      "title": "Images  I, L. 110",
+      "title": "Piano Concerto In A Minor Op 54",
       "tracks": [
        [
-        13,
-        "I. Reflets Dans L'eau. Andantino Molto"
+        1,
+        "I Allegro Affettuoso"
        ],
        [
-        14,
-        "II. Hommage à Rameau. Lent Et Grave"
+        2,
+        "II Intermezzo - Andantio Grazioso"
        ],
        [
-        15,
-        "III. Mouvement. Animé"
+        3,
+        "III Allegro Vivace"
        ]
       ],
-      "range": "13–15"
+      "range": "1–3"
      },
      {
-      "title": "Images II,  L. 111",
+      "title": "-",
       "tracks": [
        [
-        16,
-        "I. Cloches À Travers Les Feuilles. Lent"
-       ],
-       [
-        17,
-        "II. Et la Lune Descend Sur Le Temple Qui Fut. Lent"
-       ],
-       [
-        18,
-        "III. Poissons D'or. Animé"
+        4,
+        "Totentanz (Dans Macabre) For Piano And Orchestra S 126"
        ]
       ],
-      "range": "16–18"
+      "range": "4"
+     },
+     {
+      "title": "Missa Solemnis Op 123",
+      "tracks": [
+       [
+        5,
+        "Gloria"
+       ]
+      ],
+      "range": "5"
+     }
+    ]
+   },
+   {
+    "disc": 10,
+    "items": [
+     {
+      "title": "Piano Concerto In A Minor, Op 54",
+      "tracks": [
+       [
+        1,
+        "I Allegro Affettuoso"
+       ],
+       [
+        2,
+        "II Intermezzo - Andantino Grazioso"
+       ],
+       [
+        3,
+        "III Allegro Vivace"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "-",
+      "tracks": [
+       [
+        4,
+        "Symphonic Variations For Piano And Orchestra"
+       ]
+      ],
+      "range": "4"
+     },
+     {
+      "title": "Piano Concerto In A Minor, Op 16",
+      "tracks": [
+       [
+        5,
+        "I Allegro Molto Moderato"
+       ],
+       [
+        6,
+        "II Adagio"
+       ],
+       [
+        7,
+        "III Allegro Moderato Molto Marcato"
+       ]
+      ],
+      "range": "5–7"
      }
     ]
    }
   ],
-  "credits": [],
-  "tracktext": "Applause  Piano Concerto No. 13 In C Major, K. 415 (K. 387b) Allegro Andante Rondeau.  Allegro Piano Concerto No. 15 In B Flat Major, K. 450 Allegro Andante Allegro Applause  Piano Concerto No. 20 In D Minor, K. 466 Allegro Romance Allegro Assai Applause  Piano Concerto No. 25 In C Major, K. 503 Allegro Maestoso Andante Allegretto Applause  Piano Concerto No. 1 In C Major, Op. 15 Allegro Con Brio Largo Rondo. Allegro Piano Concerto No. 3 In C Minor, Op. 37 Allegro Con Brio Largo Rondo. Allegro Piano Concerto No. 5 In E Flat Major (\"Emperor\"), Op. 73 Allegro Adagio Un Poco Mosso - Attaca Rondo. Allegro Piano Sonata No. 4 In E Flat Major (\"Grand Sonata\"), Op. 7 Allegro Molto E Con Brio Largo, Con Gran Espressione Allegro - Minore - Allegro Rondo. Pocco Allegretto E Grazioso Piano Sonata No. 4 In A Minor, D. 537 (Op. Posth. 164) Allegro, Ma Non Troppo Allegretto, Quasi Andantino Allegro Vivace 10 Mazurkas Mazurka For Piano No. 43 In G Minor, Op. 67/2, Ct. 93 Mazurka For Piano No. 34 In C Major, Op. 56/2, Ct. 84 Mazurka For Piano No. 45 In A Minor, Op. 67/4. Ct. 95 Mazurka For Piano No. 47 In A Minor, Op. 68/2, Ct. 97 Mazurka For Piano No. 46 In C Major, Op. 68/1, Ct. 96 Mazurka For Piano No. 22 In G Sharp Minor, Op. 33/1, Ct.72 Mazurka For Piano No. 20 In D Flat Major, Op. 30/3, Ct. 70 Mazurka For Piano No. 19 In B Minor, Op. 30/2, Ct. 69 Mazurka For Piano No. 25 In B Minor, Op. 33/4, Ct. 75 Mazurka For Piano No. 49 In F Minor, Op. 68/4, Ct. 99 Prelude For Piano No. 25 In C Sharp Minor, Op. 45, Ct. 190  Ballade For Piano No. 1 In G Minor, Op. 23, Ct. 2  Scherzo For Piano No. 2 In B Flat Minor, Op. 31, Ct. 198  Carnaval For Piano, Op. 9 1. Préambule. Quasi Maestoso - Più Moto - Animato - Vivo - Presto 2. Pierrot. Moderato 3. Arlequin. Vivo 4. Valse Noble. Un Poco Maestoso 5. Eusebius. Adagio 6. Florestan. Passionato 7. Coquette. Vivo 8. Réplique. L'istesso Tempo - (Sphinxes) 9. Papillons. Prestissimo 10. A.S.C.H. - S.C.H.A. (Lettres Dansantes) - Presto 11. Chiarina. Passionato 12. Chopin. Agitato 13. Estrella. Con Affetto 14. Reconnaissance. Animato 15. Pantalon Et Colombine. Presto 16. Valse Allemande. Molto Vivace 17. Paganini. Intermezzo. Presto 18. Aveu. Passionato 19. Promenade. Comodo 20. Pause. Vivo 21. Marche Des \"Davidsbündler\" Contre Les Philistins Faschingsschwank Aus Wien (\"Phantasiebilder\"), For Piano, Op. 26 I. Allegro. Sehr Lebhaft II. Romanze. Ziemlich Langsam III. Scherzino IV. Intermezzo. Mit Größter Energie V. Finale. Höchst Lebhaft Ballades (4) For Piano, Op. 10 1. Andante - Allegro - Andante (after The Scottish Ballad \"Edward\" From Herder's \"Stimmen Der Völker\") 2. Andante - Allegro Non Troppo - Molto Staccato E Leggiero - Andante 3. Intermezzo. Allegro 4. Andante Con Moto Préludes 1° Livre, L. 117 I. Danseuses de Delphes. Lent Et Grave II. Voiles. Modéré III. Le Vent Dans La Plaine. Animé IV. Les Sons Et Les Parfums Tournent Dans L'air Du Soir. Modéré V. Les Collines D'Anacapri. Très Modéré VI. Des Pas Sur la Neige. Triste Et Lent VII. Ce Qu'a Vu Le Vent D'Ouest. Animé Et Tumultueux VIII. La Fille Aux Cheveux de Lin. Très Calme Et Doucement Expressif IX. La Sérénade Interrompue. Modérément Animé X. La Cathédrale Engloutie. Profondément Calme XI. La Danse de Puck. Capricieux Et Léger XII. Minstrels. Modéré Children's Corner,  L. 113 I. Doctor Gradus Ad Parnassum. Modérément Animé II. Jimbo's Lullaby. Assez Modéré III. Serenade For The Doll. Allegretto Ma Non Troppo IV. The Snow Is Dancing. Modérément Animé V. The Little Shepherd. Très Modéré VI. Golliwogg's Cake-walk. Allegro Giusto Préludes 2° Livre, L. 125 I. Brouillards. Modéré Extrêmement Ègal Et Léger II. Feuilles Mortes. Lent Et Mélancolique III. La Puerta Del Vino. Mouvement de Habanera Avec de Brusques Oppositions D'extrême Violence  Et De Passionnee Douceur IV. \"Les Fées Sont D'exquises Danseuses\". Rapide Et Léger V. Bruyères. Calme - Doucement Expressif VI. \"General Lavine\" - Eccentric. Dans Le Style Et Le Mouvement D'un Cake-Walk VII. La Terrasse Des Audiences Du Clair de Lune. Lent VIII. Ondine. Scherzando IX. Hommage à S. Pickwick Esq. P.P.M.P.C. Grave X. Canope. Très Calme Et Doucement Triste XI. Les Tierces Alternées. Modérément Animé XII. Feux D'artifice. Modérément Animé Images  I, L. 110 I. Reflets Dans L'eau. Andantino Molto II. Hommage à Rameau. Lent Et Grave III. Mouvement. Animé Images II,  L. 111 I. Cloches À Travers Les Feuilles. Lent II. Et la Lune Descend Sur Le Temple Qui Fut. Lent III. Poissons D'or. Animé",
+  "credits": [
+   "Arturo Benedetti Michelangeli"
+  ],
+  "tracktext": "Concerto For Piano And Orchestra No 15 In B Flat Major KV 450 I Allegro II Andante III Allegro Piano Quartet In E Flat Major KV 493 I Allegro II Larghetto III Allegretto - Scherzo No 2 In B Flat Major Op 31 Ballade No 1 In G Minor Op 23 Andante Spinato Et Grande Polonaise Brillante In E Flat Major Op 22 Berceuse In D Flat Major Op 57 Piano Sonata No 2 In B Flat Minor Op 35 \"Marche Funèbre\" I Grave, Doppio Movimento II Scherzo III Marche Funèbre. Lento IV Finale. Presto - Mazurka In F Sharp Minor Op 59 No 3 Valse In E Flat Major Op Posth Carnaval Op 9 - Scènes Mignonnes Sur Quatre Notes I Préambule II Pierrot III Arlequin IV Valse Noble V Eusebius VI Florestan VII Coquette VIII Réplique IX Papillons X A.S.C.H. - S.C.H. (Lettres Dansantes) XI Chiarina XII Chopin XIII Estrella XIV Reconnaissance XV Pantalon Et Colombine XVI Valse Allemande XVII Paganini XVIII Aveu XIX Promenade XX Pause XXI Marche Des \"Davidsbündler\" Contre Le Philistins Faschingsschwank Aus Wien I Allegro Sehr Lebhaft II Romanze Ziemlich Langsam III Scherzino IV Intermezzo Mit Größter Energie V Finale Höchst Lebhaft Piano Sonata No 11 In B Flat Major Op 22 I Allegro Con Brio II Adagio Con Molto Espressione III Minuetto IV Rondo. Allegretto Piano Sonata No 12 In A Flat Major Op 26 I Andante Con Variazioni II Scherzo Molto IIII Marcia Funebre Sulla Morte D'Un Eroe IV Allegro Piano Sonata No 32 In C Minor Op 111 I Maestoso. Allegro Con Brio E Appassionato II Arietta. Adagio Molto, Semplice E Cantabile 4 Ballades Op 10 I Andante, Allegro, Andante II Andante, Allegro Non Troppo, Molto Staccato E Leggiero, Andante III Intermezzo Allegro IV Andante Con Moto Variations On A Theme By Paganini Op 35 Theme Non Troppo Presto Variation 1, Book 1 Variation 2, Book 1 Variation 3, Book 1 Variation 4, Book 1 Variation 5, Book 1 Variation 6, Book 1 Variation 7, Book 1 Variation 8, Book 1 Variation 9, Book 1 Variation 10, Book 1 Variation 11, Book 1 Andante Variation 12, Book 1 Variation 1, Book 2 Variation 2, Book 2 Poco Animato Variation 5, Book 2 Variation 6, Book 2 Poco Più Vivace Variation 7, Book 2 Variation 8, Book 2 Allegro Variation 10, Book 2 Feroce, Energico Variation 12, Book 2 Un Poco Andante Variation 13, Book 2 Variation 3, Book 2 Variation 4, Book 2 Poco Allegretto Variation 13, Book 1 Variation 14, Book 1 Presto, Ma Non Troppo Chilrden's Corner I Doctor Gradus Ad Parnassum II Jimbo's Lullaby III Serenade For The Doll IV The Snow Is Dancing V The Little Shepherd VI Golliwogg's Cake-Walk Images I I Reflets Dans L'Eau II Hommages À Rameau III Mouvements Images II I Cloches À Travers Les Feuilles II Et La Lune Descend Sur Le Temple, Qui Fut III Poissons D'Or Préludes, Livre I (Excerpts) I Danseuses De Delphes - Lent Et Grave II Voiles - Moderé IV Les Sons Et Les Parfums Tournent Dans L'Air Du Soir - Moderé VII Ce Qu'A Vu Le Vent De L'Ouest - Animé Et Tumultueux VIII La Fille Aux Cheveux De Lin - Très Calme Et Doucement Expressif IX La Sérénade Interrompue - Modérément Animé X La Cathédrale Engloutie - Profondément Calme XI La Dane De Puck - Capricieux Et Léger XII Minstrels - Modéré - Chaconne From Violin Partita No 2 In D Minor BWV 1004 Italian Concerto In F Major BWV 971 I Allegro II Adagio III Presto Seven Sonatas D Major K 96 (L 465) D Major K 29 (L 461) C Minor K 11 (L 352) C Major K 159 (L 104) A Major K 322 (L 483) D Minor K 9 (L 413) B Minor K 27 (L 449) - Presto In B Flat Major Sonata V In C Major I Andante II Allegro III Allegro Assai - Scherzo No 1 In B Minor, Op 20 Fantaisie In F Minor, Op 49 Valse In A Minor, Op 34 No 2 Valse In A Flat Major, Op 34 No 1 Valse In A Flat Major, Op 69 No 1 Mazurka In A Minor, Op 68 No 2 Mazurka In F Minor, Op 69 No 4 Mazurka In A Flat Major, Op 41 No 4 Mazurka In G Sharp Minor, Op 33 No 1 Mazurka In D Flat Major, Op 30 No 2 Mazurka In G Minor, Op 67 No 2 Mazurka In B Minor, Op 33 No 4 Piano Concerto In A Minor Op 54 I Allegro Affettuoso II Intermezzo - Andantio Grazioso III Allegro Vivace - Totentanz (Dans Macabre) For Piano And Orchestra S 126 Missa Solemnis Op 123 Gloria Piano Concerto In A Minor, Op 54 I Allegro Affettuoso II Intermezzo - Andantino Grazioso III Allegro Vivace - Symphonic Variations For Piano And Orchestra Piano Concerto In A Minor, Op 16 I Allegro Molto Moderato II Adagio III Allegro Moderato Molto Marcato",
   "back": false,
   "cover": true,
   "ocr": "Michelangeli Edition (10 CD-set), Mozart, Chopin, Schumann, Beethoven, Brahms, Debussy, Bach, Scarlatti, Galuppi, Schumann, Liszt, Franck, Michelangeli, aura music 223042, ADD, 1940s - 1970s {R}",
@@ -423837,13 +435880,13 @@ window.ALBUMS = [
    2210
   ],
   "discogs": [
-   "https://www.discogs.com/release/6428266"
+   "https://www.discogs.com/release/1361963"
   ],
   "country": "",
-  "desc": "Mozart / Chopin / Schumann: Michelangeli Edition (10 CD-set), Mozart, Chopin, Schumann, Beethoven, Brahms, Debussy, Bach, Scarlatti, Galuppi, Schumann, Liszt, Franck, Michelangeli, aura music 223042.",
+  "desc": "Mozart / Chopin / Schumann: Michelangeli Edition (10 CD-set), Mozart, Chopin, Schumann, Beethoven, Brahms, Debussy, Bach, Scarlatti, Galuppi, Schumann, Liszt, Franck, Michelangeli, aura music 223042, Arturo Benedetti Michelangeli.",
   "rip": "none",
-  "match": "text",
-  "barcode": "028946982020"
+  "match": "manual",
+  "barcode": "4011222230423"
  },
  {
   "id": "MISC-127",
@@ -425377,23 +437420,163 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Gaîté Parisienne",
+      "tracks": [
+       [
+        1,
+        "Ouverture"
+       ],
+       [
+        2,
+        "1. Allegro Brillante"
+       ],
+       [
+        3,
+        "2. Polka"
+       ],
+       [
+        4,
+        "6. Allegro"
+       ],
+       [
+        5,
+        "8. Valse: Lento"
+       ],
+       [
+        6,
+        "9. (Ohne Bezeichnung - Marsch)"
+       ],
+       [
+        7,
+        "10. Valse. Moderato"
+       ],
+       [
+        8,
+        "11. Allegro Vivo"
+       ],
+       [
+        9,
+        "12. Valse"
+       ],
+       [
+        10,
+        "13. Allegro Vivace - Misterioso - Lento"
+       ],
+       [
+        11,
+        "14. Valse. Moderato"
+       ],
+       [
+        12,
+        "15. Allegro Vivo"
+       ],
+       [
+        13,
+        "16. Cancan. Allegro"
+       ],
+       [
+        14,
+        "17. Polka"
+       ],
+       [
+        15,
+        "18. (Ohne Bezeichnung)"
+       ],
+       [
+        16,
+        "22. Vivo"
+       ],
+       [
+        17,
+        "23. Barcarolle. Allegro Moderato"
+       ]
+      ],
+      "range": "1–17"
+     },
+     {
+      "title": "Les Sylphides",
+      "tracks": [
+       [
+        18,
+        "1. Prélude"
+       ],
+       [
+        19,
+        "2. Nocturne"
+       ],
+       [
+        20,
+        "3. Valse"
+       ],
+       [
+        21,
+        "4. Mazurka"
+       ],
+       [
+        22,
+        "5. Mazurka"
+       ],
+       [
+        23,
+        "6. Prélude"
+       ],
+       [
+        24,
+        "7. Valse"
+       ],
+       [
+        25,
+        "8. Valse"
+       ]
+      ],
+      "range": "18–25"
+     },
+     {
+      "title": "Coppélia - Suite",
+      "tracks": [
+       [
+        26,
+        "1. Prélude Et Mazurka"
+       ],
+       [
+        27,
+        "2. Scène Et Valse De Swanilda"
+       ],
+       [
+        28,
+        "3. Csárdás"
+       ]
+      ],
+      "range": "26–28"
+     }
+    ]
+   }
+  ],
   "credits": [
    "Berliner Philharmoniker",
    "Karajan"
   ],
-  "tracktext": "",
-  "back": false,
-  "cover": false,
+  "tracktext": "Gaîté Parisienne Ouverture 1. Allegro Brillante 2. Polka 6. Allegro 8. Valse: Lento 9. (Ohne Bezeichnung - Marsch) 10. Valse. Moderato 11. Allegro Vivo 12. Valse 13. Allegro Vivace - Misterioso - Lento 14. Valse. Moderato 15. Allegro Vivo 16. Cancan. Allegro 17. Polka 18. (Ohne Bezeichnung) 22. Vivo 23. Barcarolle. Allegro Moderato Les Sylphides 1. Prélude 2. Nocturne 3. Valse 4. Mazurka 5. Mazurka 6. Prélude 7. Valse 8. Valse Coppélia - Suite 1. Prélude Et Mazurka 2. Scène Et Valse De Swanilda 3. Csárdás",
+  "back": true,
+  "cover": true,
   "ocr": "Offenbach/Rosenthal: PGaite Parisienne, Chopin/Douglas: Les Sylphides, Delibes: Coppelia - Suite, Berliner Philharmoniker, Karajan, Deutsche Grammophon 423 215-2 [10][G|MW], ADD, 1961/1972 {R} 1988 {M, P}",
   "raw": "Offenbach/Rosenthal: PGaite Parisienne, Chopin/Douglas: Les Sylphides, Delibes: Coppelia - Suite, Berliner Philharmoniker, Karajan, Deutsche Grammophon 423 215-2 [10][G|MW], ADD, 1961/1972 {R} 1988 {M, P}",
   "lines": [
    2221
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/5000185"
+  ],
   "country": "",
   "desc": "Delibes: Offenbach/Rosenthal: PGaite Parisienne, Chopin/Douglas: Les Sylphides, Delibes: Coppelia - Suite, Berliner Philharmoniker, Karajan.",
-  "rip": "none"
+  "rip": "none",
+  "match": "manual",
+  "barcode": "028942321526"
  },
  {
   "id": "MISC-138",
@@ -425800,9 +437983,11 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
-  "discs": null,
+  "label": "Brilliant Classics",
+  "catalog": [
+   "9243"
+  ],
+  "discs": 3,
   "sound": "",
   "priceCode": "",
   "recorded": "1985-89",
@@ -425812,7 +437997,93 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Tchaikovsky: Piano concerto N.1",
+      "tracks": [],
+      "range": "1–3"
+     },
+     {
+      "title": "Shostakovich: Concerto for piano, trumpet and orchestra",
+      "tracks": [],
+      "range": "4–7"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Prokofiev: Piano concerto n.3",
+      "tracks": [],
+      "range": "1–3"
+     },
+     {
+      "title": "Prokofiev: Piano sonata N.8",
+      "tracks": [],
+      "range": "4–7"
+     },
+     {
+      "title": "Prokofiev: Danse Op.32. n2",
+      "tracks": [],
+      "range": "8"
+     },
+     {
+      "title": "Prokofiev: 2 Visions fugitives",
+      "tracks": [],
+      "range": "9–10"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Rachmaninov: Lilacs",
+      "tracks": [],
+      "range": "1"
+     },
+     {
+      "title": "Rachmaninov: Preludes",
+      "tracks": [],
+      "range": "2–4"
+     },
+     {
+      "title": "Rachmaninov: Études-tableaux. Op.39",
+      "tracks": [],
+      "range": "5–9"
+     },
+     {
+      "title": "Scriabin: 2 Preludes Op.27",
+      "tracks": [],
+      "range": "10–11"
+     },
+     {
+      "title": "Scriabin: 4 Preludes Op.37",
+      "tracks": [],
+      "range": "12–15"
+     },
+     {
+      "title": "Scriabin: 4 Pieces Op.51",
+      "tracks": [],
+      "range": "16–19"
+     },
+     {
+      "title": "Scriabin: Mazurka, Op.25 n.3",
+      "tracks": [],
+      "range": "20"
+     },
+     {
+      "title": "Scriabin: Étude, Op.42 n5",
+      "tracks": [],
+      "range": "21"
+     }
+    ]
+   }
+  ],
   "credits": [
    "Tchaikovsky",
    "Shostakovich",
@@ -425826,18 +438097,22 @@ window.ALBUMS = [
    "Gergiev",
    "Spivakov"
   ],
-  "tracktext": "",
-  "back": false,
-  "cover": false,
-  "ocr": "The Russian Archives: Kissin plays Russian Piano Music, Tchaikovsky, Shostakovich, Prokofiev, Rachmaninoff, Scriabin, Moscow Philharmoic Orchestra, St Petersburg Academic Symphony Orchestra, St Petersburg Chamber Orchestra, Chistiakov, Gergiev, Spivakov, 1985-89 {R} 2011 {M, P}",
-  "raw": "The Russian Archives: Kissin plays Russian Piano Music, Tchaikovsky, Shostakovich, Prokofiev, Rachmaninoff, Scriabin, Moscow Philharmoic Orchestra, St Petersburg Academic Symphony Orchestra, St Petersburg Chamber Orchestra, Chistiakov, Gergiev, Spivakov, 1985-89 {R} 2011 {M, P}",
+  "tracktext": "Tchaikovsky: Piano concerto N.1  Shostakovich: Concerto for piano, trumpet and orchestra  Prokofiev: Piano concerto n.3  Prokofiev: Piano sonata N.8  Prokofiev: Danse Op.32. n2  Prokofiev: 2 Visions fugitives  Rachmaninov: Lilacs  Rachmaninov: Preludes  Rachmaninov: Études-tableaux. Op.39  Scriabin: 2 Preludes Op.27  Scriabin: 4 Preludes Op.37  Scriabin: 4 Pieces Op.51  Scriabin: Mazurka, Op.25 n.3  Scriabin: Étude, Op.42 n5 ",
+  "back": true,
+  "cover": true,
+  "ocr": "The Russian Archives: Kissin plays Russian Piano Music, Tchaikovsky, Shostakovich, Prokofiev, Rachmaninoff, Scriabin, Moscow Philharmoic Orchestra, St Petersburg Academic Symphony Orchestra, St Petersburg Chamber Orchestra, Chistiakov, Gergiev, Spivakov, Brilliant Classics 9243, 1985-89 {R} 2011 {M, P}",
+  "raw": "The Russian Archives: Kissin plays Russian Piano Music, Tchaikovsky, Shostakovich, Prokofiev, Rachmaninoff, Scriabin, Moscow Philharmoic Orchestra, St Petersburg Academic Symphony Orchestra, St Petersburg Chamber Orchestra, Chistiakov, Gergiev, Spivakov, Brilliant Classics 9243, 1985-89 {R} 2011 {M, P}",
   "lines": [
    2224
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/27374787"
+  ],
   "country": "",
   "desc": "Various: The Russian Archives: Kissin plays Russian Piano Music, Tchaikovsky, Shostakovich, Prokofiev.",
-  "rip": "none"
+  "rip": "none",
+  "match": "manual",
+  "barcode": "5028421924320"
  },
  {
   "id": "MISC-141",
@@ -440039,7 +452314,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 2010,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -441114,11 +453389,182 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Puccini: O Mio Babbino Caro",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Canteloube: Bailero",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Canteloube: Malurous Qu'o Uno Fenno",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Mozart: Porgi, Amor",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Mozart: Ch'io Mi Scordi Di Te?",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Mozart: Nehmt Meinen Dank",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Mozart: Rue Sanft, Mein Holdes Leben",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "R. Strauss: Beim Schlafengehen",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Bach/Gounod: Ave Maria",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Faure: Pie Jesu",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Franck: Panis Angelicus",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Korngold: Mariettas Lied",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "J. Strauss: Jr Nuns' Chorus",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Rodgers: Climb Ev'ry Mountain",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Lloyd-Webber: With One Look",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Davis: The Most Wonderful Birthday Of All",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Trad.: Hine E Hine",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Mozart: Schnelle Fusse, Rascher Mut",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Gay: Virgins Are Like The Fair Flow'r",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Gay: Cease Your Funning",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Handel: Rejoice Greatly",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "J.S. Bach: Blute Nur",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "J.S. Bach: Bist Du Bei Mir",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Villa-Lobos: Aria",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Brahms: Ihr Habt Nun Traurigkeit",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Puccini: Vissi D'Arte",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Puccini: Oh, Saro La Piu Bella!",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Bizet: Le Dis Que Rien",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Verdi: Libiamo Ne' Lieti Calici",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Verdi: Follie! ... Sempre Libera",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Loewe: Wouldn't It Be Loverly?",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Kern: The Folks Who Live On The Hill",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Herbert: Art Is Calling For Me",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Kiri Te Kanawa"
   ],
-  "tracktext": "",
+  "tracktext": "Puccini: O Mio Babbino Caro  Canteloube: Bailero  Canteloube: Malurous Qu'o Uno Fenno  Mozart: Porgi, Amor  Mozart: Ch'io Mi Scordi Di Te?  Mozart: Nehmt Meinen Dank  Mozart: Rue Sanft, Mein Holdes Leben  R. Strauss: Beim Schlafengehen  Bach/Gounod: Ave Maria  Faure: Pie Jesu  Franck: Panis Angelicus  Korngold: Mariettas Lied  J. Strauss: Jr Nuns' Chorus  Rodgers: Climb Ev'ry Mountain  Lloyd-Webber: With One Look  Davis: The Most Wonderful Birthday Of All  Trad.: Hine E Hine  Mozart: Schnelle Fusse, Rascher Mut  Gay: Virgins Are Like The Fair Flow'r  Gay: Cease Your Funning  Handel: Rejoice Greatly  J.S. Bach: Blute Nur  J.S. Bach: Bist Du Bei Mir  Villa-Lobos: Aria  Brahms: Ihr Habt Nun Traurigkeit  Puccini: Vissi D'Arte  Puccini: Oh, Saro La Piu Bella!  Bizet: Le Dis Que Rien  Verdi: Libiamo Ne' Lieti Calici  Verdi: Follie! ... Sempre Libera  Loewe: Wouldn't It Be Loverly?  Kern: The Folks Who Live On The Hill  Herbert: Art Is Calling For Me ",
   "back": false,
   "cover": true,
   "ocr": "A Portrait, Kiri Te Kanawa, Decca 475 459-2 (2), 2004 {P}",
@@ -441562,7 +454008,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1983,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -451672,7 +464118,7 @@ window.ALBUMS = [
   "recorded": "",
   "mastered": "",
   "published": "",
-  "year": null,
+  "year": 1994,
   "yearInferred": false,
   "original": "",
   "extra": [],
@@ -456854,7 +469300,7 @@ window.ALBUMS = [
   "file": "KLVR-001",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "a salute to benny carter, the two o’clock jazz band, Carter, Jones, Porter, McNeil, Foster, Allen, Jones, Shelby, Mundy, Goodman, Chirstian, Cohn, Klavier KD-77028",
+  "title": "a salute to benny carter, the two o’clock jazz band, Carter, Jones, Porter, McNeil, Foster, Allen, Jones, Shelby, Mundy, Goodman, Chirstian, Cohn",
   "composers": [],
   "performers": [
    "University Of North Texas Two O'Clock Lab Band"
@@ -456864,8 +469310,10 @@ window.ALBUMS = [
    "Lute"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KD-77028"
+  ],
   "discs": null,
   "sound": "DDD 24/24",
   "priceCode": "",
@@ -456976,7 +469424,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/4694312"
   ],
   "country": "",
-  "desc": "Various: a salute to benny carter, the two o’clock jazz band, Carter, Jones, Porter, McNeil, Foster, Allen, Jones, Shelby, Mundy, Goodman, Chirstian, Cohn, Klavier KD-77028.",
+  "desc": "Various: a salute to benny carter, the two o’clock jazz band, Carter, Jones, Porter, McNeil, Foster, Allen, Jones, Shelby, Mundy, Goodman, Chirstian, Cohn, University Of North Texas Two O'Clock Lab Band.",
   "rip": "none",
   "match": "text",
   "barcode": "019688702823"
@@ -456986,15 +469434,29 @@ window.ALBUMS = [
   "file": "KLVR-002",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Double bass portraits, a musical exhibition, Bradetich, J., Bradetich, J. R., Klavier K 11100",
-  "composers": [],
-  "performers": [],
+  "title": "Double bass portraits, a musical exhibition, Bradetich, J., Bradetich, J. R.",
+  "composers": [
+   "Luigi Boccherini",
+   "Ernest Bloch",
+   "Robert Schumann",
+   "Béla Bartók",
+   "Johannes Brahms",
+   "Joseph Haydn",
+   "Gabriel Fauré",
+   "Vittorio Monti"
+  ],
+  "performers": [
+   "Jeffrey Bradetich",
+   "Judi Rockey Bradetich"
+  ],
   "instruments": [
    "Piano"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "K 11100"
+  ],
   "discs": null,
   "sound": "DDD 24/24",
   "priceCode": "",
@@ -457005,35 +469467,140 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
-  "credits": [],
-  "tracktext": "",
-  "back": false,
-  "cover": false,
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Sonata For Cello & Continuo In A Major, G. 4 (Six Sonatas No. 6)",
+      "tracks": [
+       [
+        1,
+        "Adagio"
+       ],
+       [
+        2,
+        "Allegro"
+       ]
+      ],
+      "range": "1–2"
+     },
+     {
+      "title": "Meditation Hébraïque, For Cello & Piano",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Phantasiestücke (3 Fantasy Pieces) For Clarinet (or Cello Or Violin) & Piano, Op. 73",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Romanian Folk Dances (7) For Violin & Piano, Sz. 56, Bb 68",
+      "tracks": [
+       [
+        5,
+        "Joc Cu Bata"
+       ],
+       [
+        6,
+        "Poarca Romaneasca"
+       ],
+       [
+        7,
+        "Braul"
+       ],
+       [
+        8,
+        "Pe Loc"
+       ],
+       [
+        9,
+        "Buciumeana"
+       ]
+      ],
+      "range": "5–9"
+     },
+     {
+      "title": "Scherzo For Violin & Piano In C Minor (third Movement Of \"F-A-E Sonata\"), Woo Posth. 2",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Divertimento For Cello & Orchestra In D Major (after Haydn's Baryton Trios)",
+      "tracks": [
+       [
+        11,
+        "Adagio"
+       ],
+       [
+        12,
+        "Minuet"
+       ],
+       [
+        13,
+        "Allegro Di Molto"
+       ]
+      ],
+      "range": "11–13"
+     },
+     {
+      "title": "Élégie For Cello & Piano Or Orchestra In C Minor, Op. 24",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Csárdás, For Violin & Orchestra",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Jeffrey Bradetich",
+   "Judi Rockey Bradetich"
+  ],
+  "tracktext": "Sonata For Cello & Continuo In A Major, G. 4 (Six Sonatas No. 6) Adagio Allegro Meditation Hébraïque, For Cello & Piano  Phantasiestücke (3 Fantasy Pieces) For Clarinet (or Cello Or Violin) & Piano, Op. 73  Romanian Folk Dances (7) For Violin & Piano, Sz. 56, Bb 68 Joc Cu Bata Poarca Romaneasca Braul Pe Loc Buciumeana Scherzo For Violin & Piano In C Minor (third Movement Of \"F-A-E Sonata\"), Woo Posth. 2  Divertimento For Cello & Orchestra In D Major (after Haydn's Baryton Trios) Adagio Minuet Allegro Di Molto Élégie For Cello & Piano Or Orchestra In C Minor, Op. 24  Csárdás, For Violin & Orchestra ",
+  "back": true,
+  "cover": true,
   "ocr": "Double bass portraits, a musical exhibition, Bradetich, J., Bradetich, J. R., Klavier K 11100, DDD 24/24, 2000 {R, M, P}",
   "raw": "Double bass portraits, a musical exhibition, Bradetich, J., Bradetich, J. R., Klavier K 11100, DDD 24/24, 2000 {R, M, P}",
   "lines": [
    2235
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/11071008"
+  ],
   "country": "",
-  "desc": "Various: Double bass portraits, a musical exhibition, Bradetich, J., Bradetich, J. R., Klavier K 11100.",
-  "rip": "none"
+  "desc": "Boccherini / Bloch / Schumann: Double bass portraits, a musical exhibition, Bradetich, J., Bradetich, J. R., Jeffrey Bradetich, Judi Rockey Bradetich.",
+  "rip": "none",
+  "match": "manual",
+  "barcode": "0190688110024"
  },
  {
   "id": "KLVR-003",
   "file": "KLVR-003",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Big Band & Jazz Potpourri, Misc. players, Klavier KCD-11087",
+  "title": "Big Band & Jazz Potpourri, Misc. players",
   "composers": [],
-  "performers": [],
+  "performers": [
+   "The River City Six",
+   "The O-Zone Percussion Group",
+   "Si Zentner And His Orchestra",
+   "John Harmon Trio",
+   "Murray McEachern And His Orchestra",
+   "Royal Society Jazz Orchestra"
+  ],
   "instruments": [
    "Piano"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KCD-11087"
+  ],
   "discs": null,
   "sound": "DDD 24/24",
   "priceCode": "",
@@ -457044,27 +469611,144 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
-  "credits": [],
-  "tracktext": "",
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Up A Lazy River",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "I'm Beginning To See The Light",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Mission To Moscow",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Just A Closer Walk",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Let's Dance",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Swingin' On The Reservation",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "La Bamba",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Makin' Whoopee",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Boomerang",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Squeeze Me (Don't Tease Me)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "High Society",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Columbus Stockade Blues",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Is You Is Or Is You Ain't (My Baby)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Star Dust",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Rainbow Ripples",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Chattanooga Choo Choo",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Skylark",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Caprice Rag",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Body And Soul",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Button Up Your Overcoat",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "The River City Six",
+   "The O-Zone Percussion Group",
+   "Si Zentner And His Orchestra",
+   "John Harmon Trio",
+   "Murray McEachern And His Orchestra",
+   "Royal Society Jazz Orchestra"
+  ],
+  "tracktext": "Up A Lazy River  I'm Beginning To See The Light  Mission To Moscow  Just A Closer Walk  Let's Dance  Swingin' On The Reservation  La Bamba  Makin' Whoopee  Boomerang  Squeeze Me (Don't Tease Me)  High Society  Columbus Stockade Blues  Is You Is Or Is You Ain't (My Baby)  Star Dust  Rainbow Ripples  Chattanooga Choo Choo  Skylark  Caprice Rag  Body And Soul  Button Up Your Overcoat ",
   "back": false,
-  "cover": false,
+  "cover": true,
   "ocr": "Big Band & Jazz Potpourri, Misc. players, Klavier KCD-11087, DDD 24/24, 1998 {R, M, P}",
   "raw": "Big Band & Jazz Potpourri, Misc. players, Klavier KCD-11087, DDD 24/24, 1998 {R, M, P}",
   "lines": [
    2236
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/29578945"
+  ],
   "country": "",
-  "desc": "Various: Big Band & Jazz Potpourri, Misc. players, Klavier KCD-11087.",
-  "rip": "none"
+  "desc": "Various: Big Band & Jazz Potpourri, Misc. players, The River City Six, The O-Zone Percussion Group, Si Zentner And His Orchestra.",
+  "rip": "none",
+  "match": "manual",
+  "barcode": "019688108724"
  },
  {
   "id": "KLVR-004",
   "file": "KLVR-004",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "34/37 Ensemble: Jazz Works of Claude Bolling, Klavier KD 77020",
+  "title": "34/37 Ensemble: Jazz Works of Claude Bolling",
   "composers": [],
   "performers": [
    "34/37 Ensemble"
@@ -457073,8 +469757,10 @@ window.ALBUMS = [
    "Piano"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KD-77020"
+  ],
   "discs": null,
   "sound": "DDD 20/20",
   "priceCode": "",
@@ -457140,7 +469826,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/21450982"
   ],
   "country": "",
-  "desc": "Various: 34/37 Ensemble: Jazz Works of Claude Bolling, Klavier KD 77020.",
+  "desc": "Various: 34/37 Ensemble: Jazz Works of Claude Bolling, 34/37 Ensemble.",
   "rip": "none",
   "match": "text",
   "barcode": "019688702021"
@@ -457150,7 +469836,7 @@ window.ALBUMS = [
   "file": "KLVR-005",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Two O’clock Jazz Band, University of North Texas, Byers, Mancini, Jones, Di Capua, Hefti, etc., Klavier KD 77019",
+  "title": "Two O’clock Jazz Band, University of North Texas, Byers, Mancini, Jones, Di Capua, Hefti, etc.",
   "composers": [],
   "performers": [
    "University Of North Texas Two O'Clock Lab Band",
@@ -457160,8 +469846,10 @@ window.ALBUMS = [
    "Piano"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KD-77019"
+  ],
   "discs": null,
   "sound": "DDD 20/20",
   "priceCode": "",
@@ -457262,7 +469950,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/4694275"
   ],
   "country": "",
-  "desc": "Various: Two O’clock Jazz Band, University of North Texas, Byers, Mancini, Jones, Di Capua, Hefti, etc., Klavier KD 77019.",
+  "desc": "Various: Two O’clock Jazz Band, University of North Texas, Byers, Mancini, Jones, Di Capua, Hefti, etc., University Of North Texas Two O'Clock Lab Band, James Riggs.",
   "rip": "none",
   "match": "text",
   "barcode": "019688701925"
@@ -457272,7 +469960,7 @@ window.ALBUMS = [
   "file": "KLVR-006",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Somewhere … In a Dream, The Al Yankee Trio, Klavier KD 77018",
+  "title": "Somewhere … In a Dream, The Al Yankee Trio",
   "composers": [],
   "performers": [
    "Alan Yankee"
@@ -457281,8 +469969,10 @@ window.ALBUMS = [
    "Piano"
   ],
   "genre": "Chamber",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KD-77018"
+  ],
   "discs": null,
   "sound": "DDD 20/20",
   "priceCode": "",
@@ -457388,7 +470078,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/7513755"
   ],
   "country": "",
-  "desc": "Various: Somewhere … In a Dream, The Al Yankee Trio, Klavier KD 77018.",
+  "desc": "Various: Somewhere … In a Dream, The Al Yankee Trio, Alan Yankee.",
   "rip": "none",
   "match": "text",
   "barcode": "019688701826"
@@ -457398,15 +470088,19 @@ window.ALBUMS = [
   "file": "KLVR-007",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "The Dazzler, Turner, Jazz Piano Solos, Hyman, KD Klavier 77016",
+  "title": "The Dazzler, Turner, Jazz Piano Solos, Hyman",
   "composers": [],
-  "performers": [],
+  "performers": [
+   "Jim Turner"
+  ],
   "instruments": [
    "Piano"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KD-77016"
+  ],
   "discs": null,
   "sound": "DDD 20/20",
   "priceCode": "",
@@ -457417,27 +470111,118 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
-  "credits": [],
-  "tracktext": "",
-  "back": false,
-  "cover": false,
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "The Dazzler",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "The Old Pianola Rag",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "The Gospel Truth",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Waltz For Sheila",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Caprice Rag",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Neighbors",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Sea Of Cortez",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Seven Card Stud",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Waltz For Judy",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Gwenders",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Rialto",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Doctor Salkin",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Duisenpoot",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Idyl",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Forty-Seventh Street",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Harlem Strut",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Jim Turner"
+  ],
+  "tracktext": "The Dazzler  The Old Pianola Rag  The Gospel Truth  Waltz For Sheila  Caprice Rag  Neighbors  Sea Of Cortez  Seven Card Stud  Waltz For Judy  Gwenders  Rialto  Doctor Salkin  Duisenpoot  Idyl  Forty-Seventh Street  Harlem Strut ",
+  "back": true,
+  "cover": true,
   "ocr": "The Dazzler, Turner, Jazz Piano Solos, Hyman, KD Klavier 77016, DDD 20/20, 1995 {R, M, P}",
   "raw": "The Dazzler, Turner, Jazz Piano Solos, Hyman, KD Klavier 77016, DDD 20/20, 1995 {R, M, P}",
   "lines": [
    2240
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/13760777"
+  ],
   "country": "",
-  "desc": "Various: The Dazzler, Turner, Jazz Piano Solos, Hyman, KD Klavier 77016.",
-  "rip": "none"
+  "desc": "Various: The Dazzler, Turner, Jazz Piano Solos, Hyman, Jim Turner.",
+  "rip": "none",
+  "match": "manual"
  },
  {
   "id": "KLVR-008",
   "file": "KLVR-008",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Squids inc. Live at the Hamlet, Klavier KD 77015",
+  "title": "Squids inc. Live at the Hamlet",
   "composers": [],
   "performers": [
    "Squids Inc."
@@ -457446,8 +470231,10 @@ window.ALBUMS = [
    "Piano"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KD-77015"
+  ],
   "discs": null,
   "sound": "DDD 20/20",
   "priceCode": "",
@@ -457513,7 +470300,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/13774700"
   ],
   "country": "",
-  "desc": "Various: Squids inc. Live at the Hamlet, Klavier KD 77015.",
+  "desc": "Various: Squids inc. Live at the Hamlet, Squids Inc..",
   "rip": "none",
   "match": "text",
   "barcode": "019688771522"
@@ -457523,7 +470310,7 @@ window.ALBUMS = [
   "file": "KLVR-009",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "an evening of jazz with the John Harmon Trio, Klavier KD 77012",
+  "title": "an evening of jazz with the John Harmon Trio",
   "composers": [],
   "performers": [
    "John Harmon Trio"
@@ -457532,8 +470319,10 @@ window.ALBUMS = [
    "Piano"
   ],
   "genre": "Chamber",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KD-77012"
+  ],
   "discs": null,
   "sound": "DDD 20/20",
   "priceCode": "",
@@ -457624,7 +470413,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/7665184"
   ],
   "country": "",
-  "desc": "Various: an evening of jazz with the John Harmon Trio, Klavier KD 77012.",
+  "desc": "Various: an evening of jazz with the John Harmon Trio, John Harmon Trio.",
   "rip": "none",
   "match": "text",
   "barcode": "019688771225"
@@ -457634,7 +470423,7 @@ window.ALBUMS = [
   "file": "KLVR-010",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Bermuda Triangle, The Al Yankee Jazztet, Klavier KD 77011",
+  "title": "Bermuda Triangle, The Al Yankee Jazztet",
   "composers": [],
   "performers": [
    "The Al Yankee Jazztet"
@@ -457643,8 +470432,10 @@ window.ALBUMS = [
    "Piano"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KD-77011"
+  ],
   "discs": null,
   "sound": "DDD 20/20",
   "priceCode": "",
@@ -457750,7 +470541,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/31615180"
   ],
   "country": "",
-  "desc": "Various: Bermuda Triangle, The Al Yankee Jazztet, Klavier KD 77011.",
+  "desc": "Various: Bermuda Triangle, The Al Yankee Jazztet, The Al Yankee Jazztet.",
   "rip": "none",
   "match": "text",
   "barcode": "019688771126"
@@ -457760,7 +470551,7 @@ window.ALBUMS = [
   "file": "KLVR-011",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Karussells of Europe, Belgium & Germany, Klavier KD 77022",
+  "title": "Karussells of Europe, Belgium & Germany",
   "composers": [],
   "performers": [
    "No Artist"
@@ -457769,8 +470560,10 @@ window.ALBUMS = [
    "Piano"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KD-77022"
+  ],
   "discs": null,
   "sound": "DDD",
   "priceCode": "",
@@ -457911,7 +470704,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/7371135"
   ],
   "country": "",
-  "desc": "Various: Karussells of Europe, Belgium & Germany, Klavier KD 77022.",
+  "desc": "Various: Karussells of Europe, Belgium & Germany, No Artist.",
   "rip": "none",
   "match": "text",
   "barcode": "019688702229"
@@ -457921,7 +470714,7 @@ window.ALBUMS = [
   "file": "KLVR-012",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Jazz! New Orleans Style, The River City Six, Klavier KD 77010",
+  "title": "Jazz! New Orleans Style, The River City Six",
   "composers": [],
   "performers": [
    "The River City Six"
@@ -457930,8 +470723,10 @@ window.ALBUMS = [
    "Piano"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KD-77010"
+  ],
   "discs": null,
   "sound": "DDD 20/20",
   "priceCode": "",
@@ -458037,7 +470832,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/8272859"
   ],
   "country": "",
-  "desc": "Various: Jazz! New Orleans Style, The River City Six, Klavier KD 77010.",
+  "desc": "Various: Jazz! New Orleans Style, The River City Six, The River City Six.",
   "rip": "none",
   "match": "text",
   "barcode": "019688771027"
@@ -458047,11 +470842,14 @@ window.ALBUMS = [
   "file": "KLVR-013",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Sonatas for Flute & Harp: Krmpholz: Sonata for Flute and Harp, Schaposhnikoff: Sonata for Flute and Harp, Damase: Sonata for Flute and Harp, Ibert: Entr’acte, Glunka: Variations on a Theme by Mozart, Spohr: Fantasie in C minor, Di Tullio, McDonald, Klavier KCD 11015",
+  "title": "Sonatas for Flute & Harp: Krmpholz: Sonata for Flute and Harp, Schaposhnikoff: Sonata for Flute and Harp, Damase: Sonata for Flute and Harp, Ibert: Entr’acte, Glunka: Variations on a Theme by Mozart, Spohr: Fantasie in C minor, Di Tullio, McDonald",
   "composers": [
    "W. A. Mozart"
   ],
-  "performers": [],
+  "performers": [
+   "Louise Di Tullio",
+   "Susann McDonald"
+  ],
   "instruments": [
    "Piano",
    "Flute",
@@ -458059,8 +470857,10 @@ window.ALBUMS = [
    "Lute"
   ],
   "genre": "Chamber",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KCD-11015"
+  ],
   "discs": null,
   "sound": "ADD",
   "priceCode": "",
@@ -458071,46 +470871,127 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
-  "credits": [],
-  "tracktext": "",
-  "back": false,
-  "cover": false,
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Allegro (Moderato)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Romanze",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Tempo Di Minuetto",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Andante Con Moto, Allegro Ma Non Troppo",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Menuetto (Allegretto)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Allegro Molto",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Allegro Moderato",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Andante Con Moto",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Allegro Vivo",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Adagio",
+      "tracks": [
+       [
+        10,
+        "Presto"
+       ]
+      ],
+      "range": "10"
+     },
+     {
+      "title": "Entr'acte - Lbert",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Variations On A Theme By Mozart - Glinka",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fantasie In C Minor Op.35 - Spohr",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Louise Di Tullio",
+   "Susann McDonald"
+  ],
+  "tracktext": "Allegro (Moderato)  Romanze  Tempo Di Minuetto  Andante Con Moto, Allegro Ma Non Troppo  Menuetto (Allegretto)  Allegro Molto  Allegro Moderato  Andante Con Moto  Allegro Vivo  Adagio Presto Entr'acte - Lbert  Variations On A Theme By Mozart - Glinka  Fantasie In C Minor Op.35 - Spohr ",
+  "back": true,
+  "cover": true,
   "ocr": "Sonatas for Flute & Harp: Krmpholz: Sonata for Flute and Harp, Schaposhnikoff: Sonata for Flute and Harp, Damase: Sonata for Flute and Harp, Ibert: Entr’acte, Glunka: Variations on a Theme by Mozart, Spohr: Fantasie in C minor, Di Tullio, McDonald, Klavier KCD 11015, ADD, 1989 {R, M, P}",
   "raw": "Sonatas for Flute & Harp: Krmpholz: Sonata for Flute and Harp, Schaposhnikoff: Sonata for Flute and Harp, Damase: Sonata for Flute and Harp, Ibert: Entr’acte, Glunka: Variations on a Theme by Mozart, Spohr: Fantasie in C minor, Di Tullio, McDonald, Klavier KCD 11015, ADD, 1989 {R, M, P}",
   "lines": [
    2246
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/23775437"
+  ],
   "country": "",
-  "desc": "Mozart: Sonatas for Flute & Harp: Krmpholz: Sonata for Flute and Harp, Schaposhnikoff: Sonata for Flute and Harp, Damase: Sonata for Flute and Harp, Ibert: Entr’acte, Glunka: Variations on a Theme by Mozart, Spohr: Fantasie in C minor, Di Tullio, McDonald, Klavier KCD 11015.",
-  "rip": "none"
+  "desc": "Mozart: Sonatas for Flute & Harp: Krmpholz: Sonata for Flute and Harp, Schaposhnikoff: Sonata for Flute and Harp, Damase: Sonata for Flute and Harp, Ibert: Entr’acte, Glunka: Variations on a Theme by Mozart, Spohr: Fantasie in C minor, Di Tullio, McDonald, Louise Di Tullio, Susann McDonald.",
+  "rip": "none",
+  "match": "manual",
+  "barcode": "019688101527"
  },
  {
   "id": "KLVR-014",
   "file": "KLVR-014",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Strauss: Suite in B flat, Serenate, on a forest path, intermezzo, Reger: Serenade movement, Brahms: Variations and fugue on a theme of hanle, National Chamber Players, Graham, Klavier K 11114",
+  "title": "Strauss: Suite in B flat, Serenate, on a forest path, intermezzo, Reger: Serenade movement, Brahms: Variations and fugue on a theme of hanle, National Chamber Players, Graham",
   "composers": [
    "Richard Strauss",
    "Max Reger",
    "Johannes Brahms"
   ],
   "performers": [
-   "Mikhail Ivanovich Glinka",
-   "Nikolai Rimsky-Korsakov",
-   "Richard Strauss",
-   "Leopold Wlach",
-   "Karl Öhlberger",
-   "Paul Badura-Skoda"
+   "National Chamber Players",
+   "Lowell E. Graham"
   ],
   "instruments": [
    "Piano"
   ],
   "genre": "Chamber",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "K 11114"
+  ],
   "discs": null,
   "sound": "DDD 24/24",
   "priceCode": "",
@@ -458126,77 +471007,173 @@ window.ALBUMS = [
     "disc": 0,
     "items": [
      {
-      "title": "Trio Pathétique",
+      "title": "Suite In B Flat, OP 4 ",
       "tracks": [
        [
         1,
-        "1. Allegro Moderato"
+        "Praeludium - Allegretto"
        ],
        [
         2,
-        "2. Scherzo. Vivacissimo"
+        "Romanze - Andante"
        ],
        [
         3,
-        "3. Largo"
+        "Gavotte - Allegro"
        ],
        [
         4,
-        "4. Allegro Con Spirito"
+        "Introduction And Fugue - Andante Cantabile; Allegro Con Brio"
        ]
       ],
       "range": "1–4"
      },
      {
-      "title": "Quintet In B Flat For Piano And Winds",
+      "title": "Serenade , op. 7",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Mood Pictures, Op. 9",
       "tracks": [
        [
-        5,
-        "1. Allegro Con Brio"
-       ],
-       [
         6,
-        "2. Andante"
+        "1. On A Forest Path"
        ],
        [
         7,
-        "3. Allegro"
+        "3. Intermezzo"
        ]
       ],
-      "range": "5–7"
+      "range": "6–7"
      },
      {
-      "title": "Suite In B Flat Major, Op.4",
+      "title": "Serenade Movement",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Variations And Fugue On A Theme Of Handel, Op. 24",
       "tracks": [
        [
-        8,
-        "1. Praeludium; Allegretto"
-       ],
-       [
         9,
-        "2. Romanze; Andante"
+        "Aria"
        ],
        [
         10,
-        "3. Gavotte; Allegro"
+        "Variation 1"
        ],
        [
         11,
-        "4. Introduktion Und Fuge; Andante Cantabile - Allegro Con Brio"
+        "Variation 2"
+       ],
+       [
+        12,
+        "Variation 3"
+       ],
+       [
+        13,
+        "Variation 4 Risoluto"
+       ],
+       [
+        14,
+        "Variation 5"
+       ],
+       [
+        15,
+        "Variation 6"
+       ],
+       [
+        16,
+        "Variation 7 Con Vivacitá"
+       ],
+       [
+        17,
+        "Variation 8"
+       ],
+       [
+        18,
+        "Variation 9 Sostenuto"
+       ],
+       [
+        19,
+        "Variation 10 Energico"
+       ],
+       [
+        20,
+        "Variation 11"
+       ],
+       [
+        21,
+        "Variation 12"
+       ],
+       [
+        22,
+        "Variation 13 Largamente Ma Non Troppo"
+       ],
+       [
+        23,
+        "Variation 14 Allegro"
+       ],
+       [
+        24,
+        "Variation 15"
+       ],
+       [
+        25,
+        "Variation 16 Ancora Più Mosso"
+       ],
+       [
+        26,
+        "Variation 17 Più Mosso"
+       ],
+       [
+        27,
+        "Variation 18 Grazioso"
+       ],
+       [
+        28,
+        "Variation 19 Leggiero E Vivace"
+       ],
+       [
+        29,
+        "Variation 20 Legato"
+       ],
+       [
+        30,
+        "Variation 21"
+       ],
+       [
+        31,
+        "Variation 22"
+       ],
+       [
+        32,
+        "Variation 23 Vivace E Staccato"
+       ],
+       [
+        33,
+        "Variation 24"
+       ],
+       [
+        34,
+        "Variation 25"
+       ],
+       [
+        35,
+        "Fugue"
        ]
       ],
-      "range": "8–11"
-     },
-     {
-      "title": "Serenate In E Flat Major Op.7",
-      "tracks": [],
-      "range": ""
+      "range": "9–35"
      }
     ]
    }
   ],
-  "credits": [],
-  "tracktext": "Trio Pathétique 1. Allegro Moderato 2. Scherzo. Vivacissimo 3. Largo 4. Allegro Con Spirito Quintet In B Flat For Piano And Winds 1. Allegro Con Brio 2. Andante 3. Allegro Suite In B Flat Major, Op.4 1. Praeludium; Allegretto 2. Romanze; Andante 3. Gavotte; Allegro 4. Introduktion Und Fuge; Andante Cantabile - Allegro Con Brio Serenate In E Flat Major Op.7 ",
+  "credits": [
+   "National Chamber Players",
+   "Lowell E. Graham"
+  ],
+  "tracktext": "Suite In B Flat, OP 4  Praeludium - Allegretto Romanze - Andante Gavotte - Allegro Introduction And Fugue - Andante Cantabile; Allegro Con Brio Serenade , op. 7  Mood Pictures, Op. 9 1. On A Forest Path 3. Intermezzo Serenade Movement  Variations And Fugue On A Theme Of Handel, Op. 24 Aria Variation 1 Variation 2 Variation 3 Variation 4 Risoluto Variation 5 Variation 6 Variation 7 Con Vivacitá Variation 8 Variation 9 Sostenuto Variation 10 Energico Variation 11 Variation 12 Variation 13 Largamente Ma Non Troppo Variation 14 Allegro Variation 15 Variation 16 Ancora Più Mosso Variation 17 Più Mosso Variation 18 Grazioso Variation 19 Leggiero E Vivace Variation 20 Legato Variation 21 Variation 22 Variation 23 Vivace E Staccato Variation 24 Variation 25 Fugue",
   "back": true,
   "cover": true,
   "ocr": "Strauss: Suite in B flat, Serenate, on a forest path, intermezzo, Reger: Serenade movement, Brahms: Variations and fugue on a theme of hanle, National Chamber Players, Graham, Klavier K 11114, DDD 24/24, 2001 {R, M, P}",
@@ -458205,28 +471182,37 @@ window.ALBUMS = [
    2247
   ],
   "discogs": [
-   "https://www.discogs.com/release/14716565"
+   "https://www.discogs.com/release/32004980"
   ],
   "country": "",
-  "desc": "Strauss / Reger / Brahms: Strauss: Suite in B flat, Serenate, on a forest path, intermezzo, Reger: Serenade movement, Brahms: Variations and fugue on a theme of hanle, National Chamber Players, Graham, Klavier K 11114.",
+  "desc": "Strauss / Reger / Brahms: Strauss: Suite in B flat, Serenate, on a forest path, intermezzo, Reger: Serenade movement, Brahms: Variations and fugue on a theme of hanle, National Chamber Players, Graham, National Chamber Players, Lowell E. Graham.",
   "rip": "none",
-  "match": "text",
-  "barcode": "4988067022646"
+  "match": "manual",
+  "barcode": "019688111427"
  },
  {
   "id": "KLVR-015",
   "file": "KLVR-015",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Klavier Gold Edition: Three and ne, Follow that line, In a sentimental mood, malaga, I hear a rhapsody, Gemini, Xel-ha, Ckua, Wheeler Dealer, Klavier KD-77023",
-  "composers": [],
-  "performers": [],
+  "title": "Klavier Gold Edition: Three and ne, Follow that line, In a sentimental mood, malaga, I hear a rhapsody, Gemini, Xel-ha, Ckua, Wheeler Dealer",
+  "composers": [
+   "Dean McNeill",
+   "Dave Hanson",
+   "Vaughn Roberts"
+  ],
+  "performers": [
+   "University Of North Texas Two O'Clock Lab Band",
+   "James Riggs"
+  ],
   "instruments": [
    "Piano"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KD-77023"
+  ],
   "discs": null,
   "sound": "DDD 24/24",
   "priceCode": "",
@@ -458237,27 +471223,85 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
-  "credits": [],
-  "tracktext": "",
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Three And One",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Follow That Line",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "In A Sentimental Mood",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Malaga",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "I Hear A Rhapsody",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Gemini",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Xel-Ha",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Ckua",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Wheeler Dealer",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "University Of North Texas Two O'Clock Lab Band",
+   "James Riggs"
+  ],
+  "tracktext": "Three And One  Follow That Line  In A Sentimental Mood  Malaga  I Hear A Rhapsody  Gemini  Xel-Ha  Ckua  Wheeler Dealer ",
   "back": false,
-  "cover": false,
+  "cover": true,
   "ocr": "Klavier Gold Edition: Three and ne, Follow that line, In a sentimental mood, malaga, I hear a rhapsody, Gemini, Xel-ha, Ckua, Wheeler Dealer, Klavier KD-77023, DDD 24/24, 1999 {R, M, P}",
   "raw": "Klavier Gold Edition: Three and ne, Follow that line, In a sentimental mood, malaga, I hear a rhapsody, Gemini, Xel-ha, Ckua, Wheeler Dealer, Klavier KD-77023, DDD 24/24, 1999 {R, M, P}",
   "lines": [
    2248
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/4694291"
+  ],
   "country": "",
-  "desc": "Various: Klavier Gold Edition: Three and ne, Follow that line, In a sentimental mood, malaga, I hear a rhapsody, Gemini, Xel-ha, Ckua, Wheeler Dealer, Klavier KD-77023.",
-  "rip": "none"
+  "desc": "McNeill / Hanson / Roberts: Klavier Gold Edition: Three and ne, Follow that line, In a sentimental mood, malaga, I hear a rhapsody, Gemini, Xel-ha, Ckua, Wheeler Dealer, University Of North Texas Two O'Clock Lab Band, James Riggs.",
+  "rip": "none",
+  "match": "manual",
+  "barcode": "019688702328"
  },
  {
   "id": "KLVR-016",
   "file": "KLVR-016",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "William Hall Master Chorale, Ceremony and Carols: A ceremony of Carols, Favorite Christmas Carols, Klavier KCD-11085",
+  "title": "William Hall Master Chorale, Ceremony and Carols: A ceremony of Carols, Favorite Christmas Carols",
   "composers": [],
   "performers": [
    "William Hall Master Chorale"
@@ -458266,8 +471310,10 @@ window.ALBUMS = [
    "Piano"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KCD-11085"
+  ],
   "discs": null,
   "sound": "DDD 24/24",
   "priceCode": "",
@@ -458406,7 +471452,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/15543029"
   ],
   "country": "",
-  "desc": "Various: William Hall Master Chorale, Ceremony and Carols: A ceremony of Carols, Favorite Christmas Carols, Klavier KCD-11085.",
+  "desc": "Various: William Hall Master Chorale, Ceremony and Carols: A ceremony of Carols, Favorite Christmas Carols, William Hall Master Chorale.",
   "rip": "none",
   "match": "text",
   "barcode": "019688108526"
@@ -458416,7 +471462,7 @@ window.ALBUMS = [
   "file": "KLVR-017",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Capitol Quartet - American Sketches, The Goldrush Suite, Three Improvisations, Polka Dots & Moonbeams, Quartet No. 1, American Sketches, Drastic Measures, Three Blues for Saxophone Quartet, Klavier KCD-11078",
+  "title": "Capitol Quartet - American Sketches, The Goldrush Suite, Three Improvisations, Polka Dots & Moonbeams, Quartet No. 1, American Sketches, Drastic Measures, Three Blues for Saxophone Quartet",
   "composers": [],
   "performers": [
    "The Capitol Quartet"
@@ -458426,8 +471472,10 @@ window.ALBUMS = [
    "String quartet"
   ],
   "genre": "Chamber",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KCD-11078"
+  ],
   "discs": null,
   "sound": "DDD 24/24",
   "priceCode": "",
@@ -458575,7 +471623,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/38853456"
   ],
   "country": "",
-  "desc": "Various: Capitol Quartet - American Sketches, The Goldrush Suite, Three Improvisations, Polka Dots & Moonbeams, Quartet No. 1, American Sketches, Drastic Measures, Three Blues for Saxophone Quartet, Klavier KCD-11078.",
+  "desc": "Various: Capitol Quartet - American Sketches, The Goldrush Suite, Three Improvisations, Polka Dots & Moonbeams, Quartet No. 1, American Sketches, Drastic Measures, Three Blues for Saxophone Quartet, The Capitol Quartet.",
   "rip": "none",
   "match": "text",
   "barcode": "019688107826"
@@ -458585,7 +471633,7 @@ window.ALBUMS = [
   "file": "KLVR-018",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Vincenzo Macaluso: Ten String Guitar Spectacular, Klavier KCD-11003",
+  "title": "Vincenzo Macaluso: Ten String Guitar Spectacular",
   "composers": [],
   "performers": [
    "Vincenzo Macaluso"
@@ -458595,8 +471643,10 @@ window.ALBUMS = [
    "Guitar"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KCD-11003"
+  ],
   "discs": null,
   "sound": "ADD",
   "priceCode": "",
@@ -458714,7 +471764,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/13872546"
   ],
   "country": "",
-  "desc": "Various: Vincenzo Macaluso: Ten String Guitar Spectacular, Klavier KCD-11003.",
+  "desc": "Various: Vincenzo Macaluso: Ten String Guitar Spectacular, Vincenzo Macaluso.",
   "rip": "none",
   "match": "text",
   "barcode": "019688100322"
@@ -458724,7 +471774,7 @@ window.ALBUMS = [
   "file": "KLVR-019",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "William Hall: Master Chorale, Liebeslieder Waltzes, Songs of Brahms and Schumann, Klavier KCD-11092",
+  "title": "William Hall: Master Chorale, Liebeslieder Waltzes, Songs of Brahms and Schumann",
   "composers": [
    "Johannes Brahms",
    "Robert Schumann"
@@ -458738,8 +471788,10 @@ window.ALBUMS = [
    "Piano"
   ],
   "genre": "Song",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KCD-11092"
+  ],
   "discs": null,
   "sound": "DDD 24/24",
   "priceCode": "",
@@ -458906,7 +471958,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/9317996"
   ],
   "country": "",
-  "desc": "Brahms / Schumann: William Hall: Master Chorale, Liebeslieder Waltzes, Songs of Brahms and Schumann, Klavier KCD-11092.",
+  "desc": "Brahms / Schumann: William Hall: Master Chorale, Liebeslieder Waltzes, Songs of Brahms and Schumann, William Hall Master Chorale, Johannes Brahms, Robert Schumann.",
   "rip": "none",
   "match": "text",
   "barcode": "019688109226"
@@ -458916,7 +471968,7 @@ window.ALBUMS = [
   "file": "KLVR-020",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "mobiles: Kaufman: String Quartet No.3, Clarinet Quintet, Mobile String Quartet, Catalan Concertante, Miami String Quartet: Chan, Robinson, Patterson, Rebinson, Green, Klavier K 11123",
+  "title": "mobiles: Kaufman: String Quartet No.3, Clarinet Quintet, Mobile String Quartet, Catalan Concertante, Miami String Quartet: Chan, Robinson, Patterson, Rebinson, Green",
   "composers": [],
   "performers": [],
   "instruments": [
@@ -458925,8 +471977,10 @@ window.ALBUMS = [
    "String quartet"
   ],
   "genre": "Chamber",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "K 11123"
+  ],
   "discs": null,
   "sound": "DDD 24/24",
   "priceCode": "",
@@ -458949,7 +472003,7 @@ window.ALBUMS = [
   ],
   "discogs": [],
   "country": "",
-  "desc": "Various: mobiles: Kaufman: String Quartet No.3, Clarinet Quintet, Mobile String Quartet, Catalan Concertante, Miami String Quartet: Chan, Robinson, Patterson, Rebinson, Green, Klavier K 11123.",
+  "desc": "Various: mobiles: Kaufman: String Quartet No.3, Clarinet Quintet, Mobile String Quartet, Catalan Concertante, Miami String Quartet: Chan, Robinson, Patterson, Rebinson, Green.",
   "rip": "none"
  },
  {
@@ -458957,7 +472011,7 @@ window.ALBUMS = [
   "file": "KLVR-021",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Enchanting Ravel: Valses Nobles et Sentimentales, Jeux d’eau Gaspard de la Nuit, Sonatine, Piece en forme de Habanera, Anderson, Klavier KCD-11016",
+  "title": "Enchanting Ravel: Valses Nobles et Sentimentales, Jeux d’eau Gaspard de la Nuit, Sonatine, Piece en forme de Habanera, Anderson",
   "composers": [
    "Maurice Ravel"
   ],
@@ -458968,8 +472022,10 @@ window.ALBUMS = [
    "Piano"
   ],
   "genre": "Sacred choral",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KCD-11016"
+  ],
   "discs": null,
   "sound": "DDD",
   "priceCode": "",
@@ -459051,7 +472107,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/34516840"
   ],
   "country": "",
-  "desc": "Ravel: Enchanting Ravel: Valses Nobles et Sentimentales, Jeux d’eau Gaspard de la Nuit, Sonatine, Piece en forme de Habanera, Anderson, Klavier KCD-11016.",
+  "desc": "Ravel: Enchanting Ravel: Valses Nobles et Sentimentales, Jeux d’eau Gaspard de la Nuit, Sonatine, Piece en forme de Habanera, Anderson, Andrea Anderson.",
   "rip": "none",
   "match": "text",
   "barcode": "019688101626"
@@ -459061,15 +472117,19 @@ window.ALBUMS = [
   "file": "KLVR-022",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Blue Eyes plays OI’ Blue Eyes, Klavier KD-77021",
+  "title": "Blue Eyes plays OI’ Blue Eyes",
   "composers": [],
-  "performers": [],
+  "performers": [
+   "Si Zentner And His Orchestra"
+  ],
   "instruments": [
    "Piano"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KD-77021"
+  ],
   "discs": null,
   "sound": "DDD 24/24",
   "priceCode": "",
@@ -459080,27 +472140,129 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
-  "credits": [],
-  "tracktext": "",
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "New York, New York",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Time After Time",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Nancy (With The Laughing Face)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "I've Got You Under My Skin",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Spring Is Here",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "In The Wee Small Hours Of The Morning",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Love",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "What Are You Doing The Rest Of Your Life",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Day In Day Out",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "My Kind Of Town (Chicago Is)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Girl From Ipanema",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fly Me To The Moon",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Alfie",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Nice And Easy",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Come Fly With Me",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "This Is All I Ask",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Mack The Knife",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Softly As I Leave You",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Si Zentner And His Orchestra"
+  ],
+  "tracktext": "New York, New York  Time After Time  Nancy (With The Laughing Face)  I've Got You Under My Skin  Spring Is Here  In The Wee Small Hours Of The Morning  Love  What Are You Doing The Rest Of Your Life  Day In Day Out  My Kind Of Town (Chicago Is)  Girl From Ipanema  Fly Me To The Moon  Alfie  Nice And Easy  Come Fly With Me  This Is All I Ask  Mack The Knife  Softly As I Leave You ",
   "back": false,
-  "cover": false,
+  "cover": true,
   "ocr": "Blue Eyes plays OI’ Blue Eyes, Klavier KD-77021, DDD 24/24, 1998 {R, M, P}",
   "raw": "Blue Eyes plays OI’ Blue Eyes, Klavier KD-77021, DDD 24/24, 1998 {R, M, P}",
   "lines": [
    2255
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/6429966"
+  ],
   "country": "",
-  "desc": "Various: Blue Eyes plays OI’ Blue Eyes, Klavier KD-77021.",
-  "rip": "none"
+  "desc": "Various: Blue Eyes plays OI’ Blue Eyes, Si Zentner And His Orchestra.",
+  "rip": "none",
+  "match": "manual",
+  "barcode": "019688772123"
  },
  {
   "id": "KLVR-023",
   "file": "KLVR-023",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Claude Gordon and his Orchestra at the Paladium, Klavier ADD KA-55005",
+  "title": "Claude Gordon and his Orchestra at the Paladium",
   "composers": [],
   "performers": [
    "Claude Gordon And His Orchestra"
@@ -459110,8 +472272,10 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KA-55005"
+  ],
   "discs": null,
   "sound": "",
   "priceCode": "",
@@ -459277,7 +472441,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/27531747"
   ],
   "country": "",
-  "desc": "Various: Claude Gordon and his Orchestra at the Paladium, Klavier ADD KA-55005.",
+  "desc": "Various: Claude Gordon and his Orchestra at the Paladium, Claude Gordon And His Orchestra.",
   "rip": "none",
   "match": "text",
   "barcode": "019688500528"
@@ -459287,7 +472451,7 @@ window.ALBUMS = [
   "file": "KLVR-024",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Myslivecek: Sinfonia in A, Wassenaer: Concerto in G, Janacek: Suite for Strings, Martinu: Serenade No. 2, Mozart: Piano Concerto in E flat K.449, BRNO Chamber Orchestra, Klavier K 11116",
+  "title": "Myslivecek: Sinfonia in A, Wassenaer: Concerto in G, Janacek: Suite for Strings, Martinu: Serenade No. 2, Mozart: Piano Concerto in E flat K.449, BRNO Chamber Orchestra",
   "composers": [
    "Leoš Janáček",
    "Bohuslav Martinů",
@@ -459303,8 +472467,10 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Concerto",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "K 11116"
+  ],
   "discs": null,
   "sound": "DDD 24/24",
   "priceCode": "",
@@ -459441,7 +472607,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/33085929"
   ],
   "country": "",
-  "desc": "Janáček / Martinů / Mozart: Myslivecek: Sinfonia in A, Wassenaer: Concerto in G, Janacek: Suite for Strings, Martinu: Serenade No. 2, Mozart: Piano Concerto in E flat K.449, BRNO Chamber Orchestra, Klavier K 11116.",
+  "desc": "Janáček / Martinů / Mozart: Myslivecek: Sinfonia in A, Wassenaer: Concerto in G, Janacek: Suite for Strings, Martinu: Serenade No. 2, Mozart: Piano Concerto in E flat K.449, BRNO Chamber Orchestra, Chamber String Orchestra Of The Brno State Philharmonic Orchestra, Jiří Mottl, Michiko Otaki.",
   "rip": "none",
   "match": "text"
  },
@@ -459450,7 +472616,7 @@ window.ALBUMS = [
   "file": "KLVR-025",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "An Old-Fashioned Christmas, The St. Amant Consort, Watts, Klavier KCD 77077",
+  "title": "An Old-Fashioned Christmas, The St. Amant Consort, Watts",
   "composers": [],
   "performers": [
    "St. Amant Consort",
@@ -459461,8 +472627,10 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KCD-77077"
+  ],
   "discs": null,
   "sound": "DDD",
   "priceCode": "",
@@ -459607,7 +472775,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/15611626"
   ],
   "country": "",
-  "desc": "Various: An Old-Fashioned Christmas, The St. Amant Consort, Watts, Klavier KCD 77077.",
+  "desc": "Various: An Old-Fashioned Christmas, The St. Amant Consort, Watts, St. Amant Consort, Thomas R. Watts.",
   "rip": "none",
   "match": "text",
   "barcode": "019688770723"
@@ -459617,7 +472785,7 @@ window.ALBUMS = [
   "file": "KLVR-026",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Nonets and Septets, National Chamber Players, Klavier KCD 11080",
+  "title": "Nonets and Septets, National Chamber Players",
   "composers": [],
   "performers": [
    "National Chamber Players"
@@ -459626,8 +472794,10 @@ window.ALBUMS = [
    "Piano"
   ],
   "genre": "Chamber",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KCD-11080"
+  ],
   "discs": null,
   "sound": "DDD",
   "priceCode": "",
@@ -459731,7 +472901,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/8765651"
   ],
   "country": "",
-  "desc": "Various: Nonets and Septets, National Chamber Players, Klavier KCD 11080.",
+  "desc": "Various: Nonets and Septets, National Chamber Players, National Chamber Players.",
   "rip": "none",
   "match": "text",
   "barcode": "019688108021"
@@ -459741,7 +472911,7 @@ window.ALBUMS = [
   "file": "KLVR-027",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Tryptych, Trios by Mathias, Ravel, Beethoven, The Dallas Tryptych Players, Klavier KCD-11055",
+  "title": "Tryptych, Trios by Mathias, Ravel, Beethoven, The Dallas Tryptych Players",
   "composers": [
    "Maurice Ravel",
    "Ludwig van Beethoven"
@@ -459753,8 +472923,10 @@ window.ALBUMS = [
    "Piano"
   ],
   "genre": "Chamber",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KCD-11055"
+  ],
   "discs": null,
   "sound": "DDD",
   "priceCode": "",
@@ -459847,7 +473019,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/23775503"
   ],
   "country": "",
-  "desc": "Ravel / Beethoven: Tryptych, Trios by Mathias, Ravel, Beethoven, The Dallas Tryptych Players, Klavier KCD-11055.",
+  "desc": "Ravel / Beethoven: Tryptych, Trios by Mathias, Ravel, Beethoven, The Dallas Tryptych Players, The Dallas Tryptych Players.",
   "rip": "none",
   "match": "text",
   "barcode": "019688105525"
@@ -459857,7 +473029,7 @@ window.ALBUMS = [
   "file": "KLVR-028",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Scarlatti: Eighteen Sonatas, Hashimoto - Harpsichord, Klavier KCD 11061",
+  "title": "Scarlatti: Eighteen Sonatas, Hashimoto - Harpsichord",
   "composers": [
    "Alessandro Scarlatti"
   ],
@@ -459867,8 +473039,10 @@ window.ALBUMS = [
    "Harpsichord"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KCD-11061"
+  ],
   "discs": null,
   "sound": "DDD",
   "priceCode": "",
@@ -459891,7 +473065,7 @@ window.ALBUMS = [
   ],
   "discogs": [],
   "country": "",
-  "desc": "Scarlatti: Scarlatti: Eighteen Sonatas, Hashimoto - Harpsichord, Klavier KCD 11061.",
+  "desc": "Scarlatti: Scarlatti: Eighteen Sonatas, Hashimoto - Harpsichord.",
   "rip": "none"
  },
  {
@@ -459899,7 +473073,7 @@ window.ALBUMS = [
   "file": "KLVR-029",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Boccherini Symphonies Numbers 6, 8 & 9, Ensemble for Eighteenth Century Music, Hashimoto, Univ. of Cincinnati, College-Conservatory of Music, Klavier KCD 11062",
+  "title": "Boccherini Symphonies Numbers 6, 8 & 9, Ensemble for Eighteenth Century Music, Hashimoto, Univ. of Cincinnati, College-Conservatory of Music",
   "composers": [
    "Luigi Boccherini"
   ],
@@ -459908,8 +473082,10 @@ window.ALBUMS = [
    "Piano"
   ],
   "genre": "Symphony",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KCD-11062"
+  ],
   "discs": null,
   "sound": "DDD",
   "priceCode": "",
@@ -459932,7 +473108,7 @@ window.ALBUMS = [
   ],
   "discogs": [],
   "country": "",
-  "desc": "Boccherini: Boccherini Symphonies Numbers 6, 8 & 9, Ensemble for Eighteenth Century Music, Hashimoto, Univ. of Cincinnati, College-Conservatory of Music, Klavier KCD 11062.",
+  "desc": "Boccherini: Boccherini Symphonies Numbers 6, 8 & 9, Ensemble for Eighteenth Century Music, Hashimoto, Univ. of Cincinnati, College-Conservatory of Music.",
   "rip": "none"
  },
  {
@@ -459940,7 +473116,7 @@ window.ALBUMS = [
   "file": "KLVR-030",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Franzetti, Guastavino, Romero, Brouwer, Ginastera, San Francisco Camerata Americana, Moscovich, Klavier KCD 11093",
+  "title": "Franzetti, Guastavino, Romero, Brouwer, Ginastera, San Francisco Camerata Americana, Moscovich",
   "composers": [],
   "performers": [
    "San Francisco Camerata Americana",
@@ -459951,8 +473127,10 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KCD-11093"
+  ],
   "discs": null,
   "sound": "DDD",
   "priceCode": "",
@@ -460044,7 +473222,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/2492917"
   ],
   "country": "",
-  "desc": "Various: Franzetti, Guastavino, Romero, Brouwer, Ginastera, San Francisco Camerata Americana, Moscovich, Klavier KCD 11093.",
+  "desc": "Various: Franzetti, Guastavino, Romero, Brouwer, Ginastera, San Francisco Camerata Americana, Moscovich, San Francisco Camerata Americana, José Luis Moscovich.",
   "rip": "none",
   "match": "text",
   "barcode": "019688109325"
@@ -460054,7 +473232,7 @@ window.ALBUMS = [
   "file": "KLVR-031",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Opening Night: French Overtures & Ballet Music, The American Promenade Orchestra, Gratham, Klavier KCD-11049",
+  "title": "Opening Night: French Overtures & Ballet Music, The American Promenade Orchestra, Gratham",
   "composers": [],
   "performers": [
    "American Promenade Orchestra",
@@ -460065,8 +473243,10 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Ballet",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KCD-11049"
+  ],
   "discs": null,
   "sound": "DDD",
   "priceCode": "",
@@ -460147,7 +473327,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/7649168"
   ],
   "country": "",
-  "desc": "Various: Opening Night: French Overtures & Ballet Music, The American Promenade Orchestra, Gratham, Klavier KCD-11049.",
+  "desc": "Various: Opening Night: French Overtures & Ballet Music, The American Promenade Orchestra, Gratham, American Promenade Orchestra, Lowell E. Graham.",
   "rip": "none",
   "match": "text",
   "barcode": "019688104927"
@@ -460157,7 +473337,7 @@ window.ALBUMS = [
   "file": "KLVR-032",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Reinecke: Trio in a minor, trio in A, Trio in B flat, The Dallas Chamber Players, Klavier K 11050",
+  "title": "Reinecke: Trio in a minor, trio in A, Trio in B flat, The Dallas Chamber Players",
   "composers": [],
   "performers": [
    "Carl Reinecke",
@@ -460167,8 +473347,10 @@ window.ALBUMS = [
    "Piano"
   ],
   "genre": "Chamber",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "K 11050"
+  ],
   "discs": null,
   "sound": "DDD",
   "priceCode": "",
@@ -460261,7 +473443,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/19684990"
   ],
   "country": "",
-  "desc": "Various: Reinecke: Trio in a minor, trio in A, Trio in B flat, The Dallas Chamber Players, Klavier K 11050.",
+  "desc": "Various: Reinecke: Trio in a minor, trio in A, Trio in B flat, The Dallas Chamber Players, Carl Reinecke, The Dallas Chamber Players.",
   "rip": "none",
   "match": "text",
   "barcode": "019688105020"
@@ -460271,7 +473453,7 @@ window.ALBUMS = [
   "file": "KLVR-033",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Musical Colors, Flute: Hedrick, Harp: Bennett, Klavier KCD 11063",
+  "title": "Musical Colors, Flute: Hedrick, Harp: Bennett",
   "composers": [],
   "performers": [
    "Wayne Hedrick",
@@ -460284,8 +473466,10 @@ window.ALBUMS = [
    "Lute"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KCD-11063"
+  ],
   "discs": null,
   "sound": "DDD",
   "priceCode": "",
@@ -460456,7 +473640,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/33300738"
   ],
   "country": "",
-  "desc": "Various: Musical Colors, Flute: Hedrick, Harp: Bennett, Klavier KCD 11063.",
+  "desc": "Various: Musical Colors, Flute: Hedrick, Harp: Bennett, Wayne Hedrick, Hye Yun Chung.",
   "rip": "none",
   "match": "text",
   "barcode": "019688106324"
@@ -460466,7 +473650,7 @@ window.ALBUMS = [
   "file": "KLVR-034",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Sonatas for Clarinet & Piano, Grace, West, Klavier KCD-11076",
+  "title": "Sonatas for Clarinet & Piano, Grace, West",
   "composers": [],
   "performers": [],
   "instruments": [
@@ -460474,8 +473658,10 @@ window.ALBUMS = [
    "Clarinet"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KCD-11076"
+  ],
   "discs": null,
   "sound": "DDD",
   "priceCode": "",
@@ -460498,7 +473684,7 @@ window.ALBUMS = [
   ],
   "discogs": [],
   "country": "",
-  "desc": "Various: Sonatas for Clarinet & Piano, Grace, West, Klavier KCD-11076.",
+  "desc": "Various: Sonatas for Clarinet & Piano, Grace, West.",
   "rip": "none"
  },
  {
@@ -460506,7 +473692,7 @@ window.ALBUMS = [
   "file": "KLVR-035",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Schubert, Loewe: Grand Duos, Sima, Montgomery, Klavier KCD-11094",
+  "title": "Schubert, Loewe: Grand Duos, Sima, Montgomery",
   "composers": [
    "Franz Schubert"
   ],
@@ -460518,8 +473704,10 @@ window.ALBUMS = [
    "Piano"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KCD-11094"
+  ],
   "discs": null,
   "sound": "DDD",
   "priceCode": "",
@@ -460595,7 +473783,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/14330542"
   ],
   "country": "",
-  "desc": "Schubert: Schubert, Loewe: Grand Duos, Sima, Montgomery, Klavier KCD-11094.",
+  "desc": "Schubert: Schubert, Loewe: Grand Duos, Sima, Montgomery, Camelia Sima, David Montgomery.",
   "rip": "none",
   "match": "text",
   "barcode": "019688109424"
@@ -460605,7 +473793,7 @@ window.ALBUMS = [
   "file": "KLVR-036",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Saint-Saens, Beethoven: Cello Sonatas, Drinkall~Baker Duo, Klavier KCD 11068",
+  "title": "Saint-Saens, Beethoven: Cello Sonatas, Drinkall~Baker Duo",
   "composers": [
    "Ludwig van Beethoven"
   ],
@@ -460615,8 +473803,10 @@ window.ALBUMS = [
    "Cello"
   ],
   "genre": "Chamber",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KCD-11068"
+  ],
   "discs": null,
   "sound": "DDD",
   "priceCode": "",
@@ -460639,7 +473829,7 @@ window.ALBUMS = [
   ],
   "discogs": [],
   "country": "",
-  "desc": "Beethoven: Saint-Saens, Beethoven: Cello Sonatas, Drinkall~Baker Duo, Klavier KCD 11068.",
+  "desc": "Beethoven: Saint-Saens, Beethoven: Cello Sonatas, Drinkall~Baker Duo.",
   "rip": "none"
  },
  {
@@ -460647,16 +473837,20 @@ window.ALBUMS = [
   "file": "KLVR-037",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Harlem to Hollywood: Don Neely’s Royal Society Jazz Orchestra, Klavier KCD-11024",
+  "title": "Harlem to Hollywood: Don Neely’s Royal Society Jazz Orchestra",
   "composers": [],
-  "performers": [],
+  "performers": [
+   "Don Neely's Royal Society Jazz Orchestra"
+  ],
   "instruments": [
    "Piano",
    "Orchestra"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KCD-11024"
+  ],
   "discs": null,
   "sound": "DDD",
   "priceCode": "",
@@ -460667,27 +473861,139 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
-  "credits": [],
-  "tracktext": "",
-  "back": false,
-  "cover": false,
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "The Gold Diggers' Song (We're In The Money)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Stuff",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Let's Do It (Let's Fall In Love)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "My Baby Just Cares For Me",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Swamp Fire",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Was That The Human Thing To Do?",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Rockin' In Rhythm",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Sing, You Sinners",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Clementine (From New Orleans)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "You Don't Like It - Not Much",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "High Society",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Black And Tan Fantasy",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Let's Face The Music And Dance",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Nashville Nightengale",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Pass Out Lightly",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "I'll Never Be The Same",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "'Leven-Thirty Saturday Night",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "I'm Gonna Charleston Back To Charleston",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Mysterious Mose",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "China Boy",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Don Neely's Royal Society Jazz Orchestra"
+  ],
+  "tracktext": "The Gold Diggers' Song (We're In The Money)  Stuff  Let's Do It (Let's Fall In Love)  My Baby Just Cares For Me  Swamp Fire  Was That The Human Thing To Do?  Rockin' In Rhythm  Sing, You Sinners  Clementine (From New Orleans)  You Don't Like It - Not Much  High Society  Black And Tan Fantasy  Let's Face The Music And Dance  Nashville Nightengale  Pass Out Lightly  I'll Never Be The Same  'Leven-Thirty Saturday Night  I'm Gonna Charleston Back To Charleston  Mysterious Mose  China Boy ",
+  "back": true,
+  "cover": true,
   "ocr": "Harlem to Hollywood: Don Neely’s Royal Society Jazz Orchestra, Klavier KCD-11024, DDD, 1990 {R, M, P}",
   "raw": "Harlem to Hollywood: Don Neely’s Royal Society Jazz Orchestra, Klavier KCD-11024, DDD, 1990 {R, M, P}",
   "lines": [
    2270
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/15298587"
+  ],
   "country": "",
-  "desc": "Various: Harlem to Hollywood: Don Neely’s Royal Society Jazz Orchestra, Klavier KCD-11024.",
-  "rip": "none"
+  "desc": "Various: Harlem to Hollywood: Don Neely’s Royal Society Jazz Orchestra, Don Neely's Royal Society Jazz Orchestra.",
+  "rip": "none",
+  "match": "manual",
+  "barcode": "1968810242"
  },
  {
   "id": "KLVR-038",
   "file": "KLVR-038",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Bach, Monteverdi, Arnold, Couperin, Ives: Classical Eastern Brass Quintet, Klavier KCD-11025",
+  "title": "Bach, Monteverdi, Arnold, Couperin, Ives: Classical Eastern Brass Quintet",
   "composers": [
    "Charles Ives"
   ],
@@ -460698,8 +474004,10 @@ window.ALBUMS = [
    "Piano"
   ],
   "genre": "Chamber",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KCD-11025"
+  ],
   "discs": null,
   "sound": "ADD",
   "priceCode": "",
@@ -460886,7 +474194,7 @@ window.ALBUMS = [
    "https://www.discogs.com/release/8132344"
   ],
   "country": "",
-  "desc": "Ives: Bach, Monteverdi, Arnold, Couperin, Ives: Classical Eastern Brass Quintet, Klavier KCD-11025.",
+  "desc": "Ives: Bach, Monteverdi, Arnold, Couperin, Ives: Classical Eastern Brass Quintet, Eastern Brass Quintet.",
   "rip": "none",
   "match": "text",
   "barcode": "1968810252"
@@ -460896,16 +474204,20 @@ window.ALBUMS = [
   "file": "KLVR-039",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Drinkall-Baker Duo: Aphorisms for cello and piano, Klavier K 11043",
+  "title": "Drinkall-Baker Duo: Aphorisms for cello and piano",
   "composers": [],
-  "performers": [],
+  "performers": [
+   "Roger Drinkall"
+  ],
   "instruments": [
    "Piano",
    "Cello"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "K 11043"
+  ],
   "discs": null,
   "sound": "DDD",
   "priceCode": "",
@@ -460916,35 +474228,137 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
-  "credits": [],
-  "tracktext": "",
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Vocalise, Op.34 No.14",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Sicilienne, Op.78",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Seven Spanish Songs",
+      "tracks": [
+       [
+        3,
+        "Jota"
+       ],
+       [
+        4,
+        "Nana"
+       ]
+      ],
+      "range": "3–4"
+     },
+     {
+      "title": "Vocalise-Etude En Forme De Habanera",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Aprés Un Rêve, Op.7, No.1",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fantasiestuck, Op.73, No.2",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "The Swan",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Sicilienne",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Elegy",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Adagio From Sonata In G Minor, Op.5, No.5",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Lied Ohne Worte, Op.109",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Tarantella, Op.23",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Kol Nidrei, Op.47",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Arioso From Harpsichord Concerto No.5, BWV 1056",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Largo From Sonata In G Minor, Op.65",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Pavane, Op.50",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Roger Drinkall"
+  ],
+  "tracktext": "Vocalise, Op.34 No.14  Sicilienne, Op.78  Seven Spanish Songs Jota Nana Vocalise-Etude En Forme De Habanera  Aprés Un Rêve, Op.7, No.1  Fantasiestuck, Op.73, No.2  The Swan  Sicilienne  Elegy  Adagio From Sonata In G Minor, Op.5, No.5  Lied Ohne Worte, Op.109  Tarantella, Op.23  Kol Nidrei, Op.47  Arioso From Harpsichord Concerto No.5, BWV 1056  Largo From Sonata In G Minor, Op.65  Pavane, Op.50 ",
   "back": false,
-  "cover": false,
+  "cover": true,
   "ocr": "Drinkall-Baker Duo: Aphorisms for cello and piano, Klavier K 11043, DDD, 1992 {R} 2002 {M, P}",
   "raw": "Drinkall-Baker Duo: Aphorisms for cello and piano, Klavier K 11043, DDD, 1992 {R} 2002 {M, P}",
   "lines": [
    2272
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/31005856"
+  ],
   "country": "",
-  "desc": "Various: Drinkall-Baker Duo: Aphorisms for cello and piano, Klavier K 11043.",
-  "rip": "none"
+  "desc": "Various: Drinkall-Baker Duo: Aphorisms for cello and piano, Roger Drinkall.",
+  "rip": "none",
+  "match": "manual"
  },
  {
   "id": "KLVR-040",
   "file": "KLVR-040",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "The Almont Ensemble, Music composed by Campo, Flaherty, Kohn & Heussenstamm, Klavier KCD 11039",
+  "title": "The Almont Ensemble, Music composed by Campo, Flaherty, Kohn & Heussenstamm",
   "composers": [],
   "performers": [],
   "instruments": [
    "Piano"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KCD-11039"
+  ],
   "discs": null,
   "sound": "",
   "priceCode": "",
@@ -460967,7 +474381,7 @@ window.ALBUMS = [
   ],
   "discogs": [],
   "country": "",
-  "desc": "Various: The Almont Ensemble, Music composed by Campo, Flaherty, Kohn & Heussenstamm, Klavier KCD 11039.",
+  "desc": "Various: The Almont Ensemble, Music composed by Campo, Flaherty, Kohn & Heussenstamm.",
   "rip": "none"
  },
  {
@@ -460975,22 +474389,22 @@ window.ALBUMS = [
   "file": "KLVR-041",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "The Music of Armand-Louis Couperin, Paul: Harpsichord, Klavier KCD 11041",
+  "title": "The Music of Armand-Louis Couperin, Paul: Harpsichord",
   "composers": [
-   "François Couperin"
+   "Armand-Louis Couperin"
   ],
   "performers": [
-   "François Couperin",
-   "Armand-Louis Couperin",
-   "Matthew Dirst"
+   "Jennifer S. Paul"
   ],
   "instruments": [
    "Piano",
    "Harpsichord"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KCD-11041"
+  ],
   "discs": null,
   "sound": "",
   "priceCode": "",
@@ -461006,100 +474420,142 @@ window.ALBUMS = [
     "disc": 0,
     "items": [
      {
-      "title": "Suite In F",
+      "title": "La Victoire",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Allemande",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Courante",
       "tracks": [
-       [
-        1,
-        "La Verneüil"
-       ],
-       [
-        2,
-        "Le Réveil-matin"
-       ],
        [
         3,
-        "Soeur Monique"
-       ],
-       [
-        4,
-        "Les Satires, Chèvre-pieds"
+        "La De Croissy"
        ]
       ],
-      "range": "1–4"
+      "range": "3"
      },
      {
-      "title": "Excerpts From The Pièces de Clavecin",
-      "tracks": [
-       [
-        5,
-        "Les Tendres Sentimens"
-       ],
-       [
-        6,
-        "Première Et Deuxième Gavottes"
-       ],
-       [
-        7,
-        "La Chéron"
-       ],
-       [
-        8,
-        "Première Et Deuxième Minuets"
-       ],
-       [
-        9,
-        "La De Boisgelou"
-       ],
-       [
-        10,
-        "La Blanchet"
-       ]
-      ],
-      "range": "5–10"
+      "title": "La Cacqueteuses",
+      "tracks": [],
+      "range": ""
      },
      {
-      "title": "24th Ordre",
-      "tracks": [
-       [
-        11,
-        "Les Vieux Seigneurs"
-       ],
-       [
-        12,
-        "Les Jeunes Seigneurs"
-       ],
-       [
-        13,
-        "Les Dars-honicides"
-       ],
-       [
-        14,
-        "Les Guirlandes"
-       ],
-       [
-        15,
-        "Les Brinborions"
-       ],
-       [
-        16,
-        "La Divine-Babiche Ou Les Amours Badins"
-       ],
-       [
-        17,
-        "La Belle Javotte"
-       ],
-       [
-        18,
-        "L'Amphibie: Mouvement De Passacaille"
-       ]
-      ],
-      "range": "11–18"
+      "title": "La Grégoire",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "L'Intrépide",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Première Menuet",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Dieuxième Menuet",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "L'Arlequine Ou La Adam",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "La Blanchet",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "La De Boisgelou",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "La Foucquet",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "La Semillante, Ou La Joly",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "La Turpin",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Première Gavotte",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Dieuxième Gavotte",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Première Menuet",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Dieuxième Menuet",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "La Du Breüil",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "La Chéron",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "L'Affligée",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "L'Enjouée",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Les Tendres Sentimens",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Rondeau Gracieux",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Les Quatre Nations - L'Italienne (3:52), L'Angloise (2:22), L'Allemande (3:37), La Françoise (3:48)",
+      "tracks": [],
+      "range": ""
      }
     ]
    }
   ],
-  "credits": [],
-  "tracktext": "Suite In F La Verneüil Le Réveil-matin Soeur Monique Les Satires, Chèvre-pieds Excerpts From The Pièces de Clavecin Les Tendres Sentimens Première Et Deuxième Gavottes La Chéron Première Et Deuxième Minuets La De Boisgelou La Blanchet 24th Ordre Les Vieux Seigneurs Les Jeunes Seigneurs Les Dars-honicides Les Guirlandes Les Brinborions La Divine-Babiche Ou Les Amours Badins La Belle Javotte L'Amphibie: Mouvement De Passacaille",
+  "credits": [
+   "Jennifer S. Paul"
+  ],
+  "tracktext": "La Victoire  Allemande  Courante La De Croissy La Cacqueteuses  La Grégoire  L'Intrépide  Première Menuet  Dieuxième Menuet  L'Arlequine Ou La Adam  La Blanchet  La De Boisgelou  La Foucquet  La Semillante, Ou La Joly  La Turpin  Première Gavotte  Dieuxième Gavotte  Première Menuet  Dieuxième Menuet  La Du Breüil  La Chéron  L'Affligée  L'Enjouée  Les Tendres Sentimens  Rondeau Gracieux  Les Quatre Nations - L'Italienne (3:52), L'Angloise (2:22), L'Allemande (3:37), La Françoise (3:48) ",
   "back": true,
   "cover": true,
   "ocr": "The Music of Armand-Louis Couperin, Paul: Harpsichord, Klavier KCD 11041, 1993 {R, M, P}",
@@ -461108,20 +474564,20 @@ window.ALBUMS = [
    2274
   ],
   "discogs": [
-   "https://www.discogs.com/release/31791845"
+   "https://www.discogs.com/release/19769719"
   ],
   "country": "",
-  "desc": "Couperin: The Music of Armand-Louis Couperin, Paul: Harpsichord, Klavier KCD 11041.",
+  "desc": "Couperin: The Music of Armand-Louis Couperin, Paul: Harpsichord, Jennifer S. Paul.",
   "rip": "none",
-  "match": "text",
-  "barcode": "044747301624"
+  "match": "manual",
+  "barcode": "019688104122"
  },
  {
   "id": "KLVR-042",
   "file": "KLVR-042",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Sinfonias by Sons of Johann Sebastian Bach, Ensemble for Eighteenth Century Music, Cincinnati college conservatory of Music, Hashimoto, Klavier KCD 11054",
+  "title": "Sinfonias by Sons of Johann Sebastian Bach, Ensemble for Eighteenth Century Music, Cincinnati college conservatory of Music, Hashimoto",
   "composers": [
    "J. S. Bach"
   ],
@@ -461131,8 +474587,10 @@ window.ALBUMS = [
    "Orchestra"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KCD-11054"
+  ],
   "discs": null,
   "sound": "DDD",
   "priceCode": "",
@@ -461155,7 +474613,7 @@ window.ALBUMS = [
   ],
   "discogs": [],
   "country": "",
-  "desc": "Bach: Sinfonias by Sons of Johann Sebastian Bach, Ensemble for Eighteenth Century Music, Cincinnati college conservatory of Music, Hashimoto, Klavier KCD 11054.",
+  "desc": "Bach: Sinfonias by Sons of Johann Sebastian Bach, Ensemble for Eighteenth Century Music, Cincinnati college conservatory of Music, Hashimoto.",
   "rip": "none"
  },
  {
@@ -461163,7 +474621,7 @@ window.ALBUMS = [
   "file": "KLVR-043",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Trios and Quintets: Mikhail Glinka, Bela Bartok, Wolfgang Amadeus Mozart, Roelofs, West, Bilyeu, Klavier KCD 11072",
+  "title": "Trios and Quintets: Mikhail Glinka, Bela Bartok, Wolfgang Amadeus Mozart, Roelofs, West, Bilyeu",
   "composers": [
    "Mikhail Glinka",
    "Béla Bartók",
@@ -461174,8 +474632,10 @@ window.ALBUMS = [
    "Piano"
   ],
   "genre": "Chamber",
-  "label": "",
-  "catalog": [],
+  "label": "Klavier",
+  "catalog": [
+   "KCD-11072"
+  ],
   "discs": null,
   "sound": "DDD",
   "priceCode": "",
@@ -461198,7 +474658,7 @@ window.ALBUMS = [
   ],
   "discogs": [],
   "country": "",
-  "desc": "Glinka / Bartók / Mozart: Trios and Quintets: Mikhail Glinka, Bela Bartok, Wolfgang Amadeus Mozart, Roelofs, West, Bilyeu, Klavier KCD 11072.",
+  "desc": "Glinka / Bartók / Mozart: Trios and Quintets: Mikhail Glinka, Bela Bartok, Wolfgang Amadeus Mozart, Roelofs, West, Bilyeu.",
   "rip": "none"
  },
  {
@@ -461206,24 +474666,29 @@ window.ALBUMS = [
   "file": "KLVR-044",
   "shelf": "KLVR",
   "section": "KLVR",
-  "title": "Saint-Saens: Carnival of the Animals, Litolff: Scherzo, Faure: Ballade, England’s City of Birmingham Symphony, Fremaux, JVC/Klavier 036-1108, XRCD24",
+  "title": "Saint-Saens: Carnival of the Animals, Litolff: Scherzo, Faure: Ballade, England’s City of Birmingham Symphony, Fremaux",
   "composers": [
    "Camille Saint-Saëns",
-   "Gabriel Fauré"
+   "Henry Litolff",
+   "Gabriel Fauré",
+   "Felix Mendelssohn"
   ],
   "performers": [
-   "Camille Saint-Saëns",
-   "Yo-Yo Ma",
-   "E. Power Biggs",
-   "The Philadelphia Orchestra",
-   "Eugene Ormandy"
+   "Louis Frémaux",
+   "John Ogdon",
+   "Brenda Lucas",
+   "Maria De La Pau Tortelier",
+   "City Of Birmingham Symphony Orchestra",
+   "Aldo Ceccato"
   ],
   "instruments": [
    "Piano"
   ],
   "genre": "Symphony",
-  "label": "",
-  "catalog": [],
+  "label": "JVC/Klavier",
+  "catalog": [
+   "036-1108"
+  ],
   "discs": null,
   "sound": "ADD",
   "priceCode": "",
@@ -461239,122 +474704,43 @@ window.ALBUMS = [
     "disc": 0,
     "items": [
      {
-      "title": "Symphony No. 3 In C Minor, Op. 78 \"Organ\"",
-      "tracks": [
-       [
-        1,
-        "I. Adagio"
-       ],
-       [
-        2,
-        "Allegro Moderato"
-       ],
-       [
-        3,
-        "Poco Adagio"
-       ],
-       [
-        4,
-        "II. Allegro Moderato"
-       ],
-       [
-        5,
-        "Presto"
-       ],
-       [
-        6,
-        "Maestoso"
-       ],
-       [
-        7,
-        "Allegro"
-       ]
-      ],
-      "range": "1–7"
-     },
-     {
-      "title": "Bacchanale (From Samson Et Dalila, Op.47)",
+      "title": "The Carnival Of The Animals",
       "tracks": [],
       "range": ""
      },
      {
-      "title": "Marche Militaire Française (From Suite Algérienne, Op. 60)",
+      "title": "'Scherzo' From Concerto Symphonique No. 4, Op. 102",
       "tracks": [],
       "range": ""
      },
      {
-      "title": "Danse Macabre, Op. 40",
+      "title": "Ballade For Piano And Orchestra, Op. 19",
       "tracks": [],
       "range": ""
      },
      {
-      "title": "Carnival Of The Animals",
-      "tracks": [
-       [
-        11,
-        "No. 1  Introduction And Royal March Of The Lion"
-       ],
-       [
-        12,
-        "No. 2   Hens And Cocks"
-       ],
-       [
-        13,
-        "No. 3  Wild Asses"
-       ],
-       [
-        14,
-        "No. 4  Tortoises"
-       ],
-       [
-        15,
-        "No. 5  The Elephant"
-       ],
-       [
-        16,
-        "No. 6  Kangaroos"
-       ],
-       [
-        17,
-        "No. 7  Aquarium"
-       ],
-       [
-        18,
-        "No. 8  Personages With Long Ears"
-       ],
-       [
-        19,
-        "No. 9  The Cuckoo In The Heart Of The Woods"
-       ],
-       [
-        20,
-        "No. 10  Aviary"
-       ],
-       [
-        21,
-        "No. 11  Pianists"
-       ],
-       [
-        22,
-        "No. 12  Fossils"
-       ],
-       [
-        23,
-        "No. 13  The Swan"
-       ],
-       [
-        24,
-        "No. 14  Finale"
-       ]
-      ],
-      "range": "11–24"
+      "title": "Wedding Cake Caprice-Valse For Piano And Orchestra, Op. 76",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Rondo Brilliant In E Flat Major, Op. 29",
+      "tracks": [],
+      "range": ""
      }
     ]
    }
   ],
-  "credits": [],
-  "tracktext": "Symphony No. 3 In C Minor, Op. 78 \"Organ\" I. Adagio Allegro Moderato Poco Adagio II. Allegro Moderato Presto Maestoso Allegro Bacchanale (From Samson Et Dalila, Op.47)  Marche Militaire Française (From Suite Algérienne, Op. 60)  Danse Macabre, Op. 40  Carnival Of The Animals No. 1  Introduction And Royal March Of The Lion No. 2   Hens And Cocks No. 3  Wild Asses No. 4  Tortoises No. 5  The Elephant No. 6  Kangaroos No. 7  Aquarium No. 8  Personages With Long Ears No. 9  The Cuckoo In The Heart Of The Woods No. 10  Aviary No. 11  Pianists No. 12  Fossils No. 13  The Swan No. 14  Finale",
-  "back": true,
+  "credits": [
+   "Louis Frémaux",
+   "John Ogdon",
+   "Brenda Lucas",
+   "Maria De La Pau Tortelier",
+   "City Of Birmingham Symphony Orchestra",
+   "Aldo Ceccato"
+  ],
+  "tracktext": "The Carnival Of The Animals  'Scherzo' From Concerto Symphonique No. 4, Op. 102  Ballade For Piano And Orchestra, Op. 19  Wedding Cake Caprice-Valse For Piano And Orchestra, Op. 76  Rondo Brilliant In E Flat Major, Op. 29 ",
+  "back": false,
   "cover": true,
   "ocr": "Saint-Saens: Carnival of the Animals, Litolff: Scherzo, Faure: Ballade, England’s City of Birmingham Symphony, Fremaux, JVC/Klavier 036-1108, XRCD24, ADD, 1988 {P}",
   "raw": "Saint-Saens: Carnival of the Animals, Litolff: Scherzo, Faure: Ballade, England’s City of Birmingham Symphony, Fremaux, JVC/Klavier 036-1108, XRCD24, ADD, 1988 {P}",
@@ -461362,13 +474748,13 @@ window.ALBUMS = [
    2277
   ],
   "discogs": [
-   "https://www.discogs.com/release/18209119"
+   "https://www.discogs.com/release/30047494"
   ],
   "country": "",
-  "desc": "Saint-Saëns / Fauré: Saint-Saens: Carnival of the Animals, Litolff: Scherzo, Faure: Ballade, England’s City of Birmingham Symphony, Fremaux, JVC/Klavier 036-1108, XRCD24.",
+  "desc": "Saint-Saëns / Litolff / Fauré: Saint-Saens: Carnival of the Animals, Litolff: Scherzo, Faure: Ballade, England’s City of Birmingham Symphony, Fremaux, Louis Frémaux, John Ogdon, Brenda Lucas.",
   "rip": "none",
-  "match": "text",
-  "barcode": "696998727724"
+  "match": "manual",
+  "barcode": "019688101121"
  },
  {
   "id": "KLVR-045",
@@ -468232,8 +481618,10 @@ window.ALBUMS = [
    "Guitar"
   ],
   "genre": "Instrumental",
-  "label": "",
-  "catalog": [],
+  "label": "Newton Classics",
+  "catalog": [
+   "8802106"
+  ],
   "discs": null,
   "sound": "DDD",
   "priceCode": "",
@@ -468645,14 +482033,45 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Sonatas Op. 2 for violin and continuo",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "26 piccole Sonate autografe) B. a1",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "26 piccole Sonate autografe) B. a1",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "Martini",
    "Gregoletto",
    "Guglielmo",
    "Pocaterra"
   ],
-  "tracktext": "",
+  "tracktext": "Sonatas Op. 2 for violin and continuo  26 piccole Sonate autografe) B. a1  26 piccole Sonate autografe) B. a1 ",
   "back": true,
   "cover": true,
   "ocr": "Tartini: Violin Sonatas, Martini, Gregoletto, Guglielmo, Pocaterra, Newton Classics 8802141, ADD/DDD, 1971/1990 {R} 2012 {M, P}",
@@ -468698,12 +482117,83 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Sonata No. 1 In C.",
+      "tracks": [],
+      "range": "1–4"
+     },
+     {
+      "title": "Sonata No. 2 In G Minor",
+      "tracks": [],
+      "range": "5–8"
+     },
+     {
+      "title": "Sonata No. 3 In B Flat",
+      "tracks": [],
+      "range": "9–12"
+     },
+     {
+      "title": "Sonata No. 4 In D Minor",
+      "tracks": [],
+      "range": "13–16"
+     },
+     {
+      "title": "Sonata No. 5 In F",
+      "tracks": [],
+      "range": "17–20"
+     },
+     {
+      "title": "Sonata No. 6 In A Minor",
+      "tracks": [],
+      "range": "21–24"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Sonata No. 7 In D",
+      "tracks": [],
+      "range": "1–4"
+     },
+     {
+      "title": "Sonata No. 8 In E Minor",
+      "tracks": [],
+      "range": "5–8"
+     },
+     {
+      "title": "Sonata No. 9 In G.",
+      "tracks": [],
+      "range": "9–12"
+     },
+     {
+      "title": "Sonata No. 10 In C Minor",
+      "tracks": [],
+      "range": "13–16"
+     },
+     {
+      "title": "Sonata No. 11 In A",
+      "tracks": [],
+      "range": "17–20"
+     },
+     {
+      "title": "Sonata No. 12 In B Flat",
+      "tracks": [],
+      "range": "21–24"
+     }
+    ]
+   }
+  ],
   "credits": [
    "Balestracci",
    "Rambaldi"
   ],
-  "tracktext": "",
+  "tracktext": "Sonata No. 1 In C.  Sonata No. 2 In G Minor  Sonata No. 3 In B Flat  Sonata No. 4 In D Minor  Sonata No. 5 In F  Sonata No. 6 In A Minor  Sonata No. 7 In D  Sonata No. 8 In E Minor  Sonata No. 9 In G.  Sonata No. 10 In C Minor  Sonata No. 11 In A  Sonata No. 12 In B Flat ",
   "back": true,
   "cover": true,
   "ocr": "Albinoni: Trattenimenti da camera, Balestracci, Rambaldi, Newton Classics 8802098, DDD, 2003 {R} 2012 {M, P}",
@@ -468869,7 +482359,43 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Guitar Quintet No. 1 in D minor, G445",
+      "tracks": [],
+      "range": "1–4"
+     },
+     {
+      "title": "Guitar Quintet No. 2 In E, G446",
+      "tracks": [],
+      "range": "5–7"
+     },
+     {
+      "title": "Guitar Quintet No. 3 in B flat, G447",
+      "tracks": [],
+      "range": "8–11"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Guitar Quintet No. 4 In D, G448 'Fandango'",
+      "tracks": [],
+      "range": "1–3"
+     },
+     {
+      "title": "Guitar Quintet No. 9 in C, G453 'La ritirata di Madrid'",
+      "tracks": [],
+      "range": "4–7"
+     }
+    ]
+   }
+  ],
   "credits": [
    "Mezzena",
    "Pagliari",
@@ -468877,7 +482403,7 @@ window.ALBUMS = [
    "Berger",
    "Scattolin"
   ],
-  "tracktext": "",
+  "tracktext": "Guitar Quintet No. 1 in D minor, G445  Guitar Quintet No. 2 In E, G446  Guitar Quintet No. 3 in B flat, G447  Guitar Quintet No. 4 In D, G448 'Fandango'  Guitar Quintet No. 9 in C, G453 'La ritirata di Madrid' ",
   "back": true,
   "cover": true,
   "ocr": "Boccherini: Guitar Quintets, Mezzena, Pagliari, Volpato, Berger, Scattolin, Newton Classics 8802138, DDD, 1993 {R} 2012 {M, P}",

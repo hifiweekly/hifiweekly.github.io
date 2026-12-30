@@ -419,7 +419,7 @@ Beethoven, Ludwig van (1770 - 1827)
 * [BTVN-051] Piano Sonatas, Opp. 90, 101, 106, 109, 110 & 111, Solomon, EMI 0777 7 64708 2 5
 * [BTVN-052] The String Quartets, Emerson String Quartet, Deutsche Grammophon 477 8649
 * [BTVN-053] Complete Piano Trios, Borodin Trio, Brilliant Classics 93901
-* [BTVN-054] The early string qartets, Op.18, Takacs Quartet, Decca B00001864-02
+* [BTVN-054] The early string qartets, Op.18, Takacs Quartet, Decca B0001864-02
 * [BTVN-055] The middle string quartets Op.59 and Op.74, Takacs Quartet, Decca 470 847-2
 * [BTVN-056] The late string quartets, Opp.95, 127, 130-133 & 135, Takacs Quartet, Decca B0003875-02
 * [BTVN-057] The Late Quartets Opp. 95, 127, 130, 131, 132, 135, Grosse Fuge Op. 133, The Busch Quartet, Pearl GEMS 0053
@@ -517,7 +517,7 @@ Beethoven, Ludwig van (1770 - 1827)
 * [BTVN-149] Complete Music For Cello And Piano, Mstislav Rostropovich, Sviatoslav Richter, Maurice Gendron, Jean Françaix, Philips Classics 442 565-2 (2), ADD, 1994 {P}, D206206 (BMG Direct)
 * [BTVN-150] Sonaten: »Pathétique« · »Mondschein / Moonlight / Clair De Lune«, Emil Gilels, Deutsche Grammophon 400 036-2, DDD, 2001 {P}
 * [BTVN-151] The Complete Cello Sonatas, Guido Schiefen, Alfredo Perl, Oehms Classics OC 111 (2), DDD, 2009 {P}
-* [BTVN-152] Beethoven: String Quartets Nos. 7 and 9, Vogler String Quartet, 2007 {P}
+* [BTVN-152] Beethoven: String Quartets Nos. 7 and 9, Vogler String Quartet, Profil PH06062, 2007 {P}
 * [BTVN-153] Ode To Freedom · Bernstein In Berlin · Symphony No. 9, June Anderson, Sarah Walker, Klaus König, Jan-Hendrik Rootering, Chor Des Bayerischen Rundfunks, Rundfunkchor Berlin, Kinderchor Des Philharmonischen Chores Dresden, Symphonie-Orchester Des Bayerischen Rundfunks, Staatskapelle Dresden, New York Philharmonic, London Symphony Orchestra, Orchestre de Paris, Kirov Orchestra, Leonard Bernstein, Deutsche Grammophon 429 861-2, DDD, 1990 {P}, D184239 (BMG Direct)
 Berg, Alban (1885 - 1935)
 * [BERG-001] Violin Concerto, Stravinsky: Violin Concerto, Kaplan, Budapest Festival Orchestra, Foster, Koch 3-7530-2 HI
@@ -541,7 +541,7 @@ Bernstein, Leonard (1918 - 1990)
 * [BSTN-002] Bernstein conducts Bernstein, “Candide” Overture, Symphonic Dances from “West Side Story”, Symphonic Suite from “On The Waterfront”, Fancy Free, Prelude, Fugue and Riffs, Dybbuk, Symphony No.1, Symphony No.2, Symphony No.3, I Hate Music!, La Bonne Cuisine, Trouble in Tahiti, Facsimile, Mass, New York Philharmonic, New York City Ballet Orchestra, Francescatti, Entremont, Bogart, Camerata Singers, Tourel, Butler, Williams, Clarke, Brown, Patrick, Columbia Wind Ensemble, Titus, Berkshire Boy Choir, Bernstein, Sony Classical 88697880862
 * [BSTN-003] The Original Jacket Collection: Bernstein Conducts Bernstein, Overture from Candite, Symphonic Dances from West Side Story, Symphonic Suite from On the Waterfront, Fancy Free, Jeremiah, Symphony No.1, The Age of Anxiety, Symphony No.2, etc., Sony BMG 88697 27988 2
 * [BSTN-004] West Side STory, Symphonic Suite from the film “On the Waterfront”, Te Kanawa, Carreras, Troyanos, Ollmann, Horne, Israel Philharmonic Orchestra, Bernstein, Deutsche Grammophon D 215404, DDD, 1982/85 {R} 1985 {M, P}
-* [BSTN-005] Sharon Bezaly plays Bacri, Bernstein, Dean, Rouse, Sharon Bezaly, 2010 {P}
+* [BSTN-005] Sharon Bezaly plays Bacri, Bernstein, Dean, Rouse, Sharon Bezaly, BIS BIS-CD-1799, 2010 {P}
 Biber, Heinrich Ignaz Franz (?)
 * [BBRX-001] Violin Sonatas - 8 Sonatae A Violino Solo, Salzburg 1681; Sonata Representativa; Sonata "La Pastorella"; 2 Passagalias, Romanesca, Andrew Manze, Nigel North, John Toll, Harmonia Mundi HMU 907134.35 (2), 1994 {P}
 Bizet, Georges (1838 - 1875)
@@ -680,7 +680,7 @@ Brahms, Johannes (1833 - 1987)
    * [BRMS-100] Hungarian Dances, Staatskapelle Berlin, Otmar Suitner, Denon CO-74597, 1990 {P}
    * [BRMS-101] Brahms: Late Piano Works, Valery Afanassiev, Denon COCO-75090, DDD, 1992 {P}
    * [BRMS-102] Violin Concerto • Double Concerto, Vadim Repin, Truls Mørk, Gewandhausorchester Leipzig, Riccardo Chailly, Deutsche Grammophon 477 7470, 2008 {P}
-   * [BRMS-103] Symphonies 1-4, Tonhalle Orchestra Zurich, David Zinman, RCA Red Seal (3), 2011 {P}
+   * [BRMS-103] Symphonies 1-4, Tonhalle Orchestra Zurich, David Zinman, RCA Red Seal 88697 93349 2 (3), 2011 {P}
    * [BRMS-104] Piano Concertos (Complete) / Overtures (Complete) / Haydn Variations, Claudio Arrau, Concertgebouworkest, Bernard Haitink, Philips Classics 438 320-2 (2), ADD, 1993 {P}
    * [BRMS-105] The Complete String Quartets / The Complete Clarinet Sonatas, Quartetto Italiano, George Pieterson, Hephzibah Menuhin, Philips Classics 456 320-2 (2), ADD, 1997 {P}
    * [BRMS-106] The Complete Quintets Including The Clarinet Quintet / The Piano Quintet, Werner Haas, Philharmonisches Oktett Berlin, Philips Classics 446 172-2 (2), ADD
@@ -1222,7 +1222,7 @@ Liszt, Franz (1811 - 1886)
    * [LSZT-044] Faust Symphony, Tone Poems, Psalm XIII, Midgley, Royal Philharmonic Orchestra, Philharmonia Orchestra, Beecham, Silvestri, EMI Classics 7243 4 76927 2 7, ADD, 1958, 1955 {R}, 1987, 1989 {M}, 2005 {M, P}
    * [LSZT-045] Work for Piano and Orchestra, Volume 2, De profundis, Malediction, Totentanz, Lortie, Residentie Orchestra The Hague, Pehlivanian, Chandos CHAN 9864, DDD, 2001 {R, M, P}
    * [LSZT-046] Les Preludes, Mazeppa, Ungarische Rhapsodie Nr. 4, Smetana: Die Moldau, Vysehrad, Berliner Philharmoniker, Karajan, Deutsche Grammophon 447 415-2 [G|OR], ADD, 1961 {R}
-   * [LSZT-047] Ceuvres pour piano, Cziffra, ADD/DDD, 1957-1986 {R} 1998, 2001 {M} 2001 {P}
+   * [LSZT-047] Ceuvres pour piano, Cziffra, EMI Classics 7243 5 74512 2 2, ADD/DDD, 1957-1986 {R} 1998, 2001 {M} 2001 {P}
    * [LSZT-048] The Piano Concertos, Danse macabre, Brendel, London Philharmonic Orchestra, Haitink, Philips 426 637-2 [P|S|L], ADD, 1972 {R} 1990 {M, P}
    * [LSZT-049] 6 Hungarian Rhapsodies, Gewandhausorchester Leipzig, Masur, Philips D 115557 [P|H], DDD, 1984 {R, M, P}
    * [LSZT-050] Piano Concerto No. 1 in E flat, Piano Concerto No. 2 in A, Dohnanyi: Variations on a Nursery Song, Kocsis, Budapest Festival Orchestra, Fischer, Philips 422 380-2 [P|H], DDD, 1988/89 {R} 1989 {M, P}
@@ -1635,7 +1635,7 @@ Prokofiev, Sergei (1891 - 1953)
       * [PKFV-008] Complete Concertos, Ashkenazy, Bell, Harrell, London Symphony Orchestra, Previn, Orchestre Symphonique de Montreal, Dutoit, Royal Philharmonic Orchestra, Ashkenazy, Decca 473 259-2
       * [CHPN-015] Piano Sonata no.2, Ravel: Gaspard de la nuit, Prokofiev: Piano Sonata no.6, Pogorelich, Deutsche Grammophon 463 678-2
       * [PKFV-009] War and Peace, Vishnevskaya, Miller, Ochman, Gedda, Ghiuselev, Choeurs de Radio France, Orchestre National de France, Rostropovich, Eratio 2564 68801-0
-      * [PKFV-010] Erich Leinsdorf conducts Prokofiev, Symphonies, Piano Concertos, Violin Concertos, Romeo and Juliet, Lieutenant Kije, Browning, Friedman, Perlman, Boston Symphony Orchestra, Leinsdorf,
+      * [PKFV-010] Erich Leinsdorf conducts Prokofiev, Symphonies, Piano Concertos, Violin Concertos, Romeo and Juliet, Lieutenant Kije, Browning, Friedman, Perlman, Boston Symphony Orchestra, Leinsdorf, RCA Red Seal 88697809452
       * [PKFV-011] Cinderella, Aschenbrodel, USSR TV and Radio Large Symphony Orchestra, Rozhdestvensky, Audiophile Classics APL 101.752 - 2CD
       * [PKFV-012] Peter and the Wolf (Without Narration), Saint-Saens: Carnival of the Animals, St. Petersburg Radio & TV Symphony Orchestra, Gorkovenko, Infinity Digital AK 57234
       * [PKFV-013] Violin Concertos 1 & 2, Sonata for Solo Violin, Gil Shaham, London Symphony Orchestra, Previn, Deutsche Grammophon 447 758-2
@@ -2514,7 +2514,7 @@ Miscellaneous & Collections
       * [MISC-137] Offenbach/Rosenthal: PGaite Parisienne, Chopin/Douglas: Les Sylphides, Delibes: Coppelia - Suite, Berliner Philharmoniker, Karajan, Deutsche Grammophon 423 215-2 [10][G|MW], ADD, 1961/1972 {R} 1988 {M, P}
       * [MISC-138] Mozart: Clarinet Concerto in A, K.622, Debussy: Premiere Rapsodie, Takemitsu: Fantasma/cantos, Meyer, Berliner Philharmoniker, Abbado, EMI Classics CDC 556832, DDD, 1999 {R, M, P}
       * [MISC-139] Gidon Kremer Plays 20th-century Composers, Prokofiev: Violin Sonata no.1, Violin Concerto no.1 - II. Scherzo, Sonata for two violins, Kupkovic: Souvenir, Karayev: Concerto for violin and orchestra, Salmanov: Sonata no.2 for violin and piano, Schoenberg: Fantasy for violin and piano, Webern: 4 Pieces Op.7, Stockhausen: Tierkreis, Martynov: Come in!, Lourie: Concerto da camera, Kremer, Grindenko, Muntyan, Bondarenko, Maisenberg, Smirnov, German Chamber Philharmonic Society, Moscow Philharmoic Society Soloists, USSR State TV & Radio Symphony Orchestra, Kozhukar, Bashmet, Brilliant Classics 9242, ADD, 1967,70,76,77,88,90,92 {R} 2011 {M, P}
-      * [MISC-140] The Russian Archives: Kissin plays Russian Piano Music, Tchaikovsky, Shostakovich, Prokofiev, Rachmaninoff, Scriabin, Moscow Philharmoic Orchestra, St Petersburg Academic Symphony Orchestra, St Petersburg Chamber Orchestra, Chistiakov, Gergiev, Spivakov, 1985-89 {R} 2011 {M, P}
+      * [MISC-140] The Russian Archives: Kissin plays Russian Piano Music, Tchaikovsky, Shostakovich, Prokofiev, Rachmaninoff, Scriabin, Moscow Philharmoic Orchestra, St Petersburg Academic Symphony Orchestra, St Petersburg Chamber Orchestra, Chistiakov, Gergiev, Spivakov, Brilliant Classics 9243, 1985-89 {R} 2011 {M, P}
       * [MISC-141] Living Stereo 60 CD Collection 1, RCA Red Seal S70480C, Sony Music 88697 72060 2, AAD/ADD
       * [MISC-142] Living Stereo 60 CD Collection 2, RCA, Sony Music 88843 00350 2, AAD/ADD
       * [MISC-143] Florilegium Series: The Baroque Era, Arne: 8 Overtues, Boyce: 8 Symphonies, Blow: Venus & Adonis, Purcell: Theatre Music, Purchell: The Indian Queen, Songs from the Restoration Theatre, Handel: Water & Fireworks Music, Handle: Concerti grossi, Handle & Arne: Arias, Handle: Italian Contatas, Handel: Messiah, Handel: La Resurrezione, Handle: Orlando, Bach J.S.: Goldberg Variations, Bach J. S.: Brandenburg Concertos, Bach J. S.: Concertos for 3 & 4 harpsichords, Bach J. S.: Sacred Cantatas Nos.8, 78 && 99, Bach J. S.: Coffee & Peasant Cantatas, Bach C. P. E.: 6 String symphonies, Bach J. C.: 6 Favourite Overtures, Telemann: Double & Triple Concertos, Biber: Requiem, Musique pour la Chambre du Roy, Rebel: Les Elemens, Destouches: Les Elements, Royer: Pieces de clavecin, Rameau: Ouvertures, Couperin: 3 Lecons de tenebres, Albinoni: Concertos, Carissimi: Cantatas, Geminiani: Concerti grossi, Pergolesi: Stabat Mater, Scarlatti: Sinfonie & Harpsichord Concertos, Scarlatti: Harpsichord Sonatas, Vivaldi: The four seaons, Vivaldi: Stabat Mater, Vivaldi: 3 cell concertos, Vivaldi: violin concertos, Vivaldi: Oboe Concertos, Vivaldi: Gloria in D, Christmas Concertos, Concerti di flauti, Il Pianto di Maria, AAM, Hogwood, English Songs, etc. Loiseau-lyre 478 6753 [D|C|50], DDD/ADD, 2014 {M, P}
