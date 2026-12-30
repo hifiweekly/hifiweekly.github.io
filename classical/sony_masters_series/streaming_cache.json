@@ -40,7 +40,7 @@
    "tracks": 119,
    "match": "upc"
   },
-  "ytm": null
+  "ytm": "OLAK5uy_nfs5SMMjRzbmaR5WTnbru_5PSdOYJUvio"
  },
  "88883737172": {
   "upc": [
@@ -71,12 +71,18 @@
    "tracks": 21,
    "match": "search"
   },
-  "ytm": null
+  "ytm": "OLAK5uy_ndcZ1Zdx2DOiNTXrRfLBSTkQoXnVeIR_M"
  },
  "88697727252": {
   "upc": [],
-  "apple": null,
-  "ytm": null
+  "apple": {
+   "id": 402785270,
+   "name": "Brahms: Händel Variations",
+   "artist": "Murray Perahia",
+   "tracks": 13,
+   "match": "lengths"
+  },
+  "ytm": "OLAK5uy_kroVWWzp6dcTjFBfD53x89rbsRPv4jUPY"
  },
  "88875123912": {
   "upc": [
@@ -371,13 +377,13 @@
    "5414939981692"
   ],
   "apple": {
-   "id": 1675275391,
-   "name": "Handel: Water Music",
-   "artist": "Akademie für Alte Musik Berlin",
+   "id": 394903109,
+   "name": "Händel: Music for the Royal Fireworks; Water Music Suite 1-3",
+   "artist": "Jean-Claude Malgoire & La Grande Écurie et la Chambre du Roy",
    "tracks": 23,
-   "match": "upc"
+   "match": "lengths"
   },
-  "ytm": "OLAK5uy_lZaWFSeS6Y0uOoEzTGgCum7NY_OQwKzIY"
+  "ytm": null
  },
  "88985322812": {
   "upc": [
@@ -390,7 +396,7 @@
    "tracks": 13,
    "match": "upc"
   },
-  "ytm": null
+  "ytm": "OLAK5uy_mZP0XvUDfYHaOvJACGfigXu8PiIu36uxM"
  },
  "88875126182": {
   "upc": [
@@ -407,8 +413,14 @@
  },
  "88875060962": {
   "upc": [],
-  "apple": null,
-  "ytm": null
+  "apple": {
+   "id": 1030148687,
+   "name": "Bach, Beethoven, Rzewski",
+   "artist": "Igor Levit",
+   "tracks": 105,
+   "match": "lengths"
+  },
+  "ytm": "OLAK5uy_kb6vJ3uACc6UXkOI_smvbSXMPbPC5aIhM"
  },
  "88697826772": {
   "upc": [],
@@ -419,7 +431,14 @@
   "upc": [
    "886444524155"
   ],
-  "apple": null,
+  "apple": {
+   "id": 906590551,
+   "name": "Isaac Stern Plays Brahms",
+   "artist": "Isaac Stern",
+   "tracks": 41,
+   "match": "lengths",
+   "sf": "gb"
+  },
   "ytm": "OLAK5uy_lcwXp3_vn6lpZg-kovL9VKP1Y3Vt3btTY"
  },
  "886443719415": {
@@ -530,7 +549,13 @@
   "upc": [
    "886443851863"
   ],
-  "apple": null,
+  "apple": {
+   "id": 685604431,
+   "name": "The Verdi Album",
+   "artist": "Jonas Kaufmann",
+   "tracks": 15,
+   "match": "lengths"
+  },
   "ytm": "OLAK5uy_nufEJSve3bUu03eWPn_uoFZhA1i6uZQAE"
  },
  "88985321792": {
@@ -548,8 +573,14 @@
  },
  "19075964442": {
   "upc": [],
-  "apple": null,
-  "ytm": null
+  "apple": {
+   "id": 1538048894,
+   "name": "Beethoven: The Complete String Quartets",
+   "artist": "Juilliard String Quartet",
+   "tracks": 71,
+   "match": "lengths"
+  },
+  "ytm": "OLAK5uy_nQjUAMmsx4px7dxYKGnFB-fcMJIEPsQ6E"
  },
  "88875135622": {
   "upc": [
@@ -659,7 +690,14 @@
   "upc": [
    "886448149835"
   ],
-  "apple": null,
+  "apple": {
+   "id": 1500259581,
+   "name": "Bernstein Conducts Tchaikovsky",
+   "artist": "Leonard Bernstein",
+   "tracks": 30,
+   "match": "lengths",
+   "sf": "gb"
+  },
   "ytm": "OLAK5uy_nYrKx4PreFjeZP1Qj9cl5thYfC5i5TKTU"
  },
  "88883737202": {
@@ -725,7 +763,7 @@
    "tracks": 93,
    "match": "upc"
   },
-  "ytm": null
+  "ytm": "OLAK5uy_lu095P8zVNhqsEzMjBed2GgwcdezseQxk"
  },
  "82876 82576 2": {
   "upc": [],
@@ -808,7 +846,7 @@
    "tracks": 83,
    "match": "upc"
   },
-  "ytm": null
+  "ytm": "OLAK5uy_lx9IdjbIIGAEvk1oO5dowyhBO5zZ6KN5c"
  },
  "19439788352": {
   "upc": [
@@ -886,12 +924,18 @@
    "tracks": 105,
    "match": "upc"
   },
-  "ytm": null
+  "ytm": "OLAK5uy_kHNmw2xUZji3tNmNDAByH34njJ99002Wo"
  },
  "477 9528": {
   "upc": [],
-  "apple": null,
-  "ytm": null
+  "apple": {
+   "id": 1452651675,
+   "name": "Boulez - Mahler",
+   "artist": "Pierre Boulez",
+   "tracks": 104,
+   "match": "lengths"
+  },
+  "ytm": "OLAK5uy_m7lIRTzwoi7M0TFO9gp_4wFwvldDYpRPE"
  },
  "88883797762": {
   "upc": [
@@ -917,7 +961,7 @@
    "tracks": 33,
    "match": "upc"
   },
-  "ytm": null
+  "ytm": "OLAK5uy_l2Xpu14jcCouWuuiBjHe9D8FxVr66tHBs"
  },
  "19439787742": {
   "upc": [
@@ -930,7 +974,7 @@
    "tracks": 33,
    "match": "upc"
   },
-  "ytm": null
+  "ytm": "OLAK5uy_kNPJhtNmgyVNULQk2ihlahExb3WJDIiBU"
  },
  "88875108732": {
   "upc": [
@@ -994,7 +1038,7 @@
    "886444241823"
   ],
   "apple": null,
-  "ytm": null
+  "ytm": "OLAK5uy_n_KaeSMgoA0qy24zVO1zYIAuUbK6vFkKk"
  },
  "88697808372": {
   "upc": [
@@ -1012,7 +1056,7 @@
  "88691988302": {
   "upc": [],
   "apple": null,
-  "ytm": null
+  "ytm": "OLAK5uy_lm29X_YVBnbR7o0A1C6vV0mj2vG0F0CgE"
  },
  "886446606569": {
   "upc": [
@@ -1077,7 +1121,7 @@
    "tracks": 119,
    "match": "upc"
   },
-  "ytm": null
+  "ytm": "OLAK5uy_nWJv0Kv7t_7z9vgetnDjosVeZ4KUp_xtw"
  },
  "88875126242": {
   "upc": [
@@ -1090,7 +1134,7 @@
    "tracks": 38,
    "match": "upc"
   },
-  "ytm": null
+  "ytm": "OLAK5uy_lK2WZS2Y9vB1zKKNtvp8cFExKBEUpV0Ks"
  },
  "88697884142": {
   "upc": [
@@ -1103,7 +1147,7 @@
    "tracks": 169,
    "match": "upc"
   },
-  "ytm": null
+  "ytm": "OLAK5uy_nnlDwfNXVtXzVJOU2xiZtQ9_ad3IFHVbA"
  },
  "88883737232": {
   "upc": [
@@ -1129,18 +1173,18 @@
    "tracks": 147,
    "match": "upc"
   },
-  "ytm": null
+  "ytm": "OLAK5uy_kcuLA8b9urS0z9Cwa3igdFdfaje2GfH_8"
  },
  "88697 77678 2": {
   "upc": [
    "028944707526"
   ],
   "apple": {
-   "id": 1452151425,
-   "name": "Beethoven: The String Quartets (Complete)",
-   "artist": "Emerson String Quartet",
+   "id": 1648305509,
+   "name": "Beethoven: String Quartets (2022 Remastered Version)",
+   "artist": "Budapest String Quartet",
    "tracks": 71,
-   "match": "upc"
+   "match": "lengths"
   },
   "ytm": "OLAK5uy_lYAXTYL50wDluHEgq98KCYc8y5KEprtCw"
  },
@@ -1168,7 +1212,7 @@
    "tracks": 48,
    "match": "upc"
   },
-  "ytm": null
+  "ytm": "OLAK5uy_mJIIZGVUMw6iRlLNKZF2t-G6KKueGZk5A"
  },
  "88697884152": {
   "upc": [
@@ -1194,7 +1238,7 @@
    "tracks": 31,
    "match": "upc"
   },
-  "ytm": null
+  "ytm": "OLAK5uy_l6JHwxdI57OEQPbwpkK3JCxE7hQztj6rA"
  },
  "88697884092": {
   "upc": [],
@@ -1212,7 +1256,7 @@
    "tracks": 109,
    "match": "upc"
   },
-  "ytm": null
+  "ytm": "OLAK5uy_kLplrTE0JcNsV2Zrk5gZR0kghtI4PFYVM"
  },
  "886443992016": {
   "upc": [
@@ -1276,5 +1320,185 @@
    "match": "upc"
   },
   "ytm": "OLAK5uy_n5m5-qXuX3W47qonHypiw-1Mjhe2_NCJc"
+ },
+ "88691918042": {
+  "upc": [],
+  "apple": {
+   "id": 500235669,
+   "name": "Mozart: String Quartets & Quintets",
+   "artist": "Guarneri Quartet",
+   "tracks": 48,
+   "match": "lengths"
+  },
+  "ytm": "OLAK5uy_mEVLRfn4ifSIMlpUwJBxFnfQ-6BR89atc"
+ },
+ "88691975782": {
+  "upc": [],
+  "apple": {
+   "id": 548974361,
+   "name": "Beethoven: Complete String Quartets",
+   "artist": "Tokyo String Quartet",
+   "tracks": 80,
+   "match": "lengths"
+  },
+  "ytm": null
+ },
+ "88691975792": {
+  "upc": [],
+  "apple": {
+   "id": 549355459,
+   "name": "Early Domingo",
+   "artist": "Plácido Domingo",
+   "tracks": 70,
+   "match": "lengths"
+  },
+  "ytm": null
+ },
+ "88691989112": {
+  "upc": [],
+  "apple": null,
+  "ytm": "OLAK5uy_ld1ACW28dcJuPkwYx7q7X4kq5KrThI5K8"
+ },
+ "88691991362": {
+  "upc": [],
+  "apple": {
+   "id": 548979383,
+   "name": "Great Concertos and Sonatas",
+   "artist": "Emil Gilels, Chicago Symphony Orchestra, Eugene Ormandy, Fritz Reiner, New York Philharmonic, The Philadelphia Orchestra & Zubin Mehta",
+   "tracks": 32,
+   "match": "lengths"
+  },
+  "ytm": null
+ },
+ "88725409112": {
+  "upc": [],
+  "apple": {
+   "id": 548992207,
+   "name": "Antonín Dvorák: The Symphonies",
+   "artist": "Sir Andrew Davis, Philharmonia Orchestra, David Zinman, Marcel Moyse, Marlboro Woodwind Ensemble, Munich Philharmonic, Rudolf Kempe & SWF Symphony Orchestra",
+   "tracks": 55,
+   "match": "lengths"
+  },
+  "ytm": "OLAK5uy_n--QkCIANVrYBsK-OLFKpTn4QFvAGyQns"
+ },
+ "88725417202": {
+  "upc": [],
+  "apple": {
+   "id": 550980189,
+   "name": "Eugene Ormandy conducts 20th Century Classics",
+   "artist": "Eugene Ormandy",
+   "tracks": 191,
+   "match": "lengths"
+  },
+  "ytm": null
+ },
+ "88843015172": {
+  "upc": [],
+  "apple": {
+   "id": 808042144,
+   "name": "Carl Orff: Carmina Burana, Die Kluge, Der Mond, Ein Weihnachtsspiel & Ein Osterspiel",
+   "artist": "Kurt Eichhorn",
+   "tracks": 76,
+   "match": "lengths"
+  },
+  "ytm": null
+ },
+ "88843015232": {
+  "upc": [],
+  "apple": null,
+  "ytm": "OLAK5uy_mx9nTbCH0jT-LeGaQ3A4H6BF9Vjj-HKWo"
+ },
+ "88843063682": {
+  "upc": [],
+  "apple": {
+   "id": 906593725,
+   "name": "Bruckner: Symphonies Nos. 1-9",
+   "artist": "Kurt Masur",
+   "tracks": 35,
+   "match": "lengths"
+  },
+  "ytm": null
+ },
+ "88843077912": {
+  "upc": [],
+  "apple": {
+   "id": 906590556,
+   "name": "Mendelssohn: String Symphonies",
+   "artist": "Roy Goodman",
+   "tracks": 40,
+   "match": "lengths"
+  },
+  "ytm": null
+ },
+ "88875052182": {
+  "upc": [],
+  "apple": {
+   "id": 991744142,
+   "name": "Nielsen: Symphonies Nos. 1 - 6",
+   "artist": "Paavo Berglund & The Royal Danish Orchestra",
+   "tracks": 22,
+   "match": "lengths"
+  },
+  "ytm": null
+ },
+ "88875063922": {
+  "upc": [],
+  "apple": {
+   "id": 989709343,
+   "name": "Scriabin: The Symphonies",
+   "artist": "Dmitri Kitajenko",
+   "tracks": 20,
+   "match": "lengths"
+  },
+  "ytm": "OLAK5uy_kJRXYm2RuPKhlZYBps5UiMO5x5_Sz37e8"
+ },
+ "88875124582": {
+  "upc": [],
+  "apple": {
+   "id": 1046366865,
+   "name": "The Tokyo String Quartet Plays Haydn and Mozart",
+   "artist": "Tokyo String Quartet",
+   "tracks": 60,
+   "match": "lengths"
+  },
+  "ytm": "OLAK5uy_kxzmAsxd8EiRn8gndNrfm9YBGwSkmaQ2I"
+ },
+ "88875126952": {
+  "upc": [],
+  "apple": {
+   "id": 1090409879,
+   "name": "Vaughan Williams: Symphonies 1-9, Concertos & Portraits",
+   "artist": "André Previn",
+   "tracks": 52,
+   "match": "lengths"
+  },
+  "ytm": "OLAK5uy_kcVmv-FZEtI5jaVC9TouiBOnh8H0M7-N0"
+ },
+ "88985314362": {
+  "upc": [],
+  "apple": {
+   "id": 405294950,
+   "name": "Tchaikovsky: Symphonies Nos. 1-6",
+   "artist": "Yuri Temirkanov & Royal Philharmonic Orchestra",
+   "tracks": 35,
+   "match": "lengths"
+  },
+  "ytm": null
+ },
+ "88985321992": {
+  "upc": [],
+  "apple": null,
+  "ytm": "OLAK5uy_lx_r3HK_9wLObR83B-vNf9Bwq1c9c543M"
+ },
+ "88985373482": {
+  "upc": [],
+  "apple": {
+   "id": 1225122385,
+   "name": "Mozart: Wind Concertos",
+   "artist": "Eugene Ormandy",
+   "tracks": 26,
+   "match": "lengths"
+  },
+  "ytm": null
  }
 }
