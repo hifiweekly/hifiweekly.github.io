@@ -49834,7 +49834,7 @@ window.ALBUMS = [
    "J. S. Bach"
   ],
   "performers": [
-   "Hansgeorg Schneider",
+   "Hansgeorg Schmeiser",
    "Ingomar Rainer",
    "Othmar Müller"
   ],
@@ -49857,23 +49857,74 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Flute Sonata in B Minor, BWV 1030",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Flute Sonata in E Minor, BWV 1034",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Flute Sonata in E Major, BWV 1035",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Flute Sonata in A Major, BWV 1032",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Sonata in G Minor, BWV 1020",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Flute Sonata in C Major, BWV 1033",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Flute Sonata in E-Flat Major, BWV 1031",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Suite in C Minor, BWV 997",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Partita in A Minor, BWV 1013",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
-   "Hansgeorg Schneider",
+   "Hansgeorg Schmeiser",
    "Ingomar Rainer",
    "Othmar Müller"
   ],
-  "tracktext": "",
+  "tracktext": "Flute Sonata in B Minor, BWV 1030  Flute Sonata in E Minor, BWV 1034  Flute Sonata in E Major, BWV 1035  Flute Sonata in A Major, BWV 1032  Sonata in G Minor, BWV 1020  Flute Sonata in C Major, BWV 1033  Flute Sonata in E-Flat Major, BWV 1031  Suite in C Minor, BWV 997  Partita in A Minor, BWV 1013 ",
   "back": false,
-  "cover": false,
-  "ocr": "Sonatas for flute and continuo, Hansgeorg Schneider, Ingomar Rainer, Othmar Müller, Nimbus Records NI 5829/30 (2), 2008 {P}",
-  "raw": "Sonatas for flute and continuo, Hansgeorg Schneider, Ingomar Rainer, Othmar Müller, Nimbus Records NI 5829/30 (2), 2008 {P}",
+  "cover": true,
+  "ocr": "Sonatas for flute and continuo, Hansgeorg Schmeiser, Ingomar Rainer, Othmar Müller, Nimbus Records NI 5829/30 (2), 2008 {P}",
+  "raw": "Sonatas for flute and continuo, Hansgeorg Schmeiser, Ingomar Rainer, Othmar Müller, Nimbus Records NI 5829/30 (2), 2008 {P}",
   "lines": [
    306
   ],
   "discogs": [],
   "country": "",
-  "desc": "Bach: Sonatas for flute and continuo, Hansgeorg Schneider, Ingomar Rainer, Othmar Müller.",
+  "desc": "Bach: Sonatas for flute and continuo, Hansgeorg Schmeiser, Ingomar Rainer, Othmar Müller.",
   "rip": "none",
   "match": "barcode",
   "barcode": "710357582929",
@@ -84194,7 +84245,7 @@ window.ALBUMS = [
   ],
   "tracktext": "",
   "back": false,
-  "cover": false,
+  "cover": true,
   "ocr": "Beethoven: 12 Piano Sonatas, The 5 Piano Concertos, Claudio Arrau, Warner Classics 5021732484819 (8), 2025 {P}",
   "raw": "Beethoven: 12 Piano Sonatas, The 5 Piano Concertos, Claudio Arrau, Warner Classics 5021732484819 (8), 2025 {P}",
   "lines": [
@@ -84341,7 +84392,7 @@ window.ALBUMS = [
   "section": "COMPOSER",
   "title": "Piano Trios Opus 1, Nos. 2 & 3",
   "composers": [
-   "Beethoven"
+   "Ludwig van Beethoven"
   ],
   "performers": [
    "Vienna Piano Trio"
@@ -84352,7 +84403,7 @@ window.ALBUMS = [
   "genre": "Chamber",
   "label": "Nimbus Records",
   "catalog": [
-   "NI 4661"
+   "NI 5661"
   ],
   "discs": 1,
   "sound": "",
@@ -84364,19 +84415,71 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Piano Trio In G Major, Op. 1, No. 2",
+      "tracks": [
+       [
+        1,
+        "Adagio - Allegro Vivace"
+       ],
+       [
+        2,
+        "Largo Con Espressione"
+       ],
+       [
+        3,
+        "Scherzo Allegro"
+       ],
+       [
+        4,
+        "Finale Presto"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Piano Trio In C Minor, Op. 1, No. 3",
+      "tracks": [
+       [
+        5,
+        "Allegro Con Brio"
+       ],
+       [
+        6,
+        "Andante Cantabile, Con Variazioni"
+       ],
+       [
+        7,
+        "Menuetto Quasi Allegro"
+       ],
+       [
+        8,
+        "Finale Prestissimo"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
   "credits": [
    "Vienna Piano Trio"
   ],
-  "tracktext": "",
-  "back": false,
-  "cover": false,
-  "ocr": "Piano Trios Opus 1, Nos. 2 & 3, Vienna Piano Trio, Nimbus Records NI 4661, 2000 {P}",
-  "raw": "Piano Trios Opus 1, Nos. 2 & 3, Vienna Piano Trio, Nimbus Records NI 4661, 2000 {P}",
+  "tracktext": "Piano Trio In G Major, Op. 1, No. 2 Adagio - Allegro Vivace Largo Con Espressione Scherzo Allegro Finale Presto Piano Trio In C Minor, Op. 1, No. 3 Allegro Con Brio Andante Cantabile, Con Variazioni Menuetto Quasi Allegro Finale Prestissimo",
+  "back": true,
+  "cover": true,
+  "ocr": "Piano Trios Opus 1, Nos. 2 & 3, Vienna Piano Trio, Nimbus Records NI 5661, 2000 {P}",
+  "raw": "Piano Trios Opus 1, Nos. 2 & 3, Vienna Piano Trio, Nimbus Records NI 5661, 2000 {P}",
   "lines": [
    484
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/25954852"
+  ],
   "country": "",
   "desc": "Beethoven: Piano Trios Opus 1, Nos. 2 & 3, Vienna Piano Trio.",
   "rip": "none",
@@ -280607,13 +280710,115 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Violin Sonata in B-Flat Major, K. 10",
+      "tracks": [
+       [
+        1,
+        "I. Allegro"
+       ],
+       [
+        2,
+        "II. Andante"
+       ],
+       [
+        3,
+        "III. Menuetto 1 & 2"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Violin Sonata in G Major, K. 11",
+      "tracks": [
+       [
+        4,
+        "I. Andante"
+       ],
+       [
+        5,
+        "II. Allegro-Menuetto-Allegro"
+       ]
+      ],
+      "range": "4–5"
+     },
+     {
+      "title": "Violin Sonata in A Major, K. 12",
+      "tracks": [
+       [
+        6,
+        "I. Andante"
+       ],
+       [
+        7,
+        "II. Allegro"
+       ]
+      ],
+      "range": "6–7"
+     },
+     {
+      "title": "Violin Sonata in F Major, K. 13",
+      "tracks": [
+       [
+        8,
+        "I. Allegro"
+       ],
+       [
+        9,
+        "II. Andante"
+       ],
+       [
+        10,
+        "III. Menuetto 1 & 2"
+       ]
+      ],
+      "range": "8–10"
+     },
+     {
+      "title": "Violin Sonata in C Major, K. 14",
+      "tracks": [
+       [
+        11,
+        "I. Allegro"
+       ],
+       [
+        12,
+        "II. Allegro"
+       ],
+       [
+        13,
+        "III. Menuetto 1 & 2"
+       ]
+      ],
+      "range": "11–13"
+     },
+     {
+      "title": "Violin Sonata in B-Flat Major, K. 15",
+      "tracks": [
+       [
+        14,
+        "I. Andante maestoso"
+       ],
+       [
+        15,
+        "II. Allegro Grazioso"
+       ]
+      ],
+      "range": "14–15"
+     }
+    ]
+   }
+  ],
   "credits": [
    "Hansgeorg Schmeiser"
   ],
-  "tracktext": "",
+  "tracktext": "Violin Sonata in B-Flat Major, K. 10 I. Allegro II. Andante III. Menuetto 1 & 2 Violin Sonata in G Major, K. 11 I. Andante II. Allegro-Menuetto-Allegro Violin Sonata in A Major, K. 12 I. Andante II. Allegro Violin Sonata in F Major, K. 13 I. Allegro II. Andante III. Menuetto 1 & 2 Violin Sonata in C Major, K. 14 I. Allegro II. Allegro III. Menuetto 1 & 2 Violin Sonata in B-Flat Major, K. 15 I. Andante maestoso II. Allegro Grazioso",
   "back": false,
-  "cover": false,
+  "cover": true,
   "ocr": "The Early Sonatas KV 10-15, Hansgeorg Schmeiser, Nimbus Records NI 5754, 2006 {P}",
   "raw": "The Early Sonatas KV 10-15, Hansgeorg Schmeiser, Nimbus Records NI 5754, 2006 {P}",
   "lines": [
@@ -336682,7 +336887,7 @@ window.ALBUMS = [
   "section": "COMPOSER",
   "title": "Piano Sonatas Volume 2",
   "composers": [
-   "Schubert"
+   "Franz Schubert"
   ],
   "performers": [
    "Marta Deyanova"
@@ -351681,8 +351886,8 @@ window.ALBUMS = [
   "section": "COMPOSER",
   "title": "Shostakovich: Quartets no.3 & no.7; Prokofiev: Quartet no.2",
   "composers": [
-   "Shostakovich",
-   "Prokofiev"
+   "Dmitri Shostakovich",
+   "Sergei Prokofiev"
   ],
   "performers": [
    "The Kopelman Quartet"
@@ -351705,13 +351910,81 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "String Quartet No. 3 in F Major, Op. 73",
+      "tracks": [
+       [
+        1,
+        "I. Allegretto"
+       ],
+       [
+        2,
+        "II. Moderato con moto"
+       ],
+       [
+        3,
+        "III. Allegro non troppo"
+       ],
+       [
+        4,
+        "IV. Adagio"
+       ],
+       [
+        5,
+        "V. Moderato"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "String Quartet No. 7 in F-Sharp Major, Op. 108",
+      "tracks": [
+       [
+        6,
+        "I. Allegretto"
+       ],
+       [
+        7,
+        "II. Lento"
+       ],
+       [
+        8,
+        "III. Allegro"
+       ]
+      ],
+      "range": "6–8"
+     },
+     {
+      "title": "String Quartet No. 2 in F Major, Op. 92",
+      "tracks": [
+       [
+        9,
+        "I. Allegro sostenuto"
+       ],
+       [
+        10,
+        "II. Adagio"
+       ],
+       [
+        11,
+        "III. Allegro - Andante molto - Allegro"
+       ]
+      ],
+      "range": "9–11"
+     }
+    ]
+   }
+  ],
   "credits": [
    "The Kopelman Quartet"
   ],
-  "tracktext": "",
+  "tracktext": "String Quartet No. 3 in F Major, Op. 73 I. Allegretto II. Moderato con moto III. Allegro non troppo IV. Adagio V. Moderato String Quartet No. 7 in F-Sharp Major, Op. 108 I. Allegretto II. Lento III. Allegro String Quartet No. 2 in F Major, Op. 92 I. Allegro sostenuto II. Adagio III. Allegro - Andante molto - Allegro",
   "back": false,
-  "cover": false,
+  "cover": true,
   "ocr": "Shostakovich: Quartets no.3 & no.7; Prokofiev: Quartet no.2, The Kopelman Quartet, Nimbus Records NI 5762, 2006 {P}",
   "raw": "Shostakovich: Quartets no.3 & no.7; Prokofiev: Quartet no.2, The Kopelman Quartet, Nimbus Records NI 5762, 2006 {P}",
   "lines": [
@@ -360433,8 +360706,8 @@ window.ALBUMS = [
   "section": "COMPOSER",
   "title": "Strauss: Metamorphosen; Schoenberg: Verlärte Nacht",
   "composers": [
-   "Strauss",
-   "Schoenberg"
+   "Richard Strauss",
+   "Arnold Schoenberg"
   ],
   "performers": [
    "William Boughton",
@@ -360458,20 +360731,38 @@ window.ALBUMS = [
   "yearInferred": false,
   "original": "",
   "extra": [],
-  "tracks": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Richard Strauss - Metamorphosen",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Arnold Schoenberg - Verklärte Nacht Op. 4",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
   "credits": [
    "William Boughton",
    "English String Orchestra"
   ],
-  "tracktext": "",
-  "back": false,
-  "cover": false,
+  "tracktext": "Richard Strauss - Metamorphosen  Arnold Schoenberg - Verklärte Nacht Op. 4 ",
+  "back": true,
+  "cover": true,
   "ocr": "Strauss: Metamorphosen; Schoenberg: Verlärte Nacht, William Boughton, English String Orchestra, Nimbus Records NI 5151, 1988 {P}",
   "raw": "Strauss: Metamorphosen; Schoenberg: Verlärte Nacht, William Boughton, English String Orchestra, Nimbus Records NI 5151, 1988 {P}",
   "lines": [
    1835
   ],
-  "discogs": [],
+  "discogs": [
+   "https://www.discogs.com/release/10040611"
+  ],
   "country": "",
   "desc": "Strauss / Schoenberg: Strauss: Metamorphosen; Schoenberg: Verlärte Nacht, William Boughton, English String Orchestra.",
   "rip": "none",

@@ -325,7 +325,7 @@ Bach, Johann Sebastian (1685 - 1750)
 * [BACH-137] Preludes And Fugues / Toccatas And Fugues / Pièce D'Orgue / Fugues / Canonische Veränderungen, Hans Fagius, BIS BIS-CD-439/440 (2), 1990 {P}
 * [BACH-138] Brandenburg Concertos 1–6, Giuliano Carmignola, Orchestra Mozart, Claudio Abbado, Deutsche Grammophon 477 8908 (2), 2008 {P}
 * [BACH-139] Kantaten BWV 140 & 147, Ruth Holton, The Monteverdi Choir, The English Baroque Soloists, John Eliot Gardiner, Archiv Produktion 431 809-2, DDD
-* [BACH-140] Sonatas for flute and continuo, Hansgeorg Schneider, Ingomar Rainer, Othmar Müller, Nimbus Records NI 5829/30 (2), 2008 {P}
+* [BACH-140] Sonatas for flute and continuo, Hansgeorg Schmeiser, Ingomar Rainer, Othmar Müller, Nimbus Records NI 5829/30 (2), 2008 {P}
 * [BACH-141] Chopin - Sonata in B minor & 24 Preludes, Nick van Bloss, Nimbus Alliance NI 6215, DDD, 2013 {P}
 Bantock, Granville (1868 - 1946)
 * [BNTK-001] Thalaba The Destroyer (& c), Royal Philharmonic Orchestra, Handley, Hyperion CDA67250
@@ -523,7 +523,7 @@ Beethoven, Ludwig van (1770 - 1827)
 * [BTVN-153] Ode To Freedom · Bernstein In Berlin · Symphony No. 9, June Anderson, Sarah Walker, Klaus König, Jan-Hendrik Rootering, Chor Des Bayerischen Rundfunks, Rundfunkchor Berlin, Kinderchor Des Philharmonischen Chores Dresden, Symphonie-Orchester Des Bayerischen Rundfunks, Staatskapelle Dresden, New York Philharmonic, London Symphony Orchestra, Orchestre de Paris, Kirov Orchestra, Leonard Bernstein, Deutsche Grammophon 429 861-2, DDD, 1990 {P}, D184239 (BMG Direct)
 * [BTVN-154] Beethoven: 12 Piano Sonatas, The 5 Piano Concertos, Claudio Arrau, Warner Classics 5021732484819 (8), 2025 {P}
 * [BTVN-155] Beethoven: Septet & Serenade, Ensemble 360, Nimbus Alliance NI 6112, DDD, 2009 {P}
-* [BTVN-156] Piano Trios Opus 1, Nos. 2 & 3, Vienna Piano Trio, Nimbus Records NI 4661, 2000 {P}
+* [BTVN-156] Piano Trios Opus 1, Nos. 2 & 3, Vienna Piano Trio, Nimbus Records NI 5661, 2000 {P}
 Berg, Alban (1885 - 1935)
 * [BERG-001] Violin Concerto, Stravinsky: Violin Concerto, Kaplan, Budapest Festival Orchestra, Foster, Koch 3-7530-2 HI
 Berlioz, Hector (1803 - 1869)
