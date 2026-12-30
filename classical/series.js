@@ -366,7 +366,7 @@
       <h3>${esc(cur.title)}</h3>
       <p class="comp">${esc(cur.composers.join(', ') || 'Various composers')}</p>
       ${svcRow(cur)}
-      ${OWNED[cur.id] ? `<div class="mine-box"><span class="ic">${OWN_SVG}</span><div><b>In my collection</b>${OWNED[cur.id].map(([id, shelf]) => `<br><a href="../personal_collection/index.html#a=${encodeURIComponent(id)}">${esc(id)}${shelf ? ' · ' + esc(shelf) : ''} →</a>`).join('')}</div></div>` : ''}
+      ${OWNED[cur.id] ? `<div class="mine-box"><span class="ic">${OWN_SVG}</span><div><b>In my collection</b>${OWNED[cur.id].every(o => o[2]) ? '<br>The same recordings, on another release:' : ''}${OWNED[cur.id].map(([id, shelf]) => `<br><a href="../personal_collection/index.html#a=${encodeURIComponent(id)}">${esc(id)}${shelf ? ' · ' + esc(shelf) : ''} →</a>`).join('')}</div></div>` : ''}
       ${roseBlock(cur)}
       ${gramBlock(cur)}
       ${gmoBlock(cur)}

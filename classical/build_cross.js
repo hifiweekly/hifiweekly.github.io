@@ -25,6 +25,7 @@ const ALL_SITES = [
   { k: 'dyad', dir: 'hyperion_dyad_series', name: 'Hyperion Dyad' },
   { k: 'p50', dir: 'philips_greatest_50', name: 'Philips 50 Great Recordings' },
   { k: 'philips', dir: 'philips_duo_series', name: 'Philips Duo' },
+  { k: 'rca100', dir: 'rca_red_seal_top100_series', name: 'RCA Red Seal Top100' },
   { k: 'newspaper', dir: 'sony_newspaper_series', name: 'CBS Great Performances' },
   { k: 'masters', dir: 'sony_masters_series', name: 'Sony Classical Masters' },
   { k: 'sony', dir: 'sony_sb2k_series', name: 'Sony SB2K & SB3K' },
@@ -223,6 +224,18 @@ const owned = {};
     if (si < 0 || !albumsBySite[si].some(x => x.id === se.id)) { console.warn(`series link not found: ${a.id} -> ${se.dir} ${se.id}`); continue; }
     const od = owned[se.dir] = owned[se.dir] || {};
     (od[se.id] = od[se.id] || []).push([a.id, a.shelfName || '']);
+  }
+  // series albums whose recordings I own complete on another release, hand-checked: { dir: { series id: [[collection id, which discs], ...] } }
+  const same = JSON.parse(fs.readFileSync(path.join(HERE, 'same_recordings.json'), 'utf8'));
+  if (mi >= 0) for (const [dir, m] of Object.entries(same)) for (const [id, copies] of Object.entries(m)) {
+    const si = SITES.findIndex(s => s.dir === dir);
+    if (si < 0 || !albumsBySite[si].some(x => x.id === id)) { console.warn(`same_recordings.json: no ${dir} ${id}`); continue; }
+    for (const [cid, discs] of copies) {
+      const a = albumsBySite[mi].find(x => x.id === cid);
+      if (!a) { console.warn(`same_recordings.json: not in my collection: ${cid}`); continue; }
+      const od = owned[dir] = owned[dir] || {}, l = od[id] = od[id] || [];
+      if (!l.some(x => x[0] === cid)) l.push([cid, discs || a.shelfName || '', 1]);   // 1 = same recordings on another release
+    }
   }
 }
 
