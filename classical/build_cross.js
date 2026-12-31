@@ -83,6 +83,13 @@ const wph175BySite = SITES.map(s => {
   const t = fs.readFileSync(f, 'utf8');
   return JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1));
 });
+// Esoteric SACD ids per site (esoteric.js, from ../esoteric.py)
+const esotericBySite = SITES.map(s => {
+  const f = path.join(HERE, s.dir, 'esoteric.js');
+  if (!fs.existsSync(f)) return {};
+  const t = fs.readFileSync(f, 'utf8');
+  return JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1));
+});
 // Gramophone Award ids per site (gramophones.js)
 const gramophonesBySite = SITES.map(s => {
   const f = path.join(HERE, s.dir, 'gramophones.js');
@@ -206,7 +213,7 @@ function works(a) {
 }
 
 // the exact search text each page builds (see the "_s" line in series.js and personal_collection/index.html)
-const blob = (site, a, ro = {}, gr = {}, gm = {}, st = {}, p1 = {}, di = {}, wp = {}) => [a.id, ro[a.id] ? 'rosette penguin guide' : '', gr[a.id] ? 'grammy award' : '', gm[a.id] ? 'gramophone award' : '', p1[a.id] ? 'penguin 1000 finest' : '', di[a.id] ? 'diapason d\'or d\u2019or golden tuning fork' : '', wp[a.id] ? 'wiener philharmoniker 175 175th anniversary edition vienna philharmonic' : '', a.title, a.composers, a.performers, a.instruments, a.genre, a.year, a.desc,
+const blob = (site, a, ro = {}, gr = {}, gm = {}, st = {}, p1 = {}, di = {}, wp = {}, es = {}) => [a.id, ro[a.id] ? 'rosette penguin guide' : '', gr[a.id] ? 'grammy award' : '', gm[a.id] ? 'gramophone award' : '', p1[a.id] ? 'penguin 1000 finest' : '', di[a.id] ? 'diapason d\'or d\u2019or golden tuning fork' : '', wp[a.id] ? 'wiener philharmoniker 175 175th anniversary edition vienna philharmonic' : '', es[a.id] ? 'esoteric sacd super audio cd' : '', a.title, a.composers, a.performers, a.instruments, a.genre, a.year, a.desc,
   site === 'philips' ? (a.pg ? 'PG ' + a.pg + ' PG' + a.pg : '') : a.catalog, a.tracktext, a.credits, a.ocr, svcTokens(st, a)]
   .flat().map(x => x == null ? '' : x).join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
 
@@ -248,7 +255,7 @@ SITES.forEach((s, i) => {
     return [a.id, a.file || a.id, a.title, a.composers, a.year || null, w];
   });
   const mine = a => s.k === 'mine' || (owned[s.dir] || {})[a.id] ? ' ⟨owned⟩' : '';   // the "owned" search term
-  search[s.k] = A.map(a => blob(s.k, a, rosettesBySite[i], grammysBySite[i], gramophonesBySite[i], streamingBySite[i], penguin1000BySite[i], diapasonBySite[i], wph175BySite[i]) + mine(a));
+  search[s.k] = A.map(a => blob(s.k, a, rosettesBySite[i], grammysBySite[i], gramophonesBySite[i], streamingBySite[i], penguin1000BySite[i], diapasonBySite[i], wph175BySite[i], esotericBySite[i]) + mine(a));
 });
 
 // keep only works that occur on at least two sites (the rest can never produce a cross-link)

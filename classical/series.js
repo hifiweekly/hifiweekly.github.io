@@ -122,7 +122,7 @@
   const SVC_TERM = { youtube: '⟨ytm⟩', ytm: '⟨ytm⟩', apple: '⟨apple⟩', amazon: '⟨amazon⟩', spotify: '⟨spotify⟩', owned: '⟨owned⟩', mycollection: '⟨owned⟩' };
   const svcTokens = a => Object.keys((window.STREAMING || {})[a.id] || {}).filter(k => ['spotify', 'apple', 'ytm', 'amazon'].includes(k)).map(k => '⟨' + k + '⟩');
   for (const a of A) {
-    a._s = [a.id, (window.ROSETTES || {})[a.id] ? 'rosette penguin guide' : '', (window.GRAMMYS || {})[a.id] ? 'grammy award' : '', (window.GRAMOPHONES || {})[a.id] ? 'gramophone award' : '', (window.PENGUIN1000 || {})[a.id] ? 'penguin 1000 finest' : '', (window.DIAPASON || {})[a.id] ? 'diapason d\'or d\u2019or golden tuning fork' : '', (window.WPH175 || {})[a.id] ? 'wiener philharmoniker 175 175th anniversary edition vienna philharmonic' : '', a.title, a.composers, a.performers, a.instruments, CFG.byLabel ? a.label : '', a.genre, a.year, a.desc, a.catalog, a.pg ? 'PG ' + a.pg + ' PG' + a.pg : '', a.tracktext, a.credits, a.ocr, svcTokens(a), window.Cross && Cross.owns(a.id) ? '⟨owned⟩' : '']
+    a._s = [a.id, (window.ROSETTES || {})[a.id] ? 'rosette penguin guide' : '', (window.GRAMMYS || {})[a.id] ? 'grammy award' : '', (window.GRAMOPHONES || {})[a.id] ? 'gramophone award' : '', (window.PENGUIN1000 || {})[a.id] ? 'penguin 1000 finest' : '', (window.DIAPASON || {})[a.id] ? 'diapason d\'or d\u2019or golden tuning fork' : '', (window.WPH175 || {})[a.id] ? 'wiener philharmoniker 175 175th anniversary edition vienna philharmonic' : '', (window.ESOTERIC || {})[a.id] ? 'esoteric sacd super audio cd' : '', a.title, a.composers, a.performers, a.instruments, CFG.byLabel ? a.label : '', a.genre, a.year, a.desc, a.catalog, a.pg ? 'PG ' + a.pg + ' PG' + a.pg : '', a.tracktext, a.credits, a.ocr, svcTokens(a), window.Cross && Cross.owns(a.id) ? '⟨owned⟩' : '']
       .flat().join(' ').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
   }
 
@@ -201,10 +201,20 @@
       <p><span class="r-cat">${esc(r.cd)} of the box${r.part ? ' · partly on this set' : ''}</span><br>${esc(r.rec)}</p>`).join('')}
       <p class="r-src">${L.every(r => r.part) ? 'This set includes a recording' : 'This set holds the recordings'} chosen for the orchestra’s 175th-anniversary box (Deutsche Grammophon 479 7090, 2017; 44 CDs and a DVD).</p></div></div>`;
   }
+  // Esoteric SACD reissues
+  const ES = window.ESOTERIC || {};
+  const eso = a => ES[a.id] ? `<span class="eso" title="Recording also released by Esoteric on Super Audio CD"></span>` : '';
+  function esoBlock(a) {
+    const L = ES[a.id];
+    if (!L) return '';
+    return `<div class="esoteric"><img src="../esoteric.svg" alt="Esoteric Super Audio CD" width="34" height="71"><div><b>Esoteric · Super Audio CD</b>${L.map(r => `
+      <p><span class="r-cat">${esc(r.no)}${r.part ? ' · partly on this set' : ''}${r.likely ? ' · likely the same recording, not confirmed' : ''}</span><br>${esc(r.rec)}</p>`).join('')}
+      <p class="r-src">Remastered and released on hybrid Super Audio CD by the Japanese hi-fi maker <a href="https://www.esoteric.jp/en/category/super_audio_cd" target="_blank" rel="noopener">Esoteric</a>.</p></div></div>`;
+  }
   // Grammy Awards
   const GR = window.GRAMMYS || {};
   const gram = a => GR[a.id] ? '<span class="gram" title="Contains a Grammy Award-winning recording"></span>' : '';
-  const badges = a => (RO[a.id] || GR[a.id] || GM[a.id] || P1[a.id] || DI[a.id] || WP[a.id]) ? `<span class="badges">${rose(a)}${p1k(a)}${dia(a)}${wph(a)}${gram(a)}${gmo(a)}</span>` : '';
+  const badges = a => (RO[a.id] || GR[a.id] || GM[a.id] || P1[a.id] || DI[a.id] || WP[a.id] || ES[a.id]) ? `<span class="badges">${rose(a)}${p1k(a)}${dia(a)}${wph(a)}${eso(a)}${gram(a)}${gmo(a)}</span>` : '';
   function gramBlock(a) {
     const L = GR[a.id];
     if (!L) return '';
@@ -373,6 +383,7 @@
       ${p1kBlock(cur)}
       ${diaBlock(cur)}
       ${wphBlock(cur)}
+      ${esoBlock(cur)}
       <p class="desc">${cur.pg ? `<span class="pg" title="Back cover carries a PG ${cur.pg} mark">PG ${cur.pg}</span> ` : ''}${esc(cur.desc)}</p>
       <h5 class="sec">Track list <small>from ${esc(tracksFrom(cur))}</small></h5>
       ${trackList(cur)}

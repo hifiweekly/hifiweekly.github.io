@@ -304,6 +304,16 @@ details.ocr pre { white-space: pre-wrap; font: 12px/1.5 ui-monospace, SFMono-Reg
 .wph175 p { margin: 5px 0 0; }
 .wph175 .r-cat { color: var(--muted); font-size: 12px; }
 .wph175 .r-src { font-size: 11.5px; color: var(--muted); }
+/* Esoteric SACD: white ribbon with the near-black (#231815) logo of esoteric.jp, its E and S over the SACD emblem */
+.badges .eso { width: 22px; height: 46px; display: block; background: url(esoteric.svg) 0 0 / 100% 100% no-repeat; }
+.esoteric { display: flex; gap: 12px; align-items: flex-start; background: var(--bg); border: 1px solid var(--line); border-radius: 10px;
+  padding: 10px 12px; margin: 0 0 16px; font-size: 13px; line-height: 1.45; overflow: hidden; }
+.esoteric img { flex: none; width: 34px; height: 71px; margin: -11px 0 0; filter: drop-shadow(0 1px 2px rgb(0 0 0 / .35)); }
+.esoteric b { font-size: 13.5px; }
+.esoteric p { margin: 5px 0 0; }
+.esoteric .r-cat { color: var(--muted); font-size: 12px; }
+.esoteric .r-src { font-size: 11.5px; color: var(--muted); }
+.esoteric .r-src a { color: inherit; }
 /* same ribbon for the award boxes in the popup: hangs from the top edge of the box */
 .rosette img, .grammy img, .gramo img { box-sizing: border-box; width: 34px; height: 52px; margin: -11px 0 0; padding: 6px 6px 24px;
   object-fit: contain; border-radius: 0; clip-path: polygon(0 0, 100% 0, 100% 100%, 50% 80%, 0 100%);
