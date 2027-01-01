@@ -2828,6 +2828,61 @@ window.ALBUMS = [
   "barcode": "034571172262"
  },
  {
+  "id": "BCPE-002",
+  "file": "BCPE-002",
+  "shelf": "BCPE",
+  "section": "COMPOSER",
+  "title": "Virtuoso Harpsichord Music (Sons of J. S. Bach)",
+  "composers": [
+   "C. P. E. Bach",
+   "J. C. Bach",
+   "J. S. Bach"
+  ],
+  "performers": [
+   "Waldemar Döling"
+  ],
+  "instruments": [
+   "Harpsichord"
+  ],
+  "genre": "Instrumental",
+  "label": "",
+  "catalog": [],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1983",
+  "year": 1983,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [],
+  "credits": [
+   "Waldemar Döling"
+  ],
+  "tracktext": "",
+  "back": false,
+  "cover": true,
+  "ocr": "Virtuoso Harpsichord Music (Sons of J. S. Bach), Waldemar Döling, 1983 {P}",
+  "raw": "Virtuoso Harpsichord Music (Sons of J. S. Bach), Waldemar Döling, 1983 {P}",
+  "lines": [
+   183
+  ],
+  "discogs": [],
+  "country": "",
+  "desc": "Bach / Bach / Bach: Virtuoso Harpsichord Music (Sons of J. S. Bach), Waldemar Döling.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "760623010021",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Apple Music",
+   "n": 1
+  },
+  "shelfName": "BCPE · Bach"
+ },
+ {
   "id": "BJCH-001",
   "file": "BJCH-001",
   "shelf": "BJCH",
@@ -51674,6 +51729,359 @@ window.ALBUMS = [
   "barcode": "760623151762",
   "added": {
    "on": "2026-12-31",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BACH · Bach"
+ },
+ {
+  "id": "BACH-149",
+  "file": "BACH-149",
+  "shelf": "BACH",
+  "section": "COMPOSER",
+  "title": "A State Of Wonder • The Complete Goldberg Variations 1955 & 1981",
+  "composers": [
+   "J. S. Bach"
+  ],
+  "performers": [
+   "Glenn Gould"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "Sony Classical",
+  "catalog": [
+   "S3K 87703"
+  ],
+  "discs": 3,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2002",
+  "year": 2002,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "1955 Recording",
+      "tracks": [
+       [
+        1,
+        "Aria"
+       ],
+       [
+        2,
+        "Variation 1"
+       ],
+       [
+        3,
+        "Variation 2"
+       ],
+       [
+        4,
+        "Variation 3. Canon On The Unison"
+       ],
+       [
+        5,
+        "Variation 4"
+       ],
+       [
+        6,
+        "Variation 5"
+       ],
+       [
+        7,
+        "Variation 6. Canon On The Second"
+       ],
+       [
+        8,
+        "Variation 7"
+       ],
+       [
+        9,
+        "Variation 8"
+       ],
+       [
+        10,
+        "Variation 9. Canon On The Third"
+       ],
+       [
+        11,
+        "Variation 10. Fughetta"
+       ],
+       [
+        12,
+        "Variation 11"
+       ],
+       [
+        13,
+        "Variation 12. Canon On The Fourth"
+       ],
+       [
+        14,
+        "Variation 13"
+       ],
+       [
+        15,
+        "Variation 14"
+       ],
+       [
+        16,
+        "Variation 15. Canon On The Fifth"
+       ],
+       [
+        17,
+        "Variation 16. Overture"
+       ],
+       [
+        18,
+        "Variation 17"
+       ],
+       [
+        19,
+        "Variation 18. Canon On The Sixth"
+       ],
+       [
+        20,
+        "Variation 19"
+       ],
+       [
+        21,
+        "Variation 20"
+       ],
+       [
+        22,
+        "Variation 21. Canon On The Seventh"
+       ],
+       [
+        23,
+        "Variation 22"
+       ],
+       [
+        24,
+        "Variation 23"
+       ],
+       [
+        25,
+        "Variation 24. Canon On The Octave"
+       ],
+       [
+        26,
+        "Variation 25"
+       ],
+       [
+        27,
+        "Variation 26"
+       ],
+       [
+        28,
+        "Variation 27. Canon On The Ninth"
+       ],
+       [
+        29,
+        "Variation 28"
+       ],
+       [
+        30,
+        "Variation 29"
+       ],
+       [
+        31,
+        "Variation 30. Quodlibet"
+       ],
+       [
+        32,
+        "Aria Da Capo"
+       ]
+      ],
+      "range": "1–32"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "1981 Recording",
+      "tracks": [
+       [
+        1,
+        "Aria"
+       ],
+       [
+        2,
+        "Variation 1"
+       ],
+       [
+        3,
+        "Variation 2"
+       ],
+       [
+        4,
+        "Variation 3. Canon On The Unison"
+       ],
+       [
+        5,
+        "Variation 4"
+       ],
+       [
+        6,
+        "Variation 5"
+       ],
+       [
+        7,
+        "Variation 6. Canon On The Second"
+       ],
+       [
+        8,
+        "Variation 7"
+       ],
+       [
+        9,
+        "Variation 8"
+       ],
+       [
+        10,
+        "Variation 9. Canon On The Third"
+       ],
+       [
+        11,
+        "Variation 10. Fughetta"
+       ],
+       [
+        12,
+        "Variation 11"
+       ],
+       [
+        13,
+        "Variation 12. Canon On The Fourth"
+       ],
+       [
+        14,
+        "Variation 13"
+       ],
+       [
+        15,
+        "Variation 14"
+       ],
+       [
+        16,
+        "Variation 15. Canon On The Fifth"
+       ],
+       [
+        17,
+        "Variation 16. Overture"
+       ],
+       [
+        18,
+        "Variation 17"
+       ],
+       [
+        19,
+        "Variation 18. Canon On The Sixth"
+       ],
+       [
+        20,
+        "Variation 19"
+       ],
+       [
+        21,
+        "Variation 20"
+       ],
+       [
+        22,
+        "Variation 21. Canon On The Seventh"
+       ],
+       [
+        23,
+        "Variation 22. Alla Breve"
+       ],
+       [
+        24,
+        "Variation 23"
+       ],
+       [
+        25,
+        "Variation 24. Canon On The Octave"
+       ],
+       [
+        26,
+        "Variation 25"
+       ],
+       [
+        27,
+        "Variation 26"
+       ],
+       [
+        28,
+        "Variation 27. Canon On The Ninth"
+       ],
+       [
+        29,
+        "Variation 28"
+       ],
+       [
+        30,
+        "Variation 29"
+       ],
+       [
+        31,
+        "Variation 30. Quodlibet"
+       ],
+       [
+        32,
+        "Aria Da Capo"
+       ]
+      ],
+      "range": "1–32"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Bonus Disc",
+      "tracks": [
+       [
+        1,
+        "Glenn Gould Discusses His Performances Of The Goldberg Variations With Tim Page"
+       ],
+       [
+        2,
+        "Studio Outtakes From The 1955 Goldberg Variations Recording Session"
+       ]
+      ],
+      "range": "1–2"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Glenn Gould"
+  ],
+  "tracktext": "1955 Recording Aria Variation 1 Variation 2 Variation 3. Canon On The Unison Variation 4 Variation 5 Variation 6. Canon On The Second Variation 7 Variation 8 Variation 9. Canon On The Third Variation 10. Fughetta Variation 11 Variation 12. Canon On The Fourth Variation 13 Variation 14 Variation 15. Canon On The Fifth Variation 16. Overture Variation 17 Variation 18. Canon On The Sixth Variation 19 Variation 20 Variation 21. Canon On The Seventh Variation 22 Variation 23 Variation 24. Canon On The Octave Variation 25 Variation 26 Variation 27. Canon On The Ninth Variation 28 Variation 29 Variation 30. Quodlibet Aria Da Capo 1981 Recording Aria Variation 1 Variation 2 Variation 3. Canon On The Unison Variation 4 Variation 5 Variation 6. Canon On The Second Variation 7 Variation 8 Variation 9. Canon On The Third Variation 10. Fughetta Variation 11 Variation 12. Canon On The Fourth Variation 13 Variation 14 Variation 15. Canon On The Fifth Variation 16. Overture Variation 17 Variation 18. Canon On The Sixth Variation 19 Variation 20 Variation 21. Canon On The Seventh Variation 22. Alla Breve Variation 23 Variation 24. Canon On The Octave Variation 25 Variation 26 Variation 27. Canon On The Ninth Variation 28 Variation 29 Variation 30. Quodlibet Aria Da Capo Bonus Disc Glenn Gould Discusses His Performances Of The Goldberg Variations With Tim Page Studio Outtakes From The 1955 Goldberg Variations Recording Session",
+  "back": true,
+  "cover": true,
+  "ocr": "A State Of Wonder • The Complete Goldberg Variations 1955 & 1981, Glenn Gould, Sony Classical S3K 87703 (3), 2002 {P}",
+  "raw": "A State Of Wonder • The Complete Goldberg Variations 1955 & 1981, Glenn Gould, Sony Classical S3K 87703 (3), 2002 {P}",
+  "lines": [
+   306
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/1611380"
+  ],
+  "country": "US",
+  "desc": "Bach: A State Of Wonder • The Complete Goldberg Variations 1955 & 1981, Glenn Gould.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "696998770324",
+  "added": {
+   "on": "2027-01-01",
    "from": "Discogs",
    "n": 1
   },
@@ -156901,6 +157309,138 @@ window.ALBUMS = [
   "shelfName": "DLDN · Delden"
  },
  {
+  "id": "DBSY-041",
+  "file": "DBSY-041",
+  "shelf": "DBSY",
+  "section": "COMPOSER",
+  "title": "String Quartet / String Quartet / Conte Fantastique",
+  "composers": [
+   "Claude Debussy",
+   "Gabriel Fauré",
+   "André Caplet"
+  ],
+  "performers": [
+   "Marie-Pierre Langlamet",
+   "Leipziger Streichquartett"
+  ],
+  "instruments": [
+   "String quartet"
+  ],
+  "genre": "Chamber",
+  "label": "MDG",
+  "catalog": [
+   "MDG 307 1430-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2007",
+  "year": 2007,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Quatuor op. 10 for 2 violins, viola and violoncello",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Animé et très décidé",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Assez vif et très rymté",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Andantino, doucement expressif",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Très Modéré",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Conte Fantastique d'après une des Histoires extraordinaires d'Edgar Poe",
+      "tracks": [
+       [
+        5,
+        "Le Masque de la Mort rouge. Pour quator à cordes et harpe"
+       ]
+      ],
+      "range": "5"
+     }
+    ]
+   },
+   {
+    "disc": 6,
+    "items": [
+     {
+      "title": "Quatuor à cordes op. 121",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Allegro moderato",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Andante",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Allegro",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Marie-Pierre Langlamet",
+   "Leipziger Streichquartett"
+  ],
+  "tracktext": "Quatuor op. 10 for 2 violins, viola and violoncello  Animé et très décidé  Assez vif et très rymté  Andantino, doucement expressif  Très Modéré  Conte Fantastique d'après une des Histoires extraordinaires d'Edgar Poe Le Masque de la Mort rouge. Pour quator à cordes et harpe Quatuor à cordes op. 121  Allegro moderato  Andante  Allegro ",
+  "back": false,
+  "cover": true,
+  "ocr": "String Quartet / String Quartet / Conte Fantastique, Marie-Pierre Langlamet, Leipziger Streichquartett, MDG MDG 307 1430-2, 2007 {P}",
+  "raw": "String Quartet / String Quartet / Conte Fantastique, Marie-Pierre Langlamet, Leipziger Streichquartett, MDG MDG 307 1430-2, 2007 {P}",
+  "lines": [
+   781
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/33107565"
+  ],
+  "country": "Germany",
+  "desc": "Debussy / Fauré / Caplet: String Quartet / String Quartet / Conte Fantastique, Marie-Pierre Langlamet, Leipziger Streichquartett.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "760623143026",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "DBSY · Debussy"
+ },
+ {
   "id": "DLBS-001",
   "file": "DLBS-001",
   "shelf": "DLBS",
@@ -170711,6 +171251,114 @@ window.ALBUMS = [
   "barcode": "5054197947490",
   "added": {
    "on": "2026-12-28",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "FAUR · Fauré"
+ },
+ {
+  "id": "FAUR-014",
+  "file": "FAUR-014",
+  "shelf": "FAUR",
+  "section": "COMPOSER",
+  "title": "Complete Piano Quartets",
+  "composers": [
+   "Gabriel Fauré"
+  ],
+  "performers": [
+   "Mozart Piano Quartet"
+  ],
+  "instruments": [
+   "Piano",
+   "String quartet"
+  ],
+  "genre": "Chamber",
+  "label": "MDG Gold",
+  "catalog": [
+   "MDG 943 2122-6"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2019",
+  "year": 2019,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Quartet No. 2 Op. 45 For Piano, Violin, Viola And Violoncello In G Minor ",
+      "tracks": [
+       [
+        1,
+        "Allegro Molto Moderato"
+       ],
+       [
+        2,
+        "Allegro Molto"
+       ],
+       [
+        3,
+        "Adagio Non Troppo"
+       ],
+       [
+        4,
+        "Allegro Molto"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Quartet No. 1 Op. 15 For Piano, Violin, Viola And Cioloncello In C Minor ",
+      "tracks": [
+       [
+        5,
+        "Allegro Molto Moderato"
+       ],
+       [
+        6,
+        "Scherzo. Allegro Vivo"
+       ],
+       [
+        7,
+        "Adagio"
+       ],
+       [
+        8,
+        "Allegro Molto"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Mozart Piano Quartet"
+  ],
+  "tracktext": "Quartet No. 2 Op. 45 For Piano, Violin, Viola And Violoncello In G Minor  Allegro Molto Moderato Allegro Molto Adagio Non Troppo Allegro Molto Quartet No. 1 Op. 15 For Piano, Violin, Viola And Cioloncello In C Minor  Allegro Molto Moderato Scherzo. Allegro Vivo Adagio Allegro Molto",
+  "back": true,
+  "cover": true,
+  "ocr": "Complete Piano Quartets, Mozart Piano Quartet, MDG Gold MDG 943 2122-6, DDD, 2019 {P}",
+  "raw": "Complete Piano Quartets, Mozart Piano Quartet, MDG Gold MDG 943 2122-6, DDD, 2019 {P}",
+  "lines": [
+   851
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/23982323"
+  ],
+  "country": "Germany",
+  "desc": "Fauré: Complete Piano Quartets, Mozart Piano Quartet.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "760623212265",
+  "added": {
+   "on": "2027-01-01",
    "from": "Discogs",
    "n": 1
   },
@@ -252405,6 +253053,464 @@ window.ALBUMS = [
   "shelfName": "MDLS · Mendelssohn"
  },
  {
+  "id": "MDLS-017",
+  "file": "MDLS-017",
+  "shelf": "MDLS",
+  "section": "COMPOSER",
+  "title": "Complete String Quartets Vol. 1: String Quartets Op. 12 & Op. 13",
+  "composers": [
+   "Felix Mendelssohn"
+  ],
+  "performers": [
+   "Leipziger Streichquartett"
+  ],
+  "instruments": [
+   "String quartet"
+  ],
+  "genre": "Chamber",
+  "label": "MDG",
+  "catalog": [
+   "MDG 307 1055-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2001",
+  "year": 2001,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "String Quartet Op. 13 In A Minor",
+      "tracks": [
+       [
+        1,
+        "Adagio - Allegro"
+       ],
+       [
+        2,
+        "Adagio Non Lento"
+       ],
+       [
+        3,
+        "Intermezzo. Allegretto Con Moto"
+       ],
+       [
+        4,
+        "Presto"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "String Quartet Op. 12 In E Flat Major",
+      "tracks": [
+       [
+        5,
+        "Adagio Non Troppo / Allegro Non Tardante"
+       ],
+       [
+        6,
+        "Canzonetta. Allegretto"
+       ],
+       [
+        7,
+        "Andante Espressivo"
+       ],
+       [
+        8,
+        "Molto Allegro E Vivace"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Leipziger Streichquartett"
+  ],
+  "tracktext": "String Quartet Op. 13 In A Minor Adagio - Allegro Adagio Non Lento Intermezzo. Allegretto Con Moto Presto String Quartet Op. 12 In E Flat Major Adagio Non Troppo / Allegro Non Tardante Canzonetta. Allegretto Andante Espressivo Molto Allegro E Vivace",
+  "back": false,
+  "cover": true,
+  "ocr": "Complete String Quartets Vol. 1: String Quartets Op. 12 & Op. 13, Leipziger Streichquartett, MDG MDG 307 1055-2, DDD, 2001 {P}",
+  "raw": "Complete String Quartets Vol. 1: String Quartets Op. 12 & Op. 13, Leipziger Streichquartett, MDG MDG 307 1055-2, DDD, 2001 {P}",
+  "lines": [
+   1239
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/659759"
+  ],
+  "country": "Germany",
+  "desc": "Mendelssohn: Complete String Quartets Vol. 1: String Quartets Op. 12 & Op. 13, Leipziger Streichquartett.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "760623105529",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MDLS · Mendelssohn"
+ },
+ {
+  "id": "MDLS-018",
+  "file": "MDLS-018",
+  "shelf": "MDLS",
+  "section": "COMPOSER",
+  "title": "Complete String Quartets Vol. 2: String Quartets Op. 44, 1 & 2",
+  "composers": [
+   "Felix Mendelssohn"
+  ],
+  "performers": [
+   "Leipziger Streichquartett"
+  ],
+  "instruments": [
+   "String quartet"
+  ],
+  "genre": "Chamber",
+  "label": "MDG",
+  "catalog": [
+   "MDG 307 1168-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2003",
+  "year": 2003,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "String Quartet Op. 44 No. 1 In D Major",
+      "tracks": [
+       [
+        1,
+        "Molto Allegro Vivace"
+       ],
+       [
+        2,
+        "Menuetto. Un Poco Allegretto"
+       ],
+       [
+        3,
+        "Andante Espressivo Ma Con Moto"
+       ],
+       [
+        4,
+        "Presto Con Brio"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "String Quartet Op. 44 No. 2 In E Minor",
+      "tracks": [
+       [
+        5,
+        "Allegro Assai Appassionato"
+       ],
+       [
+        6,
+        "Scherzo. Allegro Di Molto"
+       ],
+       [
+        7,
+        "Andante"
+       ],
+       [
+        8,
+        "Presto Agitato"
+       ]
+      ],
+      "range": "5–8"
+     },
+     {
+      "title": "Fuga",
+      "tracks": [
+       [
+        9,
+        "Fuga. A Tempo Ordinario Op. 81 No. 4 In E Flat Major"
+       ]
+      ],
+      "range": "9"
+     },
+     {
+      "title": "Capriccio Op. 81 No. 3 In E Minor",
+      "tracks": [
+       [
+        10,
+        "Andante Con Moto / Allegro Fugato, Assai Vivace"
+       ]
+      ],
+      "range": "10"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Leipziger Streichquartett"
+  ],
+  "tracktext": "String Quartet Op. 44 No. 1 In D Major Molto Allegro Vivace Menuetto. Un Poco Allegretto Andante Espressivo Ma Con Moto Presto Con Brio String Quartet Op. 44 No. 2 In E Minor Allegro Assai Appassionato Scherzo. Allegro Di Molto Andante Presto Agitato Fuga Fuga. A Tempo Ordinario Op. 81 No. 4 In E Flat Major Capriccio Op. 81 No. 3 In E Minor Andante Con Moto / Allegro Fugato, Assai Vivace",
+  "back": false,
+  "cover": true,
+  "ocr": "Complete String Quartets Vol. 2: String Quartets Op. 44, 1 & 2, Leipziger Streichquartett, MDG MDG 307 1168-2, DDD, 2003 {P}",
+  "raw": "Complete String Quartets Vol. 2: String Quartets Op. 44, 1 & 2, Leipziger Streichquartett, MDG MDG 307 1168-2, DDD, 2003 {P}",
+  "lines": [
+   1239
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/659761"
+  ],
+  "country": "Germany",
+  "desc": "Mendelssohn: Complete String Quartets Vol. 2: String Quartets Op. 44, 1 & 2, Leipziger Streichquartett.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "760623116822",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MDLS · Mendelssohn"
+ },
+ {
+  "id": "MDLS-019",
+  "file": "MDLS-019",
+  "shelf": "MDLS",
+  "section": "COMPOSER",
+  "title": "Complete String Quartets Vol.3: String Quartets Op.44, 3 & 80",
+  "composers": [
+   "Felix Mendelssohn"
+  ],
+  "performers": [
+   "Leipziger Streichquartett"
+  ],
+  "instruments": [
+   "String quartet"
+  ],
+  "genre": "Chamber",
+  "label": "MDG",
+  "catalog": [
+   "MDG 307 1056-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2003",
+  "year": 2003,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "String Quartet Op. 44 No. 3 E Flat Major",
+      "tracks": [
+       [
+        1,
+        "Allegro Vivace"
+       ],
+       [
+        2,
+        "Scherzo. Assai Leggiero Vivace"
+       ],
+       [
+        3,
+        "Adagio Non Troppo"
+       ],
+       [
+        4,
+        "Molto Allegro Con Fuoco"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Scherzo. Leggiero (1847; Olim Op. 81, 2) A Minor",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Tema Con Variazioni. Andante (1847; Olim Op. 81, 1) E Major",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "String Quartet Op. 80 F Minor",
+      "tracks": [
+       [
+        7,
+        "Allegro Vivace Assai"
+       ],
+       [
+        8,
+        "Allegro Assai"
+       ],
+       [
+        9,
+        "Adagio"
+       ],
+       [
+        10,
+        "Finale. Allegro Molto"
+       ]
+      ],
+      "range": "7–10"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Leipziger Streichquartett"
+  ],
+  "tracktext": "String Quartet Op. 44 No. 3 E Flat Major Allegro Vivace Scherzo. Assai Leggiero Vivace Adagio Non Troppo Molto Allegro Con Fuoco Scherzo. Leggiero (1847; Olim Op. 81, 2) A Minor  Tema Con Variazioni. Andante (1847; Olim Op. 81, 1) E Major  String Quartet Op. 80 F Minor Allegro Vivace Assai Allegro Assai Adagio Finale. Allegro Molto",
+  "back": false,
+  "cover": true,
+  "ocr": "Complete String Quartets Vol.3: String Quartets Op.44, 3 & 80, Leipziger Streichquartett, MDG MDG 307 1056-2, DDD, 2003 {P}",
+  "raw": "Complete String Quartets Vol.3: String Quartets Op.44, 3 & 80, Leipziger Streichquartett, MDG MDG 307 1056-2, DDD, 2003 {P}",
+  "lines": [
+   1239
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/15079668"
+  ],
+  "country": "Europe",
+  "desc": "Mendelssohn: Complete String Quartets Vol.3: String Quartets Op.44, 3 & 80, Leipziger Streichquartett.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "760623105628",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MDLS · Mendelssohn"
+ },
+ {
+  "id": "MDLS-020",
+  "file": "MDLS-020",
+  "shelf": "MDLS",
+  "section": "COMPOSER",
+  "title": "Complete String Quartets Vol.4 Octet & String Quartet (1823)",
+  "composers": [
+   "Felix Mendelssohn"
+  ],
+  "performers": [
+   "Leipziger Streichquartett"
+  ],
+  "instruments": [
+   "String quartet"
+  ],
+  "genre": "Chamber",
+  "label": "MDG",
+  "catalog": [
+   "MDG 307 1057-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2004",
+  "year": 2004,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Octet Op. 20 E Flat Major",
+      "tracks": [
+       [
+        1,
+        "Allegro Moderato Ma Con Fuoco"
+       ],
+       [
+        2,
+        "Andante"
+       ],
+       [
+        3,
+        "Scherzo. Allegro Leggierissimo"
+       ],
+       [
+        4,
+        "Presto"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "String Quartet (1823)",
+      "tracks": [
+       [
+        5,
+        "Allegro Moderato"
+       ],
+       [
+        6,
+        "Adagio Non Troppo"
+       ],
+       [
+        7,
+        "Minuetto"
+       ],
+       [
+        8,
+        "Fuga"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Leipziger Streichquartett"
+  ],
+  "tracktext": "Octet Op. 20 E Flat Major Allegro Moderato Ma Con Fuoco Andante Scherzo. Allegro Leggierissimo Presto String Quartet (1823) Allegro Moderato Adagio Non Troppo Minuetto Fuga",
+  "back": false,
+  "cover": true,
+  "ocr": "Complete String Quartets Vol.4 Octet & String Quartet (1823), Leipziger Streichquartett, MDG MDG 307 1057-2, DDD, 2004 {P}",
+  "raw": "Complete String Quartets Vol.4 Octet & String Quartet (1823), Leipziger Streichquartett, MDG MDG 307 1057-2, DDD, 2004 {P}",
+  "lines": [
+   1239
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/14518817"
+  ],
+  "country": "Europe",
+  "desc": "Mendelssohn: Complete String Quartets Vol.4 Octet & String Quartet (1823), Leipziger Streichquartett.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "760623105727",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MDLS · Mendelssohn"
+ },
+ {
   "id": "MMP-001",
   "file": "MMP-001",
   "shelf": "MMP",
@@ -254309,6 +255415,153 @@ window.ALBUMS = [
   "added": {
    "on": "2026-12-31",
    "from": "Apple Music",
+   "n": 1
+  },
+  "shelfName": "MZRT · Mozart"
+ },
+ {
+  "id": "MZRT-173",
+  "file": "MZRT-173",
+  "shelf": "MZRT",
+  "section": "COMPOSER",
+  "title": "Complete Horn Concertos",
+  "composers": [
+   "Leopold Mozart"
+  ],
+  "performers": [
+   "Michael Höltzel",
+   "Herman Jeurissen",
+   "Vincent Lévesque",
+   "Lenno de Ruijter",
+   "Concerto Rotterdam"
+  ],
+  "instruments": [
+   "Horn"
+  ],
+  "genre": "Concerto",
+  "label": "MDG Gold",
+  "catalog": [
+   "MDG 321 0085-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Concerto For 2 Horns In E Flat Major",
+      "tracks": [
+       [
+        1,
+        "Allegro"
+       ],
+       [
+        2,
+        "Andante"
+       ],
+       [
+        3,
+        "Allegro"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Sinfonia Pastorella In G Major",
+      "tracks": [
+       [
+        4,
+        "Allegro Moderato"
+       ],
+       [
+        5,
+        "Andante"
+       ],
+       [
+        6,
+        "Presto"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Sinfonia Da Camera In D Major",
+      "tracks": [
+       [
+        7,
+        "Allegro Moderato"
+       ],
+       [
+        8,
+        "Menuett"
+       ],
+       [
+        9,
+        "Andante"
+       ],
+       [
+        10,
+        "Allegro"
+       ]
+      ],
+      "range": "7–10"
+     },
+     {
+      "title": "Sinfonia Da Caccia In G Major",
+      "tracks": [
+       [
+        11,
+        "Allegro"
+       ],
+       [
+        12,
+        "Andante"
+       ],
+       [
+        13,
+        "Menuett"
+       ]
+      ],
+      "range": "11–13"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Michael Höltzel",
+   "Herman Jeurissen",
+   "Vincent Lévesque",
+   "Lenno de Ruijter",
+   "Concerto Rotterdam"
+  ],
+  "tracktext": "Concerto For 2 Horns In E Flat Major Allegro Andante Allegro Sinfonia Pastorella In G Major Allegro Moderato Andante Presto Sinfonia Da Camera In D Major Allegro Moderato Menuett Andante Allegro Sinfonia Da Caccia In G Major Allegro Andante Menuett",
+  "back": true,
+  "cover": true,
+  "ocr": "Complete Horn Concertos, Michael Höltzel, Herman Jeurissen, Vincent Lévesque, Lenno de Ruijter, Concerto Rotterdam, MDG Gold MDG 321 0085-2",
+  "raw": "Complete Horn Concertos, Michael Höltzel, Herman Jeurissen, Vincent Lévesque, Lenno de Ruijter, Concerto Rotterdam, MDG Gold MDG 321 0085-2",
+  "lines": [
+   1254
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/7904785"
+  ],
+  "country": "Germany",
+  "desc": "Mozart: Complete Horn Concertos, Michael Höltzel, Herman Jeurissen, Vincent Lévesque.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "760623008523",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
    "n": 1
   },
   "shelfName": "MZRT · Mozart"
@@ -297849,6 +299102,487 @@ window.ALBUMS = [
   "shelfName": "MZRT · Mozart"
  },
  {
+  "id": "MZRT-170",
+  "file": "MZRT-170",
+  "shelf": "MZRT",
+  "section": "COMPOSER",
+  "title": "Complete String Quintets Vol. 2",
+  "composers": [
+   "W. A. Mozart"
+  ],
+  "performers": [
+   "Ensemble Villa Musica"
+  ],
+  "instruments": [],
+  "genre": "Chamber",
+  "label": "MDG",
+  "catalog": [
+   "MDG 304 1032-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2001",
+  "year": 2001,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "String Quintet in C Major, KV 515",
+      "tracks": [
+       [
+        1,
+        "Allegro"
+       ],
+       [
+        2,
+        "Menuetto. Allegretto"
+       ],
+       [
+        3,
+        "Andante"
+       ],
+       [
+        4,
+        "(Allegro)"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "String Quintet in C Minor, KV 406",
+      "tracks": [
+       [
+        5,
+        "Allegro"
+       ],
+       [
+        6,
+        "Andante"
+       ],
+       [
+        7,
+        "Minuetto in Canone"
+       ],
+       [
+        8,
+        "Allegro"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Ensemble Villa Musica"
+  ],
+  "tracktext": "String Quintet in C Major, KV 515 Allegro Menuetto. Allegretto Andante (Allegro) String Quintet in C Minor, KV 406 Allegro Andante Minuetto in Canone Allegro",
+  "back": true,
+  "cover": true,
+  "ocr": "Complete String Quintets Vol. 2, Ensemble Villa Musica, MDG MDG 304 1032-2, DDD, 2001 {P}",
+  "raw": "Complete String Quintets Vol. 2, Ensemble Villa Musica, MDG MDG 304 1032-2, DDD, 2001 {P}",
+  "lines": [
+   1412
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/32094939"
+  ],
+  "country": "Germany",
+  "desc": "Mozart: Complete String Quintets Vol. 2, Ensemble Villa Musica.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "760623103228",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MZRT · Mozart"
+ },
+ {
+  "id": "MZRT-171",
+  "file": "MZRT-171",
+  "shelf": "MZRT",
+  "section": "COMPOSER",
+  "title": "Complete String Quintets, Vol. 1",
+  "composers": [
+   "W. A. Mozart"
+  ],
+  "performers": [
+   "Ensemble Villa Musica"
+  ],
+  "instruments": [],
+  "genre": "Chamber",
+  "label": "MDG",
+  "catalog": [
+   "MDG 304 1031-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2001",
+  "year": 2001,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Quintet KV 174 (B Flat Major = Si Bémol Majeur = B-Dur)",
+      "tracks": [
+       [
+        1,
+        "Allegro Moderato"
+       ],
+       [
+        2,
+        "Adagio"
+       ],
+       [
+        3,
+        "Menuetto Ma Allegro"
+       ],
+       [
+        4,
+        "Allegro"
+       ],
+       [
+        5,
+        "Menuetto Ma Allegro (With First Version Trio)"
+       ],
+       [
+        6,
+        "Allegro (First Version)"
+       ]
+      ],
+      "range": "1–6"
+     },
+     {
+      "title": "Quintet KV 614 (E Flat Major = Mi Bémol Majeur = Es-Dur)",
+      "tracks": [
+       [
+        7,
+        "Allegro Di Molto"
+       ],
+       [
+        8,
+        "Andante"
+       ],
+       [
+        9,
+        "Menuetto. Allegretto"
+       ],
+       [
+        10,
+        "Allegro"
+       ]
+      ],
+      "range": "7–10"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Ensemble Villa Musica"
+  ],
+  "tracktext": "Quintet KV 174 (B Flat Major = Si Bémol Majeur = B-Dur) Allegro Moderato Adagio Menuetto Ma Allegro Allegro Menuetto Ma Allegro (With First Version Trio) Allegro (First Version) Quintet KV 614 (E Flat Major = Mi Bémol Majeur = Es-Dur) Allegro Di Molto Andante Menuetto. Allegretto Allegro",
+  "back": true,
+  "cover": true,
+  "ocr": "Complete String Quintets, Vol. 1, Ensemble Villa Musica, MDG MDG 304 1031-2, DDD, 2001 {P}",
+  "raw": "Complete String Quintets, Vol. 1, Ensemble Villa Musica, MDG MDG 304 1031-2, DDD, 2001 {P}",
+  "lines": [
+   1412
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/14188318"
+  ],
+  "country": "Europe",
+  "desc": "Mozart: Complete String Quintets, Vol. 1, Ensemble Villa Musica.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "760623103129",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MZRT · Mozart"
+ },
+ {
+  "id": "MZRT-172",
+  "file": "MZRT-172",
+  "shelf": "MZRT",
+  "section": "COMPOSER",
+  "title": "Complete String Quintets, Volume 3",
+  "composers": [
+   "W. A. Mozart"
+  ],
+  "performers": [
+   "Ensemble Villa Musica"
+  ],
+  "instruments": [],
+  "genre": "Chamber",
+  "label": "MDG",
+  "catalog": [
+   "MDG 304 1106-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2002",
+  "year": 2002,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Quintet KV 516 G Minor",
+      "tracks": [
+       [
+        1,
+        "Allegro"
+       ],
+       [
+        2,
+        "Menuetto, Allegretto"
+       ],
+       [
+        3,
+        "Adagio ma non troppo"
+       ],
+       [
+        4,
+        "Adagio"
+       ],
+       [
+        5,
+        "Allegro"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Quintet KV 593 D major",
+      "tracks": [
+       [
+        6,
+        "Larghetto-Allegro"
+       ],
+       [
+        7,
+        "Adagio"
+       ],
+       [
+        8,
+        "Menuetto.  Allegretto"
+       ],
+       [
+        9,
+        "Allegro"
+       ]
+      ],
+      "range": "6–9"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Ensemble Villa Musica"
+  ],
+  "tracktext": "Quintet KV 516 G Minor Allegro Menuetto, Allegretto Adagio ma non troppo Adagio Allegro Quintet KV 593 D major Larghetto-Allegro Adagio Menuetto.  Allegretto Allegro",
+  "back": true,
+  "cover": true,
+  "ocr": "Complete String Quintets, Volume 3, Ensemble Villa Musica, MDG MDG 304 1106-2, DDD, 2002 {P}",
+  "raw": "Complete String Quintets, Volume 3, Ensemble Villa Musica, MDG MDG 304 1106-2, DDD, 2002 {P}",
+  "lines": [
+   1412
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/27461910"
+  ],
+  "country": "Germany",
+  "desc": "Mozart: Complete String Quintets, Volume 3, Ensemble Villa Musica.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "760623110622",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MZRT · Mozart"
+ },
+ {
+  "id": "MZRT-174",
+  "file": "MZRT-174",
+  "shelf": "MZRT",
+  "section": "COMPOSER",
+  "title": "Symphonies No. 38-41",
+  "composers": [
+   "W. A. Mozart"
+  ],
+  "performers": [
+   "Staatskapelle Dresden",
+   "Herbert Blomstedt"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "MDG",
+  "catalog": [
+   "MDG 650 2222-2"
+  ],
+  "discs": 2,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2021",
+  "year": 2021,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Symphony No. 38 In D Major KV 504 \"Prague\"",
+      "tracks": [
+       [
+        1,
+        "I - Adagio - Allegro"
+       ],
+       [
+        2,
+        "II - Andante"
+       ],
+       [
+        3,
+        "III - Finale; Presto"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Symphony No. 39 In E-Flat Major KV 543",
+      "tracks": [
+       [
+        4,
+        "I - Adagio - Allegro"
+       ],
+       [
+        5,
+        "II - Andante"
+       ],
+       [
+        6,
+        "III - Menuetto; Allegretto"
+       ],
+       [
+        7,
+        "IV - Allegro"
+       ]
+      ],
+      "range": "4–7"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Symphony No. 40 In G Minor KV 550 (First Version)",
+      "tracks": [
+       [
+        1,
+        "I - Molto Allegro"
+       ],
+       [
+        2,
+        "II - Andante"
+       ],
+       [
+        3,
+        "III - Menuetto; Allegretto"
+       ],
+       [
+        4,
+        "IV - Allegro Assai"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No. 41 In C Major KV 551 \"Jupiter\"",
+      "tracks": [
+       [
+        5,
+        "I - Allegro Vivace"
+       ],
+       [
+        6,
+        "II - Andante Cantabile"
+       ],
+       [
+        7,
+        "III - Menuetto; Allegretto"
+       ],
+       [
+        8,
+        "IV - Molto Allegro"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Staatskapelle Dresden",
+   "Herbert Blomstedt"
+  ],
+  "tracktext": "Symphony No. 38 In D Major KV 504 \"Prague\" I - Adagio - Allegro II - Andante III - Finale; Presto Symphony No. 39 In E-Flat Major KV 543 I - Adagio - Allegro II - Andante III - Menuetto; Allegretto IV - Allegro Symphony No. 40 In G Minor KV 550 (First Version) I - Molto Allegro II - Andante III - Menuetto; Allegretto IV - Allegro Assai Symphony No. 41 In C Major KV 551 \"Jupiter\" I - Allegro Vivace II - Andante Cantabile III - Menuetto; Allegretto IV - Molto Allegro",
+  "back": false,
+  "cover": true,
+  "ocr": "Symphonies No. 38-41, Staatskapelle Dresden, Herbert Blomstedt, MDG MDG 650 2222-2 (2), DDD, 2021 {P}",
+  "raw": "Symphonies No. 38-41, Staatskapelle Dresden, Herbert Blomstedt, MDG MDG 650 2222-2 (2), DDD, 2021 {P}",
+  "lines": [
+   1412
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/29119009"
+  ],
+  "country": "Europe",
+  "desc": "Mozart: Symphonies No. 38-41, Staatskapelle Dresden, Herbert Blomstedt.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "760623222226",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MZRT · Mozart"
+ },
+ {
   "id": "MSGS-001",
   "file": "MSGS-001",
   "shelf": "MSGS",
@@ -336568,6 +338302,231 @@ window.ALBUMS = [
   "shelfName": "STSN · Saint-Saëns"
  },
  {
+  "id": "STSN-020",
+  "file": "STSN-020",
+  "shelf": "STSN",
+  "section": "COMPOSER",
+  "title": "Piano Quartets",
+  "composers": [
+   "Camille Saint-Saëns"
+  ],
+  "performers": [
+   "Mozart Piano Quartet"
+  ],
+  "instruments": [
+   "Piano",
+   "String quartet"
+  ],
+  "genre": "Chamber",
+  "label": "MDG Gold",
+  "catalog": [
+   "MDG 943 1519-6"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2009",
+  "year": 2009,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Quatuor Pour Violon, Alto, Violoncelle Et Piano Op. 41 - B Flat Major",
+      "tracks": [
+       [
+        1,
+        "Allegretto"
+       ],
+       [
+        2,
+        "Andante Maestoso Ma Con Moto"
+       ],
+       [
+        3,
+        "Poco Allegro Piu Tosto Moderato"
+       ],
+       [
+        4,
+        "Allegro"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Quatuor Pour Violon, Alto, Violoncelle Et Piano (1851-1853) - E Major",
+      "tracks": [
+       [
+        5,
+        "Poco Andante Maestoso - Allegro Vivace"
+       ],
+       [
+        6,
+        "Andante"
+       ],
+       [
+        7,
+        "Finale - Allegro Con Fuoco"
+       ]
+      ],
+      "range": "5–7"
+     },
+     {
+      "title": "Barcarolle Op. 108",
+      "tracks": [
+       [
+        8,
+        "Allegretto Molto Moderato"
+       ]
+      ],
+      "range": "8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Mozart Piano Quartet"
+  ],
+  "tracktext": "Quatuor Pour Violon, Alto, Violoncelle Et Piano Op. 41 - B Flat Major Allegretto Andante Maestoso Ma Con Moto Poco Allegro Piu Tosto Moderato Allegro Quatuor Pour Violon, Alto, Violoncelle Et Piano (1851-1853) - E Major Poco Andante Maestoso - Allegro Vivace Andante Finale - Allegro Con Fuoco Barcarolle Op. 108 Allegretto Molto Moderato",
+  "back": false,
+  "cover": true,
+  "ocr": "Piano Quartets, Mozart Piano Quartet, MDG Gold MDG 943 1519-6, DDD, 2009 {P}",
+  "raw": "Piano Quartets, Mozart Piano Quartet, MDG Gold MDG 943 1519-6, DDD, 2009 {P}",
+  "lines": [
+   1627
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/16348692"
+  ],
+  "country": "Germany",
+  "desc": "Saint-Saëns: Piano Quartets, Mozart Piano Quartet.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "760623151960",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "STSN · Saint-Saëns"
+ },
+ {
+  "id": "STSN-021",
+  "file": "STSN-021",
+  "shelf": "STSN",
+  "section": "COMPOSER",
+  "title": "Piano Trios (Opus 18 & 92)",
+  "composers": [
+   "Camille Saint-Saëns"
+  ],
+  "performers": [
+   "Vienna Piano Trio"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Chamber",
+  "label": "MDG Gold",
+  "catalog": [
+   "MDG 942 1763-6"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2012",
+  "year": 2012,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Trio Op. 18, F Major",
+      "tracks": [
+       [
+        1,
+        "Allegro Vivace"
+       ],
+       [
+        2,
+        "Andante"
+       ],
+       [
+        3,
+        "Scherzo, Presto"
+       ],
+       [
+        4,
+        "Allegro"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Trio Op. 92, E Minor",
+      "tracks": [
+       [
+        5,
+        "Allegro Non Troppo"
+       ],
+       [
+        6,
+        "Allegretto"
+       ],
+       [
+        7,
+        "Andante Con Moto"
+       ],
+       [
+        8,
+        "Grazioso, Poco Allegro"
+       ],
+       [
+        9,
+        "Allegro"
+       ]
+      ],
+      "range": "5–9"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Vienna Piano Trio"
+  ],
+  "tracktext": "Trio Op. 18, F Major Allegro Vivace Andante Scherzo, Presto Allegro Trio Op. 92, E Minor Allegro Non Troppo Allegretto Andante Con Moto Grazioso, Poco Allegro Allegro",
+  "back": false,
+  "cover": true,
+  "ocr": "Piano Trios (Opus 18 & 92), Vienna Piano Trio, MDG Gold MDG 942 1763-6, 2012 {P}",
+  "raw": "Piano Trios (Opus 18 & 92), Vienna Piano Trio, MDG Gold MDG 942 1763-6, 2012 {P}",
+  "lines": [
+   1627
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/5819375"
+  ],
+  "country": "Germany",
+  "desc": "Saint-Saëns: Piano Trios (Opus 18 & 92), Vienna Piano Trio.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "760623176369",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "STSN · Saint-Saëns"
+ },
+ {
   "id": "WNSK-001",
   "file": "WNSK-001",
   "shelf": "WNSK",
@@ -356837,6 +358796,190 @@ window.ALBUMS = [
   "musicbrainz": [
    "https://musicbrainz.org/release/698aa7cf-6f92-485a-a815-2f7035c2e9a8"
   ],
+  "shelfName": "SCHB · Schubert"
+ },
+ {
+  "id": "SCHB-073",
+  "file": "SCHB-073",
+  "shelf": "SCHB",
+  "section": "COMPOSER",
+  "title": "Complete Piano Trios Vol. 2",
+  "composers": [
+   "Franz Schubert"
+  ],
+  "performers": [
+   "Vienna Piano Trio"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Chamber",
+  "label": "MDG",
+  "catalog": [
+   "MDG 342 1167-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2003",
+  "year": 2003,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Piano Trio D 898 For Pianoforte, Violin And Violoncello B Flat Major",
+      "tracks": [
+       [
+        1,
+        "Allegro Moderato"
+       ],
+       [
+        2,
+        "Andante Un Poco Mosso"
+       ],
+       [
+        3,
+        "Scherzo. Allegro"
+       ],
+       [
+        4,
+        "Finale. Allegro Vivace"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Adagio D 897 \"Notturno\" E Flat Major",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Sonata D 28 B Flat Major",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Vienna Piano Trio"
+  ],
+  "tracktext": "Piano Trio D 898 For Pianoforte, Violin And Violoncello B Flat Major Allegro Moderato Andante Un Poco Mosso Scherzo. Allegro Finale. Allegro Vivace Adagio D 897 \"Notturno\" E Flat Major  Sonata D 28 B Flat Major ",
+  "back": true,
+  "cover": true,
+  "ocr": "Complete Piano Trios Vol. 2, Vienna Piano Trio, MDG MDG 342 1167-2, DDD, 2003 {P}",
+  "raw": "Complete Piano Trios Vol. 2, Vienna Piano Trio, MDG MDG 342 1167-2, DDD, 2003 {P}",
+  "lines": [
+   1725
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/19548244"
+  ],
+  "country": "Germany",
+  "desc": "Schubert: Complete Piano Trios Vol. 2, Vienna Piano Trio.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "760623116723",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SCHB · Schubert"
+ },
+ {
+  "id": "SCHB-074",
+  "file": "SCHB-074",
+  "shelf": "SCHB",
+  "section": "COMPOSER",
+  "title": "Complete Piano Trios Vol. 1",
+  "composers": [
+   "Franz Schubert"
+  ],
+  "performers": [
+   "Vienna Piano Trio"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Chamber",
+  "label": "MDG",
+  "catalog": [
+   "MDG 342 1166-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2003",
+  "year": 2003,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Piano Trio D 929 For Pianoforte, Violin And Violoncello",
+      "tracks": [
+       [
+        1,
+        "Allegro"
+       ],
+       [
+        2,
+        "Andante Con Moto"
+       ],
+       [
+        3,
+        "Scherzando. Allegro Moderato"
+       ],
+       [
+        4,
+        "Finale (Original Version)"
+       ],
+       [
+        5,
+        "Finale (First Version)"
+       ]
+      ],
+      "range": "1–5"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Vienna Piano Trio"
+  ],
+  "tracktext": "Piano Trio D 929 For Pianoforte, Violin And Violoncello Allegro Andante Con Moto Scherzando. Allegro Moderato Finale (Original Version) Finale (First Version)",
+  "back": true,
+  "cover": true,
+  "ocr": "Complete Piano Trios Vol. 1, Vienna Piano Trio, MDG MDG 342 1166-2, 2003 {P}",
+  "raw": "Complete Piano Trios Vol. 1, Vienna Piano Trio, MDG MDG 342 1166-2, 2003 {P}",
+  "lines": [
+   1725
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/13545763"
+  ],
+  "country": "Germany",
+  "desc": "Schubert: Complete Piano Trios Vol. 1, Vienna Piano Trio.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "760623116624",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
   "shelfName": "SCHB · Schubert"
  },
  {
@@ -513616,6 +515759,56 @@ window.ALBUMS = [
   "added": {
    "on": "2026-12-31",
    "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-231",
+  "file": "MISC-231",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "Russian String Quartets",
+  "composers": [],
+  "performers": [
+   "Leipziger Streichquartett"
+  ],
+  "instruments": [
+   "String quartet"
+  ],
+  "genre": "Chamber",
+  "label": "",
+  "catalog": [],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2012",
+  "year": 2012,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [],
+  "credits": [
+   "Leipziger Streichquartett"
+  ],
+  "tracktext": "",
+  "back": false,
+  "cover": true,
+  "ocr": "Russian String Quartets, Leipziger Streichquartett, 2012 {P}",
+  "raw": "Russian String Quartets, Leipziger Streichquartett, 2012 {P}",
+  "lines": [
+   2231
+  ],
+  "discogs": [],
+  "country": "",
+  "desc": "Various: Russian String Quartets, Leipziger Streichquartett.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "760623175829",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Apple Music",
    "n": 1
   }
  },

@@ -186,6 +186,7 @@ Arriaga, Juan Crisóstomo de (?)
 * [ARRG-001] Complete String Quartets, Cvartetul Voces, MDG MDG 603 0236-2, DDD, 2000 {P}
 Bach, Carl Philipp Emanuel (1714 - 1788)
 * [BCPE-001] Flute Concertos, Brown, The Brandenburg Consort, Goodman, Hyperion CDA67226
+* [BCPE-002] Virtuoso Harpsichord Music (Sons of J. S. Bach), Waldemar Döling, 1983 {P}
 Bach, Johann Christian (1735 - 1782)
 * [BJCH-001] 12 Concertos Op. 1 & 7 for fortepiano, Haebler, Capella Academica Wien, Melkus, Philips 438 712-2 [P|M|2], 1970/1974/1978
 * [BJCH-002] 12 Clavier Concertos Op. 1 & 7, Ingrid Haebler, Capella Academica Wien, Eduard Melkus, Philips 438 712-2 (2), ADD, 1993 {P}
@@ -338,6 +339,7 @@ Bach, Johann Sebastian (1685 - 1750)
 * [BACH-146] Bach For Book Lovers (A Soothing Companion For Reading), Friedrich Gulda, Jean Louis Steuerman, Heinz Holliger, The Chamber Orchestra Of Europe, James Judd, Edo de Waart, Philips 456 497-2, DDD/ADD, 1997 {P}
 * [BACH-147] Concertos For Piano And Orchestra Nos. 1–5 & 7, Glenn Gould, Columbia Symphony Orchestra, Leonard Bernstein, Vladimir Golschmann, Sony Classical SM2K 52591 (2), ADD, 1992 {P}
 * [BACH-148] Contrapunctus XVIII / String Quartet Op. 131 / String Quartet No. 1 Op. 6, BeethovenQuartett, Audiomax 946 1517-6, 2008 {P}
+* [BACH-149] A State Of Wonder • The Complete Goldberg Variations 1955 & 1981, Glenn Gould, Sony Classical S3K 87703 (3), 2002 {P}
 Bantock, Granville (1868 - 1946)
 * [BNTK-001] Thalaba The Destroyer (& c), Royal Philharmonic Orchestra, Handley, Hyperion CDA67250
 Barber, Samuel (1910 - 1981)
@@ -952,6 +954,7 @@ Debussy, Claude (1862 - 1918)
    * [DBSY-038] Complete Piano Music, Martin Jones, Nimbus Records NI 1773 (5), DDD, 1996 {P}
    * [DBSY-039] La Mer • Nocturnes, Philharmonia Orchestra, The Ambrosian Singers, Michael Tilson Thomas, CBS Masterworks WMDK 44645, 1988 {P}
    * [DBSY-040] Debussy / Ravel / Piano Trios, Trio Parnassus, MDG 303 0272-2, 1987 {P}
+   * [DBSY-041] String Quartet / String Quartet / Conte Fantastique, Marie-Pierre Langlamet, Leipziger Streichquartett, MDG MDG 307 1430-2, 2007 {P}
 Delden, Lex van (?)
    * [DLDN-001] Chamber Music, Viotta Ensemble, MDG MDG 603 1317-2, DDD, 2005 {P}
    * [DLDN-002] Complete String Quartets, Utrecht String Quartet, MDG MDG 603 1436-2, DDD, 2007 {P}
@@ -1043,6 +1046,7 @@ Fauré, Gabriel (1845 - 1924)
    * [FAUR-011] The Complete Music for Piano, Stott, Roscoe, Hyperion CDA66911/4, DDD, 1994 {R, M, P}
    * [FAUR-012] Requiem / Symphonie En Ré Mineur, Collegium Vocale, Philippe Herreweghe, Harmonia Mundi France HMC 901771, DDD, 2002 {P}
    * [FAUR-013] The Complete Works, Gabriel Fauré, Erato 5419794749 (26), 2024 {P}
+   * [FAUR-014] Complete Piano Quartets, Mozart Piano Quartet, MDG Gold MDG 943 2122-6, DDD, 2019 {P}
 Field, John (1782 - 1837)
    * [FILD-001] Four Piano Sonatas, O’Rourke, Chandos CHAN 8787, DDD, 1990 {R, M, P}
 Françaix, Jean (?)
@@ -1520,6 +1524,10 @@ Mendelssohn, Felix (1809 - 1847)
    * [MDLS-014] String Quartet No.2 In A Minor & No.3 In D Major, Escher String Quartet, BIS BIS-1990 SACD, 2015 {P}
    * [MDLS-015] Symphonien No.3 »Schottische • Scottish • Ecossaise« No.4 »Italienische • Italian • Italienne«, Israel Philharmonic Orchestra, Leonard Bernstein, Deutsche Grammophon 439 980-2, ADD
    * [MDLS-016] Symphony No. 4 "Italian" / Music From A "Midsummer Night's Dream", Boston Symphony Orchestra, Sir Colin Davis, Philips 420 653-2, ADD, 1987 {P}
+   * [MDLS-017] Complete String Quartets Vol. 1: String Quartets Op. 12 & Op. 13, Leipziger Streichquartett, MDG MDG 307 1055-2, DDD, 2001 {P}
+   * [MDLS-018] Complete String Quartets Vol. 2: String Quartets Op. 44, 1 & 2, Leipziger Streichquartett, MDG MDG 307 1168-2, DDD, 2003 {P}
+   * [MDLS-019] Complete String Quartets Vol.3: String Quartets Op.44, 3 & 80, Leipziger Streichquartett, MDG MDG 307 1056-2, DDD, 2003 {P}
+   * [MDLS-020] Complete String Quartets Vol.4 Octet & String Quartet (1823), Leipziger Streichquartett, MDG MDG 307 1057-2, DDD, 2004 {P}
 Mompou, Federico (1893 - 1987)
    * [MMP-001] Piano music by Federico Mompou: Cancion y Danza 7, 5, 8, 3, 1 and 9, Hough, Hyperion CDA66963, DDD, 1996 {R, M, P}
 Monteverdi, Claudio (1567 - 1643)
@@ -1540,6 +1548,7 @@ Mozart, Leopold (1719 - 1787)
    * [MZRT-159] Mozart: String Quartets, Vol. 3, Leipziger Streichquartett, 2003 {P}
    * [MZRT-163] Mozart: Early String Quartets, Vol. 2, Leipziger Streichquartett, MDG, 2017 {P}
    * [MZRT-165] Mozart: Flute Quartets, Konrad Hünteler, Rainer Kussmaul, Jürgen Kussmaul, Roel Dieltiens, MDG, 2000 {P}
+   * [MZRT-173] Complete Horn Concertos, Michael Höltzel, Herman Jeurissen, Vincent Lévesque, Lenno de Ruijter, Concerto Rotterdam, MDG Gold MDG 321 0085-2
 Mozart, Wolfgang Amadeus (1756 - 1791)
    * [MZRT-001] Serenade in B flat major , The Albion Ensemble, Helios CDH55093
    * [MZRT-002] Complete Edition 2, Serenades, Dances, Marches, Academy of St Martin-in-the-Fields, Marriner, Wiener Mozart-Ensemble, Boskovsky Philips 464 780-2
@@ -1738,6 +1747,10 @@ Mozart, Wolfgang Amadeus (1756 - 1791)
    * [MZRT-167] Complete Quintets Vol. 4, Ensemble Villa Musica, MDG MDG 304 1183-2, 2003 {P}
    * [MZRT-168] Die Zauberflöte (Arr. H. Ehrenfried), Konrad Hünteler, Rainer Kussmaul, Jürgen Kussmaul, Roel Dieltiens, MDG MDG 311 1138-2, 2002 {P}
    * [MZRT-169] Coronation Mass, K. 317; Trinity Mass, K. 167, Ileana Cotrubas, Helen Watts, Robert Tear, John Shirley-Quirk, Schola Cantorum of Oxford, Academy of St Martin in the Fields, Neville Marriner, Wiener Staatsopernchor, Wiener Philharmoniker, Karl Münchinger, Decca 443 115-2
+   * [MZRT-170] Complete String Quintets Vol. 2, Ensemble Villa Musica, MDG MDG 304 1032-2, DDD, 2001 {P}
+   * [MZRT-171] Complete String Quintets, Vol. 1, Ensemble Villa Musica, MDG MDG 304 1031-2, DDD, 2001 {P}
+   * [MZRT-172] Complete String Quintets, Volume 3, Ensemble Villa Musica, MDG MDG 304 1106-2, DDD, 2002 {P}
+   * [MZRT-174] Symphonies No. 38-41, Staatskapelle Dresden, Herbert Blomstedt, MDG MDG 650 2222-2 (2), DDD, 2021 {P}
 Mussorgsky, Modest (1839 - 1881)
       * [MSGS-001] Pictures at an Exhibition, Rimsky-Korsakov: Russian Easter Festival Overture, Orchestre Symphonique de Montreal, Dutoit, London 417 299-2
       * [MSGS-002] Pictures at an exhibition, Tchaikovsky: The Sleeping Beauty, The Seasons, 6 Piano Pieces, Pletnev, Virgin Classics 7243 4 82055 2 0
@@ -2008,6 +2021,8 @@ Saint-Saëns, Camille (1835 - 1921)
       * [STSN-017] Camille Saint-Saëns Edition, Camille Saint-Saëns, Warner Classics 0190296746048 (34), 2021 {P}
       * [STSN-018] Piano Concertos Nos. 1, 2 & 4, Louis Lortie, BBC Philharmonic, Edward Gardner, Chandos CHAN 20031, 2018 {P}
       * [STSN-019] Piano Concertos Nos 3 And 5 ‘Egyptian’; Allegro Appassionato; Rhapsodie D’Auvergne, Louis Lortie, BBC Philharmonic, Edward Gardner, Chandos CHAN 20038, 2020 {P}
+      * [STSN-020] Piano Quartets, Mozart Piano Quartet, MDG Gold MDG 943 1519-6, DDD, 2009 {P}
+      * [STSN-021] Piano Trios (Opus 18 & 92), Vienna Piano Trio, MDG Gold MDG 942 1763-6, 2012 {P}
 Sarasate, Pablo de (1844 - 1908)
       * [WNSK-001] Violin Concertos, Nos.1 & 2, Sarasate: Zigeunerweisen op. 20, Shaham, London Symphony Orchestra, Foster, Deutsche Grammophon 431 815-2
       * [PGNN-003] Violin Concerto No.1 in D Major, Op.6, Sarasate: Carmen Fantasy, Perlman, Royal Philharmonic Orchestra, Foster, EMI CDC-7 47101 2
@@ -2140,6 +2155,8 @@ Schubert, Franz (1797 - 1828)
       * [SCHB-070] Complete String Quartets (String Quintet C Major D 050 / Overture In C D 8a / Fragment In C D3), Michael Sanderling, Leipziger Streichquartett, MDG Gold MDG 307 0603-2, DDD, 1996 {P}
       * [SCHB-071] Complete String Quartets (String Quartet A Minor Op. 29 ∙ D 804 / String Quartet G Minor /B Flat Major ∙ D 18 / Overture B Flat Major (Fragment) ∙ D 470), Leipziger Streichquartett, MDG Gold MDG 307 0602-2, DDD, 1995 {P}
       * [SCHB-072] Complete String Quartets, Volume 6: String Quartet in B flat major, D. 36 / String Quartet in B flat major, D. 112, Leipziger Streichquartett, Musikproduktion Dabringhaus und Grimm MDG 307 0606-2, 1997 {P}
+      * [SCHB-073] Complete Piano Trios Vol. 2, Vienna Piano Trio, MDG MDG 342 1167-2, DDD, 2003 {P}
+      * [SCHB-074] Complete Piano Trios Vol. 1, Vienna Piano Trio, MDG MDG 342 1166-2, 2003 {P}
 Schumann, Robert (1810 - 1856)
       * [SCHM-001] Piano Trios, The Florestan Trio, Hyperion CDA67063
       * [SCHM-002] Album for the Young, Brownridge, Helios CDH55039
@@ -2822,6 +2839,7 @@ Miscellaneous & Collections
       * [MISC-228] A la Recherche Du Reve Perdu, Alliage Quartett saxophone plus, Musikproduktion Dabringhaus Und Grimm MDG 903 1396-6, 2004 {P}
       * [MISC-229] Complete String Quartets I, Norbert Burgmüller, Mannheimer Streichquartett, MDG MDG 0993-2, 2000 {P}
       * [MISC-230] String Quartets, Cristóbal Halffter, Leipziger Streichquartett, MDG Gold MDG 307 1671-2, 2010 {P}
+      * [MISC-231] Russian String Quartets, Leipziger Streichquartett, 2012 {P}
 Special Collection
 Klavier Label
       * [KLVR*001] a salute to benny carter, the two o’clock jazz band, Carter, Jones, Porter, McNeil, Foster, Allen, Jones, Shelby, Mundy, Goodman, Chirstian, Cohn, Klavier KD-77028, DDD 24/24, 1999 {R, M, P}
