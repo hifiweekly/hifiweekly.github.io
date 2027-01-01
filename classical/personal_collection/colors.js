@@ -2325,5 +2325,6 @@ window.ALBUM_COLORS = {
  "PNCH-001": {"c": "#bdb297", "bg": "#39311d", "fg": "#d9ceb5"},
  "SLCH-001": {"c": "#cfbf9c", "bg": "#3a311c", "fg": "#daceb3"},
  "ARRG-001": {"c": "#4d4635", "bg": "#39311d", "fg": "#d9ceb5"},
- "FRNC-001": {"c": "#6c97c5", "bg": "#192b3e", "fg": "#afc6df"}
+ "FRNC-001": {"c": "#6c97c5", "bg": "#192b3e", "fg": "#afc6df"},
+ "MZRT-169": {"c": "#b946b8", "bg": "#3e193d", "fg": "#e9a5e8"}
 };

@@ -297760,6 +297760,95 @@ window.ALBUMS = [
   "shelfName": "MZRT · Mozart"
  },
  {
+  "id": "MZRT-169",
+  "file": "MZRT-169",
+  "shelf": "MZRT",
+  "section": "COMPOSER",
+  "title": "Coronation Mass, K. 317; Trinity Mass, K. 167",
+  "composers": [
+   "W. A. Mozart"
+  ],
+  "performers": [
+   "Ileana Cotrubas",
+   "Helen Watts",
+   "Robert Tear",
+   "John Shirley-Quirk",
+   "Schola Cantorum of Oxford",
+   "Academy of St Martin in the Fields",
+   "Neville Marriner",
+   "Wiener Staatsopernchor",
+   "Wiener Philharmoniker",
+   "Karl Münchinger"
+  ],
+  "instruments": [
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Sacred choral",
+  "label": "Decca",
+  "catalog": [
+   "443 115-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": 1993,
+  "yearInferred": true,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Mass in C, K. 317 “Coronation” (Marriner)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Mass in C, K. 167 “Trinity” (Münchinger)",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Ileana Cotrubas",
+   "Helen Watts",
+   "Robert Tear",
+   "John Shirley-Quirk",
+   "Schola Cantorum of Oxford",
+   "Academy of St Martin in the Fields",
+   "Neville Marriner",
+   "Wiener Staatsopernchor",
+   "Wiener Philharmoniker",
+   "Karl Münchinger"
+  ],
+  "tracktext": "Mass in C, K. 317 “Coronation” (Marriner)  Mass in C, K. 167 “Trinity” (Münchinger) ",
+  "back": false,
+  "cover": false,
+  "ocr": "Coronation Mass, K. 317; Trinity Mass, K. 167, Ileana Cotrubas, Helen Watts, Robert Tear, John Shirley-Quirk, Schola Cantorum of Oxford, Academy of St Martin in the Fields, Neville Marriner, Wiener Staatsopernchor, Wiener Philharmoniker, Karl Münchinger, Decca 443 115-2",
+  "raw": "Coronation Mass, K. 317; Trinity Mass, K. 167, Ileana Cotrubas, Helen Watts, Robert Tear, John Shirley-Quirk, Schola Cantorum of Oxford, Academy of St Martin in the Fields, Neville Marriner, Wiener Staatsopernchor, Wiener Philharmoniker, Karl Münchinger, Decca 443 115-2",
+  "lines": [
+   1412
+  ],
+  "discogs": [],
+  "country": "",
+  "desc": "Mozart: Coronation Mass, K. 317; Trinity Mass, K. 167, Ileana Cotrubas, Helen Watts, Robert Tear.",
+  "rip": "none",
+  "match": "catno",
+  "added": {
+   "on": "2026-12-31",
+   "from": "disc label",
+   "n": 1
+  },
+  "shelfName": "MZRT · Mozart"
+ },
+ {
   "id": "MSGS-001",
   "file": "MSGS-001",
   "shelf": "MSGS",
