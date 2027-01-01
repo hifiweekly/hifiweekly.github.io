@@ -50268,6 +50268,451 @@ window.ALBUMS = [
   "shelfName": "BACH · Bach"
  },
  {
+  "id": "BACH-143",
+  "file": "BACH-143",
+  "shelf": "BACH",
+  "section": "COMPOSER",
+  "title": "Concertos Brandebourgeois - Concertos Pour Violon - Concertos Pour Clavecin",
+  "composers": [
+   "J. S. Bach"
+  ],
+  "performers": [
+   "Trevor Pinnock",
+   "Reinhard Goebel"
+  ],
+  "instruments": [
+   "Violin"
+  ],
+  "genre": "Concerto",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "469 103-2"
+  ],
+  "discs": 2,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2000",
+  "year": 2000,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Concerto No. 1 In F Major BWV 1046",
+      "tracks": [
+       [
+        1,
+        "1. (Allegro Moderato)"
+       ],
+       [
+        2,
+        "2. Adagio"
+       ],
+       [
+        3,
+        "3. Allegro"
+       ],
+       [
+        4,
+        "4. Menuetto - Trio I - Polacca - Trio II"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Concerto No. 2 In F Major BWV 1047",
+      "tracks": [
+       [
+        5,
+        "1. (Allegro Moderato)"
+       ],
+       [
+        6,
+        "2. Andante"
+       ],
+       [
+        7,
+        "3. Allegro Assai"
+       ]
+      ],
+      "range": "5–7"
+     },
+     {
+      "title": "Concerto No. 4 In G Major BWV 1049",
+      "tracks": [
+       [
+        8,
+        "1. Allegro"
+       ],
+       [
+        9,
+        "2. Andante"
+       ],
+       [
+        10,
+        "3. Presto"
+       ]
+      ],
+      "range": "8–10"
+     },
+     {
+      "title": "Concerto No. 5 In D Major BWV 1050",
+      "tracks": [
+       [
+        11,
+        "1. Allegro"
+       ],
+       [
+        12,
+        "2. Affettuoso"
+       ],
+       [
+        13,
+        "3. Allegro"
+       ]
+      ],
+      "range": "11–13"
+     },
+     {
+      "title": "Concerto No. 6 In B Flat Major BWV 1051",
+      "tracks": [
+       [
+        14,
+        "1. (Without Tempo Indication)"
+       ],
+       [
+        15,
+        "2. Adagio ma Non Tanto"
+       ],
+       [
+        16,
+        "3. Allegro"
+       ]
+      ],
+      "range": "14–16"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Concerto No. 3 In G Major BWV 1048",
+      "tracks": [
+       [
+        1,
+        "1. (Allegro Moderato)"
+       ],
+       [
+        2,
+        "2. Allegro"
+       ]
+      ],
+      "range": "1–2"
+     },
+     {
+      "title": "Concerto For 4 Harpsichords And Strings In A Minor BWV 1065",
+      "tracks": [
+       [
+        3,
+        "1. (Without Tempo Indication)"
+       ],
+       [
+        4,
+        "2. Largo"
+       ],
+       [
+        5,
+        "3. Allegro"
+       ]
+      ],
+      "range": "3–5"
+     },
+     {
+      "title": "Concerto For Harpsichords And Strings In D Minor BWV 1052",
+      "tracks": [
+       [
+        6,
+        "1. Allegro"
+       ],
+       [
+        7,
+        "2. Largo"
+       ],
+       [
+        8,
+        "3. Allegro"
+       ]
+      ],
+      "range": "6–8"
+     },
+     {
+      "title": "Concerto For Violin And Strings In A Minor BWV 1041",
+      "tracks": [
+       [
+        9,
+        "1. (Without Tempo Indication)"
+       ],
+       [
+        10,
+        "2. Andante"
+       ],
+       [
+        11,
+        "3. Allegro Assai"
+       ]
+      ],
+      "range": "9–11"
+     },
+     {
+      "title": "Concerto For Violin And Strings In E Major BWV 1042",
+      "tracks": [
+       [
+        12,
+        "1. Allegro"
+       ],
+       [
+        13,
+        "2. Adagio"
+       ],
+       [
+        14,
+        "3. Allegro Assai"
+       ]
+      ],
+      "range": "12–14"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Trevor Pinnock",
+   "Reinhard Goebel"
+  ],
+  "tracktext": "Concerto No. 1 In F Major BWV 1046 1. (Allegro Moderato) 2. Adagio 3. Allegro 4. Menuetto - Trio I - Polacca - Trio II Concerto No. 2 In F Major BWV 1047 1. (Allegro Moderato) 2. Andante 3. Allegro Assai Concerto No. 4 In G Major BWV 1049 1. Allegro 2. Andante 3. Presto Concerto No. 5 In D Major BWV 1050 1. Allegro 2. Affettuoso 3. Allegro Concerto No. 6 In B Flat Major BWV 1051 1. (Without Tempo Indication) 2. Adagio ma Non Tanto 3. Allegro Concerto No. 3 In G Major BWV 1048 1. (Allegro Moderato) 2. Allegro Concerto For 4 Harpsichords And Strings In A Minor BWV 1065 1. (Without Tempo Indication) 2. Largo 3. Allegro Concerto For Harpsichords And Strings In D Minor BWV 1052 1. Allegro 2. Largo 3. Allegro Concerto For Violin And Strings In A Minor BWV 1041 1. (Without Tempo Indication) 2. Andante 3. Allegro Assai Concerto For Violin And Strings In E Major BWV 1042 1. Allegro 2. Adagio 3. Allegro Assai",
+  "back": true,
+  "cover": true,
+  "ocr": "Concertos Brandebourgeois - Concertos Pour Violon - Concertos Pour Clavecin, Trevor Pinnock, Reinhard Goebel, Deutsche Grammophon 469 103-2 (2), 2000 {P}",
+  "raw": "Concertos Brandebourgeois - Concertos Pour Violon - Concertos Pour Clavecin, Trevor Pinnock, Reinhard Goebel, Deutsche Grammophon 469 103-2 (2), 2000 {P}",
+  "lines": [
+   306
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/8608301"
+  ],
+  "country": "Germany",
+  "desc": "Bach: Concertos Brandebourgeois - Concertos Pour Violon - Concertos Pour Clavecin, Trevor Pinnock, Reinhard Goebel.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028946910320",
+  "added": {
+   "on": "2026-12-31",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BACH · Bach"
+ },
+ {
+  "id": "BACH-144",
+  "file": "BACH-144",
+  "shelf": "BACH",
+  "section": "COMPOSER",
+  "title": "Goldberg-Variationen",
+  "composers": [
+   "J. S. Bach"
+  ],
+  "performers": [
+   "Trevor Pinnock"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "Archiv Produktion",
+  "catalog": [
+   "415 130 2"
+  ],
+  "discs": 1,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Goldberg-Variationen, Vierter Teil Der Klavierübung, BWV 988",
+      "tracks": [
+       [
+        1,
+        "Aria"
+       ],
+       [
+        2,
+        "a 1 Clav."
+       ],
+       [
+        3,
+        "a 1 Clav."
+       ],
+       [
+        4,
+        "Canone all'Unisono a 1 Clav."
+       ],
+       [
+        5,
+        "a 1 Clav."
+       ],
+       [
+        6,
+        "a 1 Ovvero 2 Clav."
+       ],
+       [
+        7,
+        "Canone alla Seconda. a 1 Clav."
+       ],
+       [
+        8,
+        "a1 Ovvero 2 Clav. Al Tempo Di Giga"
+       ],
+       [
+        9,
+        "a 2 Clav."
+       ],
+       [
+        10,
+        "Canone alla Terza a 1 Clav."
+       ],
+       [
+        11,
+        "Fughetta a 1 Clav."
+       ],
+       [
+        12,
+        "a 2 Clav."
+       ],
+       [
+        13,
+        "Canone alla Quarta (a 1 Clav.)"
+       ],
+       [
+        14,
+        "a 2 Clav."
+       ],
+       [
+        15,
+        "a 2 Clav."
+       ],
+       [
+        16,
+        "Canone alla Quinta. a 1 Clav. Andante"
+       ],
+       [
+        17,
+        "Ouverture. a 1 Clav."
+       ],
+       [
+        18,
+        "a 2 Clav."
+       ],
+       [
+        19,
+        "Canone alla Sesta. a 1 Clav."
+       ],
+       [
+        20,
+        "a 1 Clav."
+       ],
+       [
+        21,
+        "a 2 Clav."
+       ],
+       [
+        22,
+        "Canone alla Settima. (a 1 Clav.)"
+       ],
+       [
+        23,
+        "a 1 Clav. Alla Breve"
+       ],
+       [
+        24,
+        "a 2 Clav."
+       ],
+       [
+        25,
+        "Canone all'Ottava. a 1 Clav."
+       ],
+       [
+        26,
+        "a 2 Clav. Adagio"
+       ],
+       [
+        27,
+        "a 2 Clav."
+       ],
+       [
+        28,
+        "Canone alla Nona. a 2 Clav."
+       ],
+       [
+        29,
+        "a 2 Clav."
+       ],
+       [
+        30,
+        "a 1 Ovvero 2 Clav."
+       ],
+       [
+        31,
+        "Quodlibet. a 1 Clav."
+       ],
+       [
+        32,
+        "Aria Da Capo"
+       ]
+      ],
+      "range": "1–32"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Trevor Pinnock"
+  ],
+  "tracktext": "Goldberg-Variationen, Vierter Teil Der Klavierübung, BWV 988 Aria a 1 Clav. a 1 Clav. Canone all'Unisono a 1 Clav. a 1 Clav. a 1 Ovvero 2 Clav. Canone alla Seconda. a 1 Clav. a1 Ovvero 2 Clav. Al Tempo Di Giga a 2 Clav. Canone alla Terza a 1 Clav. Fughetta a 1 Clav. a 2 Clav. Canone alla Quarta (a 1 Clav.) a 2 Clav. a 2 Clav. Canone alla Quinta. a 1 Clav. Andante Ouverture. a 1 Clav. a 2 Clav. Canone alla Sesta. a 1 Clav. a 1 Clav. a 2 Clav. Canone alla Settima. (a 1 Clav.) a 1 Clav. Alla Breve a 2 Clav. Canone all'Ottava. a 1 Clav. a 2 Clav. Adagio a 2 Clav. Canone alla Nona. a 2 Clav. a 2 Clav. a 1 Ovvero 2 Clav. Quodlibet. a 1 Clav. Aria Da Capo",
+  "back": true,
+  "cover": true,
+  "ocr": "Goldberg-Variationen, Trevor Pinnock, Archiv Produktion 415 130 2, ADD",
+  "raw": "Goldberg-Variationen, Trevor Pinnock, Archiv Produktion 415 130 2, ADD",
+  "lines": [
+   306
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/1944651"
+  ],
+  "country": "Europe",
+  "desc": "Bach: Goldberg-Variationen, Trevor Pinnock.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028941513021",
+  "added": {
+   "on": "2026-12-31",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BACH · Bach"
+ },
+ {
   "id": "BNTK-001",
   "file": "BNTK-001",
   "shelf": "BNTK",
@@ -85230,6 +85675,107 @@ window.ALBUMS = [
   "shelfName": "BTVN · Beethoven"
  },
  {
+  "id": "BTVN-159",
+  "file": "BTVN-159",
+  "shelf": "BTVN",
+  "section": "COMPOSER",
+  "title": "Symphonie No. 9",
+  "composers": [
+   "Ludwig van Beethoven"
+  ],
+  "performers": [
+   "Janet Perry",
+   "Agnes Baltsa",
+   "Vinson Cole",
+   "José van Dam",
+   "Wiener Singverein",
+   "Berliner Philharmoniker",
+   "Herbert von Karajan"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "439 006-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphonie Nr. 9 D-moll, Op. 125 = Symphony No. 9 In D Minor = Symphonie Nᵒ 9 En Ré Mineur = Sinfonia N. 9 In Re Minore",
+      "tracks": [
+       [
+        1,
+        "1. Allegro Ma Non Troppo, Un Poco Maestoso"
+       ],
+       [
+        2,
+        "2. Molto Vivace"
+       ],
+       [
+        3,
+        "3. Adagio Molto E Cantabile"
+       ],
+       [
+        4,
+        "4. Presto"
+       ],
+       [
+        5,
+        "»O Freunde, Nicht Diese Töne!« (Schlußchor Über Schillers Ode »An Die Freude« = Final Chorus From Schiller's \"Ode To Joy\" = Chœur Final Extrait De L'«Ode À La Joie» De Schiller = Coro Finale Dall'ode \"Alla Gioia\" Di Schiller)"
+       ]
+      ],
+      "range": "1–5"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Janet Perry",
+   "Agnes Baltsa",
+   "Vinson Cole",
+   "José van Dam",
+   "Wiener Singverein",
+   "Berliner Philharmoniker",
+   "Herbert von Karajan"
+  ],
+  "tracktext": "Symphonie Nr. 9 D-moll, Op. 125 = Symphony No. 9 In D Minor = Symphonie Nᵒ 9 En Ré Mineur = Sinfonia N. 9 In Re Minore 1. Allegro Ma Non Troppo, Un Poco Maestoso 2. Molto Vivace 3. Adagio Molto E Cantabile 4. Presto »O Freunde, Nicht Diese Töne!« (Schlußchor Über Schillers Ode »An Die Freude« = Final Chorus From Schiller's \"Ode To Joy\" = Chœur Final Extrait De L'«Ode À La Joie» De Schiller = Coro Finale Dall'ode \"Alla Gioia\" Di Schiller)",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphonie No. 9, Janet Perry, Agnes Baltsa, Vinson Cole, José van Dam, Wiener Singverein, Berliner Philharmoniker, Herbert von Karajan, Deutsche Grammophon 439 006-2, DDD",
+  "raw": "Symphonie No. 9, Janet Perry, Agnes Baltsa, Vinson Cole, José van Dam, Wiener Singverein, Berliner Philharmoniker, Herbert von Karajan, Deutsche Grammophon 439 006-2, DDD",
+  "lines": [
+   484
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/3417835"
+  ],
+  "country": "Europe",
+  "desc": "Beethoven: Symphonie No. 9, Janet Perry, Agnes Baltsa, Vinson Cole.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028943900621",
+  "added": {
+   "on": "2026-12-31",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BTVN · Beethoven"
+ },
+ {
   "id": "BERG-001",
   "file": "BERG-001",
   "shelf": "BERG",
@@ -92396,6 +92942,240 @@ window.ALBUMS = [
   "added": {
    "on": "2026-12-30",
    "from": "typed in",
+   "n": 1
+  },
+  "shelfName": "BSTN · Bernstein"
+ },
+ {
+  "id": "BSTN-015",
+  "file": "BSTN-015",
+  "shelf": "BSTN",
+  "section": "COMPOSER",
+  "title": "A Quiet Place",
+  "composers": [
+   "Leonard Bernstein"
+  ],
+  "performers": [
+   "Stephen Wadsworth",
+   "ORF Symphonieorchester",
+   "Leonard Bernstein"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "447 962-2"
+  ],
+  "discs": 2,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1995",
+  "year": 1995,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Prologue ",
+      "tracks": [
+       [
+        1,
+        "Chorale: \"The Path Of Truth Is Plain And Safe\""
+       ]
+      ],
+      "range": "1"
+     },
+     {
+      "title": "Scene ",
+      "tracks": [
+       [
+        2,
+        "Dialogues: \"I'm Sorry Bill\""
+       ],
+       [
+        3,
+        "Readings: \"Who Can Find A Virtuous Woman?\" / Chorale: \"God Has His Ways\""
+       ],
+       [
+        4,
+        "Aria: \"You're late\""
+       ],
+       [
+        5,
+        "Trio: \"Dear Daddy\""
+       ],
+       [
+        6,
+        "Finale: \"Merry Christmas To You Too\""
+       ]
+      ],
+      "range": "2–6"
+     },
+     {
+      "title": "A Quiet Place Act I",
+      "tracks": [
+       [
+        7,
+        "Postlude"
+       ]
+      ],
+      "range": "7"
+     },
+     {
+      "title": "Scene 1",
+      "tracks": [
+       [
+        8,
+        "\"I Wish I Could Sleep\""
+       ]
+      ],
+      "range": "8"
+     },
+     {
+      "title": "Scene 2: Trouble In Tahiti (I) ",
+      "tracks": [
+       [
+        9,
+        "\"Doa - Daa - Day - Day\""
+       ],
+       [
+        10,
+        "\"How Could You Say\""
+       ],
+       [
+        11,
+        "\"Yes? Oh, Mr. Partridge!\""
+       ],
+       [
+        12,
+        "\"I Was Standing In A Garden\""
+       ],
+       [
+        13,
+        "\"Well, Of All People\""
+       ]
+      ],
+      "range": "9–13"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Scene 3",
+      "tracks": [
+       [
+        1,
+        "\"June Twelfth\""
+       ],
+       [
+        2,
+        "\"But First I'd Like To Sing You A Little Song\""
+       ],
+       [
+        3,
+        "Quartet: \"My God, Dinah\""
+       ],
+       [
+        4,
+        "Love Scene: \"There's So Much, Too Much\" / Chorale: \"The Path Of Love Is Plain And Safe\""
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Scene 4: Trouble In Tahiti (Ii) ",
+      "tracks": [
+       [
+        5,
+        "\"Skid A Lit Day\""
+       ],
+       [
+        6,
+        "\"There's A Law\""
+       ],
+       [
+        7,
+        "\"What A Movie\""
+       ],
+       [
+        8,
+        "\"There's A Law\""
+       ]
+      ],
+      "range": "5–8"
+     },
+     {
+      "title": "Act III",
+      "tracks": [
+       [
+        9,
+        "Prelude"
+       ]
+      ],
+      "range": "9"
+     },
+     {
+      "title": "Scene",
+      "tracks": [
+       [
+        10,
+        "\"Morning\""
+       ],
+       [
+        11,
+        "\" 'The One And Only Cereal' \""
+       ],
+       [
+        12,
+        "Tag 1: \"You're...It!\" / Trio: \"...Around. Happy Twenty-first Birthday\" / Tag 2: Come On, Dede, It's Your Turn!\""
+       ],
+       [
+        13,
+        "\"Hmmm. Bye, bye\""
+       ],
+       [
+        14,
+        "\" 'My Heart Shall Be...thy...garden' \""
+       ]
+      ],
+      "range": "10–14"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Stephen Wadsworth",
+   "ORF Symphonieorchester",
+   "Leonard Bernstein"
+  ],
+  "tracktext": "Prologue  Chorale: \"The Path Of Truth Is Plain And Safe\" Scene  Dialogues: \"I'm Sorry Bill\" Readings: \"Who Can Find A Virtuous Woman?\" / Chorale: \"God Has His Ways\" Aria: \"You're late\" Trio: \"Dear Daddy\" Finale: \"Merry Christmas To You Too\" A Quiet Place Act I Postlude Scene 1 \"I Wish I Could Sleep\" Scene 2: Trouble In Tahiti (I)  \"Doa - Daa - Day - Day\" \"How Could You Say\" \"Yes? Oh, Mr. Partridge!\" \"I Was Standing In A Garden\" \"Well, Of All People\" Scene 3 \"June Twelfth\" \"But First I'd Like To Sing You A Little Song\" Quartet: \"My God, Dinah\" Love Scene: \"There's So Much, Too Much\" / Chorale: \"The Path Of Love Is Plain And Safe\" Scene 4: Trouble In Tahiti (Ii)  \"Skid A Lit Day\" \"There's A Law\" \"What A Movie\" \"There's A Law\" Act III Prelude Scene \"Morning\" \" 'The One And Only Cereal' \" Tag 1: \"You're...It!\" / Trio: \"...Around. Happy Twenty-first Birthday\" / Tag 2: Come On, Dede, It's Your Turn!\" \"Hmmm. Bye, bye\" \" 'My Heart Shall Be...thy...garden' \"",
+  "back": true,
+  "cover": true,
+  "ocr": "A Quiet Place, Stephen Wadsworth, ORF Symphonieorchester, Leonard Bernstein, Deutsche Grammophon 447 962-2 (2), 1995 {P}",
+  "raw": "A Quiet Place, Stephen Wadsworth, ORF Symphonieorchester, Leonard Bernstein, Deutsche Grammophon 447 962-2 (2), 1995 {P}",
+  "lines": [
+   504
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/11040466"
+  ],
+  "country": "Europe",
+  "desc": "Bernstein: A Quiet Place, Stephen Wadsworth, ORF Symphonieorchester, Leonard Bernstein.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028944796223",
+  "added": {
+   "on": "2026-12-31",
+   "from": "Discogs",
    "n": 1
   },
   "shelfName": "BSTN · Bernstein"
@@ -140951,6 +141731,311 @@ window.ALBUMS = [
   "shelfName": "CHPN · Chopin"
  },
  {
+  "id": "CHPN-078",
+  "file": "CHPN-078",
+  "shelf": "CHPN",
+  "section": "COMPOSER",
+  "title": "Nocturnes",
+  "composers": [
+   "Frédéric Chopin"
+  ],
+  "performers": [
+   "Tamás Vásáry"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "429 154-2"
+  ],
+  "discs": 1,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1990",
+  "year": 1990,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "B-moll Op. 9 No. 1",
+      "tracks": [
+       [
+        1,
+        "Larghetto"
+       ]
+      ],
+      "range": "1"
+     },
+     {
+      "title": "Es-Dur Op. 9 No. 2",
+      "tracks": [
+       [
+        2,
+        "Andante"
+       ]
+      ],
+      "range": "2"
+     },
+     {
+      "title": "H-Dur Op. 9 No. 3",
+      "tracks": [
+       [
+        3,
+        "Allegretto"
+       ]
+      ],
+      "range": "3"
+     },
+     {
+      "title": "F-Dur Op. 15 No. 1",
+      "tracks": [
+       [
+        4,
+        "Andante Cantabile"
+       ]
+      ],
+      "range": "4"
+     },
+     {
+      "title": "Fis-Dur Op. 15 No. 2",
+      "tracks": [
+       [
+        5,
+        "Larghetto"
+       ]
+      ],
+      "range": "5"
+     },
+     {
+      "title": "G-Moll Op. 15 No. 3",
+      "tracks": [
+       [
+        6,
+        "Lento"
+       ]
+      ],
+      "range": "6"
+     },
+     {
+      "title": "Cis-Moll Op. 27 No. 1",
+      "tracks": [
+       [
+        7,
+        "Larghetto"
+       ]
+      ],
+      "range": "7"
+     },
+     {
+      "title": "H-Dur Op. 32 No. 1",
+      "tracks": [
+       [
+        8,
+        "Andante"
+       ]
+      ],
+      "range": "8"
+     },
+     {
+      "title": "As-Dur Op. 32 No. 2",
+      "tracks": [
+       [
+        9,
+        "Lento"
+       ]
+      ],
+      "range": "9"
+     },
+     {
+      "title": "G-Moll Op. 37 No. 1",
+      "tracks": [
+       [
+        10,
+        "Andante Sostenuto"
+       ]
+      ],
+      "range": "10"
+     },
+     {
+      "title": "G-Dur Op. 37 No. 2",
+      "tracks": [
+       [
+        11,
+        "Andantino"
+       ]
+      ],
+      "range": "11"
+     },
+     {
+      "title": "C-Moll Op. 48 No. 1",
+      "tracks": [
+       [
+        12,
+        "Lento"
+       ]
+      ],
+      "range": "12"
+     },
+     {
+      "title": "F-Moll Op. 55 No. 1",
+      "tracks": [
+       [
+        13,
+        "Andante"
+       ]
+      ],
+      "range": "13"
+     },
+     {
+      "title": "E-Moll Op. 72 No. 1",
+      "tracks": [
+       [
+        14,
+        "Andante"
+       ]
+      ],
+      "range": "14"
+     },
+     {
+      "title": "Cis-Moll Op. Posth.",
+      "tracks": [
+       [
+        15,
+        "Lento Con Gran Espressione"
+       ]
+      ],
+      "range": "15"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Tamás Vásáry"
+  ],
+  "tracktext": "B-moll Op. 9 No. 1 Larghetto Es-Dur Op. 9 No. 2 Andante H-Dur Op. 9 No. 3 Allegretto F-Dur Op. 15 No. 1 Andante Cantabile Fis-Dur Op. 15 No. 2 Larghetto G-Moll Op. 15 No. 3 Lento Cis-Moll Op. 27 No. 1 Larghetto H-Dur Op. 32 No. 1 Andante As-Dur Op. 32 No. 2 Lento G-Moll Op. 37 No. 1 Andante Sostenuto G-Dur Op. 37 No. 2 Andantino C-Moll Op. 48 No. 1 Lento F-Moll Op. 55 No. 1 Andante E-Moll Op. 72 No. 1 Andante Cis-Moll Op. Posth. Lento Con Gran Espressione",
+  "back": true,
+  "cover": true,
+  "ocr": "Nocturnes, Tamás Vásáry, Deutsche Grammophon 429 154-2, ADD, 1990 {P}",
+  "raw": "Nocturnes, Tamás Vásáry, Deutsche Grammophon 429 154-2, ADD, 1990 {P}",
+  "lines": [
+   737
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/2625207"
+  ],
+  "country": "Germany",
+  "desc": "Chopin: Nocturnes, Tamás Vásáry.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028942915428",
+  "added": {
+   "on": "2026-12-31",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "CHPN · Chopin"
+ },
+ {
+  "id": "CPLN-001",
+  "file": "CPLN-001",
+  "shelf": "CPLN",
+  "section": "COMPOSER",
+  "title": "Symphony No. 3 • Quiet City",
+  "composers": [
+   "Aaron Copland"
+  ],
+  "performers": [
+   "Philip Smith",
+   "New York Philharmonic",
+   "Leonard Bernstein"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "419 170-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1986",
+  "year": 1986,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No. 3",
+      "tracks": [
+       [
+        1,
+        "Molto Moderato"
+       ],
+       [
+        2,
+        "Allegro Molto"
+       ],
+       [
+        3,
+        "Andantino Quasi Allegretto"
+       ],
+       [
+        4,
+        "Molto Deliberato (Fanfare) - Allegro Risoluto"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Quiet City",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Philip Smith",
+   "New York Philharmonic",
+   "Leonard Bernstein"
+  ],
+  "tracktext": "Symphony No. 3 Molto Moderato Allegro Molto Andantino Quasi Allegretto Molto Deliberato (Fanfare) - Allegro Risoluto Quiet City ",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphony No. 3 • Quiet City, Philip Smith, New York Philharmonic, Leonard Bernstein, Deutsche Grammophon 419 170-2, DDD, 1986 {P}",
+  "raw": "Symphony No. 3 • Quiet City, Philip Smith, New York Philharmonic, Leonard Bernstein, Deutsche Grammophon 419 170-2, DDD, 1986 {P}",
+  "lines": [
+   737
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/1054419"
+  ],
+  "country": "Europe",
+  "desc": "Copland: Symphony No. 3 • Quiet City, Philip Smith, New York Philharmonic, Leonard Bernstein.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028941917027",
+  "added": {
+   "on": "2026-12-31",
+   "from": "Discogs",
+   "n": 2
+  },
+  "shelfName": "CPLN · Copland"
+ },
+ {
   "id": "CORL-001",
   "file": "CORL-001",
   "shelf": "CORL",
@@ -152646,6 +153731,560 @@ window.ALBUMS = [
   "shelfName": "DNZT · Donizetti",
   "match": "catno",
   "barcode": "028941019325"
+ },
+ {
+  "id": "DNZT-004",
+  "file": "DNZT-004",
+  "shelf": "DNZT",
+  "section": "COMPOSER",
+  "title": "Anna Bolena",
+  "composers": [
+   "Gaetano Donizetti"
+  ],
+  "performers": [
+   "Beverly Sills",
+   "Shirley Verrett",
+   "Stuart Burrows",
+   "Paul Plishka",
+   "London Symphony Orchestra",
+   "John Alldis Choir",
+   "Julius Rudel"
+  ],
+  "instruments": [
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "289 465 957-2"
+  ],
+  "discs": 3,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2000",
+  "year": 2000,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Anna Bolena",
+      "tracks": [
+       [
+        1,
+        "Overture"
+       ],
+       [
+        2,
+        "Act 1: Introduzione"
+       ],
+       [
+        3,
+        "Act 1: Ella Di Me, Sollecita"
+       ],
+       [
+        4,
+        "Act 1: Si Taciturna E Mesta"
+       ],
+       [
+        5,
+        "Act 1: Deh! Non Voler Costringere"
+       ],
+       [
+        6,
+        "Act 1: Come, Innocente Giovane"
+       ],
+       [
+        7,
+        "Act 1: Legger Potessi In Me! Non V'ha Sguardo"
+       ],
+       [
+        8,
+        "Act 1: O! Qual Parlar Fu Il Suo!"
+       ],
+       [
+        9,
+        "Act 1: Si: L'avrete"
+       ],
+       [
+        10,
+        "Act 1: La Mia Fama E A' Pie Dell'Ara"
+       ],
+       [
+        11,
+        "Act 1: Ella Pure Amor M'offria"
+       ],
+       [
+        12,
+        "Act 1: Ah! Qual Sia Cercar Non Oso"
+       ],
+       [
+        13,
+        "Act 1: Chi Veggo?... In Inghilterra"
+       ],
+       [
+        14,
+        "Act 1: Da Quel Di Che, Lei Perduta"
+       ],
+       [
+        15,
+        "Act 1: Ah! Cosi Nei Di Ridenti"
+       ],
+       [
+        16,
+        "Act 1: Desta Si Tosto"
+       ],
+       [
+        17,
+        "Act 1: Io Sentii Sulla Mio Mano"
+       ],
+       [
+        18,
+        "Act 1: Or Che Reso Ai Patri I Lidi"
+       ],
+       [
+        19,
+        "Act 1: Questo Di Per Noi Spuntato"
+       ]
+      ],
+      "range": "1–19"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Anna Bolena",
+      "tracks": [
+       [
+        1,
+        "Act 1: E'sgombro Il Loco..."
+       ],
+       [
+        2,
+        "Act 1: Ah! Parea Che Per Incanto"
+       ],
+       [
+        3,
+        "Act 1: Basta...Basta...Trop'oltre Vai..."
+       ],
+       [
+        4,
+        "Act 1: Anna! - Riccardo!"
+       ],
+       [
+        5,
+        "Act 1: S'ei T'Abborre, Io T'Amo Ancora"
+       ],
+       [
+        6,
+        "Act 1: Ah! Per Pietà Del Mio Spavento"
+       ],
+       [
+        7,
+        "Act 1: Alcun Potria Ascolarti"
+       ],
+       [
+        8,
+        "Act 1: Tace Ognuno"
+       ],
+       [
+        9,
+        "Act 1: In Quegli Sgardi Impresso"
+       ],
+       [
+        10,
+        "Act 1: In Separato Carcere"
+       ],
+       [
+        11,
+        "Act 2: Oh! Dove Mal Ne Andarono"
+       ],
+       [
+        12,
+        "Act 2: O Mie Fedeli"
+       ],
+       [
+        13,
+        "Act 2: Dio, Che Mi Vedi In Core"
+       ],
+       [
+        14,
+        "Act 2: Sul Suo Capo Aggravi Un Dio"
+       ],
+       [
+        15,
+        "Act 2: Dal Mio Cor Punita Io Sono"
+       ],
+       [
+        16,
+        "Act 2: Va, Infelice, E Teco Reca"
+       ]
+      ],
+      "range": "1–16"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "Anna Bolena",
+      "tracks": [
+       [
+        1,
+        "Act 2: Ebben? Dinanzi Ai Guidici"
+       ],
+       [
+        2,
+        "Act 2: Scostatevi... Il Re Giunge..."
+       ],
+       [
+        3,
+        "Act 2: Ambo Morrete"
+       ],
+       [
+        4,
+        "Act 2: Al Consiglio Sien Tratti"
+       ],
+       [
+        5,
+        "Act 2: Sposa A Percy"
+       ],
+       [
+        6,
+        "Act 2: Per Questa Fiamma Indomita"
+       ],
+       [
+        7,
+        "Act 2: Stolta! Non Sai..."
+       ],
+       [
+        8,
+        "Act 2: Ah! Pensate Che Rivolti"
+       ],
+       [
+        9,
+        "Act 2: To Pur Dannato A Morte"
+       ],
+       [
+        10,
+        "Act 2: Vive Tu, Te Ne Scongiuro"
+       ],
+       [
+        11,
+        "Act 2: Nel Veder La Tua Costanza"
+       ],
+       [
+        12,
+        "Act 3: Chi Può Vederla"
+       ],
+       [
+        13,
+        "Act 3: Piangete Voi?"
+       ],
+       [
+        14,
+        "Act 3: Al Dolce Guidami Castel Natio"
+       ],
+       [
+        15,
+        "Act 3: Qual Mesto Suon?..."
+       ],
+       [
+        16,
+        "Act 3: Cielo, A' Miei Lunghi Spasimi"
+       ],
+       [
+        17,
+        "Act 3: Coppia Iniqua"
+       ]
+      ],
+      "range": "1–17"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Beverly Sills",
+   "Shirley Verrett",
+   "Stuart Burrows",
+   "Paul Plishka",
+   "London Symphony Orchestra",
+   "John Alldis Choir",
+   "Julius Rudel"
+  ],
+  "tracktext": "Anna Bolena Overture Act 1: Introduzione Act 1: Ella Di Me, Sollecita Act 1: Si Taciturna E Mesta Act 1: Deh! Non Voler Costringere Act 1: Come, Innocente Giovane Act 1: Legger Potessi In Me! Non V'ha Sguardo Act 1: O! Qual Parlar Fu Il Suo! Act 1: Si: L'avrete Act 1: La Mia Fama E A' Pie Dell'Ara Act 1: Ella Pure Amor M'offria Act 1: Ah! Qual Sia Cercar Non Oso Act 1: Chi Veggo?... In Inghilterra Act 1: Da Quel Di Che, Lei Perduta Act 1: Ah! Cosi Nei Di Ridenti Act 1: Desta Si Tosto Act 1: Io Sentii Sulla Mio Mano Act 1: Or Che Reso Ai Patri I Lidi Act 1: Questo Di Per Noi Spuntato Anna Bolena Act 1: E'sgombro Il Loco... Act 1: Ah! Parea Che Per Incanto Act 1: Basta...Basta...Trop'oltre Vai... Act 1: Anna! - Riccardo! Act 1: S'ei T'Abborre, Io T'Amo Ancora Act 1: Ah! Per Pietà Del Mio Spavento Act 1: Alcun Potria Ascolarti Act 1: Tace Ognuno Act 1: In Quegli Sgardi Impresso Act 1: In Separato Carcere Act 2: Oh! Dove Mal Ne Andarono Act 2: O Mie Fedeli Act 2: Dio, Che Mi Vedi In Core Act 2: Sul Suo Capo Aggravi Un Dio Act 2: Dal Mio Cor Punita Io Sono Act 2: Va, Infelice, E Teco Reca Anna Bolena Act 2: Ebben? Dinanzi Ai Guidici Act 2: Scostatevi... Il Re Giunge... Act 2: Ambo Morrete Act 2: Al Consiglio Sien Tratti Act 2: Sposa A Percy Act 2: Per Questa Fiamma Indomita Act 2: Stolta! Non Sai... Act 2: Ah! Pensate Che Rivolti Act 2: To Pur Dannato A Morte Act 2: Vive Tu, Te Ne Scongiuro Act 2: Nel Veder La Tua Costanza Act 3: Chi Può Vederla Act 3: Piangete Voi? Act 3: Al Dolce Guidami Castel Natio Act 3: Qual Mesto Suon?... Act 3: Cielo, A' Miei Lunghi Spasimi Act 3: Coppia Iniqua",
+  "back": true,
+  "cover": true,
+  "ocr": "Anna Bolena, Beverly Sills, Shirley Verrett, Stuart Burrows, Paul Plishka, London Symphony Orchestra, John Alldis Choir, Julius Rudel, Deutsche Grammophon 289 465 957-2 (3), ADD, 2000 {P}",
+  "raw": "Anna Bolena, Beverly Sills, Shirley Verrett, Stuart Burrows, Paul Plishka, London Symphony Orchestra, John Alldis Choir, Julius Rudel, Deutsche Grammophon 289 465 957-2 (3), ADD, 2000 {P}",
+  "lines": [
+   792
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/20475112"
+  ],
+  "country": "US",
+  "desc": "Donizetti: Anna Bolena, Beverly Sills, Shirley Verrett, Stuart Burrows.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028946595725",
+  "added": {
+   "on": "2026-12-31",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "DNZT · Donizetti"
+ },
+ {
+  "id": "DNZT-005",
+  "file": "DNZT-005",
+  "shelf": "DNZT",
+  "section": "COMPOSER",
+  "title": "Maria Stuarda",
+  "composers": [
+   "Gaetano Donizetti"
+  ],
+  "performers": [
+   "Beverly Sills",
+   "Eileen Farrell",
+   "Stuart Burrows",
+   "Louis Quilico",
+   "The John Alldis Choir",
+   "London Philharmonic Orchestra",
+   "Aldo Ceccato"
+  ],
+  "instruments": [
+   "Choir",
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "465 961-2"
+  ],
+  "discs": 2,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2001",
+  "year": 2001,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Overture",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto I. Preludio",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto I. \"Qui si attenda\" (Coro)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto I. \"Si, vuol di Francia il Rege\" (Elisabetta)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto I. \"Ah! quando all'ara scorgemi\" / \"In tal giono di contento\" / \"Ah! dal cielo discenda un raggio\" (Elisabetta, Tabot, Cecil, Coro)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto I. \"Fra voi perchè non veggo Leicester?\" (Elisabetta, Cecil, Leicester)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto I. \"Hai nelle giostre, o Talbot, chiesto di me?\" (Leicester, Talbot)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto I. \"Questa immago, questo foglio\" (Talbot, Leicester)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto I. \"Sei tu confuso?\" (Elisabetta, Leicester)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto I. \"Quali sensi! - Ella è commessa\" / \"Si! Era d'amor l'immagine\" / \"Sul crin la rivale a man mi stendea\" (Elisabetta, Leicester)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto II. \"Allenta il piè, Regina\" (Maria, Anna)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto II. \"O nube che lieve per l'aria\" / \"Nella pace del mestro riposa\" (Maria, Anna, Coro)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto II. \"Ah! non m'inganna la gioia!\" (Maria, Leicester)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto II. \"Da tutti abbandonata\" / \"Ah! Se il mio cor tremò giammai\" (Maria, Leicester)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto II. \"Qual loco è questo?\" (Maria, Elisabetta, Leicester, Cecil, Talbot)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto II. \"E' sempre la stessa\" (Elisabetta, Maria, Anna, Talbot, Cecil, Leicester)",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Atto II. \"Deh! l'accogli!..Morta al mondo, e morta al trono\" (Maria, Elisabetta, Anna, Leicester, Talbot, Cecil)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto II. \"Va, preparati, furente\" (Maria, Elisabetta, Anna, Leicester, Cecil, Talbot, Coro)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto III. \"E pensi? e tardi?\" (Cecil, Elisabetta)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto III. \"Quella vita a me funesta\" (Elisabetta, Cecil)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto III. \"Regina!...A lei s'affretta il supplizio\" / \"Deh! per pietà sospendi\" (Leicester, Elisabetta, Cecil)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto III. \"D'una sorella, o barbara\" / \"Vanne indegno; t'appare sul volto\" (Elisabetta, Cecil, Leicester)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto III. \"La perfida insultarmi anchi volea\" (Maria)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto III. \"Che vuoi?\" (Maria, Cecil)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto III. \"Oh, mio buon Talbot!\" / \"Delle miei colpe lo squallido\" (Maria, Talbot)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto III. \"Quando di luce rosea\" / \"Lascia contento al carcere\" (Maria, Talbot)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto III. \"Vedeste?... Vedemmo. O truce apparato!\" (Coro)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto III. \"Anna! ... Qui più sommessi favellate...Io vi rivedo alfin\" (Maria, Anna, Coro)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto III. \"Deh! Tu di un umile preghiera il suono\" (Maria, Anna, Coro)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto III. \"Oh colpo!... E' già vicino del tuo morrir l'istante\" / \"D'un cor che muore reca il perdono\" (Maria, Anna, Talbot, Cecil, Coro)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto III. \"Giunge il Conte\" (Maria, Leicester, Cecil, Talbot, Coro)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atto III. \"Ah! se un giorno da queste ritorte\" (Maria, Anna, Leicester, Talbot, Cecil, Coro)",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Beverly Sills",
+   "Eileen Farrell",
+   "Stuart Burrows",
+   "Louis Quilico",
+   "The John Alldis Choir",
+   "London Philharmonic Orchestra",
+   "Aldo Ceccato"
+  ],
+  "tracktext": "Overture  Atto I. Preludio  Atto I. \"Qui si attenda\" (Coro)  Atto I. \"Si, vuol di Francia il Rege\" (Elisabetta)  Atto I. \"Ah! quando all'ara scorgemi\" / \"In tal giono di contento\" / \"Ah! dal cielo discenda un raggio\" (Elisabetta, Tabot, Cecil, Coro)  Atto I. \"Fra voi perchè non veggo Leicester?\" (Elisabetta, Cecil, Leicester)  Atto I. \"Hai nelle giostre, o Talbot, chiesto di me?\" (Leicester, Talbot)  Atto I. \"Questa immago, questo foglio\" (Talbot, Leicester)  Atto I. \"Sei tu confuso?\" (Elisabetta, Leicester)  Atto I. \"Quali sensi! - Ella è commessa\" / \"Si! Era d'amor l'immagine\" / \"Sul crin la rivale a man mi stendea\" (Elisabetta, Leicester)  Atto II. \"Allenta il piè, Regina\" (Maria, Anna)  Atto II. \"O nube che lieve per l'aria\" / \"Nella pace del mestro riposa\" (Maria, Anna, Coro)  Atto II. \"Ah! non m'inganna la gioia!\" (Maria, Leicester)  Atto II. \"Da tutti abbandonata\" / \"Ah! Se il mio cor tremò giammai\" (Maria, Leicester)  Atto II. \"Qual loco è questo?\" (Maria, Elisabetta, Leicester, Cecil, Talbot)  Atto II. \"E' sempre la stessa\" (Elisabetta, Maria, Anna, Talbot, Cecil, Leicester)  Atto II. \"Deh! l'accogli!..Morta al mondo, e morta al trono\" (Maria, Elisabetta, Anna, Leicester, Talbot, Cecil)  Atto II. \"Va, preparati, furente\" (Maria, Elisabetta, Anna, Leicester, Cecil, Talbot, Coro)  Atto III. \"E pensi? e tardi?\" (Cecil, Elisabetta)  Atto III. \"Quella vita a me funesta\" (Elisabetta, Cecil)  Atto III. \"Regina!...A lei s'affretta il supplizio\" / \"Deh! per pietà sospendi\" (Leicester, Elisabetta, Cecil)  Atto III. \"D'una sorella, o barbara\" / \"Vanne indegno; t'appare sul volto\" (Elisabetta, Cecil, Leicester)  Atto III. \"La perfida insultarmi anchi volea\" (Maria)  Atto III. \"Che vuoi?\" (Maria, Cecil)  Atto III. \"Oh, mio buon Talbot!\" / \"Delle miei colpe lo squallido\" (Maria, Talbot)  Atto III. \"Quando di luce rosea\" / \"Lascia contento al carcere\" (Maria, Talbot)  Atto III. \"Vedeste?... Vedemmo. O truce apparato!\" (Coro)  Atto III. \"Anna! ... Qui più sommessi favellate...Io vi rivedo alfin\" (Maria, Anna, Coro)  Atto III. \"Deh! Tu di un umile preghiera il suono\" (Maria, Anna, Coro)  Atto III. \"Oh colpo!... E' già vicino del tuo morrir l'istante\" / \"D'un cor che muore reca il perdono\" (Maria, Anna, Talbot, Cecil, Coro)  Atto III. \"Giunge il Conte\" (Maria, Leicester, Cecil, Talbot, Coro)  Atto III. \"Ah! se un giorno da queste ritorte\" (Maria, Anna, Leicester, Talbot, Cecil, Coro) ",
+  "back": true,
+  "cover": true,
+  "ocr": "Maria Stuarda, Beverly Sills, Eileen Farrell, Stuart Burrows, Louis Quilico, The John Alldis Choir, London Philharmonic Orchestra, Aldo Ceccato, Deutsche Grammophon 465 961-2 (2), 2001 {P}",
+  "raw": "Maria Stuarda, Beverly Sills, Eileen Farrell, Stuart Burrows, Louis Quilico, The John Alldis Choir, London Philharmonic Orchestra, Aldo Ceccato, Deutsche Grammophon 465 961-2 (2), 2001 {P}",
+  "lines": [
+   792
+  ],
+  "discogs": [],
+  "country": "US",
+  "desc": "Donizetti: Maria Stuarda, Beverly Sills, Eileen Farrell, Stuart Burrows.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028946596128",
+  "added": {
+   "on": "2026-12-31",
+   "from": "MusicBrainz",
+   "n": 1
+  },
+  "musicbrainz": [
+   "https://musicbrainz.org/release/0c7bc3c1-841a-479c-ae3a-7a3c9ea558ac"
+  ],
+  "shelfName": "DNZT · Donizetti"
  },
  {
   "id": "DTLX-001",
@@ -165891,6 +167530,195 @@ window.ALBUMS = [
   "shelfName": "GSWN · Gershwin"
  },
  {
+  "id": "GSWN-008",
+  "file": "GSWN-008",
+  "shelf": "GSWN",
+  "section": "COMPOSER",
+  "title": "Rhapsody In Blue - An American In Paris - Porgy And Bess Suite",
+  "composers": [
+   "George Gershwin"
+  ],
+  "performers": [
+   "Werner Haas",
+   "Leonard Bernstein",
+   "Seiji Ozawa",
+   "André Previn",
+   "James Levine",
+   "Edo de Waart"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "469 139-2"
+  ],
+  "discs": 2,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2000",
+  "year": 2000,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Rhapsody In Blue",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "An American In Paris",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Piano Concerto In F",
+      "tracks": [
+       [
+        3,
+        "Allegro"
+       ],
+       [
+        4,
+        "Adagio - Andante Con Moto"
+       ],
+       [
+        5,
+        "Allegro Agitato"
+       ]
+      ],
+      "range": "3–5"
+     },
+     {
+      "title": "Cuban Overture",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "\"Porgy And Bess\" Suite (Catfish Row)",
+      "tracks": [
+       [
+        1,
+        "Catfish Row"
+       ],
+       [
+        2,
+        "Porgy Sings"
+       ],
+       [
+        3,
+        "Fugue"
+       ],
+       [
+        4,
+        "Hurricane"
+       ],
+       [
+        5,
+        "Good Morning, Brother"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Variations On \"I Got Rhythm\" For Piano And Orchestra",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "3 Preludes",
+      "tracks": [
+       [
+        7,
+        "Allegro Ben Ritmato E Deciso"
+       ],
+       [
+        8,
+        "Andante Con Moto E Poco Rubato"
+       ],
+       [
+        9,
+        "Allegro Ben Ritmato E Deciso"
+       ]
+      ],
+      "range": "7–9"
+     },
+     {
+      "title": "Rhapsody No. 2 For Piano And Orchestra",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "5 Song Arrangements",
+      "tracks": [
+       [
+        11,
+        "A Foggy Day (From the film \"A Damsel in Distress\""
+       ],
+       [
+        12,
+        "Embraceable You (From The Musical \"Girl Crazy\")"
+       ],
+       [
+        13,
+        "Someone To Watch Over Me (From The Musical \"Oh, Kay!\")"
+       ],
+       [
+        14,
+        "Oh, Lady Be Good (From The Musical \"Lady Be Good!\")"
+       ],
+       [
+        15,
+        "The Man I Love"
+       ]
+      ],
+      "range": "11–15"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Werner Haas",
+   "Leonard Bernstein",
+   "Seiji Ozawa",
+   "André Previn",
+   "James Levine",
+   "Edo de Waart"
+  ],
+  "tracktext": "Rhapsody In Blue  An American In Paris  Piano Concerto In F Allegro Adagio - Andante Con Moto Allegro Agitato Cuban Overture  \"Porgy And Bess\" Suite (Catfish Row) Catfish Row Porgy Sings Fugue Hurricane Good Morning, Brother Variations On \"I Got Rhythm\" For Piano And Orchestra  3 Preludes Allegro Ben Ritmato E Deciso Andante Con Moto E Poco Rubato Allegro Ben Ritmato E Deciso Rhapsody No. 2 For Piano And Orchestra  5 Song Arrangements A Foggy Day (From the film \"A Damsel in Distress\" Embraceable You (From The Musical \"Girl Crazy\") Someone To Watch Over Me (From The Musical \"Oh, Kay!\") Oh, Lady Be Good (From The Musical \"Lady Be Good!\") The Man I Love",
+  "back": true,
+  "cover": true,
+  "ocr": "Rhapsody In Blue - An American In Paris - Porgy And Bess Suite, Werner Haas, Leonard Bernstein, Seiji Ozawa, André Previn, James Levine, Edo de Waart, Deutsche Grammophon 469 139-2 (2), 2000 {P}",
+  "raw": "Rhapsody In Blue - An American In Paris - Porgy And Bess Suite, Werner Haas, Leonard Bernstein, Seiji Ozawa, André Previn, James Levine, Edo de Waart, Deutsche Grammophon 469 139-2 (2), 2000 {P}",
+  "lines": [
+   865
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/11052334"
+  ],
+  "country": "Germany",
+  "desc": "Gershwin: Rhapsody In Blue - An American In Paris - Porgy And Bess Suite, Werner Haas, Leonard Bernstein, Seiji Ozawa.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028946913925",
+  "added": {
+   "on": "2026-12-31",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "GSWN · Gershwin"
+ },
+ {
   "id": "GLBT-001",
   "file": "GLBT-001",
   "shelf": "GLBT",
@@ -171601,6 +173429,134 @@ window.ALBUMS = [
    "id": "462290-2",
    "file": "462290-2",
    "back": true
+  },
+  "shelfName": "GRIG · Grieg"
+ },
+ {
+  "id": "GRIG-018",
+  "file": "GRIG-018",
+  "shelf": "GRIG",
+  "section": "COMPOSER",
+  "title": "Holberg Suite · 2 Elegiac Melodies; Tchaikovsky: Serenade For Strings",
+  "composers": [
+   "Edvard Grieg",
+   "Pyotr Ilyich Tchaikovsky"
+  ],
+  "performers": [
+   "Orpheus Chamber Orchestra"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "423 060-2",
+   "D134802"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1987",
+  "year": 1987,
+  "yearInferred": false,
+  "original": "",
+  "extra": [
+   "D134802 (BMG Direct)"
+  ],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "From Holberg's Time Op. 40 - Suite In The Olden Style For String Orchestra",
+      "tracks": [
+       [
+        1,
+        "1. Präludium: Allegro Vivace"
+       ],
+       [
+        2,
+        "2. Sarabande: Andante"
+       ],
+       [
+        3,
+        "3. Gavotte: Allegro - Musette: Un Poco Mosso - Gavotte"
+       ],
+       [
+        4,
+        "4. Air: Andante Religioso"
+       ],
+       [
+        5,
+        "5. Rigaudon: Allegro Con Brio"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Two Elegiac Melodies Op. 34 For String Orchestra",
+      "tracks": [
+       [
+        6,
+        "1. Heart's Wounds (Allegro Espressivo)"
+       ],
+       [
+        7,
+        "2. The Last Spring (Andante)"
+       ]
+      ],
+      "range": "6–7"
+     },
+     {
+      "title": "Serenade For String Orchestra In C Major, Op. 48",
+      "tracks": [
+       [
+        8,
+        "1. Pezzo In Forma Di Sonantina: Andante Non Troppo - Allegro Moderato"
+       ],
+       [
+        9,
+        "2. Valse: Moderato.  Tempo Di Valse"
+       ],
+       [
+        10,
+        "3. Elégie: Larghetto Elegiaco"
+       ],
+       [
+        11,
+        "4. Finale: Tema Russo.  Andante - Allegro Con Spirito"
+       ]
+      ],
+      "range": "8–11"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Orpheus Chamber Orchestra"
+  ],
+  "tracktext": "From Holberg's Time Op. 40 - Suite In The Olden Style For String Orchestra 1. Präludium: Allegro Vivace 2. Sarabande: Andante 3. Gavotte: Allegro - Musette: Un Poco Mosso - Gavotte 4. Air: Andante Religioso 5. Rigaudon: Allegro Con Brio Two Elegiac Melodies Op. 34 For String Orchestra 1. Heart's Wounds (Allegro Espressivo) 2. The Last Spring (Andante) Serenade For String Orchestra In C Major, Op. 48 1. Pezzo In Forma Di Sonantina: Andante Non Troppo - Allegro Moderato 2. Valse: Moderato.  Tempo Di Valse 3. Elégie: Larghetto Elegiaco 4. Finale: Tema Russo.  Andante - Allegro Con Spirito",
+  "back": true,
+  "cover": true,
+  "ocr": "Holberg Suite · 2 Elegiac Melodies; Tchaikovsky: Serenade For Strings, Orpheus Chamber Orchestra, Deutsche Grammophon 423 060-2, DDD, 1987 {P}, D134802 (BMG Direct)",
+  "raw": "Holberg Suite · 2 Elegiac Melodies; Tchaikovsky: Serenade For Strings, Orpheus Chamber Orchestra, Deutsche Grammophon 423 060-2, DDD, 1987 {P}, D134802 (BMG Direct)",
+  "lines": [
+   910
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/5916859"
+  ],
+  "country": "US",
+  "desc": "Grieg / Tchaikovsky: Holberg Suite · 2 Elegiac Melodies; Tchaikovsky: Serenade For Strings, Orpheus Chamber Orchestra.",
+  "rip": "none",
+  "match": "catno",
+  "added": {
+   "on": "2026-12-31",
+   "from": "Discogs",
+   "n": 1
   },
   "shelfName": "GRIG · Grieg"
  },
@@ -185306,6 +187262,225 @@ window.ALBUMS = [
   "barcode": "028944727920",
   "added": {
    "on": "2026-12-30",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "HNDL · Handel"
+ },
+ {
+  "id": "HNDL-043",
+  "file": "HNDL-043",
+  "shelf": "HNDL",
+  "section": "COMPOSER",
+  "title": "Organ Concertos Op. 4",
+  "composers": [
+   "George Frideric Handel"
+  ],
+  "performers": [
+   "Simon Preston",
+   "The English Concert",
+   "Trevor Pinnock"
+  ],
+  "instruments": [
+   "Organ",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "label": "Archiv Produktion",
+  "catalog": [
+   "413 465-2"
+  ],
+  "discs": 2,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1984",
+  "year": 1984,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Concerto No. 1 In G Minor HWV 289",
+      "tracks": [
+       [
+        1,
+        "Larghetto E Staccato - Adagio"
+       ],
+       [
+        2,
+        "Allegro"
+       ],
+       [
+        3,
+        "Adagio"
+       ],
+       [
+        4,
+        "Andante"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Concerto No. 2 In B Flat Major HWV 290",
+      "tracks": [
+       [
+        7,
+        "Adagio E Staccato"
+       ],
+       [
+        8,
+        "Allegro Ma Non Presto"
+       ]
+      ],
+      "range": "7–8"
+     },
+     {
+      "title": "Concerto No. 3 In G Minor HWV 291",
+      "tracks": [
+       [
+        9,
+        "Adagio"
+       ],
+       [
+        10,
+        "Allegro"
+       ],
+       [
+        11,
+        "Adagio"
+       ],
+       [
+        12,
+        "Gavotte (Allegro)"
+       ]
+      ],
+      "range": "9–12"
+     },
+     {
+      "title": "Concerto No. 4 In F Major HWV 292",
+      "tracks": [
+       [
+        13,
+        "Allegro"
+       ],
+       [
+        14,
+        "Andante"
+       ],
+       [
+        15,
+        "Adagio"
+       ],
+       [
+        16,
+        "Allegro"
+       ]
+      ],
+      "range": "13–16"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Concerto No. 5 In F Major HWV 293",
+      "tracks": [
+       [
+        1,
+        "Larghetto"
+       ],
+       [
+        2,
+        "Allegro"
+       ],
+       [
+        3,
+        "Alla Siciliana"
+       ],
+       [
+        4,
+        "Presto"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Concerto No.6 In B Flat Major HWV 294",
+      "tracks": [
+       [
+        5,
+        "Andante Allegro"
+       ],
+       [
+        6,
+        "Larghetto - Adagio"
+       ],
+       [
+        7,
+        "Allegro Moderato"
+       ]
+      ],
+      "range": "5–7"
+     },
+     {
+      "title": "Organ Concerto In A Major, Without Op. No. HWV 296",
+      "tracks": [
+       [
+        8,
+        "Largo E Staccato"
+       ],
+       [
+        9,
+        "Organo Ad Libitum: Fuga. Allegro"
+       ],
+       [
+        10,
+        "Andante"
+       ],
+       [
+        11,
+        "Grave"
+       ],
+       [
+        12,
+        "Allegro"
+       ]
+      ],
+      "range": "8–12"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Simon Preston",
+   "The English Concert",
+   "Trevor Pinnock"
+  ],
+  "tracktext": "Concerto No. 1 In G Minor HWV 289 Larghetto E Staccato - Adagio Allegro Adagio Andante Concerto No. 2 In B Flat Major HWV 290 Adagio E Staccato Allegro Ma Non Presto Concerto No. 3 In G Minor HWV 291 Adagio Allegro Adagio Gavotte (Allegro) Concerto No. 4 In F Major HWV 292 Allegro Andante Adagio Allegro Concerto No. 5 In F Major HWV 293 Larghetto Allegro Alla Siciliana Presto Concerto No.6 In B Flat Major HWV 294 Andante Allegro Larghetto - Adagio Allegro Moderato Organ Concerto In A Major, Without Op. No. HWV 296 Largo E Staccato Organo Ad Libitum: Fuga. Allegro Andante Grave Allegro",
+  "back": true,
+  "cover": true,
+  "ocr": "Organ Concertos Op. 4, Simon Preston, The English Concert, Trevor Pinnock, Archiv Produktion 413 465-2 (2), DDD, 1984 {P}",
+  "raw": "Organ Concertos Op. 4, Simon Preston, The English Concert, Trevor Pinnock, Archiv Produktion 413 465-2 (2), DDD, 1984 {P}",
+  "lines": [
+   949
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/9880867"
+  ],
+  "country": "Europe",
+  "desc": "Handel: Organ Concertos Op. 4, Simon Preston, The English Concert, Trevor Pinnock.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028941346520",
+  "added": {
+   "on": "2026-12-31",
    "from": "Discogs",
    "n": 1
   },
@@ -202081,6 +204256,132 @@ window.ALBUMS = [
   "barcode": "028944554922",
   "added": {
    "on": "2026-12-29",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "PGNN · Paganini"
+ },
+ {
+  "id": "PGNN-008",
+  "file": "PGNN-008",
+  "shelf": "PGNN",
+  "section": "COMPOSER",
+  "title": "Symphonie Espagnole; Vieuxtemps: Violin Concerto No. 5; Saint-Saëns: Introduction & Rondo Capriccioso",
+  "composers": [
+   "Édouard Lalo",
+   "Henri Vieuxtemps",
+   "Camille Saint-Saëns"
+  ],
+  "performers": [
+   "Shlomo Mintz",
+   "Israel Philharmonic Orchestra",
+   "Zubin Mehta"
+  ],
+  "instruments": [
+   "Violin",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "427 676-2",
+   "D154464"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1991",
+  "year": 1991,
+  "yearInferred": false,
+  "original": "",
+  "extra": [
+   "D154464 (BMG Direct)"
+  ],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphonie Espagnole Op. 21",
+      "tracks": [
+       [
+        1,
+        "1. Allegro Non Troppo"
+       ],
+       [
+        2,
+        "2. Scherzando. Allegro Molto"
+       ],
+       [
+        3,
+        "3. Intermezzo. Allegretto Non Troppo"
+       ],
+       [
+        4,
+        "4. Andante"
+       ],
+       [
+        5,
+        "5. Rondo. Allegro"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Concerto For Violin And Orchestra No. 5 In A Minor, Op. 37",
+      "tracks": [
+       [
+        6,
+        "Allegro Non Troppo –"
+       ],
+       [
+        7,
+        "Adagio –"
+       ],
+       [
+        8,
+        "Allegro Con Fuoco"
+       ]
+      ],
+      "range": "6–8"
+     },
+     {
+      "title": "Introduction & Rondo Capriccioso Op. 28",
+      "tracks": [
+       [
+        9,
+        "Andante (Malinconico) – Allegro Ma Non Troppo"
+       ]
+      ],
+      "range": "9"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Shlomo Mintz",
+   "Israel Philharmonic Orchestra",
+   "Zubin Mehta"
+  ],
+  "tracktext": "Symphonie Espagnole Op. 21 1. Allegro Non Troppo 2. Scherzando. Allegro Molto 3. Intermezzo. Allegretto Non Troppo 4. Andante 5. Rondo. Allegro Concerto For Violin And Orchestra No. 5 In A Minor, Op. 37 Allegro Non Troppo – Adagio – Allegro Con Fuoco Introduction & Rondo Capriccioso Op. 28 Andante (Malinconico) – Allegro Ma Non Troppo",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphonie Espagnole; Vieuxtemps: Violin Concerto No. 5; Saint-Saëns: Introduction & Rondo Capriccioso, Shlomo Mintz, Israel Philharmonic Orchestra, Zubin Mehta, Deutsche Grammophon 427 676-2, DDD, 1991 {P}, D154464 (BMG Direct)",
+  "raw": "Symphonie Espagnole; Vieuxtemps: Violin Concerto No. 5; Saint-Saëns: Introduction & Rondo Capriccioso, Shlomo Mintz, Israel Philharmonic Orchestra, Zubin Mehta, Deutsche Grammophon 427 676-2, DDD, 1991 {P}, D154464 (BMG Direct)",
+  "lines": [
+   1037
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/22617017"
+  ],
+  "country": "US",
+  "desc": "Lalo / Vieuxtemps / Saint-Saëns: Symphonie Espagnole; Vieuxtemps: Violin Concerto No. 5; Saint-Saëns: Introduction & Rondo Capriccioso, Shlomo Mintz, Israel Philharmonic Orchestra, Zubin Mehta.",
+  "rip": "none",
+  "match": "catno",
+  "added": {
+   "on": "2026-12-31",
    "from": "Discogs",
    "n": 1
   },
@@ -285847,6 +288148,898 @@ window.ALBUMS = [
   "shelfName": "MZRT · Mozart"
  },
  {
+  "id": "MZRT-149",
+  "file": "MZRT-149",
+  "shelf": "MZRT",
+  "section": "COMPOSER",
+  "title": "Klavierkonzerte • Piano Concertos Nos. 20 & 12",
+  "composers": [
+   "W. A. Mozart"
+  ],
+  "performers": [
+   "Rudolf Serkin",
+   "London Symphony Orchestra",
+   "Claudio Abbado"
+  ],
+  "instruments": [
+   "Piano",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "400 068-2"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1983",
+  "year": 1983,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Konzert Für Klavier Und Orchester Nr. 20 D-moll KV 466",
+      "tracks": [
+       [
+        1,
+        "1. Allegro"
+       ],
+       [
+        2,
+        "2. Romance"
+       ],
+       [
+        3,
+        "3. Rondo. (Allegro Assai)"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Konzert Für Klavier Und Orchester Nr. 12 A-dur KV 414 (385p)",
+      "tracks": [
+       [
+        4,
+        "1. Allegro"
+       ],
+       [
+        5,
+        "2. Andante"
+       ],
+       [
+        6,
+        "3. Rondeau. Allegretto"
+       ]
+      ],
+      "range": "4–6"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Rudolf Serkin",
+   "London Symphony Orchestra",
+   "Claudio Abbado"
+  ],
+  "tracktext": "Konzert Für Klavier Und Orchester Nr. 20 D-moll KV 466 1. Allegro 2. Romance 3. Rondo. (Allegro Assai) Konzert Für Klavier Und Orchester Nr. 12 A-dur KV 414 (385p) 1. Allegro 2. Andante 3. Rondeau. Allegretto",
+  "back": true,
+  "cover": true,
+  "ocr": "Klavierkonzerte • Piano Concertos Nos. 20 & 12, Rudolf Serkin, London Symphony Orchestra, Claudio Abbado, Deutsche Grammophon 400 068-2, 1983 {P}",
+  "raw": "Klavierkonzerte • Piano Concertos Nos. 20 & 12, Rudolf Serkin, London Symphony Orchestra, Claudio Abbado, Deutsche Grammophon 400 068-2, 1983 {P}",
+  "lines": [
+   1412
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/5556669"
+  ],
+  "country": "Europe",
+  "desc": "Mozart: Klavierkonzerte • Piano Concertos Nos. 20 & 12, Rudolf Serkin, London Symphony Orchestra, Claudio Abbado.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "3259140006824",
+  "added": {
+   "on": "2026-12-31",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MZRT · Mozart"
+ },
+ {
+  "id": "MZRT-150",
+  "file": "MZRT-150",
+  "shelf": "MZRT",
+  "section": "COMPOSER",
+  "title": "Sonaten Für Klavier Und Violine",
+  "composers": [
+   "W. A. Mozart"
+  ],
+  "performers": [
+   "Itzhak Perlman",
+   "Daniel Barenboim"
+  ],
+  "instruments": [
+   "Piano",
+   "Violin"
+  ],
+  "genre": "Instrumental",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "419 215-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1987",
+  "year": 1987,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Sonate Für Klavier Und Violine F-dur KV 376 (374d) = Sonata For Piano And Violin In F Major, K. 376 = Sonate Pour Piano Et Violon En Fa Majeur, K. 376 = Sonata Per Pianoforte E Violino In Fa Maggiore, K. 376",
+      "tracks": [
+       [
+        1,
+        "1. Allegro"
+       ],
+       [
+        2,
+        "2. Andante"
+       ],
+       [
+        3,
+        "3. Rondeau. Allegretto Grazioso"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Zwölf Variationen Für Klavier Und Violine G-dur KV 359 (374a) = Twelve Variations For Piano And Violin In G Major, K. 359 = Douze Variations Pour Piano Et Violon En Sol Majeur, K. 359 = Dodici Variazioni Per Pianoforte E Violino In Sol Maggiore, K. 359 (Über Das Französische Lied = On The French Song = Basée Sur La Mélodie Française = Sull'arietta Francese",
+      "tracks": [
+       [
+        4,
+        "\"La Bergère Célimène\"): Thema. Allegretto – Var. I–XII"
+       ]
+      ],
+      "range": "4"
+     },
+     {
+      "title": "Sonate Für Klavier Und Violine F-dur KV 377 (374e) = Sonata For Piano And Violin In F Major, K. 377 = Sonate Pour Piano Et Violon En Fa Majeur, K. 377 = Sonata Per Pianoforte E Violino In Fa Maggiore, K. 377",
+      "tracks": [
+       [
+        5,
+        "1. Allegro"
+       ],
+       [
+        6,
+        "2. Thema. Andante – Variationen I–VI"
+       ],
+       [
+        7,
+        "3. Tempo Di Menuetto"
+       ]
+      ],
+      "range": "5–7"
+     },
+     {
+      "title": "Sechs Variationen Für Klavier Und Violine G-moll KV 360 (374b) = Six Variations For Piano And Violin In G Minor, K. 360 = Six Variations Pour Piano Et Violon En Sol Mineur, K. 360 = Sei Variazioni Per Pianoforte E Violino In Sol Minore (Über Das Französische Lied = On The French Song = Basées Sur La Mélodie Française = Sull'aria Francese",
+      "tracks": [
+       [
+        8,
+        "\"Au Bord D'une Fontaine\" [\"Hélas, J'ai Perdu Mon Amant\"]): Thema. Andantino – Var. I–VI"
+       ]
+      ],
+      "range": "8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Itzhak Perlman",
+   "Daniel Barenboim"
+  ],
+  "tracktext": "Sonate Für Klavier Und Violine F-dur KV 376 (374d) = Sonata For Piano And Violin In F Major, K. 376 = Sonate Pour Piano Et Violon En Fa Majeur, K. 376 = Sonata Per Pianoforte E Violino In Fa Maggiore, K. 376 1. Allegro 2. Andante 3. Rondeau. Allegretto Grazioso Zwölf Variationen Für Klavier Und Violine G-dur KV 359 (374a) = Twelve Variations For Piano And Violin In G Major, K. 359 = Douze Variations Pour Piano Et Violon En Sol Majeur, K. 359 = Dodici Variazioni Per Pianoforte E Violino In Sol Maggiore, K. 359 (Über Das Französische Lied = On The French Song = Basée Sur La Mélodie Française = Sull'arietta Francese \"La Bergère Célimène\"): Thema. Allegretto – Var. I–XII Sonate Für Klavier Und Violine F-dur KV 377 (374e) = Sonata For Piano And Violin In F Major, K. 377 = Sonate Pour Piano Et Violon En Fa Majeur, K. 377 = Sonata Per Pianoforte E Violino In Fa Maggiore, K. 377 1. Allegro 2. Thema. Andante – Variationen I–VI 3. Tempo Di Menuetto Sechs Variationen Für Klavier Und Violine G-moll KV 360 (374b) = Six Variations For Piano And Violin In G Minor, K. 360 = Six Variations Pour Piano Et Violon En Sol Mineur, K. 360 = Sei Variazioni Per Pianoforte E Violino In Sol Minore (Über Das Französische Lied = On The French Song = Basées Sur La Mélodie Française = Sull'aria Francese \"Au Bord D'une Fontaine\" [\"Hélas, J'ai Perdu Mon Amant\"]): Thema. Andantino – Var. I–VI",
+  "back": true,
+  "cover": true,
+  "ocr": "Sonaten Für Klavier Und Violine, Itzhak Perlman, Daniel Barenboim, Deutsche Grammophon 419 215-2, DDD, 1987 {P}",
+  "raw": "Sonaten Für Klavier Und Violine, Itzhak Perlman, Daniel Barenboim, Deutsche Grammophon 419 215-2, DDD, 1987 {P}",
+  "lines": [
+   1412
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/12208643"
+  ],
+  "country": "Europe",
+  "desc": "Mozart: Sonaten Für Klavier Und Violine, Itzhak Perlman, Daniel Barenboim.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028941921529",
+  "added": {
+   "on": "2026-12-31",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MZRT · Mozart"
+ },
+ {
+  "id": "MZRT-151",
+  "file": "MZRT-151",
+  "shelf": "MZRT",
+  "section": "COMPOSER",
+  "title": "Requiem",
+  "composers": [
+   "W. A. Mozart"
+  ],
+  "performers": [
+   "Berliner Philharmoniker",
+   "Herbert von Karajan"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Sacred choral",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "429 160-2"
+  ],
+  "discs": 1,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "I. Introitus",
+      "tracks": [
+       [
+        1,
+        "Requiem"
+       ],
+       [
+        2,
+        "II. Kyrie"
+       ]
+      ],
+      "range": "1–2"
+     },
+     {
+      "title": "III. Sequenz",
+      "tracks": [
+       [
+        3,
+        "No. 1 Dies Irae"
+       ],
+       [
+        4,
+        "No. 2 Tuba Mirum"
+       ],
+       [
+        5,
+        "No. 3 Rex Tremendae"
+       ],
+       [
+        6,
+        "No. 4 Recordare"
+       ],
+       [
+        7,
+        "No. 5 Confutatis"
+       ],
+       [
+        8,
+        "No. 6 Lacrimosa"
+       ]
+      ],
+      "range": "3–8"
+     },
+     {
+      "title": "IV. Offertorium",
+      "tracks": [
+       [
+        9,
+        "No. 1 Domine Jesu"
+       ],
+       [
+        10,
+        "No. 2 Hostias"
+       ],
+       [
+        11,
+        "V. Sanctus"
+       ],
+       [
+        12,
+        "VI. Benedictus"
+       ],
+       [
+        13,
+        "VII. Agnus Dei"
+       ]
+      ],
+      "range": "9–13"
+     },
+     {
+      "title": "VIII. Communio",
+      "tracks": [
+       [
+        14,
+        "Lux Aeterna"
+       ]
+      ],
+      "range": "14"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Berliner Philharmoniker",
+   "Herbert von Karajan"
+  ],
+  "tracktext": "I. Introitus Requiem II. Kyrie III. Sequenz No. 1 Dies Irae No. 2 Tuba Mirum No. 3 Rex Tremendae No. 4 Recordare No. 5 Confutatis No. 6 Lacrimosa IV. Offertorium No. 1 Domine Jesu No. 2 Hostias V. Sanctus VI. Benedictus VII. Agnus Dei VIII. Communio Lux Aeterna",
+  "back": true,
+  "cover": true,
+  "ocr": "Requiem, Berliner Philharmoniker, Herbert von Karajan, Deutsche Grammophon 429 160-2, ADD",
+  "raw": "Requiem, Berliner Philharmoniker, Herbert von Karajan, Deutsche Grammophon 429 160-2, ADD",
+  "lines": [
+   1412
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/1554703"
+  ],
+  "country": "US",
+  "desc": "Mozart: Requiem, Berliner Philharmoniker, Herbert von Karajan.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028942916029",
+  "added": {
+   "on": "2026-12-31",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MZRT · Mozart"
+ },
+ {
+  "id": "MZRT-152",
+  "file": "MZRT-152",
+  "shelf": "MZRT",
+  "section": "COMPOSER",
+  "title": "Klarinettenkonzert - Oboenkonzert - Fagottkonzert",
+  "composers": [
+   "W. A. Mozart"
+  ],
+  "performers": [
+   "Dietmar Zeman",
+   "Alfred Prinz",
+   "Gerhard Turetschek",
+   "Wiener Philharmoniker",
+   "Karl Böhm"
+  ],
+  "instruments": [
+   "Oboe",
+   "Clarinet",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "429 816-2"
+  ],
+  "discs": 1,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1990",
+  "year": 1990,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Konzert Für Klarinette Und Orchester A-dur KV 622",
+      "tracks": [
+       [
+        1,
+        "Allegro"
+       ],
+       [
+        2,
+        "Adagio"
+       ],
+       [
+        3,
+        "Rondo, Allegro"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Konzert Für Oboe Und Orchester C-dur KV 314 (285d)",
+      "tracks": [
+       [
+        4,
+        "Allegro Aperto"
+       ],
+       [
+        5,
+        "Andante Ma Non Troppo"
+       ],
+       [
+        6,
+        "Rondo, Allegretto"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Konzert Für Fagott Und Orchester B-dur KV 191 (186e)",
+      "tracks": [
+       [
+        7,
+        "Allegro"
+       ],
+       [
+        8,
+        "Andante Ma Adagio"
+       ],
+       [
+        9,
+        "Rondo, Tempo Di Menuetto"
+       ]
+      ],
+      "range": "7–9"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Dietmar Zeman",
+   "Alfred Prinz",
+   "Gerhard Turetschek",
+   "Wiener Philharmoniker",
+   "Karl Böhm"
+  ],
+  "tracktext": "Konzert Für Klarinette Und Orchester A-dur KV 622 Allegro Adagio Rondo, Allegro Konzert Für Oboe Und Orchester C-dur KV 314 (285d) Allegro Aperto Andante Ma Non Troppo Rondo, Allegretto Konzert Für Fagott Und Orchester B-dur KV 191 (186e) Allegro Andante Ma Adagio Rondo, Tempo Di Menuetto",
+  "back": true,
+  "cover": true,
+  "ocr": "Klarinettenkonzert - Oboenkonzert - Fagottkonzert, Dietmar Zeman, Alfred Prinz, Gerhard Turetschek, Wiener Philharmoniker, Karl Böhm, Deutsche Grammophon 429 816-2, ADD, 1990 {P}",
+  "raw": "Klarinettenkonzert - Oboenkonzert - Fagottkonzert, Dietmar Zeman, Alfred Prinz, Gerhard Turetschek, Wiener Philharmoniker, Karl Böhm, Deutsche Grammophon 429 816-2, ADD, 1990 {P}",
+  "lines": [
+   1412
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/7130578"
+  ],
+  "country": "Europe",
+  "desc": "Mozart: Klarinettenkonzert - Oboenkonzert - Fagottkonzert, Dietmar Zeman, Alfred Prinz, Gerhard Turetschek.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028942981621",
+  "added": {
+   "on": "2026-12-31",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MZRT · Mozart"
+ },
+ {
+  "id": "MZRT-153",
+  "file": "MZRT-153",
+  "shelf": "MZRT",
+  "section": "COMPOSER",
+  "title": "Don Giovanni (Highlights)",
+  "composers": [
+   "W. A. Mozart"
+  ],
+  "performers": [
+   "Samuel Ramey",
+   "Anna Tomowa-Sintow",
+   "Agnes Baltsa",
+   "Kathleen Battle",
+   "Gösta Winbergh",
+   "Ferruccio Furlanetto",
+   "Alexander Malta",
+   "Paata Burchuladze",
+   "Berliner Philharmoniker",
+   "Herbert von Karajan"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Opera",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "419 635-2",
+   "D106530"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1986",
+  "year": 1986,
+  "yearInferred": false,
+  "original": "",
+  "extra": [
+   "D106530 (BMG Direct)"
+  ],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Don Giovanni",
+      "tracks": [
+       [
+        1,
+        "Ouvertura"
+       ]
+      ],
+      "range": "1"
+     },
+     {
+      "title": "I. Akt · Act I · Acte I · Atto Primo",
+      "tracks": [
+       [
+        2,
+        "No. 3 Aria: \"Ah! Chi Mi Dice Mai\" (Donna Elvira, Don Giovanni, Leporello)"
+       ],
+       [
+        3,
+        "No. 4 Aria: \"Madamina, Il Catalogo È Questo\" (Leporello)"
+       ],
+       [
+        4,
+        "No. 5 Coro: \"Giovinette Che Fate All'amore\" (Zerlina, Masetto, Coro Di Contadine E Contadini)"
+       ],
+       [
+        5,
+        "No. 7 Duettino: \"Là Ci Darem La Mano\" (Don Giovanni, Zerlina)"
+       ],
+       [
+        6,
+        "No. 10 Aria: \"Or Sai Chi L'onore\" (Donna Anna)"
+       ],
+       [
+        7,
+        "No. 10a Aria: \"Dalla Sua Pace\" (Don Ottavio)"
+       ],
+       [
+        8,
+        "No. 11 Aria: \"Fin Ch'han Dal Vino\" (Don Giovanni)"
+       ],
+       [
+        9,
+        "No. 12 Aria \"Batti, Batti, O Bel Masetto\" (Zerlina)"
+       ]
+      ],
+      "range": "2–9"
+     },
+     {
+      "title": "II. Akt · Act II · Acte II · Atto Secondo",
+      "tracks": [
+       [
+        10,
+        "No. 14 Duetto: \"Eh Via, Buffone\" (Don Giovanni, Leporello)"
+       ],
+       [
+        11,
+        "No. 15: Terzetto: \"Ah! Taci, Ingiusto Core\" (Donna Elvira, Leporello, Don Giovanni)"
+       ],
+       [
+        12,
+        "No. 16 Canzonetta: \"Deh, Vieni Alla Finestra\" (Don Giovanni)"
+       ],
+       [
+        13,
+        "No. 18 Aria: \"Vedrai, Carino\" (Zerlina)"
+       ],
+       [
+        14,
+        "No. 23 Rondo: \"Non Mi Dir, Bell'idol Mio\" (Donna Anna)"
+       ],
+       [
+        15,
+        "Aus / From / Extrait De / Dal No. 24 Finale: \"Don Giovanni, A Cenar Teco M'invitasti\" (Commendatore, Don Giovanni, Leporello, Coro)"
+       ]
+      ],
+      "range": "10–15"
+     },
+     {
+      "title": "Schlußzene / Last Scene / Scène Finale / Scena Ultima",
+      "tracks": [
+       [
+        16,
+        "\"Ah! Dove È Il Perfido\" (Donna Anna, Donna Elvira, Zerlina, Don Ottavio, Masetto, Leporello)"
+       ]
+      ],
+      "range": "16"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Samuel Ramey",
+   "Anna Tomowa-Sintow",
+   "Agnes Baltsa",
+   "Kathleen Battle",
+   "Gösta Winbergh",
+   "Ferruccio Furlanetto",
+   "Alexander Malta",
+   "Paata Burchuladze",
+   "Berliner Philharmoniker",
+   "Herbert von Karajan"
+  ],
+  "tracktext": "Don Giovanni Ouvertura I. Akt · Act I · Acte I · Atto Primo No. 3 Aria: \"Ah! Chi Mi Dice Mai\" (Donna Elvira, Don Giovanni, Leporello) No. 4 Aria: \"Madamina, Il Catalogo È Questo\" (Leporello) No. 5 Coro: \"Giovinette Che Fate All'amore\" (Zerlina, Masetto, Coro Di Contadine E Contadini) No. 7 Duettino: \"Là Ci Darem La Mano\" (Don Giovanni, Zerlina) No. 10 Aria: \"Or Sai Chi L'onore\" (Donna Anna) No. 10a Aria: \"Dalla Sua Pace\" (Don Ottavio) No. 11 Aria: \"Fin Ch'han Dal Vino\" (Don Giovanni) No. 12 Aria \"Batti, Batti, O Bel Masetto\" (Zerlina) II. Akt · Act II · Acte II · Atto Secondo No. 14 Duetto: \"Eh Via, Buffone\" (Don Giovanni, Leporello) No. 15: Terzetto: \"Ah! Taci, Ingiusto Core\" (Donna Elvira, Leporello, Don Giovanni) No. 16 Canzonetta: \"Deh, Vieni Alla Finestra\" (Don Giovanni) No. 18 Aria: \"Vedrai, Carino\" (Zerlina) No. 23 Rondo: \"Non Mi Dir, Bell'idol Mio\" (Donna Anna) Aus / From / Extrait De / Dal No. 24 Finale: \"Don Giovanni, A Cenar Teco M'invitasti\" (Commendatore, Don Giovanni, Leporello, Coro) Schlußzene / Last Scene / Scène Finale / Scena Ultima \"Ah! Dove È Il Perfido\" (Donna Anna, Donna Elvira, Zerlina, Don Ottavio, Masetto, Leporello)",
+  "back": true,
+  "cover": true,
+  "ocr": "Don Giovanni (Highlights), Samuel Ramey, Anna Tomowa-Sintow, Agnes Baltsa, Kathleen Battle, Gösta Winbergh, Ferruccio Furlanetto, Alexander Malta, Paata Burchuladze, Berliner Philharmoniker, Herbert von Karajan, Deutsche Grammophon 419 635-2, DDD, 1986 {P}, D106530 (BMG Direct)",
+  "raw": "Don Giovanni (Highlights), Samuel Ramey, Anna Tomowa-Sintow, Agnes Baltsa, Kathleen Battle, Gösta Winbergh, Ferruccio Furlanetto, Alexander Malta, Paata Burchuladze, Berliner Philharmoniker, Herbert von Karajan, Deutsche Grammophon 419 635-2, DDD, 1986 {P}, D106530 (BMG Direct)",
+  "lines": [
+   1412
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/38432685"
+  ],
+  "country": "US",
+  "desc": "Mozart: Don Giovanni (Highlights), Samuel Ramey, Anna Tomowa-Sintow, Agnes Baltsa.",
+  "rip": "none",
+  "match": "catno",
+  "added": {
+   "on": "2026-12-31",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MZRT · Mozart"
+ },
+ {
+  "id": "MZRT-154",
+  "file": "MZRT-154",
+  "shelf": "MZRT",
+  "section": "COMPOSER",
+  "title": "Horowitz At Home",
+  "composers": [
+   "W. A. Mozart",
+   "Franz Schubert",
+   "Franz Liszt"
+  ],
+  "performers": [
+   "Vladimir Horowitz"
+  ],
+  "instruments": [],
+  "genre": "Anthology",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "427 772-2",
+   "D125211"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1989",
+  "year": 1989,
+  "yearInferred": false,
+  "original": "",
+  "extra": [
+   "D125211 (BMG Direct)"
+  ],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Mozart: Piano Sonata In B Flat Major, K. 281",
+      "tracks": [
+       [
+        1,
+        "Allegro"
+       ],
+       [
+        2,
+        "Andante Amoroso"
+       ],
+       [
+        3,
+        "Rondeau: Allegro"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Mozart: Adagio In B Minor, K. 540",
+      "tracks": [],
+      "range": "4"
+     },
+     {
+      "title": "Mozart: Rondo In D Major, K. 485",
+      "tracks": [],
+      "range": "5"
+     },
+     {
+      "title": "Schubert: Moment Musical In F Minor, D 780 No. 3",
+      "tracks": [],
+      "range": "6"
+     },
+     {
+      "title": "Schubert / Liszt: Ständchen (From \"Schwanengesang\")",
+      "tracks": [],
+      "range": "7"
+     },
+     {
+      "title": "Schubert / Liszt: Soirées De Vienne",
+      "tracks": [
+       [
+        8,
+        "Valse-Caprice No. 7"
+       ],
+       [
+        9,
+        "Valse-Caprice No. 6"
+       ]
+      ],
+      "range": "8–9"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Vladimir Horowitz"
+  ],
+  "tracktext": "Mozart: Piano Sonata In B Flat Major, K. 281 Allegro Andante Amoroso Rondeau: Allegro Mozart: Adagio In B Minor, K. 540  Mozart: Rondo In D Major, K. 485  Schubert: Moment Musical In F Minor, D 780 No. 3  Schubert / Liszt: Ständchen (From \"Schwanengesang\")  Schubert / Liszt: Soirées De Vienne Valse-Caprice No. 7 Valse-Caprice No. 6",
+  "back": true,
+  "cover": true,
+  "ocr": "Horowitz At Home, Vladimir Horowitz, Deutsche Grammophon 427 772-2, DDD, 1989 {P}, D125211 (BMG Direct)",
+  "raw": "Horowitz At Home, Vladimir Horowitz, Deutsche Grammophon 427 772-2, DDD, 1989 {P}, D125211 (BMG Direct)",
+  "lines": [
+   1412
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/13837968"
+  ],
+  "country": "US",
+  "desc": "Mozart / Schubert / Liszt: Horowitz At Home, Vladimir Horowitz.",
+  "rip": "none",
+  "match": "catno",
+  "added": {
+   "on": "2026-12-31",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MZRT · Mozart"
+ },
+ {
+  "id": "MZRT-155",
+  "file": "MZRT-155",
+  "shelf": "MZRT",
+  "section": "COMPOSER",
+  "title": "Violin Concertos Nos. 3 & 5",
+  "composers": [
+   "W. A. Mozart"
+  ],
+  "performers": [
+   "Itzhak Perlman",
+   "Wiener Philharmoniker",
+   "James Levine"
+  ],
+  "instruments": [
+   "Violin",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "410 020-2",
+   "D115146"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1983",
+  "year": 1983,
+  "yearInferred": false,
+  "original": "",
+  "extra": [
+   "D115146 (BMG Direct)"
+  ],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Konzert Für Violine Und Orchester Nr. 3 G-dur KV 216",
+      "tracks": [
+       [
+        1,
+        "Allegro"
+       ],
+       [
+        2,
+        "Adagio"
+       ],
+       [
+        3,
+        "Rondeau. Allegro"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Konzert Für Violine Und Orchester Nr. 5 A-dur KV 219",
+      "tracks": [
+       [
+        4,
+        "Allegro Aperto"
+       ],
+       [
+        5,
+        "Adagio"
+       ],
+       [
+        6,
+        "Rondeau. Tempo Di Menuetto"
+       ]
+      ],
+      "range": "4–6"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Itzhak Perlman",
+   "Wiener Philharmoniker",
+   "James Levine"
+  ],
+  "tracktext": "Konzert Für Violine Und Orchester Nr. 3 G-dur KV 216 Allegro Adagio Rondeau. Allegro Konzert Für Violine Und Orchester Nr. 5 A-dur KV 219 Allegro Aperto Adagio Rondeau. Tempo Di Menuetto",
+  "back": true,
+  "cover": true,
+  "ocr": "Violin Concertos Nos. 3 & 5, Itzhak Perlman, Wiener Philharmoniker, James Levine, Deutsche Grammophon 410 020-2, 1983 {P}, D115146 (BMG Direct)",
+  "raw": "Violin Concertos Nos. 3 & 5, Itzhak Perlman, Wiener Philharmoniker, James Levine, Deutsche Grammophon 410 020-2, 1983 {P}, D115146 (BMG Direct)",
+  "lines": [
+   1412
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/5041874"
+  ],
+  "country": "US",
+  "desc": "Mozart: Violin Concertos Nos. 3 & 5, Itzhak Perlman, Wiener Philharmoniker, James Levine.",
+  "rip": "none",
+  "match": "catno",
+  "added": {
+   "on": "2026-12-31",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MZRT · Mozart"
+ },
+ {
   "id": "MSGS-001",
   "file": "MSGS-001",
   "shelf": "MSGS",
@@ -288833,6 +292026,113 @@ window.ALBUMS = [
   "shelfName": "PGNN · Paganini",
   "match": "text",
   "barcode": "724355715029"
+ },
+ {
+  "id": "PGNN-009",
+  "file": "PGNN-009",
+  "shelf": "PGNN",
+  "section": "COMPOSER",
+  "title": "Violin Concerto No. 1; Saint-Saëns: Violin Concerto No. 3",
+  "composers": [
+   "Niccolò Paganini",
+   "Camille Saint-Saëns"
+  ],
+  "performers": [
+   "Gil Shaham",
+   "New York Philharmonic",
+   "Giuseppe Sinopoli"
+  ],
+  "instruments": [
+   "Violin",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "429 786-2",
+   "D100186"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1991",
+  "year": 1991,
+  "yearInferred": false,
+  "original": "",
+  "extra": [
+   "D100186 (BMG Direct)"
+  ],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Concerto For Violin And Orchestra No. 1 In D Major, Op. 6",
+      "tracks": [
+       [
+        1,
+        "1. Allegro Maestoso"
+       ],
+       [
+        2,
+        "2. Adagio"
+       ],
+       [
+        3,
+        "3. Rondo. Allegro Spirituoso"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Concerto For Violin And Orchestra No. 3 In B Minor, Op. 61",
+      "tracks": [
+       [
+        4,
+        "1. Allegro Non Troppo"
+       ],
+       [
+        5,
+        "2. Andantino Quasi Allegretto"
+       ],
+       [
+        6,
+        "3. Molto Moderato E Maestoso"
+       ]
+      ],
+      "range": "4–6"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Gil Shaham",
+   "New York Philharmonic",
+   "Giuseppe Sinopoli"
+  ],
+  "tracktext": "Concerto For Violin And Orchestra No. 1 In D Major, Op. 6 1. Allegro Maestoso 2. Adagio 3. Rondo. Allegro Spirituoso Concerto For Violin And Orchestra No. 3 In B Minor, Op. 61 1. Allegro Non Troppo 2. Andantino Quasi Allegretto 3. Molto Moderato E Maestoso",
+  "back": true,
+  "cover": true,
+  "ocr": "Violin Concerto No. 1; Saint-Saëns: Violin Concerto No. 3, Gil Shaham, New York Philharmonic, Giuseppe Sinopoli, Deutsche Grammophon 429 786-2, DDD, 1991 {P}, D100186 (BMG Direct)",
+  "raw": "Violin Concerto No. 1; Saint-Saëns: Violin Concerto No. 3, Gil Shaham, New York Philharmonic, Giuseppe Sinopoli, Deutsche Grammophon 429 786-2, DDD, 1991 {P}, D100186 (BMG Direct)",
+  "lines": [
+   1442
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/16530903"
+  ],
+  "country": "US",
+  "desc": "Paganini / Saint-Saëns: Violin Concerto No. 1; Saint-Saëns: Violin Concerto No. 3, Gil Shaham, New York Philharmonic, Giuseppe Sinopoli.",
+  "rip": "none",
+  "match": "catno",
+  "added": {
+   "on": "2026-12-31",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "PGNN · Paganini"
  },
  {
   "id": "PNGU-001",
@@ -341945,6 +345245,107 @@ window.ALBUMS = [
   "shelfName": "SCHB · Schubert"
  },
  {
+  "id": "SCHB-065",
+  "file": "SCHB-065",
+  "shelf": "SCHB",
+  "section": "COMPOSER",
+  "title": "Symphonie No. 8 \"Unvollendete\", Grand Duo",
+  "composers": [
+   "Franz Schubert"
+  ],
+  "performers": [
+   "The Chamber Orchestra Of Europe",
+   "Claudio Abbado"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "423 655-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1988",
+  "year": 1988,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphonie Nr. 8 H-Moll D 759",
+      "tracks": [
+       [
+        1,
+        "Allegro Moderato"
+       ],
+       [
+        2,
+        "Andante Con Moto"
+       ]
+      ],
+      "range": "1–2"
+     },
+     {
+      "title": "Grand Duo, D.812",
+      "tracks": [
+       [
+        3,
+        "Allegro Moderato"
+       ],
+       [
+        4,
+        "Andante"
+       ],
+       [
+        5,
+        "Scherzo - Trio"
+       ],
+       [
+        6,
+        "Finale - Allegro Moderato"
+       ]
+      ],
+      "range": "3–6"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "The Chamber Orchestra Of Europe",
+   "Claudio Abbado"
+  ],
+  "tracktext": "Symphonie Nr. 8 H-Moll D 759 Allegro Moderato Andante Con Moto Grand Duo, D.812 Allegro Moderato Andante Scherzo - Trio Finale - Allegro Moderato",
+  "back": false,
+  "cover": true,
+  "ocr": "Symphonie No. 8 \"Unvollendete\", Grand Duo, The Chamber Orchestra Of Europe, Claudio Abbado, Deutsche Grammophon 423 655-2, DDD, 1988 {P}",
+  "raw": "Symphonie No. 8 \"Unvollendete\", Grand Duo, The Chamber Orchestra Of Europe, Claudio Abbado, Deutsche Grammophon 423 655-2, DDD, 1988 {P}",
+  "lines": [
+   1725
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/1903228"
+  ],
+  "country": "Germany",
+  "desc": "Schubert: Symphonie No. 8 \"Unvollendete\", Grand Duo, The Chamber Orchestra Of Europe, Claudio Abbado.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028942365520",
+  "added": {
+   "on": "2026-12-31",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SCHB · Schubert"
+ },
+ {
   "id": "SCHM-001",
   "file": "SCHM-001",
   "shelf": "SCHM",
@@ -381991,6 +385392,167 @@ window.ALBUMS = [
   "barcode": "028941536723",
   "added": {
    "on": "2026-12-30",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "TCHK · Tchaikovsky"
+ },
+ {
+  "id": "TCHK-057",
+  "file": "TCHK-057",
+  "shelf": "TCHK",
+  "section": "COMPOSER",
+  "title": "1812 • Marche Slave • Polovtsian Dances • In The Steppes Of Central Asia • Capriccio Espagnol • Russian Easter Festival Overture",
+  "composers": [
+   "Pyotr Ilyich Tchaikovsky",
+   "Alexander Borodin",
+   "Nikolai Rimsky-Korsakov"
+  ],
+  "performers": [
+   "Gothenburg Symphony Orchestra",
+   "Torgny Sporsén",
+   "Neeme Järvi"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Anthology",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "429 984-2",
+   "D100060"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1990",
+  "year": 1990,
+  "yearInferred": false,
+  "original": "",
+  "extra": [
+   "D100060 (BMG Direct)"
+  ],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Overture Solennelle «1812» Op.49",
+      "tracks": [],
+      "range": "1"
+     },
+     {
+      "title": "Marche Slave Op. 31",
+      "tracks": [],
+      "range": "2"
+     },
+     {
+      "title": "In The Steppes Of Central Asia",
+      "tracks": [],
+      "range": "3"
+     }
+    ]
+   },
+   {
+    "disc": 4,
+    "items": [
+     {
+      "title": "Polovtsian Dances",
+      "tracks": [
+       [
+        1,
+        "Flowing Dance Of The Polovtsian Maidens"
+       ],
+       [
+        2,
+        "Men's Dance"
+       ],
+       [
+        3,
+        "General Dance"
+       ],
+       [
+        4,
+        "Young Men's Dance"
+       ],
+       [
+        5,
+        "Flowing Dance Of The Polovtsian Maidens"
+       ],
+       [
+        6,
+        "Young Men's Dance"
+       ],
+       [
+        7,
+        "General Dance"
+       ]
+      ],
+      "range": "1–7"
+     },
+     {
+      "title": "Russian Easter Festival Overture Op. 36",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 6,
+    "items": [
+     {
+      "title": "Capriccio Espagnol Op. 34",
+      "tracks": [
+       [
+        1,
+        "1. Alborada: Vivo E Strepitoso - Attacca:"
+       ],
+       [
+        2,
+        "2. Variazioni: Andante Con Moto - Attacca:"
+       ],
+       [
+        3,
+        "3. Alborada: Vivo E Strepitoso - Attacca:"
+       ],
+       [
+        4,
+        "4. Scena E Canto Gitano: Allegretto - Attacca:"
+       ],
+       [
+        5,
+        "5. Fandango Asturiano"
+       ]
+      ],
+      "range": "1–5"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Gothenburg Symphony Orchestra",
+   "Torgny Sporsén",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Overture Solennelle «1812» Op.49  Marche Slave Op. 31  In The Steppes Of Central Asia  Polovtsian Dances Flowing Dance Of The Polovtsian Maidens Men's Dance General Dance Young Men's Dance Flowing Dance Of The Polovtsian Maidens Young Men's Dance General Dance Russian Easter Festival Overture Op. 36  Capriccio Espagnol Op. 34 1. Alborada: Vivo E Strepitoso - Attacca: 2. Variazioni: Andante Con Moto - Attacca: 3. Alborada: Vivo E Strepitoso - Attacca: 4. Scena E Canto Gitano: Allegretto - Attacca: 5. Fandango Asturiano",
+  "back": true,
+  "cover": true,
+  "ocr": "1812 • Marche Slave • Polovtsian Dances • In The Steppes Of Central Asia • Capriccio Espagnol • Russian Easter Festival Overture, Gothenburg Symphony Orchestra, Torgny Sporsén, Neeme Järvi, Deutsche Grammophon 429 984-2, DDD, 1990 {P}, D100060 (BMG Direct)",
+  "raw": "1812 • Marche Slave • Polovtsian Dances • In The Steppes Of Central Asia • Capriccio Espagnol • Russian Easter Festival Overture, Gothenburg Symphony Orchestra, Torgny Sporsén, Neeme Järvi, Deutsche Grammophon 429 984-2, DDD, 1990 {P}, D100060 (BMG Direct)",
+  "lines": [
+   1918
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/30680143"
+  ],
+  "country": "US",
+  "desc": "Tchaikovsky / Borodin / Rimsky-Korsakov: 1812 • Marche Slave • Polovtsian Dances • In The Steppes Of Central Asia • Capriccio Espagnol • Russian Easter Festival Overture, Gothenburg Symphony Orchestra, Torgny Sporsén, Neeme Järvi.",
+  "rip": "none",
+  "match": "catno",
+  "added": {
+   "on": "2026-12-31",
    "from": "Discogs",
    "n": 1
   },
@@ -492276,6 +495838,98 @@ window.ALBUMS = [
   "barcode": "028944588323",
   "added": {
    "on": "2026-12-30",
+   "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-195",
+  "file": "MISC-195",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "Les Preludes • Die Moldau • Guillaume Tell (Overture) • Aufforderung Zum Tanz",
+  "composers": [
+   "Franz Liszt",
+   "Bedřich Smetana",
+   "Carl Maria von Weber",
+   "Gioachino Rossini"
+  ],
+  "performers": [
+   "Berliner Philharmoniker",
+   "Herbert von Karajan"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Instrumental",
+  "label": "Deutsche Grammophon",
+  "catalog": [
+   "413 587-2"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1984",
+  "year": 1984,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Die Moldau",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Les Preludes",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Aufforderung Zum Tanz Op.65",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Ungarische Rhapsodie Nr.5 E-Moll",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Wilhelm Tell - Overture",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Berliner Philharmoniker",
+   "Herbert von Karajan"
+  ],
+  "tracktext": "Die Moldau  Les Preludes  Aufforderung Zum Tanz Op.65  Ungarische Rhapsodie Nr.5 E-Moll  Wilhelm Tell - Overture ",
+  "back": true,
+  "cover": true,
+  "ocr": "Les Preludes • Die Moldau • Guillaume Tell (Overture) • Aufforderung Zum Tanz, Berliner Philharmoniker, Herbert von Karajan, Deutsche Grammophon 413 587-2, DDD, 1984 {P}",
+  "raw": "Les Preludes • Die Moldau • Guillaume Tell (Overture) • Aufforderung Zum Tanz, Berliner Philharmoniker, Herbert von Karajan, Deutsche Grammophon 413 587-2, DDD, 1984 {P}",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/5481648"
+  ],
+  "country": "Europe",
+  "desc": "Liszt / Smetana / Weber: Les Preludes • Die Moldau • Guillaume Tell (Overture) • Aufforderung Zum Tanz, Berliner Philharmoniker, Herbert von Karajan.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "028941358721",
+  "added": {
+   "on": "2026-12-31",
    "from": "Discogs",
    "n": 1
   }

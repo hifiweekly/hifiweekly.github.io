@@ -289,6 +289,12 @@ window.STREAMING = {
 "BACH-142": {
 "apple": 1452180136
 },
+"BACH-143": {
+"apple": 1452990866
+},
+"BACH-144": {
+"apple": 1452139879
+},
 "BNTK-001": {
 "apple": 1721138411
 },
@@ -573,6 +579,9 @@ window.STREAMING = {
 },
 "BTVN-158": {
 "apple": 1452594614
+},
+"BTVN-159": {
+"apple": 1440743071
 },
 "BRLZ-001": {
 "apple": 1467921040
@@ -1010,6 +1019,12 @@ window.STREAMING = {
 "CHPN-077": {
 "apple": 1440734550
 },
+"CHPN-078": {
+"apple": 1452215453
+},
+"CPLN-001": {
+"apple": 1452676290
+},
 "CORL-002": {
 "apple": 1452231101
 },
@@ -1184,6 +1199,9 @@ window.STREAMING = {
 },
 "GSWN-005": {
 "apple": 1727392048
+},
+"GSWN-008": {
+"apple": 1452804506
 },
 "GLAS-001": {
 "apple": 203258539,
@@ -2123,6 +2141,21 @@ window.STREAMING = {
 "MZRT-148": {
 "apple": 968876434
 },
+"MZRT-150": {
+"apple": 1452665394
+},
+"MZRT-151": {
+"apple": 1452578553
+},
+"MZRT-153": {
+"apple": 1452529948
+},
+"MZRT-154": {
+"apple": 1452539613
+},
+"MZRT-155": {
+"apple": 1452641621
+},
 "NLSN-001": {
 "apple": 350211476,
 "ytm": "OLAK5uy_nlY3Oo_R5fZy2BwH0qa0sHzgcU2vzTovU"
@@ -2158,6 +2191,9 @@ window.STREAMING = {
 },
 "PGNN-006": {
 "ytm": "OLAK5uy_nzsMMijsYXkkGukLlhJjs-RngqpJekOdU"
+},
+"PGNN-009": {
+"apple": 1452174960
 },
 "PLNC-001": {
 "apple": 1452364201,
@@ -2620,6 +2656,9 @@ window.STREAMING = {
 "SCHB-063": {
 "apple": 1064137133
 },
+"SCHB-065": {
+"apple": 1452368801
+},
 "SCHM-001": {
 "apple": 1697940752
 },
@@ -2907,6 +2946,9 @@ window.STREAMING = {
 },
 "TCHK-055": {
 "apple": 1452174632
+},
+"TCHK-057": {
+"apple": 1452545987
 },
 "VRDI-002": {
 "apple": 1452470362,
@@ -3275,6 +3317,9 @@ window.STREAMING = {
 },
 "MISC-194": {
 "apple": 1452351576
+},
+"MISC-195": {
+"apple": 1452544683
 },
 "KLVR-004": {
 "apple": 360766973,
