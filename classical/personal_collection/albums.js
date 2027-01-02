@@ -52192,6 +52192,155 @@ window.ALBUMS = [
   "shelfName": "BACH · Bach"
  },
  {
+  "id": "BACH-150",
+  "file": "BACH-150",
+  "shelf": "BACH",
+  "section": "COMPOSER",
+  "title": "Trauerode BWV 198 / Cantate BWV 78",
+  "composers": [
+   "J. S. Bach"
+  ],
+  "performers": [
+   "La Chapelle Royale",
+   "Philippe Herreweghe"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "Harmonia Mundi France",
+  "catalog": [
+   "901270"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1988",
+  "year": 1988,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "\"Trauer-Ode\", Cantate BWV 198 \"Laß, Fürstin, Laß Noch Einen Strahl\"",
+      "tracks": [
+       [
+        1,
+        "Coro : \"Laß, Fürstin, Laß Noch Einen Strahl\""
+       ],
+       [
+        2,
+        "Recitativo (Soprano) : \"Dein Sachsen\""
+       ],
+       [
+        3,
+        "Aria (Soprano) : \"Verstummt !\""
+       ],
+       [
+        4,
+        "Recitativo (Alto) : \"Der Glocken Bebendes Getön\""
+       ],
+       [
+        5,
+        "Aria (Alto) : \"Wie Starb Die Heldin So Vergnügt\""
+       ],
+       [
+        6,
+        "Recitativo (Ténor) : \"Ihr Leben Ließ Die Kunst Zu Sterben\""
+       ],
+       [
+        7,
+        "Coro : \"An Dir, Du Fürbild Großer Frauen\""
+       ]
+      ],
+      "range": "1–7"
+     },
+     {
+      "title": "Pars Secunda : Nach Geheltener Trauerrede (Après L'Oraison Funèbre)",
+      "tracks": [
+       [
+        8,
+        "Aria (Ténor) : \"Der Ewigkeit Saphirnes Haus\""
+       ],
+       [
+        9,
+        "Recitativo (Basse) : \"Was Wunder Ist ?\""
+       ],
+       [
+        10,
+        "Chorus Ultimus : \"Doch, Königin !\""
+       ]
+      ],
+      "range": "8–10"
+     },
+     {
+      "title": "Cantate BWV 78 \"Jesu, Der Du Meine Seele\"",
+      "tracks": [
+       [
+        11,
+        "Coro : \"Jesu, Der Du Meine Seele\""
+       ],
+       [
+        12,
+        "Aria, Duetto (Soprano, Alto) : \"Wir Eilen\""
+       ],
+       [
+        13,
+        "Recitativo (Ténor) : \"Ach ! Ich Bin Ein Kind Der Sünden\""
+       ],
+       [
+        14,
+        "Aria (Ténor) : \"Dein Blut\""
+       ],
+       [
+        15,
+        "Recitativo (Basse) : \"Die Wunden, Nägel, Kron Und Grab\""
+       ],
+       [
+        16,
+        "Aria (Basse) : \"Nun Du Wirst Mein Gewissen Stillen\""
+       ],
+       [
+        17,
+        "Choral : \"Herr, Ich Glaube\""
+       ]
+      ],
+      "range": "11–17"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "La Chapelle Royale",
+   "Philippe Herreweghe"
+  ],
+  "tracktext": "\"Trauer-Ode\", Cantate BWV 198 \"Laß, Fürstin, Laß Noch Einen Strahl\" Coro : \"Laß, Fürstin, Laß Noch Einen Strahl\" Recitativo (Soprano) : \"Dein Sachsen\" Aria (Soprano) : \"Verstummt !\" Recitativo (Alto) : \"Der Glocken Bebendes Getön\" Aria (Alto) : \"Wie Starb Die Heldin So Vergnügt\" Recitativo (Ténor) : \"Ihr Leben Ließ Die Kunst Zu Sterben\" Coro : \"An Dir, Du Fürbild Großer Frauen\" Pars Secunda : Nach Geheltener Trauerrede (Après L'Oraison Funèbre) Aria (Ténor) : \"Der Ewigkeit Saphirnes Haus\" Recitativo (Basse) : \"Was Wunder Ist ?\" Chorus Ultimus : \"Doch, Königin !\" Cantate BWV 78 \"Jesu, Der Du Meine Seele\" Coro : \"Jesu, Der Du Meine Seele\" Aria, Duetto (Soprano, Alto) : \"Wir Eilen\" Recitativo (Ténor) : \"Ach ! Ich Bin Ein Kind Der Sünden\" Aria (Ténor) : \"Dein Blut\" Recitativo (Basse) : \"Die Wunden, Nägel, Kron Und Grab\" Aria (Basse) : \"Nun Du Wirst Mein Gewissen Stillen\" Choral : \"Herr, Ich Glaube\"",
+  "back": true,
+  "cover": true,
+  "ocr": "Trauerode BWV 198 / Cantate BWV 78, La Chapelle Royale, Philippe Herreweghe, Harmonia Mundi France 901270, DDD, 1988 {P}",
+  "raw": "Trauerode BWV 198 / Cantate BWV 78, La Chapelle Royale, Philippe Herreweghe, Harmonia Mundi France 901270, DDD, 1988 {P}",
+  "lines": [
+   306
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/2129302"
+  ],
+  "country": "France",
+  "desc": "Bach: Trauerode BWV 198 / Cantate BWV 78, La Chapelle Royale, Philippe Herreweghe.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "3149025011114",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BACH · Bach"
+ },
+ {
   "id": "BNTK-001",
   "file": "BNTK-001",
   "shelf": "BNTK",
@@ -88965,6 +89114,125 @@ window.ALBUMS = [
   "shelfName": "BTVN · Beethoven"
  },
  {
+  "id": "BTVN-175",
+  "file": "BTVN-175",
+  "shelf": "BTVN",
+  "section": "COMPOSER",
+  "title": "Piano Trio Op.1 No.3 / Gassenhauer-Trio Op.11",
+  "composers": [
+   "Ludwig van Beethoven"
+  ],
+  "performers": [
+   "Patrick Cohen",
+   "Erich Höbarth",
+   "Christophe Coin",
+   "Wolfgang Meyer"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Chamber",
+  "label": "Harmonia Mundi France",
+  "catalog": [
+   "HMA 1951475"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2008",
+  "year": 2008,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Trio Pour Pianoforte, Violon Et Violoncelle N°3, Op. 1 N°3 En Ut Mineur = C Minor = C-moll",
+      "tracks": [
+       [
+        1,
+        "Allegro Con Brio"
+       ],
+       [
+        2,
+        "Andante Cantabile Con Variazione"
+       ],
+       [
+        3,
+        "Menuetto Quasi Allegro"
+       ],
+       [
+        4,
+        "Finale. Prestissimo"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Trio Pour Pianoforte, Violon Et Violoncelle N°8, Op. Posth. 154 (WoO 39) En Si Bémol Majeur = B Flat Major = B-dur",
+      "tracks": [
+       [
+        5,
+        "Allegretto"
+       ]
+      ],
+      "range": "5"
+     },
+     {
+      "title": "\"Gassenhauer-Trio\" (Trio N°4) Pour Pianoforte, Clarinette Et Violoncelle, Op. 11 En Si Bémol Majeur = B Flat Major = B-dur",
+      "tracks": [
+       [
+        6,
+        "Allegro Con Brio"
+       ],
+       [
+        7,
+        "Adagio Con Espressione"
+       ],
+       [
+        8,
+        "Tema Con Variazioni. Allegretto"
+       ]
+      ],
+      "range": "6–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Patrick Cohen",
+   "Erich Höbarth",
+   "Christophe Coin",
+   "Wolfgang Meyer"
+  ],
+  "tracktext": "Trio Pour Pianoforte, Violon Et Violoncelle N°3, Op. 1 N°3 En Ut Mineur = C Minor = C-moll Allegro Con Brio Andante Cantabile Con Variazione Menuetto Quasi Allegro Finale. Prestissimo Trio Pour Pianoforte, Violon Et Violoncelle N°8, Op. Posth. 154 (WoO 39) En Si Bémol Majeur = B Flat Major = B-dur Allegretto \"Gassenhauer-Trio\" (Trio N°4) Pour Pianoforte, Clarinette Et Violoncelle, Op. 11 En Si Bémol Majeur = B Flat Major = B-dur Allegro Con Brio Adagio Con Espressione Tema Con Variazioni. Allegretto",
+  "back": true,
+  "cover": true,
+  "ocr": "Piano Trio Op.1 No.3 / Gassenhauer-Trio Op.11, Patrick Cohen, Erich Höbarth, Christophe Coin, Wolfgang Meyer, Harmonia Mundi France HMA 1951475, DDD, 2008 {P}",
+  "raw": "Piano Trio Op.1 No.3 / Gassenhauer-Trio Op.11, Patrick Cohen, Erich Höbarth, Christophe Coin, Wolfgang Meyer, Harmonia Mundi France HMA 1951475, DDD, 2008 {P}",
+  "lines": [
+   484
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/30415157"
+  ],
+  "country": "France",
+  "desc": "Beethoven: Piano Trio Op.1 No.3 / Gassenhauer-Trio Op.11, Patrick Cohen, Erich Höbarth, Christophe Coin.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "794881870028",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BTVN · Beethoven"
+ },
+ {
   "id": "BERG-001",
   "file": "BERG-001",
   "shelf": "BERG",
@@ -121074,6 +121342,109 @@ window.ALBUMS = [
   "barcode": "760623128122",
   "added": {
    "on": "2026-12-31",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BRMS · Brahms"
+ },
+ {
+  "id": "BRMS-123",
+  "file": "BRMS-123",
+  "shelf": "BRMS",
+  "section": "COMPOSER",
+  "title": "Requiem",
+  "composers": [
+   "Johannes Brahms"
+  ],
+  "performers": [
+   "La Chapelle Royale",
+   "Collegium Vocale",
+   "Orchestre Des Champs Elysées",
+   "Philippe Herreweghe"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Sacred choral",
+  "label": "Harmonia Mundi France",
+  "catalog": [
+   "HMC 901608"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1996",
+  "year": 1996,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Ein Deutsches Requiem Op.45",
+      "tracks": [
+       [
+        1,
+        "Selig Sind, Die Da Leid Tragen"
+       ],
+       [
+        2,
+        "Denn Alles Fleisch, Es Ist Wie Gras"
+       ],
+       [
+        3,
+        "Herr, Lehre Doch Mich, Daß Ein Ende Mit Mir Haben Muß"
+       ],
+       [
+        4,
+        "Wie Lieblich Sind Deine Wahnungen, Herr Zebaoth"
+       ],
+       [
+        5,
+        "Ihr Habt Nur Traurigkeit"
+       ],
+       [
+        6,
+        "Denn Wir Haben Hie Keine Bleibende Statt"
+       ],
+       [
+        7,
+        "Selig Sind Die Toten, Die In Dem Herren Sterben"
+       ]
+      ],
+      "range": "1–7"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "La Chapelle Royale",
+   "Collegium Vocale",
+   "Orchestre Des Champs Elysées",
+   "Philippe Herreweghe"
+  ],
+  "tracktext": "Ein Deutsches Requiem Op.45 Selig Sind, Die Da Leid Tragen Denn Alles Fleisch, Es Ist Wie Gras Herr, Lehre Doch Mich, Daß Ein Ende Mit Mir Haben Muß Wie Lieblich Sind Deine Wahnungen, Herr Zebaoth Ihr Habt Nur Traurigkeit Denn Wir Haben Hie Keine Bleibende Statt Selig Sind Die Toten, Die In Dem Herren Sterben",
+  "back": true,
+  "cover": true,
+  "ocr": "Requiem, La Chapelle Royale, Collegium Vocale, Orchestre Des Champs Elysées, Philippe Herreweghe, Harmonia Mundi France HMC 901608, DDD, 1996 {P}",
+  "raw": "Requiem, La Chapelle Royale, Collegium Vocale, Orchestre Des Champs Elysées, Philippe Herreweghe, Harmonia Mundi France HMC 901608, DDD, 1996 {P}",
+  "lines": [
+   628
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/6010779"
+  ],
+  "country": "France",
+  "desc": "Brahms: Requiem, La Chapelle Royale, Collegium Vocale, Orchestre Des Champs Elysées.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "794881358229",
+  "added": {
+   "on": "2027-01-01",
    "from": "Discogs",
    "n": 1
   },
@@ -157943,6 +158314,134 @@ window.ALBUMS = [
   "rip": "none",
   "match": "barcode",
   "barcode": "760623143026",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "DBSY · Debussy"
+ },
+ {
+  "id": "DBSY-042",
+  "file": "DBSY-042",
+  "shelf": "DBSY",
+  "section": "COMPOSER",
+  "title": "Œuvres Pour Deux Pianos & Pour Piano À Quatre Mains",
+  "composers": [
+   "Claude Debussy"
+  ],
+  "performers": [
+   "Claude Helffer",
+   "Håkon Austbø"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Instrumental",
+  "label": "Harmonia Mundi France",
+  "catalog": [
+   "HMX 2908039"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1999",
+  "year": 1999,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Œuvres Pour Deux Pianos",
+      "tracks": [
+       [
+        1,
+        "En Blanc Et En Noir"
+       ],
+       [
+        2,
+        "Lindaraja"
+       ]
+      ],
+      "range": "1–2"
+     },
+     {
+      "title": "Œuvres Pour Piano À Quatre Mains",
+      "tracks": [
+       [
+        3,
+        "Marche Écossaise"
+       ],
+       [
+        4,
+        "Petite Suite: En Bateau - Cortège - Menuet - Ballet"
+       ]
+      ],
+      "range": "3–4"
+     }
+    ]
+   },
+   {
+    "disc": 5,
+    "items": [
+     {
+      "title": "5. Six Epigraphes Antiques",
+      "tracks": [
+       [
+        1,
+        "Pour Invoquer Pan, Dieu Du Vent D'Été"
+       ],
+       [
+        2,
+        "Pour Un Tombeau Sans Nom"
+       ],
+       [
+        3,
+        "Pour Que la Nuit Soit Propice"
+       ],
+       [
+        4,
+        "Pour la Danseuse Aux Crotales"
+       ],
+       [
+        5,
+        "Pour L'Egyptienne"
+       ],
+       [
+        6,
+        "Pour Remercier La Pluie Au Matin"
+       ]
+      ],
+      "range": "1–6"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Claude Helffer",
+   "Håkon Austbø"
+  ],
+  "tracktext": "Œuvres Pour Deux Pianos En Blanc Et En Noir Lindaraja Œuvres Pour Piano À Quatre Mains Marche Écossaise Petite Suite: En Bateau - Cortège - Menuet - Ballet 5. Six Epigraphes Antiques Pour Invoquer Pan, Dieu Du Vent D'Été Pour Un Tombeau Sans Nom Pour Que la Nuit Soit Propice Pour la Danseuse Aux Crotales Pour L'Egyptienne Pour Remercier La Pluie Au Matin",
+  "back": false,
+  "cover": true,
+  "ocr": "Œuvres Pour Deux Pianos & Pour Piano À Quatre Mains, Claude Helffer, Håkon Austbø, Harmonia Mundi France HMX 2908039, 1999 {P}",
+  "raw": "Œuvres Pour Deux Pianos & Pour Piano À Quatre Mains, Claude Helffer, Håkon Austbø, Harmonia Mundi France HMX 2908039, 1999 {P}",
+  "lines": [
+   781
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/9736994"
+  ],
+  "country": "France",
+  "desc": "Debussy: Œuvres Pour Deux Pianos & Pour Piano À Quatre Mains, Claude Helffer, Håkon Austbø.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "3149025043337",
   "added": {
    "on": "2027-01-01",
    "from": "Discogs",
@@ -301949,6 +302448,318 @@ window.ALBUMS = [
   "shelfName": "MZRT · Mozart"
  },
  {
+  "id": "MZRT-176",
+  "file": "MZRT-176",
+  "shelf": "MZRT",
+  "section": "COMPOSER",
+  "title": "Violin Concertos",
+  "composers": [
+   "W. A. Mozart"
+  ],
+  "performers": [
+   "Isabelle Faust",
+   "Il Giardino Armonico",
+   "Giovanni Antonini"
+  ],
+  "instruments": [
+   "Violin"
+  ],
+  "genre": "Concerto",
+  "label": "Harmonia Mundi",
+  "catalog": [
+   "HMC 902230.31"
+  ],
+  "discs": 2,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2016",
+  "year": 2016,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Concerto For Violin And Orchestra No.1 K 207 B Flat Minor",
+      "tracks": [
+       [
+        1,
+        "I. Allegro Moderato"
+       ],
+       [
+        2,
+        "II. Adagio"
+       ],
+       [
+        3,
+        "III. Presto"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Rondo For Violin And Orchestra K 269 (261a) B Flat Major",
+      "tracks": [
+       [
+        4,
+        "I. Allegro"
+       ]
+      ],
+      "range": "4"
+     },
+     {
+      "title": "Concerto For Violin And Orchestra No.2 K 211 D Major",
+      "tracks": [
+       [
+        5,
+        "I. Allegro Moderato"
+       ],
+       [
+        6,
+        "II. Andante"
+       ],
+       [
+        7,
+        "III. Rondeau : Allegro"
+       ]
+      ],
+      "range": "5–7"
+     },
+     {
+      "title": "Concerto For Violin And Orchestra No.3 K 216 G Major",
+      "tracks": [
+       [
+        8,
+        "I. Allegro"
+       ],
+       [
+        9,
+        "II. Adagio"
+       ],
+       [
+        10,
+        "III. Rondeau : Allegro - Andante - Allegretto - Tempo Primo"
+       ]
+      ],
+      "range": "8–10"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Rondo For Violin And Orchestra K 373 C Major",
+      "tracks": [
+       [
+        1,
+        "I. Allegretto Grazioso"
+       ]
+      ],
+      "range": "1"
+     },
+     {
+      "title": "Concerto For Violin And Orchestra No.4 K 218 D Major",
+      "tracks": [
+       [
+        2,
+        "I. Allegro"
+       ],
+       [
+        3,
+        "II. Andante Cantabile"
+       ],
+       [
+        4,
+        "III. Rondeau : Andante Grazioso - Allegro Ma Non Troppo"
+       ]
+      ],
+      "range": "2–4"
+     },
+     {
+      "title": "Adagio For Violin And Orchestra K 261 E Major",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Concerto For Violin And Orchestra No.5 K 219 A Major",
+      "tracks": [
+       [
+        6,
+        "Allegro Aperto - Adagio - Allegro Aperto"
+       ],
+       [
+        7,
+        "II. Adagio"
+       ],
+       [
+        8,
+        "III. Rondeau : Tempo Di Menuetto - Allegro - Tempo Di Menuetto"
+       ]
+      ],
+      "range": "6–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Isabelle Faust",
+   "Il Giardino Armonico",
+   "Giovanni Antonini"
+  ],
+  "tracktext": "Concerto For Violin And Orchestra No.1 K 207 B Flat Minor I. Allegro Moderato II. Adagio III. Presto Rondo For Violin And Orchestra K 269 (261a) B Flat Major I. Allegro Concerto For Violin And Orchestra No.2 K 211 D Major I. Allegro Moderato II. Andante III. Rondeau : Allegro Concerto For Violin And Orchestra No.3 K 216 G Major I. Allegro II. Adagio III. Rondeau : Allegro - Andante - Allegretto - Tempo Primo Rondo For Violin And Orchestra K 373 C Major I. Allegretto Grazioso Concerto For Violin And Orchestra No.4 K 218 D Major I. Allegro II. Andante Cantabile III. Rondeau : Andante Grazioso - Allegro Ma Non Troppo Adagio For Violin And Orchestra K 261 E Major  Concerto For Violin And Orchestra No.5 K 219 A Major Allegro Aperto - Adagio - Allegro Aperto II. Adagio III. Rondeau : Tempo Di Menuetto - Allegro - Tempo Di Menuetto",
+  "back": true,
+  "cover": true,
+  "ocr": "Violin Concertos, Isabelle Faust, Il Giardino Armonico, Giovanni Antonini, Harmonia Mundi HMC 902230.31 (2), 2016 {P}",
+  "raw": "Violin Concertos, Isabelle Faust, Il Giardino Armonico, Giovanni Antonini, Harmonia Mundi HMC 902230.31 (2), 2016 {P}",
+  "lines": [
+   1412
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/11234837"
+  ],
+  "country": "Europe",
+  "desc": "Mozart: Violin Concertos, Isabelle Faust, Il Giardino Armonico, Giovanni Antonini.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "3149020223024",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MZRT · Mozart"
+ },
+ {
+  "id": "MZRT-177",
+  "file": "MZRT-177",
+  "shelf": "MZRT",
+  "section": "COMPOSER",
+  "title": "String Quartets K.157, 458 & 589",
+  "composers": [
+   "W. A. Mozart"
+  ],
+  "performers": [
+   "Jerusalem String Quartet"
+  ],
+  "instruments": [
+   "String quartet"
+  ],
+  "genre": "Chamber",
+  "label": "Harmonia Mundi",
+  "catalog": [
+   "HMC 902076"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "2011",
+  "year": 2011,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "String Quartet No. 4 In C Major K. 157",
+      "tracks": [
+       [
+        1,
+        "Allegro"
+       ],
+       [
+        2,
+        "Andante"
+       ],
+       [
+        3,
+        "Presto"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "String Quartet No. 17 In B Flat Major K. 458",
+      "tracks": [
+       [
+        4,
+        "Allegro Vivace Assai"
+       ],
+       [
+        5,
+        "Menuetto. Moderato"
+       ],
+       [
+        6,
+        "Adagio"
+       ],
+       [
+        7,
+        "Allegro Assai"
+       ]
+      ],
+      "range": "4–7"
+     },
+     {
+      "title": "String Quartet No. 22 In B Flat Major K. 589",
+      "tracks": [
+       [
+        8,
+        "Allegro"
+       ],
+       [
+        9,
+        "Larghetto"
+       ],
+       [
+        10,
+        "Menuetto. Moderato"
+       ],
+       [
+        11,
+        "Allegro Assai"
+       ]
+      ],
+      "range": "8–11"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Jerusalem String Quartet"
+  ],
+  "tracktext": "String Quartet No. 4 In C Major K. 157 Allegro Andante Presto String Quartet No. 17 In B Flat Major K. 458 Allegro Vivace Assai Menuetto. Moderato Adagio Allegro Assai String Quartet No. 22 In B Flat Major K. 589 Allegro Larghetto Menuetto. Moderato Allegro Assai",
+  "back": false,
+  "cover": true,
+  "ocr": "String Quartets K.157, 458 & 589, Jerusalem String Quartet, Harmonia Mundi HMC 902076, 2011 {P}",
+  "raw": "String Quartets K.157, 458 & 589, Jerusalem String Quartet, Harmonia Mundi HMC 902076, 2011 {P}",
+  "lines": [
+   1412
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/3343349"
+  ],
+  "country": "Europe",
+  "desc": "Mozart: String Quartets K.157, 458 & 589, Jerusalem String Quartet.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "794881984527",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MZRT · Mozart"
+ },
+ {
   "id": "MSGS-001",
   "file": "MSGS-001",
   "shelf": "MSGS",
@@ -317108,6 +317919,256 @@ window.ALBUMS = [
   "shelfName": "PRCL · Purcell",
   "match": "catno",
   "barcode": "5028421936475"
+ },
+ {
+  "id": "PRCL-004",
+  "file": "PRCL-004",
+  "shelf": "PRCL",
+  "section": "COMPOSER",
+  "title": "Anthems",
+  "composers": [
+   "Henry Purcell"
+  ],
+  "performers": [
+   "Deller Consort",
+   "Alfred Deller"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Sacred choral",
+  "label": "Harmonia Mundi France",
+  "catalog": [
+   "HMA 190233"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1993",
+  "year": 1993,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Praise The Lord, Oh Jerusalem!",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "O Lord, Rebuke Me Not",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Save Me, O God!",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Why Do The Heathen So Furiously Rage?",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Praise The Lord, Oh My Soul",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Deller Consort",
+   "Alfred Deller"
+  ],
+  "tracktext": "Praise The Lord, Oh Jerusalem!  O Lord, Rebuke Me Not  Save Me, O God!  Why Do The Heathen So Furiously Rage?  Praise The Lord, Oh My Soul ",
+  "back": true,
+  "cover": true,
+  "ocr": "Anthems, Deller Consort, Alfred Deller, Harmonia Mundi France HMA 190233, 1993 {P}",
+  "raw": "Anthems, Deller Consort, Alfred Deller, Harmonia Mundi France HMA 190233, 1993 {P}",
+  "lines": [
+   1492
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/3812617"
+  ],
+  "country": "Germany",
+  "desc": "Purcell: Anthems, Deller Consort, Alfred Deller.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "3149025059895",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "PRCL · Purcell"
+ },
+ {
+  "id": "PRCL-005",
+  "file": "PRCL-005",
+  "shelf": "PRCL",
+  "section": "COMPOSER",
+  "title": "Dido And Aeneas",
+  "composers": [
+   "Henry Purcell"
+  ],
+  "performers": [
+   "Lorraine Hunt",
+   "Lisa Saffer",
+   "Donna Deam",
+   "Ellen Rabiner",
+   "Christine Brandes",
+   "Paul Elliott",
+   "Michael Dean",
+   "Ruth Rainero"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "Harmonia Mundi",
+  "catalog": [
+   "HMU 907110"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1994",
+  "year": 1994,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Overture",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "The Palace",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   },
+   {
+    "disc": 9,
+    "items": [
+     {
+      "title": "Scene I",
+      "tracks": [
+       [
+        12,
+        "The Cave"
+       ]
+      ],
+      "range": "12"
+     }
+    ]
+   },
+   {
+    "disc": 13,
+    "items": [
+     {
+      "title": "Scene II",
+      "tracks": [
+       [
+        19,
+        "The Grove"
+       ]
+      ],
+      "range": "19"
+     }
+    ]
+   },
+   {
+    "disc": 20,
+    "items": [
+     {
+      "title": "Scene I",
+      "tracks": [
+       [
+        24,
+        "The Ships"
+       ]
+      ],
+      "range": "24"
+     }
+    ]
+   },
+   {
+    "disc": 25,
+    "items": [
+     {
+      "title": "Scene II",
+      "tracks": [
+       [
+        28,
+        "The Palace"
+       ]
+      ],
+      "range": "28"
+     }
+    ]
+   },
+   {
+    "disc": 29,
+    "items": [
+     {
+      "title": "Music For \"The Gordian Knot Unty'd\"",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Lorraine Hunt",
+   "Lisa Saffer",
+   "Donna Deam",
+   "Ellen Rabiner",
+   "Christine Brandes",
+   "Paul Elliott",
+   "Michael Dean",
+   "Ruth Rainero"
+  ],
+  "tracktext": "Overture  The Palace  Scene I The Cave Scene II The Grove Scene I The Ships Scene II The Palace Music For \"The Gordian Knot Unty'd\" ",
+  "back": true,
+  "cover": true,
+  "ocr": "Dido And Aeneas, Lorraine Hunt, Lisa Saffer, Donna Deam, Ellen Rabiner, Christine Brandes, Paul Elliott, Michael Dean, Ruth Rainero, Harmonia Mundi HMU 907110, 1994 {P}",
+  "raw": "Dido And Aeneas, Lorraine Hunt, Lisa Saffer, Donna Deam, Ellen Rabiner, Christine Brandes, Paul Elliott, Michael Dean, Ruth Rainero, Harmonia Mundi HMU 907110, 1994 {P}",
+  "lines": [
+   1492
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/6565675"
+  ],
+  "country": "Germany",
+  "desc": "Purcell: Dido And Aeneas, Lorraine Hunt, Lisa Saffer, Donna Deam.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "093046711023",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "PRCL · Purcell"
  },
  {
   "id": "RMNN-001",
@@ -361840,6 +362901,150 @@ window.ALBUMS = [
   "rip": "none",
   "match": "barcode",
   "barcode": "760623116624",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SCHB · Schubert"
+ },
+ {
+  "id": "SCHB-075",
+  "file": "SCHB-075",
+  "shelf": "SCHB",
+  "section": "COMPOSER",
+  "title": "Les Derniers Quatuors • The Last Quartets",
+  "composers": [
+   "Franz Schubert"
+  ],
+  "performers": [
+   "Melos Quartett"
+  ],
+  "instruments": [
+   "String quartet"
+  ],
+  "genre": "Chamber",
+  "label": "Harmonia Mundi",
+  "catalog": [
+   "HMC 901408.09"
+  ],
+  "discs": 2,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1992",
+  "year": 1992,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Quatuor No 14 En Ré Mineur (Op. Posth., D. 810) \"Der Tod Und Das Mädchen\" = \"La Jeune Fille Et La Mort\" = \"Death And The Maiden\"",
+      "tracks": [
+       [
+        1,
+        "Allegro"
+       ],
+       [
+        2,
+        "Andante Con Moto"
+       ],
+       [
+        3,
+        "Scherzo. Allegro Molto"
+       ],
+       [
+        4,
+        "Presto"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Quatuor No 13 En La Mineur (Op 29/1, D. 804)",
+      "tracks": [
+       [
+        5,
+        "Allegro Ma Non Troppo"
+       ],
+       [
+        6,
+        "Andante"
+       ],
+       [
+        7,
+        "Menuetto. Allegretto"
+       ],
+       [
+        8,
+        "Allegro Moderato"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Quatuor No 15 En Sol Majeur (Op. 161, D. 887)",
+      "tracks": [
+       [
+        1,
+        "Allegro Molto Moderato"
+       ],
+       [
+        2,
+        "Andante Un Poco Moto"
+       ],
+       [
+        3,
+        "Scherzo. Allegro Vivace"
+       ],
+       [
+        4,
+        "Allegro Assai"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Quartettsatz (No 12) En Ut Mineur (Op. Posth., D. 703)",
+      "tracks": [
+       [
+        5,
+        "Allegro Assai"
+       ]
+      ],
+      "range": "5"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Melos Quartett"
+  ],
+  "tracktext": "Quatuor No 14 En Ré Mineur (Op. Posth., D. 810) \"Der Tod Und Das Mädchen\" = \"La Jeune Fille Et La Mort\" = \"Death And The Maiden\" Allegro Andante Con Moto Scherzo. Allegro Molto Presto Quatuor No 13 En La Mineur (Op 29/1, D. 804) Allegro Ma Non Troppo Andante Menuetto. Allegretto Allegro Moderato Quatuor No 15 En Sol Majeur (Op. 161, D. 887) Allegro Molto Moderato Andante Un Poco Moto Scherzo. Allegro Vivace Allegro Assai Quartettsatz (No 12) En Ut Mineur (Op. Posth., D. 703) Allegro Assai",
+  "back": true,
+  "cover": true,
+  "ocr": "Les Derniers Quatuors • The Last Quartets, Melos Quartett, Harmonia Mundi HMC 901408.09 (2), 1992 {P}",
+  "raw": "Les Derniers Quatuors • The Last Quartets, Melos Quartett, Harmonia Mundi HMC 901408.09 (2), 1992 {P}",
+  "lines": [
+   1725
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/27604836"
+  ],
+  "country": "Europe",
+  "desc": "Schubert: Les Derniers Quatuors • The Last Quartets, Melos Quartett.",
+  "rip": "none",
+  "match": "catno",
+  "barcode": "3149025056191",
   "added": {
    "on": "2027-01-01",
    "from": "Discogs",

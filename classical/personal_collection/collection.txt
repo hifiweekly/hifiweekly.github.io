@@ -342,6 +342,7 @@ Bach, Johann Sebastian (1685 - 1750)
 * [BACH-147] Concertos For Piano And Orchestra Nos. 1–5 & 7, Glenn Gould, Columbia Symphony Orchestra, Leonard Bernstein, Vladimir Golschmann, Sony Classical SM2K 52591 (2), ADD, 1992 {P}
 * [BACH-148] Contrapunctus XVIII / String Quartet Op. 131 / String Quartet No. 1 Op. 6, BeethovenQuartett, Audiomax 946 1517-6, 2008 {P}
 * [BACH-149] A State Of Wonder • The Complete Goldberg Variations 1955 & 1981, Glenn Gould, Sony Classical S3K 87703 (3), 2002 {P}
+* [BACH-150] Trauerode BWV 198 / Cantate BWV 78, La Chapelle Royale, Philippe Herreweghe, Harmonia Mundi France 901270, DDD, 1988 {P}
 Bantock, Granville (1868 - 1946)
 * [BNTK-001] Thalaba The Destroyer (& c), Royal Philharmonic Orchestra, Handley, Hyperion CDA67250
 Barber, Samuel (1910 - 1981)
@@ -560,6 +561,7 @@ Beethoven, Ludwig van (1770 - 1827)
 * [BTVN-172] Beethoven: String Quartets, Op. 95 & 59:2, Leipziger Streichquartett, MDG, 2006 {P}
 * [BTVN-173] Beethoven: String Quartets, Op. 18, 3 & 6, Leipziger Streichquartett, MDG, 2002 {P}
 * [BTVN-174] "Eroica" Variations, Op.35 • Six Bagatelles, Op.126 • Sonata No.12 in A Flat, Op.26, Roland Pöntinen, BIS BIS-CD-353, DDD, 1987 {P}
+* [BTVN-175] Piano Trio Op.1 No.3 / Gassenhauer-Trio Op.11, Patrick Cohen, Erich Höbarth, Christophe Coin, Wolfgang Meyer, Harmonia Mundi France HMA 1951475, DDD, 2008 {P}
 Berg, Alban (1885 - 1935)
 * [BERG-001] Violin Concerto, Stravinsky: Violin Concerto, Kaplan, Budapest Festival Orchestra, Foster, Koch 3-7530-2 HI
 * [BERG-002] Music Of The Viennese School, Anton Webern, Musikkollegium Winterthur, Jac Van Steen, MDG MDG 601 1425-2, 2006 {P}
@@ -757,6 +759,7 @@ Brahms, Johannes (1833 - 1987)
    * [BRMS-120] Piano Music Opus 116 - 119, Elisabeth Leonskaja, MDG Gold MDG 943 1349-6, 2006 {P}
    * [BRMS-121] String Quintets Op. 88 & 111, Hartmut Rohde, Leipziger Streichquartett, MDG MDG 307 1251-2, DDD, 2004 {P}
    * [BRMS-122] String Sextet Op. 36 G Major / String Quartet Op. 51, 1 C Minor, Hartmut Rohde, Peter Bruns, Andreas Seidel, Tilman Büning, Ivo Bauer, Matthias Moosdorf, Leipziger Streichquartett, MDG MDG 307 1281-2, 2004 {P}
+   * [BRMS-123] Requiem, La Chapelle Royale, Collegium Vocale, Orchestre Des Champs Elysées, Philippe Herreweghe, Harmonia Mundi France HMC 901608, DDD, 1996 {P}
 Britten, Benjamin (1913 - 1976)
    * [BRTN-001] Sacred and Profane and other choral music, Polyphony, Layton, Hyperion CDA67140
    * [BRTN-002] Folksong Arrangements, Anderson, Nathan, MacDougall, Martineau, Lewis, Ogden, Hyperion CDA66941/2, reissued as Hyperion Dyad CDD22042
@@ -959,6 +962,7 @@ Debussy, Claude (1862 - 1918)
    * [DBSY-039] La Mer • Nocturnes, Philharmonia Orchestra, The Ambrosian Singers, Michael Tilson Thomas, CBS Masterworks WMDK 44645, 1988 {P}
    * [DBSY-040] Debussy / Ravel / Piano Trios, Trio Parnassus, MDG 303 0272-2, 1987 {P}
    * [DBSY-041] String Quartet / String Quartet / Conte Fantastique, Marie-Pierre Langlamet, Leipziger Streichquartett, MDG MDG 307 1430-2, 2007 {P}
+   * [DBSY-042] Œuvres Pour Deux Pianos & Pour Piano À Quatre Mains, Claude Helffer, Håkon Austbø, Harmonia Mundi France HMX 2908039, 1999 {P}
 Delden, Lex van (?)
    * [DLDN-001] Chamber Music, Viotta Ensemble, MDG MDG 603 1317-2, DDD, 2005 {P}
    * [DLDN-002] Complete String Quartets, Utrecht String Quartet, MDG MDG 603 1436-2, DDD, 2007 {P}
@@ -1774,6 +1778,8 @@ Mozart, Wolfgang Amadeus (1756 - 1791)
    * [MZRT-172] Complete String Quintets, Volume 3, Ensemble Villa Musica, MDG MDG 304 1106-2, DDD, 2002 {P}
    * [MZRT-174] Symphonies No. 38-41, Staatskapelle Dresden, Herbert Blomstedt, MDG MDG 650 2222-2 (2), DDD, 2021 {P}
    * [MZRT-175] Transcriptions For Organ Duet, Hans Van Nieuwkoop, Jacques Van Oortmerssen, BIS BIS-CD-418, 1989 {P}
+   * [MZRT-176] Violin Concertos, Isabelle Faust, Il Giardino Armonico, Giovanni Antonini, Harmonia Mundi HMC 902230.31 (2), 2016 {P}
+   * [MZRT-177] String Quartets K.157, 458 & 589, Jerusalem String Quartet, Harmonia Mundi HMC 902076, 2011 {P}
 Mussorgsky, Modest (1839 - 1881)
       * [MSGS-001] Pictures at an Exhibition, Rimsky-Korsakov: Russian Easter Festival Overture, Orchestre Symphonique de Montreal, Dutoit, London 417 299-2
       * [MSGS-002] Pictures at an exhibition, Tchaikovsky: The Sleeping Beauty, The Seasons, 6 Piano Pieces, Pletnev, Virgin Classics 7243 4 82055 2 0
@@ -1875,6 +1881,8 @@ Purcell, Henry (1659 - 1695)
       * [PRCL-001] The echoing air, The Music of Henry Purcell, McNair, The Academy of Ancient Music, Hogwood, Philips D 108361
       * [PRCL-002] Glory of Purcell, Kirkby, Bott, Deller, Bowman, The Academy of Ancient Music, Hogwood, L’Oiseau-Lyre D 108786
       * [PRCL-003] Complete Chamber Music { Overtures, Sonatas, Pavans, Fantasias, Suites }, Musica Amphion, Belder, Brilliant Classics 93647, DDD, 2006/07 {R, M, P}
+      * [PRCL-004] Anthems, Deller Consort, Alfred Deller, Harmonia Mundi France HMA 190233, 1993 {P}
+      * [PRCL-005] Dido And Aeneas, Lorraine Hunt, Lisa Saffer, Donna Deam, Ellen Rabiner, Christine Brandes, Paul Elliott, Michael Dean, Ruth Rainero, Harmonia Mundi HMU 907110, 1994 {P}
 Rachmaninov, Sergei (1873 - 1943)
       * [RMNN-001] Piano Concertos Nos 1-4, Rhapsody on a Theme of Paganini, Wild, Royal Philharmonic Orchestra, Horenstein, Chandos X10078(2)
       * [RMNN-002] Piano Concertos 1-4, Paganini Rhapsody, Chopin Variations, Corelli Variations, Lugansky, City of Birmingham Symphony Orchestra, Oramo, WarnerClassics 2564 63675-2
@@ -2185,6 +2193,7 @@ Schubert, Franz (1797 - 1828)
       * [SCHB-072] Complete String Quartets, Volume 6: String Quartet in B flat major, D. 36 / String Quartet in B flat major, D. 112, Leipziger Streichquartett, Musikproduktion Dabringhaus und Grimm MDG 307 0606-2, 1997 {P}
       * [SCHB-073] Complete Piano Trios Vol. 2, Vienna Piano Trio, MDG MDG 342 1167-2, DDD, 2003 {P}
       * [SCHB-074] Complete Piano Trios Vol. 1, Vienna Piano Trio, MDG MDG 342 1166-2, 2003 {P}
+      * [SCHB-075] Les Derniers Quatuors • The Last Quartets, Melos Quartett, Harmonia Mundi HMC 901408.09 (2), 1992 {P}
 Schumann, Robert (1810 - 1856)
       * [SCHM-001] Piano Trios, The Florestan Trio, Hyperion CDA67063
       * [SCHM-002] Album for the Young, Brownridge, Helios CDH55039
