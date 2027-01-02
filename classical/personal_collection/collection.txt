@@ -174,6 +174,8 @@ Albinoni, Tomaso (1671 - 1751)
 * [ABNN-005] Concerti Op. 9 / Adagio, Félix Ayo, Heinz Holliger, Maurice Bourgue, I Musici, Philips Classics 456 333-2 (2), ADD, 1997 {P}
 Alfano, Franco (?)
 * [ALFN-001] Ti Amo - Puccini's Greatest Love Songs, Luciano Pavarotti, Decca 425 099-2, ADD
+Alfvén, Hugo (?)
+* [ALFV-001] Symphony N°1 In F Minor / Upsala Rhapsody / Drapa / Andante Religioso, Stockholms Filharmoniska Orkester, Neeme Järvi, BIS BIS-CD-395, 1988 {P}
 Alkan, Charles Valentin (1813 - 1888)
 * [ALKN-001] Piano Music of Alkan, Liszt Hexameron, Lewenthal, BMG 09026-63310-2
 Alwyn, William (1905 - 1985)
@@ -557,6 +559,7 @@ Beethoven, Ludwig van (1770 - 1827)
 * [BTVN-171] String Quartet G Major Op. 18,2 / String Quartet A Major Op. 18,5, Leipziger Streichquartett, MDG MDG 307 0855-2, 2002 {P}
 * [BTVN-172] Beethoven: String Quartets, Op. 95 & 59:2, Leipziger Streichquartett, MDG, 2006 {P}
 * [BTVN-173] Beethoven: String Quartets, Op. 18, 3 & 6, Leipziger Streichquartett, MDG, 2002 {P}
+* [BTVN-174] "Eroica" Variations, Op.35 • Six Bagatelles, Op.126 • Sonata No.12 in A Flat, Op.26, Roland Pöntinen, BIS BIS-CD-353, DDD, 1987 {P}
 Berg, Alban (1885 - 1935)
 * [BERG-001] Violin Concerto, Stravinsky: Violin Concerto, Kaplan, Budapest Festival Orchestra, Foster, Koch 3-7530-2 HI
 * [BERG-002] Music Of The Viennese School, Anton Webern, Musikkollegium Winterthur, Jac Van Steen, MDG MDG 601 1425-2, 2006 {P}
@@ -760,6 +763,7 @@ Britten, Benjamin (1913 - 1976)
    * [HLST-002] The planets, Britten: The Young Person’s Guide to the Orchestra, Cincinnati Symphony Orchestra, Jarvi, Telarc CD-80743
    * [BRTN-003] An American Overture, Ballad of Heroes, Diversions for piano (left hand) and orchestra, The Building of the House, Praise We Great Men, Suite on English Folk Tunes: ‘A time there was ...’, Canadian Carnival, Young Apollo, Quartre Chansons francaises, Scottish Ballad, Occasional Overture, Sinfonia da Requiem, Donohoe, Gomez, CBSO Chorus, City of Birmingham Symphony Orchestra, Rattle, EMI Classics 7243 5 73983 2 9
    * [BRTN-004] Complete Works With Oboe, Gernot Schmalfuß, Mamiko Watanabe, Mannheimer Streichquartett, Musikproduktion Dabringhaus Und Grimm MDG 301 0925-2, 1999 {P}
+   * [BRTN-005] The Young Person's Guide To The Orchestra / Symphony For Cello And Orchestra / Four Sea-Interludes From "Peter Grimes" / Cantus In Memory Of Benjamin Britten, Bergen Filharmoniske Orkester, Truls Mørk, Neeme Järvi, BIS BIS-CD-420, DDD, 1989 {P}
 Bruch, Max (1838 - 1920)
    * [BRCH-001] Violin Concerto, & Violin Concerto of Mendelssohn, McDuffie, Scottish Chamber Orchestra, Swensen, Telarc CD-80507
    * [BRCH-002] Concerto for Violin and Orchestra No. 1, Mendelssohn: concerto for violin and orchestra, vieuxtemps: concerto for violin and orchestra no. 5, Lin, Minnesota Orchestra, Marriner, Sony / BMG 82876 78214 2
@@ -963,6 +967,8 @@ Delibes, Leo (1836 - 1891)
    * [DLBS-002] Lakmé, Joan Sutherland, Alain Vanzo, Gabriel Bacquier, Richard Bonynge, Orchestre National De L'Opéra De Monte-Carlo, Decca 425 485-2 (2), ADD
 Delius, Frederick (?)
    * [DLSX-001] The Complete Works for Cello & Piano, Raphael Wallfisch, John York, Nimbus Records NI 5884, 2012 {P}
+Dorati, Antal (?)
+   * [DRTX-001] Symphony No. 1 / Symphony No. 2 "Querela Pacis", Stockholms Filharmoniska Orkester, Antal Dorati, BIS BIS-CD-408, ADD, 1988 {P}
 D’Indy, Vincent (1851 - 1931)
    * [CHSN-001] Chausson String Quartet, D’Indy String Quartet, Chilingirian Quartet, Hyperion CDA67097
 Dohnányi, Ernst (1877 - 1960)
@@ -1010,6 +1016,7 @@ Dvořák, Antonín (1841 - 1904)
    * [DVRK-024] Quartet In D Minor, Op.34 • Quartet In A Flat, Op.105, Wihan Quartet, Nimbus Alliance NI 6115, DDD, 2010 {P}
    * [DVRK-025] Symphonien Nos. 8 & 9 - »Aus Der Neues Welt« - »From The New World - Du Nouvean Monde«, Wiener Philharmoniker, Lorin Maazel, Deutsche Grammophon 445 510-2, DDD, 1995 {P}
    * [DVRK-026] Piano Quartets Opp. 23 & 87, Mozart Piano Quartet, MDG MDG 643 1176-2, DDD, 2003 {P}
+   * [DVRK-027] Slavonic Dances, Op. 46 & Op. 72, Staatsphilharmonie Rheinland-Pfalz, Leif Segerstam, BIS BIS-CD-425, 1988 {P}
 Dyson, George (1883 - 1964)
    * [DYSN-001] Violin Concerto, Children’s Suite after Walter de la Mare, Mordkovitch, City of London Sinfonia, Hickox, Chandos CHAN 9369, DDD, 1995 {R, M, P}
    * [DYSN-002] Concerto Leggiero for piano & strings, Concerto da Camera, Concerto da Chiesa, Parkin, City of London Sinfonia, Hickox, Chandos CHAN 9076, DDD, 1992 {R, M, P}
@@ -1028,6 +1035,8 @@ Enescu, George (?)
    * [ENSC-001] Symphony No.3 • Concert Overture, George Enescu Bucharest Philharmonic Orchestra, Cristian Mandeal, Arte Nova Classics ANO 378630, DDD, 2007 {P}
 Falla, Manuel de (1876 - 1946)
    * [SRST-001] Carmen Fantasy, De Falla: Suite populaire espagnole, Granados: Spanish Dance, Halffter: Danza de la gitana, Sarasate: Habanera, Playera, Spanish Dance, Malaguena, Caprice Basque, Romanza andaluza, Zapateado, Albeniz: Malaguena, Sarasate: Zigeunerweisen, Perlman, EMI 7 63533 2, ADD, 1972/74/77/80 {R} 1990 {M, P}
+Farberman, Harold (?)
+   * [FRBR-001] Concerto For Jazz Drummer & Symphony Orchestra/Carmen Suite (The Carmen Ballet), Louis Bellson, Kroumata Percussion Ensemble, Harold Farberman, BIS BIS-CD-382, DDD, 1994 {P}
 Fauré, Gabriel (1845 - 1924)
    * [DBSY-001] Debussy, Faure, Ravel, Piano Trios, The Florestan Trio, Hyperion CDA67114
    * [FAUR-001] Piano Quintets, Domus, Marwood, Hyperion CDA66766
@@ -1064,6 +1073,10 @@ Franck, Cesar (1822 - 1890)
    * [FRNK-007] Symphonie; d'Indy: Symphonie Sur Un Chant Montagnard Français, Jean-Yves Thibaudet, Orchestre symphonique de Montréal, Charles Dutoit, London Records 430 278-2, DDD, 1991 {P}, G2-30278 (club edition 20831-4661-2)
 Gade, Niels Wilhelm (?)
    * [GDXX-001] Complete Piano Trios, Trio Parnassus, MDG Gold MDG 303 1665-2, 2011 {P}
+   * [GDXX-002] The Complete Symphonies Volume 3: No.2 In E / No.7 In F, Stockholm Sinfonietta, Neeme Järvi, BIS BIS-CD-355, DDD, 1987 {P}
+   * [GDXX-003] The Complete Symphonies, Volume 4 - No.5 In D Minor / No.6 In G Minor, Roland Pöntinen, Stockholm Sinfonietta, Neeme Järvi, BIS BIS-CD-356, 1987 {P}
+   * [GDXX-004] The Complete Symphonies, Volume 1: No. 3 in A minor, No. 4 in B flat major, Stockholm Sinfonietta, Neeme Järvi, BIS BIS-CD-338, DDD, 1986 {P}
+   * [GDXX-005] The Complete Symphonies, Volume 2: No. 1 in C minor, No. 8 in B minor, Stockholm Sinfonietta, Neeme Järvi, BIS BIS-CD-339, 1986 {P}
 Gershwin, George (1898 - 1937)
    * [GSWN-001] Complete Works for Piano and Orchestra, Boriskin, Eos Orchestra, Sheffer, Conifer / BMG 75605 51342 2
    * [GSWN-002] Porgy and Bess, Price, Warfield, Boatwright, Henderson, BMG 09026 63312 2
@@ -1078,6 +1091,8 @@ Gilbert, W. S. (1836 - 1911) & Sullivan, Arthur (1842 - 1900)
    * [GLBT-001] The Yeomen of the Guard, Trial by Jury, Mellor, Archer, Suart, Stephen, Palmer, Adams, Maxwell, Suart, Evans, Banks, Garrett, Savidge, Orchestra & Chorus of the Welsh National Opera, Mackerras, Telarc 2CD-80404
       * [GLBT-002] Gilbert & Sullivan Weekend, D'Oyly Carte Opera Company, London Records 430 144-2, AAD
       * [GLBT-003] HMS Pinafore Highlights, D'Oyly Carte Opera Company, Isidore Godfrey, London Records 433 881-2, 1992 {P}
+Giuliani, Mauro (?)
+      * [GLNX-001] The Complete Works For Flute And Guitar, Volume 2, Mikael Helasvuo, Jukka Savijoki, BIS BIS-CD-412, DDD, 1989 {P}
 Glass, Philip (1937 -)
    * [GLAS-001] Glassworks, In the Upper Room (Choreography by Twyla Tharp), Philip Glass Ensemble, Riesman, Sony SK 90394, DDD, 1982/87 {R}, 2003 {M, P}
 Glazunov, Alexander (1865 - 1936)
@@ -1174,6 +1189,7 @@ Handel, George Frideric (1685 - 1759)
    * [HNDL-041] The Complete Chamber Music • La Musique De Chambre • Die Kammermusik, Academy Of St. Martin-in-the-Fields Chamber Ensemble, Philips 470 893-2 (9), 2002 {P}
    * [HNDL-042] Royal Fireworks Music; Concerto Grosso "Alexander's Feast"; Ouvertures, Anthony Halstead, Christian Rutherford, The English Concert, Trevor Pinnock, Archiv Produktion 447 279-2, DDD, 1995 {P}
    * [HNDL-043] Organ Concertos Op. 4, Simon Preston, The English Concert, Trevor Pinnock, Archiv Produktion 413 465-2 (2), DDD, 1984 {P}
+   * [HNDL-044] Neun Deutsche Arien, Christina Högman, I Quattro Temperamenti, BIS BIS-CD-403, DDD, 1989 {P}
 Hanson, Howard (1896 - 1981)
    * [HNSN-001] Symphony No.2 “Romantic”, Barber: Violin Concerto, Oliveira, Saint Louis Symphony Orchestra, Slatkin, EMI CDC-7 47850 2
 Hartmann, Karl Amadeus (1905 - 1963)
@@ -1294,6 +1310,8 @@ Lalo, Edouard (1823 - 1892)
    * [PGNN-007] Symphonie Espagnole / Violin Concerto No. 3, Itzhak Perlman, Daniel Barenboim, Orchestre De Paris, Deutsche Grammophon 445 549-2, DDD
    * [PGNN-008] Symphonie Espagnole; Vieuxtemps: Violin Concerto No. 5; Saint-Saëns: Introduction & Rondo Capriccioso, Shlomo Mintz, Israel Philharmonic Orchestra, Zubin Mehta, Deutsche Grammophon 427 676-2, DDD, 1991 {P}, D154464 (BMG Direct)
    * [PGNN-010] Complete Piano Trios, Trio Parnassus, MDG MDG 303 0482-2, DDD, 2003 {P}
+Larsson, Lars-Erik (?)
+   * [LRSS-001] Symphony No. 1 In D Major, Op. 2, Symphony No. 2, Op. 17, Helsingborgs Symfoniorkester, Hans-Peter Frank, BIS BIS-CD-426, DDD, 1989 {P}
 Leoncavallo, Ruggero (1857 - 1919)
    * [MSCN-002] Cavalleria Rusticana (Highlights), Leoncavallo: I Pagliacci (Highlights), Philharmonia Orchestra, Muti, EMI Classics 7 63933 2
 Liszt, Franz (1811 - 1886)
@@ -1494,9 +1512,13 @@ Martin, Frank (1890 - 1974)
 Martinu, Bohuslav (1890 - 1959)
    * [MTNU-001] La Revue de Cuisine, Nonet, Three Madrigals and Other Chamber Music, The Dartington Ensemble, Hyperion CDA66084, CDA66133, CDA66473, reissued as Hyperion Dyad CDD22039
    * [MTNU-002] Works For Violin And Orchestra, Wiener Symphoniker, Jan Pospichal, Florian Zwiauer, Marcello Viotti, Arte Nova Classics ANO 776350, DDD, 2005 {P}
+   * [MTNU-003] Symphonies No.5 & No.6, Bamberger Symphoniker, Neeme Järvi, BIS BIS-CD-402, DDD, 1988 {P}
+   * [MTNU-004] Symphonies No.1 & No.2, Bamberger Symphoniker, Neeme Järvi, BIS BIS-CD-362, DDD, 1987 {P}
+   * [MTNU-005] Symphonies No.3 & No.4, Bamberger Symphoniker, Neeme Järvi, BIS BIS-CD-363, DDD, 1987 {P}
 Messiaen, Olivier (1908 - 1991)
    * [MESN-001] Quartet For The End of Time, Shaham, Meyer, Wang, Chung, Deutsche Grammophon 469 052-2
    * [MESN-002] Éclairs Sur L'Au-Delà..., Orchestre De L'Opéra Bastille, Myung-Whun Chung, Deutsche Grammophon 439 929-2, DDD, 1994 {P}
+   * [MESN-003] The Complete Organ Music, Volume 2 - La Nativité Du Seigneur, Hans-Ola Ericsson, BIS BIS-CD-410, DDD, 1989 {P}
 Mendelssohn, Felix (1809 - 1847)
    * [MDLS-001] The complete music for cello and piano, Lester, Tomes, Helios CDH55064
    * [MDLS-002] String Quintets, The Raphael Ensemble, Hyperion CDA66993
@@ -1751,11 +1773,13 @@ Mozart, Wolfgang Amadeus (1756 - 1791)
    * [MZRT-171] Complete String Quintets, Vol. 1, Ensemble Villa Musica, MDG MDG 304 1031-2, DDD, 2001 {P}
    * [MZRT-172] Complete String Quintets, Volume 3, Ensemble Villa Musica, MDG MDG 304 1106-2, DDD, 2002 {P}
    * [MZRT-174] Symphonies No. 38-41, Staatskapelle Dresden, Herbert Blomstedt, MDG MDG 650 2222-2 (2), DDD, 2021 {P}
+   * [MZRT-175] Transcriptions For Organ Duet, Hans Van Nieuwkoop, Jacques Van Oortmerssen, BIS BIS-CD-418, 1989 {P}
 Mussorgsky, Modest (1839 - 1881)
       * [MSGS-001] Pictures at an Exhibition, Rimsky-Korsakov: Russian Easter Festival Overture, Orchestre Symphonique de Montreal, Dutoit, London 417 299-2
       * [MSGS-002] Pictures at an exhibition, Tchaikovsky: The Sleeping Beauty, The Seasons, 6 Piano Pieces, Pletnev, Virgin Classics 7243 4 82055 2 0
       * [BRLZ-008] Symphonie Fantastique, Op.14, Dukas: The Sorcerer’s Apprentice, Mussorgsky: Night on Bald Mountain, The Philadelphia Orchestra, Ormandy, Sony SBK 46329
       * [MSGS-003] Pictures at an Exhibition, Night on the Bare Mountain, Khovanshchina, Rimsky-Korsakov: Scheherazade, Capriccio espagnol, Svenheden, Oslo Philharmonic Orchestra, London Philharmonic Orchestra, Jansons, EMI 7243 5 75172 2 5, DDD, 1989/95 {R} 2002 {M, P}
+      * [MSGS-004] Pictures At An Exhibition - Night On A Bare Mountain - Songs & Dances Of Death, Martti Talvela, Radion Sinfoniaorkesteri, Leif Segerstam, Neeme Järvi, BIS BIS-CD-325, 1986 {P}
 Myaskovsky, Nikolai (1881 - 1950)
       * [TCHK-036] Violin Concerto in D major, Myaskovsky: Violin Concerto, Repin, Kirov Orchestra, Mariinsky Theatre, St Petersburg, Gergiev, Philips 289 473 343-2, DDD, 2002 {R, M, P}
 Nielson, Carl (1865 - 1931)
@@ -1763,6 +1787,7 @@ Nielson, Carl (1865 - 1931)
       * [NLSN-002] String Quartet No. 2, Op.5, String Quartet No. 3, Op. 14, The Zapolski Quartet: Zapolski, Soelberg, Ben-Ziony, Louro, Chandos CHAN 9817, DDD, 2000 {R, M, P}
       * [NLSN-003] Saul & David, Op.25, Haugland, Lindroos, Kiberg, Westi, Gjevang, Christiansen, Klint, Hjort, Lillesoe, The Danish National Radio Choir, Rasmussen, The Danish National Radio Symphony Orchestra, Jarvi, Chandos CHAN 8911/12, DDD, 1990 {R, M, P}
       * [GRIG-015] Peer Gynt Suites; Nielsen: Aladdin, San Francisco Symphony, Blomstedt, London D 100074 [L|H], DDD, 1991 {R, M, P}
+      * [NLSN-004] Overture To "Maskarade" / Symphony No.3 Op.27 / Concerto For Clarinet & Orchestra Op.57, Olle Schill, Göteborgs Symfoniker, Myung-Whun Chung, BIS BIS-CD-321, DDD
 Oe, Hikari (?)
       * [OXXX-001] Music Of Hikari Oe, Hiroshi Koizumi, Akiko Ebi, Denon CO-78952, DDD, 1994 {P}
 Oestreich, Carl (?)
@@ -1790,6 +1815,8 @@ Paniagua, Gregorio (? - )
       * [PNGU-001] La Folia de la Spagna, Atrium Musicae de Madrid, Paniagua, Harmonia Mundi HMC 901050
 Penderecki, Krzysztof (?)
       * [PNDR-001] Chamber Music, Ensemble Villa Musica, Musikproduktion Dabringhaus Und Grimm MDG 304 0917-2, DDD, 1999 {P}
+Pierné, Gabriel (?)
+      * [PRNX-001] Ramuntcho suites 1 & 2 - Piano Concerto In C Minor, Dag Achatz, Philharmonie De Lorraine, Jacques Houtmann, BIS BIS-CD-381, DDD, 1988 {P}
 Ponchielli, Amilcare (?)
       * [PNCH-001] Chamber Music, Ensemble Villa Musica, MDG MDG 304 1618-2, DDD, 2010 {P}
 Poulenc, Francis (1899 - 1963)
@@ -2057,6 +2084,7 @@ Schmidt, Franz (1874 - 1939)
       * [MHLR-006] Symphony No.2, Schmidt: Symphony No.4 in C major, Cotrubas, Ludwig, Staatsopernchor, Balatsch, Wiener Philharmoniker, Mehta, London 440 615-2
 Schnittke, Alfred (?)
       * [SCHH-001] The Russian Violin, Christian Bergqvist, Roland Pöntinen, BIS BIS-CD-364, DDD, 1987 {P}
+      * [SCHH-002] 4. Concerto Grosso - 5. Sinfonie; Pianissimo, Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-427, DDD, 1988 {P}
 Schoeck, Othmar (?)
       * [SCHC-001] Notturno Op.47- Wanderung In Gebirge, Op. 45, Olaf Bär, Helmut Deutsch, Carmina Quartet, Denon Records CO-18085
       * [SCHC-002] Notturno For Baritone And String Quartet / Der Wind, Stephan Genz, Leipziger Streichquartett, MDG MDG 307 1815-2, 2013 {P}
@@ -2192,6 +2220,8 @@ Schumann, Robert (1810 - 1856)
       * [SCHM-024] À La Recherche Du Rêve Perdu, Alliage Quartett saxophone plus, MDG MDG6031396-2, 2006 {P}
       * [SCHM-025] Complete Piano Trios Vol. 1, Trio Parnassus, Musikproduktion Dabringhaus und Grimm 303 0921-2, 1999 {P}
       * [SCHM-026] Piano Quartets, Hariolf Schlichtig, Trio Parnassus, MDG MDG 903 1414-6, 2006 {P}
+      * [SCHM-027] Symphonies N°3 In E Flat, Op.97 "Rhenish", N°4 In D Minor, Op.120 - Re-orchestrated by Gustav Mahler, Bergen Filharmoniske Orkester, Aldo Ceccato, BIS BIS-CD-394, DDD, 1988 {P}
+      * [SCHM-028] Symphonies (No.1 In B Flat, Op.38, «Spring» / No.2 In C, Op.61), Bergen Filharmoniske Orkester, Aldo Ceccato, BIS BIS-CD-361, DDD, 1987 {P}
 Scriabin, Alexander (1871/1782 - 1915)
       * [SCRB-001] The Complete Etudes, Lane, Hyperion CDA66607
       * [SCRB-002] The Complete Preludes, Lane, Hyperion CDA67057/8
@@ -2255,6 +2285,13 @@ Sibelius, Jean (1865 - 1957)
       * [SBLS-016] Symphonie No.2, Wiener Philharmoniker, Leonard Bernstein, Deutsche Grammophon 419 772-2, DDD, 1987 {P}
       * [SBLS-017] Symphonies 4 & 5, San Francisco Symphony, Herbert Blomstedt, Decca 425 858-2, DDD, 1991 {P}
       * [SBLS-018] Symphonien Nos. 4-7 / Der Schwan von Tuonela · Tapiola, Herbert Von Karajan, Berliner Philharmoniker, Musical Heritage Society 5261194 (2), ADD
+      * [SBLS-019] Violin Concerto In D Minor, Op.47 (Overture In A Minor ✱ Menuetto ✱ In Memoriam), Göteborgs Symfoniker, Silvia Marcovici, Neeme Järvi, BIS BIS-CD-372, DDD, 1987 {P}
+      * [SBLS-020] Pohjola's Daughter - Tapiola (Rakastava - Impromptu For Strings), Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-312, DDD
+      * [SBLS-021] Kullervo, Op.7, Karita Mattila, Jorma Hynninen, Mieskuoro Laulun Ystävät, Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-313, DDD
+      * [SBLS-022] Symphony No.7 In C, Op.105 / "Kuolema", Op.44 & Op.62 – Night Ride And Sunrise, Op.55, Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-311
+      * [SBLS-023] The Origin Of Fire (Tulen Synty), Op.32 / Sandels, Op.28, Göteborgs Symfoniker, Sauli Tiilikainen, Neeme Järvi, BIS BIS-CD-314, DDD
+      * [SBLS-024] Spring Song / The Bard, Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-384, DDD
+      * [SBLS-025] Swanwhite Suite, Op.54 / Belshazzar's Feast Suite, Op.51, Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-359, DDD, 1987 {P}
 Silcher, Friedrich (?)
       * [SLCH-001] Das Lieben Bringt Groß Freud! (German Folk Songs), Amarcord, Leipziger Streichquartett, MDG MDG 307 1679-2, 2011 {P}
 Smetana, Bedrich (1824 - 1884)
@@ -2264,6 +2301,8 @@ Solder, Vicente Martin Y (1754 - 1806)
       * [MZRT-034] Gran Partita, Solder Divertimento para octeto de viento sobre temas, Moonwinds, LLuna, Harmonia Mundi HMI 987071
 Strauss, the Family of
       * [STRF-001] Vienna premiere Volume 2, For ever, Polka, Bluthenkranz Johann Strauss’scher Walzer, Pappacoda-Polka Francaise, Quadrilla Nach Motiven der Operette: ‘Der Lustige Krieg’, Saat Und Ernte, Polka, Weyprecht-Payer-Marsch, *’Klug Gretelein’, Gesangs-Walzer, Schlau-Schlau, Polka, Madchenlaune, Polka-Mazur, Defilir-Marsch, Die Abonnenten, Walzer, Farewell! Polka, Smith, The Johann Strauss Orchestra, Rothstein, Chandos CHAN 8527, DDD, 1987 {R, M, P}
+Stenhammar, Wilhelm (?)
+      * [STNH-001] Serenade, Op. 31, Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-310, DDD, 1986 {P}
 Strauss, Richard (1864 - 1949)
       * [STRS-001] Verdi, Strauss String quartets, Delme Quartet, Helios CDH55012
       * [STRS-002] Ein Heldenleben, Russian Symphony Orchestra, Gorenstein, PopeMusic PM1012-2
@@ -2330,10 +2369,13 @@ Stravinsky, Igor (1882 - 1971)
       * [STRV-020] Stravinsky In America, London Symphony Orchestra, Michael Tilson Thomas, RCA Victor Red Seal 09026-68865-2, DDD, 1997 {P}
       * [STRV-021] The Great Ballets: Firebird • Petroushka • Rite of Spring • Apollo, Erich Gruenberg, London Philharmonic Orchestra, London Symphony Orchestra, Bernard Haitink, Igor Markevitch, Philips Classics 438 350-2 (2), ADD, 1993 {P}
       * [STRV-022] Igor Stravinsky-Le Sacre Du Printemps-Jeu De Cartes, Rundfunk-Sinfonie-Orchester Leipzig, Edel Company BC 3035-2, ADD, 1994 {P}
+      * [STRV-023] Symphony Of Psalms / The Rite Of Spring, Sveriges Radios Symfoniorkester, Sixten Ehrling, BIS BIS-CD-400, DDD, 1988 {P}
+      * [STRV-024] The Russian Cello, Torleif Thedéen, Roland Pöntinen, BIS BIS-CD-336, DDD
 Suk, Josef (?)
       * [SKXX-001] Violin Works, Dvořák, Pavel Šporcl, Petr Jiříkovský, Supraphon SU 3884-2, 2006 {P}
 Svendsen, Johan (1840 - 1911)
       * [SVDN-001] Symphony No.1 in D, Symphony No.2 in B flat, Oslo Philharmonic Orchestra, Jansons, EMI 7243 5 85068 2 2, 1988 {R} 2003 {M, P}
+      * [SVDN-002] The Two Symphonies / Two Swedish Folk Tunes For Strings, Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-347, DDD, 1987 {P}
 Szymanowski, Karol (?)
       * [SZMN-001] The Complete Mazurkas, Marc-André Hamelin, Hyperion CDA67399, 2003 {P}
       * [SZMN-002] Musica Mirabilis, Christine Pryn, Joachim Olsson, Classico CLASSCD 407, 2002 {P}
@@ -2412,11 +2454,20 @@ Tchaikovsky, Peter (1840 - 1892)
       * [TCHK-056] Tchaikovsky: Swan Lake, Jules Eskin, Bernard Zighera, Armando Ghitalla, Joseph Silverstein, Boston Symphony Orchestra, Seiji Ozawa, Deutsche Grammophon 415 367-2 (2), 1986 {P}
       * [TCHK-057] 1812 • Marche Slave • Polovtsian Dances • In The Steppes Of Central Asia • Capriccio Espagnol • Russian Easter Festival Overture, Gothenburg Symphony Orchestra, Torgny Sporsén, Neeme Järvi, Deutsche Grammophon 429 984-2, DDD, 1990 {P}, D100060 (BMG Direct)
       * [TCHK-058] String Quartets Vol. 2: String Quartet No. 3 / Children's Album Op. 39, Utrecht String Quartet, MDG 903 1798-6, DDD, 2013 {P}
+      * [TCHK-059] Piano Concerto No. 1 / Piano Concerto In A Minor, Roland Pöntinen, Bamberger Symphoniker, Leif Segerstam, BIS BIS-CD-375, DDD, 1987 {P}
 Telemann, Georg Philipp (1681 - 1767)
       * [TLMN-001] Chamber music, The Chandos Baroque Players, Helios CDH55108
       * [HNDL-002] Handel, Telemann Water Music, The King’s Consort, King, Hyperion CDA66967
 Thomas, Ambroise (1811 - 1896)
       * [BIZT-003] Carmen Suite 1&2, Thomas: Mignon & Raymond Overtures, Detroit Symphony Orchestra, Paray, Mercury 434 321-2
+Tubin, Eduard (?)
+      * [TBNX-001] Sinfonietta On Estonian Motifs / Piano Concertino / Symphony No.7, Göteborgs Symfoniker, Roland Pöntinen, Neeme Järvi, BIS BIS-CD-401, DDD, 1988 {P}
+      * [TBNX-002] Symphony No.1 / Balalaika Concerto / Music For Strings, Эммануил Шейнкман, Sveriges Radios Symfoniorkester, Neeme Järvi, BIS BIS-CD-351, DDD, 1987 {P}
+      * [TBNX-003] Symphony No.2 (1937) "The Legendary" / Symphony No.6 (1954), Bengt Forsberg, Björn Sjögren, Bernt Lysell, Sveriges Radios Symfoniorkester, Neeme Järvi, BIS BIS-CD-304, 1985 {P}
+      * [TBNX-004] Symphonies Nos. 3 And 8, Bernt Lysell, Sveriges Radios Symfoniorkester, Neeme Järvi, BIS BIS-CD-342, DDD, 1987 {P}
+      * [TBNX-005] Symphony No.5 – Suite From The Ballet "Kratt", Bamberger Symphoniker, Neeme Järvi, BIS BIS-CD-306, DDD, 1986 {P}
+      * [TBNX-006] Requiem For Fallen Soldiers - Symphony No.10, Lunds Studentsångare, Göteborgs Symfoniker, Janåke Larson, Håkan Hardenberger, Neeme Järvi, BIS BIS-CD-297, 1987 {P}
+      * [TBNX-007] Double Bass Concerto, Valse Triste, Ballade For Violin And Orchestra, Violin Concerto No. 2, Estonian Dance Suite, Håkan Ehrén, Gustavo Garcia, Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-337, AAD/DDD, 1989 {P}
 Turina, Joaquin (1882 - 1949)
       * [DBSY-034] Premier Trio in G major, Turina: Piano Trio No. 1 Op. 35, Martin: Piano Trio on Popular Irish Folk Tunes, The Borodin Trio {L. Edlina, R. Dubinsky, Y. Turovsky}, Chandos CHAN 9016, DDD, 1992 {R, M, P}
 Turnage, Mark-Anthony (1960 - )
@@ -2840,6 +2891,14 @@ Miscellaneous & Collections
       * [MISC-229] Complete String Quartets I, Norbert Burgmüller, Mannheimer Streichquartett, MDG MDG 0993-2, 2000 {P}
       * [MISC-230] String Quartets, Cristóbal Halffter, Leipziger Streichquartett, MDG Gold MDG 307 1671-2, 2010 {P}
       * [MISC-231] Russian String Quartets, Leipziger Streichquartett, 2012 {P}
+      * [MISC-232] The Burlesque Trombone, Christian Lindberg, Roland Pöntinen, BIS BIS-CD-318, DDD, 1986 {P}
+      * [MISC-233] The Romantic Trombone, Christian Lindberg, Roland Pöntinen, BIS BIS-CD-298
+      * [MISC-234] The Solitary Trombone, Christian Lindberg, BIS BIS-CD-388, DDD, 1989 {P}
+      * [MISC-235] Romantic Trombone Concertos, Christian Lindberg, Bamberger Symphoniker, Leif Segerstam, BIS BIS-CD-378, 1988 {P}
+      * [MISC-236] La Serenissima I (Lute Music In Venice 1500-1550), Jakob Lindberg, BIS BIS-CD-399, 1988 {P}
+      * [MISC-237] The Russian Viola, Nobuko Imai, Roland Pöntinen, BIS BIS-CD-358, 1987 {P}
+      * [MISC-238] The Winter Trombone, Christian Lindberg, Snyko, Okko Kamu, BIS BIS-CD-348, DDD, 1988 {P}
+      * [MISC-239] Complete Piano Works, Dag Achatz, BIS BIS-CD-404, DDD, 1989 {P}
 Special Collection
 Klavier Label
       * [KLVR*001] a salute to benny carter, the two o’clock jazz band, Carter, Jones, Porter, McNeil, Foster, Allen, Jones, Shelby, Mundy, Goodman, Chirstian, Cohn, Klavier KD-77028, DDD 24/24, 1999 {R, M, P}

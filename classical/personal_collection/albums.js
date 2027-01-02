@@ -1999,6 +1999,110 @@ window.ALBUMS = [
   "shelfName": "ALFN · Alfano"
  },
  {
+  "id": "ALFV-001",
+  "file": "ALFV-001",
+  "shelf": "ALFV",
+  "section": "COMPOSER",
+  "title": "Symphony N°1 In F Minor / Upsala Rhapsody / Drapa / Andante Religioso",
+  "composers": [
+   "Hugo Alfvén"
+  ],
+  "performers": [
+   "Stockholms Filharmoniska Orkester",
+   "Neeme Järvi"
+  ],
+  "instruments": [],
+  "genre": "Symphony",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-395"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1988",
+  "year": 1988,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Upsala-Rapsodi (Swedish Rhapsody N°2), Op. 24",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Symphony N°1 In F Minor, Op. 7",
+      "tracks": [
+       [
+        2,
+        "(I) Grave. Allegro Con Brio"
+       ],
+       [
+        3,
+        "(II) Andante"
+       ],
+       [
+        4,
+        "(III) Allegro, Molto Scherzando"
+       ],
+       [
+        5,
+        "(IV) Allegro, Ma Non Troppo"
+       ]
+      ],
+      "range": "2–5"
+     },
+     {
+      "title": "-",
+      "tracks": [
+       [
+        6,
+        "Drapa För Stor Orkester (For Large Orchestra)"
+       ],
+       [
+        7,
+        "Andante Religioso"
+       ]
+      ],
+      "range": "6–7"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Stockholms Filharmoniska Orkester",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Upsala-Rapsodi (Swedish Rhapsody N°2), Op. 24  Symphony N°1 In F Minor, Op. 7 (I) Grave. Allegro Con Brio (II) Andante (III) Allegro, Molto Scherzando (IV) Allegro, Ma Non Troppo - Drapa För Stor Orkester (For Large Orchestra) Andante Religioso",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphony N°1 In F Minor / Upsala Rhapsody / Drapa / Andante Religioso, Stockholms Filharmoniska Orkester, Neeme Järvi, BIS BIS-CD-395, 1988 {P}",
+  "raw": "Symphony N°1 In F Minor / Upsala Rhapsody / Drapa / Andante Religioso, Stockholms Filharmoniska Orkester, Neeme Järvi, BIS BIS-CD-395, 1988 {P}",
+  "lines": [
+   173
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/7858695"
+  ],
+  "country": "Europe",
+  "desc": "Alfvén: Symphony N°1 In F Minor / Upsala Rhapsody / Drapa / Andante Religioso, Stockholms Filharmoniska Orkester, Neeme Järvi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003954",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 2
+  },
+  "shelfName": "ALFV · Alfvén"
+ },
+ {
   "id": "ALKN-001",
   "file": "ALKN-001",
   "shelf": "ALKN",
@@ -88639,6 +88743,228 @@ window.ALBUMS = [
   "shelfName": "BTVN · Beethoven"
  },
  {
+  "id": "BTVN-174",
+  "file": "BTVN-174",
+  "shelf": "BTVN",
+  "section": "COMPOSER",
+  "title": "\"Eroica\" Variations, Op.35 • Six Bagatelles, Op.126 • Sonata No.12 in A Flat, Op.26",
+  "composers": [
+   "Ludwig van Beethoven"
+  ],
+  "performers": [
+   "Roland Pöntinen"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-353"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1987",
+  "year": 1987,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "15 Variationen (Mit Fuge) Es-dur Op. 35 (\"Eroica\" Variations)",
+      "tracks": [
+       [
+        1,
+        "Introduzione Col Basso Del Tema"
+       ],
+       [
+        2,
+        "Variation I"
+       ],
+       [
+        3,
+        "Variation II"
+       ],
+       [
+        4,
+        "Variation III"
+       ],
+       [
+        5,
+        "Variation IV"
+       ],
+       [
+        6,
+        "Variation V"
+       ],
+       [
+        7,
+        "Variation VI"
+       ],
+       [
+        8,
+        "Variation VII: Canone All'Otava"
+       ],
+       [
+        9,
+        "Variation VIII"
+       ],
+       [
+        10,
+        "Variation IX"
+       ],
+       [
+        11,
+        "Variation X"
+       ],
+       [
+        12,
+        "Variation XI"
+       ],
+       [
+        13,
+        "Variation XII"
+       ],
+       [
+        14,
+        "Variation XIII"
+       ],
+       [
+        15,
+        "Variation XIV"
+       ],
+       [
+        16,
+        "Variation XV"
+       ],
+       [
+        2,
+        "Finale. Alla Fuga. Allegro Con Brio"
+       ]
+      ],
+      "range": "1–2"
+     },
+     {
+      "title": "Sechs Bagatellen, Op.126",
+      "tracks": [
+       [
+        3,
+        "No. 1. Andante Con Moto"
+       ],
+       [
+        4,
+        "No. 2. Allegro"
+       ],
+       [
+        5,
+        "No. 3. Andante. Cantabile Ed Espressivo"
+       ],
+       [
+        6,
+        "No. 4. Presto"
+       ],
+       [
+        7,
+        "No. 5. Quasi Allegretto"
+       ],
+       [
+        8,
+        "No. 6. Presto. Andante Amabile E Con Moto"
+       ]
+      ],
+      "range": "3–8"
+     },
+     {
+      "title": "Sonata No.12 in A Flat Major, Op.26",
+      "tracks": [
+       [
+        9,
+        "Andante Con Variazioni"
+       ]
+      ],
+      "range": "9"
+     }
+    ]
+   },
+   {
+    "disc": 9,
+    "items": [
+     {
+      "title": "Sonata No.12 in A Flat Major, Op.26",
+      "tracks": [
+       [
+        1,
+        "Andante"
+       ],
+       [
+        2,
+        "Variation I"
+       ],
+       [
+        3,
+        "Variation II"
+       ],
+       [
+        4,
+        "Variation III"
+       ],
+       [
+        5,
+        "Variation IV"
+       ],
+       [
+        6,
+        "Variation V"
+       ],
+       [
+        10,
+        "Scherzo. Allegro Molto"
+       ],
+       [
+        11,
+        "Marcia Funebre (Sulla Morte D'un Eroe)"
+       ],
+       [
+        12,
+        "Allegro"
+       ]
+      ],
+      "range": "1–12"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Roland Pöntinen"
+  ],
+  "tracktext": "15 Variationen (Mit Fuge) Es-dur Op. 35 (\"Eroica\" Variations) Introduzione Col Basso Del Tema Variation I Variation II Variation III Variation IV Variation V Variation VI Variation VII: Canone All'Otava Variation VIII Variation IX Variation X Variation XI Variation XII Variation XIII Variation XIV Variation XV Finale. Alla Fuga. Allegro Con Brio Sechs Bagatellen, Op.126 No. 1. Andante Con Moto No. 2. Allegro No. 3. Andante. Cantabile Ed Espressivo No. 4. Presto No. 5. Quasi Allegretto No. 6. Presto. Andante Amabile E Con Moto Sonata No.12 in A Flat Major, Op.26 Andante Con Variazioni Sonata No.12 in A Flat Major, Op.26 Andante Variation I Variation II Variation III Variation IV Variation V Scherzo. Allegro Molto Marcia Funebre (Sulla Morte D'un Eroe) Allegro",
+  "back": false,
+  "cover": true,
+  "ocr": "\"Eroica\" Variations, Op.35 • Six Bagatelles, Op.126 • Sonata No.12 in A Flat, Op.26, Roland Pöntinen, BIS BIS-CD-353, DDD, 1987 {P}",
+  "raw": "\"Eroica\" Variations, Op.35 • Six Bagatelles, Op.126 • Sonata No.12 in A Flat, Op.26, Roland Pöntinen, BIS BIS-CD-353, DDD, 1987 {P}",
+  "lines": [
+   484
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/18922564"
+  ],
+  "country": "Sweden",
+  "desc": "Beethoven: \"Eroica\" Variations, Op.35 • Six Bagatelles, Op.126 • Sonata No.12 in A Flat, Op.26, Roland Pöntinen.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003534",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BTVN · Beethoven"
+ },
+ {
   "id": "BERG-001",
   "file": "BERG-001",
   "shelf": "BERG",
@@ -121871,6 +122197,190 @@ window.ALBUMS = [
   "barcode": "760623092522",
   "added": {
    "on": "2026-12-31",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "BRTN · Britten"
+ },
+ {
+  "id": "BRTN-005",
+  "file": "BRTN-005",
+  "shelf": "BRTN",
+  "section": "COMPOSER",
+  "title": "The Young Person's Guide To The Orchestra / Symphony For Cello And Orchestra / Four Sea-Interludes From \"Peter Grimes\" / Cantus In Memory Of Benjamin Britten",
+  "composers": [
+   "Benjamin Britten",
+   "Arvo Pärt"
+  ],
+  "performers": [
+   "Bergen Filharmoniske Orkester",
+   "Truls Mørk",
+   "Neeme Järvi"
+  ],
+  "instruments": [
+   "Cello",
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-420"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1989",
+  "year": 1989,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "The Young Person's Guide To The Orchestra (Variations And Fugue On A Theme Of Purcell), Op.34",
+      "tracks": [
+       [
+        1,
+        "Theme"
+       ],
+       [
+        2,
+        "Variation A"
+       ],
+       [
+        3,
+        "Variation B"
+       ],
+       [
+        4,
+        "Variation C"
+       ],
+       [
+        5,
+        "Variation D"
+       ],
+       [
+        6,
+        "Variation E"
+       ],
+       [
+        7,
+        "Variation F"
+       ],
+       [
+        8,
+        "Variation G"
+       ],
+       [
+        9,
+        "Variation H"
+       ],
+       [
+        10,
+        "Variation I"
+       ],
+       [
+        11,
+        "Variation J"
+       ],
+       [
+        12,
+        "Variation K"
+       ],
+       [
+        13,
+        "Variation L"
+       ],
+       [
+        14,
+        "Variation M"
+       ],
+       [
+        15,
+        "Fugue"
+       ]
+      ],
+      "range": "1–15"
+     },
+     {
+      "title": "Symphony For Cello And Orchestra, Op. 68",
+      "tracks": [
+       [
+        2,
+        "I. Allegro Maestoso"
+       ],
+       [
+        3,
+        "II. Presto Inquieto"
+       ],
+       [
+        4,
+        "II. Adagio - (Attacca)"
+       ],
+       [
+        5,
+        "IV. Passacaglia. Andante Allegro"
+       ]
+      ],
+      "range": "2–5"
+     },
+     {
+      "title": "Four Sea Interludes From The Opera \"Peter Grimes\", Op. 33a",
+      "tracks": [
+       [
+        6,
+        "Dawn. Tempo Lento E Tranquillo"
+       ],
+       [
+        7,
+        "Sunday Morning. Allegro Spiritoso"
+       ],
+       [
+        8,
+        "Moonlight. Andante Comodo E Rubato"
+       ],
+       [
+        9,
+        "Storm. Presto Con Fuoco"
+       ]
+      ],
+      "range": "6–9"
+     },
+     {
+      "title": "Cantus In Memory Of Benjamin Britten (Für Streichorchester Und Eine Glocke)",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Bergen Filharmoniske Orkester",
+   "Truls Mørk",
+   "Neeme Järvi"
+  ],
+  "tracktext": "The Young Person's Guide To The Orchestra (Variations And Fugue On A Theme Of Purcell), Op.34 Theme Variation A Variation B Variation C Variation D Variation E Variation F Variation G Variation H Variation I Variation J Variation K Variation L Variation M Fugue Symphony For Cello And Orchestra, Op. 68 I. Allegro Maestoso II. Presto Inquieto II. Adagio - (Attacca) IV. Passacaglia. Andante Allegro Four Sea Interludes From The Opera \"Peter Grimes\", Op. 33a Dawn. Tempo Lento E Tranquillo Sunday Morning. Allegro Spiritoso Moonlight. Andante Comodo E Rubato Storm. Presto Con Fuoco Cantus In Memory Of Benjamin Britten (Für Streichorchester Und Eine Glocke) ",
+  "back": true,
+  "cover": true,
+  "ocr": "The Young Person's Guide To The Orchestra / Symphony For Cello And Orchestra / Four Sea-Interludes From \"Peter Grimes\" / Cantus In Memory Of Benjamin Britten, Bergen Filharmoniske Orkester, Truls Mørk, Neeme Järvi, BIS BIS-CD-420, DDD, 1989 {P}",
+  "raw": "The Young Person's Guide To The Orchestra / Symphony For Cello And Orchestra / Four Sea-Interludes From \"Peter Grimes\" / Cantus In Memory Of Benjamin Britten, Bergen Filharmoniske Orkester, Truls Mørk, Neeme Järvi, BIS BIS-CD-420, DDD, 1989 {P}",
+  "lines": [
+   633
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/8343621"
+  ],
+  "country": "Sweden",
+  "desc": "Britten / Pärt: The Young Person's Guide To The Orchestra / Symphony For Cello And Orchestra / Four Sea-Interludes From \"Peter Grimes\" / Cantus In Memory Of Benjamin Britten, Bergen Filharmoniske Orkester, Truls Mørk, Neeme Järvi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590004203",
+  "added": {
+   "on": "2027-01-01",
    "from": "Discogs",
    "n": 1
   },
@@ -158055,6 +158565,113 @@ window.ALBUMS = [
   "shelfName": "DLSX · Delius"
  },
  {
+  "id": "DRTX-001",
+  "file": "DRTX-001",
+  "shelf": "DRTX",
+  "section": "COMPOSER",
+  "title": "Symphony No. 1 / Symphony No. 2 \"Querela Pacis\"",
+  "composers": [
+   "Antal Dorati"
+  ],
+  "performers": [
+   "Stockholms Filharmoniska Orkester",
+   "Antal Dorati"
+  ],
+  "instruments": [],
+  "genre": "Symphony",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-408"
+  ],
+  "discs": 1,
+  "sound": "ADD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1988",
+  "year": 1988,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No. 1",
+      "tracks": [
+       [
+        1,
+        "Vivace Con Brio"
+       ],
+       [
+        2,
+        "Variations. Andante Molto Moderato"
+       ],
+       [
+        3,
+        "Scherzo. Presto"
+       ],
+       [
+        4,
+        "Notturno. Adagio"
+       ],
+       [
+        5,
+        "Finale. Allegro Robusto"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Symphony No. 2, \"Querela Pacis\"",
+      "tracks": [
+       [
+        6,
+        "\"Peccata Mundi\" ... Sostenuto Assai, Molto Rubato"
+       ],
+       [
+        7,
+        "\"Dies Illa\" ... Allegro Molto"
+       ],
+       [
+        8,
+        "\"Dona Nobis\" ... Andante Molto Tranquillo"
+       ]
+      ],
+      "range": "6–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Stockholms Filharmoniska Orkester",
+   "Antal Dorati"
+  ],
+  "tracktext": "Symphony No. 1 Vivace Con Brio Variations. Andante Molto Moderato Scherzo. Presto Notturno. Adagio Finale. Allegro Robusto Symphony No. 2, \"Querela Pacis\" \"Peccata Mundi\" ... Sostenuto Assai, Molto Rubato \"Dies Illa\" ... Allegro Molto \"Dona Nobis\" ... Andante Molto Tranquillo",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphony No. 1 / Symphony No. 2 \"Querela Pacis\", Stockholms Filharmoniska Orkester, Antal Dorati, BIS BIS-CD-408, ADD, 1988 {P}",
+  "raw": "Symphony No. 1 / Symphony No. 2 \"Querela Pacis\", Stockholms Filharmoniska Orkester, Antal Dorati, BIS BIS-CD-408, ADD, 1988 {P}",
+  "lines": [
+   783
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/10190119"
+  ],
+  "country": "Sweden",
+  "desc": "Dorati: Symphony No. 1 / Symphony No. 2 \"Querela Pacis\", Stockholms Filharmoniska Orkester, Antal Dorati.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590004081",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 2
+  },
+  "shelfName": "DRTX · Dorati"
+ },
+ {
   "id": "DHNN-001",
   "file": "DHNN-001",
   "shelf": "DHNN",
@@ -163245,6 +163862,147 @@ window.ALBUMS = [
   "shelfName": "DVRK · Dvořák"
  },
  {
+  "id": "DVRK-027",
+  "file": "DVRK-027",
+  "shelf": "DVRK",
+  "section": "COMPOSER",
+  "title": "Slavonic Dances, Op. 46 & Op. 72",
+  "composers": [
+   "Antonín Dvořák"
+  ],
+  "performers": [
+   "Staatsphilharmonie Rheinland-Pfalz",
+   "Leif Segerstam"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-425"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1988",
+  "year": 1988,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Slovanské Tance (Slavonic Dances), Op.46 (B.83)",
+      "tracks": [
+       [
+        1,
+        "No.1 in C major, Furiant"
+       ],
+       [
+        2,
+        "No. 2 In E Minor, Dumka"
+       ],
+       [
+        3,
+        "No.3 In A Flat Major, Polka"
+       ],
+       [
+        4,
+        "No. 4 In F Major, Sousedská"
+       ],
+       [
+        5,
+        "No.5 In A Major, Skocná"
+       ],
+       [
+        6,
+        "No.6 In D Major, Sousedská"
+       ],
+       [
+        7,
+        "No.7 In C Minor, Skocná"
+       ],
+       [
+        8,
+        "No.8 In G Minor, Furiant"
+       ]
+      ],
+      "range": "1–8"
+     },
+     {
+      "title": "Slovanské Tance (Slavonic Dances), Op.72 (B.147)",
+      "tracks": [
+       [
+        9,
+        "No.1 In B Major, Odzemek"
+       ],
+       [
+        10,
+        "No.2 In E Minor, Mazurka"
+       ],
+       [
+        11,
+        "No.3 In F Major, Skocná"
+       ],
+       [
+        12,
+        "No.4 In D Flat Major, Dumka"
+       ],
+       [
+        13,
+        "No.5 In B Flat Minor, Spacirka"
+       ],
+       [
+        14,
+        "No.6 In B Flat Major, Polonaise"
+       ],
+       [
+        15,
+        "No.7 In C Major, Kolo"
+       ],
+       [
+        16,
+        "No.8 In A Flat Major, Sousedská"
+       ]
+      ],
+      "range": "9–16"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Staatsphilharmonie Rheinland-Pfalz",
+   "Leif Segerstam"
+  ],
+  "tracktext": "Slovanské Tance (Slavonic Dances), Op.46 (B.83) No.1 in C major, Furiant No. 2 In E Minor, Dumka No.3 In A Flat Major, Polka No. 4 In F Major, Sousedská No.5 In A Major, Skocná No.6 In D Major, Sousedská No.7 In C Minor, Skocná No.8 In G Minor, Furiant Slovanské Tance (Slavonic Dances), Op.72 (B.147) No.1 In B Major, Odzemek No.2 In E Minor, Mazurka No.3 In F Major, Skocná No.4 In D Flat Major, Dumka No.5 In B Flat Minor, Spacirka No.6 In B Flat Major, Polonaise No.7 In C Major, Kolo No.8 In A Flat Major, Sousedská",
+  "back": true,
+  "cover": true,
+  "ocr": "Slavonic Dances, Op. 46 & Op. 72, Staatsphilharmonie Rheinland-Pfalz, Leif Segerstam, BIS BIS-CD-425, 1988 {P}",
+  "raw": "Slavonic Dances, Op. 46 & Op. 72, Staatsphilharmonie Rheinland-Pfalz, Leif Segerstam, BIS BIS-CD-425, 1988 {P}",
+  "lines": [
+   820
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/12521066"
+  ],
+  "country": "Sweden",
+  "desc": "Dvořák: Slavonic Dances, Op. 46 & Op. 72, Staatsphilharmonie Rheinland-Pfalz, Leif Segerstam.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590004258",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "DVRK · Dvořák"
+ },
+ {
   "id": "DYSN-001",
   "file": "DYSN-001",
   "shelf": "DYSN",
@@ -166617,6 +167375,166 @@ window.ALBUMS = [
    "n": 1
   },
   "shelfName": "ELGR · Elgar"
+ },
+ {
+  "id": "FRBR-001",
+  "file": "FRBR-001",
+  "shelf": "FRBR",
+  "section": "COMPOSER",
+  "title": "Concerto For Jazz Drummer & Symphony Orchestra/Carmen Suite (The Carmen Ballet)",
+  "composers": [
+   "Harold Farberman",
+   "Georges Bizet",
+   "Родион Щедрин"
+  ],
+  "performers": [
+   "Louis Bellson",
+   "Kroumata Percussion Ensemble",
+   "Harold Farberman"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Opera",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-382"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1994",
+  "year": 1994,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Concerto For Jazz Drummer And Symphony Orchestra",
+      "tracks": [
+       [
+        1,
+        "Movement One"
+       ],
+       [
+        2,
+        "Movement Two"
+       ],
+       [
+        3,
+        "Movement Three"
+       ],
+       [
+        4,
+        "Movement Four"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Carmen-Suite (\"The Carmen Ballet\")",
+      "tracks": [
+       [
+        5,
+        "(1) Einleitung (Introduction)"
+       ],
+       [
+        6,
+        "(2) Tanz (Dance)"
+       ],
+       [
+        7,
+        "(3) Erstes Intermezzo (First Intermezzo)"
+       ],
+       [
+        8,
+        "(4) Aufzug Der Wache (Changing The Guard)"
+       ],
+       [
+        9,
+        "(5) Erscheinen Der Carmen Und Habanera (Entry Of Carmen And Habanera)"
+       ],
+       [
+        10,
+        "(6) Szene (Scene)"
+       ],
+       [
+        11,
+        "(7) Zweites Intermezzo (Second Intermezzo)"
+       ]
+      ],
+      "range": "5–11"
+     }
+    ]
+   },
+   {
+    "disc": 2,
+    "items": [
+     {
+      "title": "Carmen-Suite (\"The Carmen Ballet\")",
+      "tracks": [
+       [
+        12,
+        "(8) Bolero"
+       ],
+       [
+        13,
+        "(9) Torero"
+       ],
+       [
+        14,
+        "(10) Torero Und Carmen (Torero And Carmen)"
+       ],
+       [
+        15,
+        "(11) Adagio"
+       ],
+       [
+        16,
+        "(12) Kartenlegen (Wahrsagen) (Fortune Telling)"
+       ],
+       [
+        17,
+        "(13) Finale"
+       ]
+      ],
+      "range": "12–17"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Louis Bellson",
+   "Kroumata Percussion Ensemble",
+   "Harold Farberman"
+  ],
+  "tracktext": "Concerto For Jazz Drummer And Symphony Orchestra Movement One Movement Two Movement Three Movement Four Carmen-Suite (\"The Carmen Ballet\") (1) Einleitung (Introduction) (2) Tanz (Dance) (3) Erstes Intermezzo (First Intermezzo) (4) Aufzug Der Wache (Changing The Guard) (5) Erscheinen Der Carmen Und Habanera (Entry Of Carmen And Habanera) (6) Szene (Scene) (7) Zweites Intermezzo (Second Intermezzo) Carmen-Suite (\"The Carmen Ballet\") (8) Bolero (9) Torero (10) Torero Und Carmen (Torero And Carmen) (11) Adagio (12) Kartenlegen (Wahrsagen) (Fortune Telling) (13) Finale",
+  "back": true,
+  "cover": true,
+  "ocr": "Concerto For Jazz Drummer & Symphony Orchestra/Carmen Suite (The Carmen Ballet), Louis Bellson, Kroumata Percussion Ensemble, Harold Farberman, BIS BIS-CD-382, DDD, 1994 {P}",
+  "raw": "Concerto For Jazz Drummer & Symphony Orchestra/Carmen Suite (The Carmen Ballet), Louis Bellson, Kroumata Percussion Ensemble, Harold Farberman, BIS BIS-CD-382, DDD, 1994 {P}",
+  "lines": [
+   835
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/8839337"
+  ],
+  "country": "Europe",
+  "desc": "Farberman / Bizet / Щедрин: Concerto For Jazz Drummer & Symphony Orchestra/Carmen Suite (The Carmen Ballet), Louis Bellson, Kroumata Percussion Ensemble, Harold Farberman.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003824",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 2
+  },
+  "shelfName": "FRBR · Farberman"
  },
  {
   "id": "FAUR-001",
@@ -172714,6 +173632,442 @@ window.ALBUMS = [
   "shelfName": "GDXX · Gade"
  },
  {
+  "id": "GDXX-002",
+  "file": "GDXX-002",
+  "shelf": "GDXX",
+  "section": "COMPOSER",
+  "title": "The Complete Symphonies Volume 3: No.2 In E / No.7 In F",
+  "composers": [
+   "Niels Wilhelm Gade"
+  ],
+  "performers": [
+   "Stockholm Sinfonietta",
+   "Neeme Järvi"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-355"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1987",
+  "year": 1987,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony #2 In E Major, Opus 10",
+      "tracks": [
+       [
+        1,
+        "Andantino Quasi Allegretto"
+       ],
+       [
+        2,
+        "Andante Con Moto"
+       ],
+       [
+        3,
+        "Scherzo. Molto Allegro"
+       ],
+       [
+        4,
+        "Finale. Allegro Energico"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony #7 In F Major, Opus 45",
+      "tracks": [
+       [
+        5,
+        "Allegro Risoluto"
+       ],
+       [
+        6,
+        "Andante"
+       ],
+       [
+        7,
+        "Scherzo. Allegro Vivace"
+       ],
+       [
+        8,
+        "Finale. Allegro Vivace"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Stockholm Sinfonietta",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Symphony #2 In E Major, Opus 10 Andantino Quasi Allegretto Andante Con Moto Scherzo. Molto Allegro Finale. Allegro Energico Symphony #7 In F Major, Opus 45 Allegro Risoluto Andante Scherzo. Allegro Vivace Finale. Allegro Vivace",
+  "back": false,
+  "cover": true,
+  "ocr": "The Complete Symphonies Volume 3: No.2 In E / No.7 In F, Stockholm Sinfonietta, Neeme Järvi, BIS BIS-CD-355, DDD, 1987 {P}",
+  "raw": "The Complete Symphonies Volume 3: No.2 In E / No.7 In F, Stockholm Sinfonietta, Neeme Järvi, BIS BIS-CD-355, DDD, 1987 {P}",
+  "lines": [
+   858
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/14128350"
+  ],
+  "country": "Europe",
+  "desc": "Gade: The Complete Symphonies Volume 3: No.2 In E / No.7 In F, Stockholm Sinfonietta, Neeme Järvi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003558",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "GDXX · Gade"
+ },
+ {
+  "id": "GDXX-003",
+  "file": "GDXX-003",
+  "shelf": "GDXX",
+  "section": "COMPOSER",
+  "title": "The Complete Symphonies, Volume 4 - No.5 In D Minor / No.6 In G Minor",
+  "composers": [
+   "Niels Wilhelm Gade"
+  ],
+  "performers": [
+   "Roland Pöntinen",
+   "Stockholm Sinfonietta",
+   "Neeme Järvi"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-356"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1987",
+  "year": 1987,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No.5 In D Minor, Op.25",
+      "tracks": [
+       [
+        1,
+        "Allegro Con Fuoco"
+       ],
+       [
+        2,
+        "Andante Sostenuto"
+       ],
+       [
+        3,
+        "Scherzo. Allegro Molto Vivace"
+       ],
+       [
+        4,
+        "Finale. Andante Con Moto - Allegro Vivace"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No.6 In G Minor, Op.32",
+      "tracks": [
+       [
+        5,
+        "Andantino - Allegro Molto Vivace"
+       ],
+       [
+        6,
+        "Andante Sostenuto"
+       ],
+       [
+        7,
+        "Allegro Moderato Ed Energico"
+       ],
+       [
+        8,
+        "Finale. Andantino Quasi Allegretto - Allegro Vivace E Animato"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Roland Pöntinen",
+   "Stockholm Sinfonietta",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Symphony No.5 In D Minor, Op.25 Allegro Con Fuoco Andante Sostenuto Scherzo. Allegro Molto Vivace Finale. Andante Con Moto - Allegro Vivace Symphony No.6 In G Minor, Op.32 Andantino - Allegro Molto Vivace Andante Sostenuto Allegro Moderato Ed Energico Finale. Andantino Quasi Allegretto - Allegro Vivace E Animato",
+  "back": true,
+  "cover": true,
+  "ocr": "The Complete Symphonies, Volume 4 - No.5 In D Minor / No.6 In G Minor, Roland Pöntinen, Stockholm Sinfonietta, Neeme Järvi, BIS BIS-CD-356, 1987 {P}",
+  "raw": "The Complete Symphonies, Volume 4 - No.5 In D Minor / No.6 In G Minor, Roland Pöntinen, Stockholm Sinfonietta, Neeme Järvi, BIS BIS-CD-356, 1987 {P}",
+  "lines": [
+   858
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/8240897"
+  ],
+  "country": "Sweden",
+  "desc": "Gade: The Complete Symphonies, Volume 4 - No.5 In D Minor / No.6 In G Minor, Roland Pöntinen, Stockholm Sinfonietta, Neeme Järvi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003565",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "GDXX · Gade"
+ },
+ {
+  "id": "GDXX-004",
+  "file": "GDXX-004",
+  "shelf": "GDXX",
+  "section": "COMPOSER",
+  "title": "The Complete Symphonies, Volume 1: No. 3 in A minor, No. 4 in B flat major",
+  "composers": [
+   "Niels Wilhelm Gade"
+  ],
+  "performers": [
+   "Stockholm Sinfonietta",
+   "Neeme Järvi"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-338"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1986",
+  "year": 1986,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No.3 In A Minor, Op.15",
+      "tracks": [
+       [
+        1,
+        "Presto"
+       ],
+       [
+        2,
+        "Andante Sostenuto"
+       ],
+       [
+        3,
+        "Allegretto, Assai Moderato"
+       ],
+       [
+        4,
+        "Finale: Allegro Molto E Con Fuoco"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No.4 In B Flat Major, Op.20",
+      "tracks": [
+       [
+        5,
+        "Andantino - Allegro Vivace E Grazioso"
+       ],
+       [
+        6,
+        "Andante Con Moto"
+       ],
+       [
+        7,
+        "Scherzo: Allegro, Ma Non Troppo E Tranquillamente"
+       ],
+       [
+        8,
+        "Finale: Allegro Molto Vivace"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Stockholm Sinfonietta",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Symphony No.3 In A Minor, Op.15 Presto Andante Sostenuto Allegretto, Assai Moderato Finale: Allegro Molto E Con Fuoco Symphony No.4 In B Flat Major, Op.20 Andantino - Allegro Vivace E Grazioso Andante Con Moto Scherzo: Allegro, Ma Non Troppo E Tranquillamente Finale: Allegro Molto Vivace",
+  "back": true,
+  "cover": true,
+  "ocr": "The Complete Symphonies, Volume 1: No. 3 in A minor, No. 4 in B flat major, Stockholm Sinfonietta, Neeme Järvi, BIS BIS-CD-338, DDD, 1986 {P}",
+  "raw": "The Complete Symphonies, Volume 1: No. 3 in A minor, No. 4 in B flat major, Stockholm Sinfonietta, Neeme Järvi, BIS BIS-CD-338, DDD, 1986 {P}",
+  "lines": [
+   858
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/2384547"
+  ],
+  "country": "Sweden",
+  "desc": "Gade: The Complete Symphonies, Volume 1: No. 3 in A minor, No. 4 in B flat major, Stockholm Sinfonietta, Neeme Järvi.",
+  "rip": "none",
+  "match": "catno",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "GDXX · Gade"
+ },
+ {
+  "id": "GDXX-005",
+  "file": "GDXX-005",
+  "shelf": "GDXX",
+  "section": "COMPOSER",
+  "title": "The Complete Symphonies, Volume 2: No. 1 in C minor, No. 8 in B minor",
+  "composers": [
+   "Niels Wilhelm Gade"
+  ],
+  "performers": [
+   "Stockholm Sinfonietta",
+   "Neeme Järvi"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-339"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1986",
+  "year": 1986,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No.1 In C Minor, Op.5",
+      "tracks": [
+       [
+        1,
+        "Moderato Con Moto - Allegro Egergico"
+       ],
+       [
+        2,
+        "Scherzo: Allegro Risoluto Quasi Presto"
+       ],
+       [
+        3,
+        "Andantino Grazioso"
+       ],
+       [
+        4,
+        "Finale: Molto Allegro Ma Con Fuoco"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No.8 In B Minor, Op.47",
+      "tracks": [
+       [
+        5,
+        "Allegro Molto E Con Fuoco"
+       ],
+       [
+        6,
+        "Allegro Moderato"
+       ],
+       [
+        7,
+        "Andantino"
+       ],
+       [
+        8,
+        "Finale: Allegro Non Troppo E Marcato"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Stockholm Sinfonietta",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Symphony No.1 In C Minor, Op.5 Moderato Con Moto - Allegro Egergico Scherzo: Allegro Risoluto Quasi Presto Andantino Grazioso Finale: Molto Allegro Ma Con Fuoco Symphony No.8 In B Minor, Op.47 Allegro Molto E Con Fuoco Allegro Moderato Andantino Finale: Allegro Non Troppo E Marcato",
+  "back": false,
+  "cover": true,
+  "ocr": "The Complete Symphonies, Volume 2: No. 1 in C minor, No. 8 in B minor, Stockholm Sinfonietta, Neeme Järvi, BIS BIS-CD-339, 1986 {P}",
+  "raw": "The Complete Symphonies, Volume 2: No. 1 in C minor, No. 8 in B minor, Stockholm Sinfonietta, Neeme Järvi, BIS BIS-CD-339, 1986 {P}",
+  "lines": [
+   858
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/8240800"
+  ],
+  "country": "Sweden",
+  "desc": "Gade: The Complete Symphonies, Volume 2: No. 1 in C minor, No. 8 in B minor, Stockholm Sinfonietta, Neeme Järvi.",
+  "rip": "none",
+  "match": "catno",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "GDXX · Gade"
+ },
+ {
   "id": "GSWN-001",
   "file": "GSWN-001",
   "shelf": "GSWN",
@@ -174484,6 +175838,209 @@ window.ALBUMS = [
    "n": 1
   },
   "shelfName": "GLBT · Gilbert & Sullivan"
+ },
+ {
+  "id": "GLNX-001",
+  "file": "GLNX-001",
+  "shelf": "GLNX",
+  "section": "COMPOSER",
+  "title": "The Complete Works For Flute And Guitar, Volume 2",
+  "composers": [
+   "Mauro Giuliani"
+  ],
+  "performers": [
+   "Mikael Helasvuo",
+   "Jukka Savijoki"
+  ],
+  "instruments": [
+   "Guitar",
+   "Flute",
+   "Lute"
+  ],
+  "genre": "Instrumental",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-412"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1989",
+  "year": 1989,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Grande Sérénade, Op. 82",
+      "tracks": [
+       [
+        1,
+        "I. Theme And Variations"
+       ],
+       [
+        2,
+        "II. Menuetto & Trio"
+       ],
+       [
+        3,
+        "III. Allegro Brillante"
+       ],
+       [
+        4,
+        "IV. Marcia. Maestoso"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Variations, Op. 84",
+      "tracks": [
+       [
+        5,
+        "Introduzione. Andante Sostenuto"
+       ],
+       [
+        6,
+        "Allegretto"
+       ]
+      ],
+      "range": "5–6"
+     },
+     {
+      "title": "Divertimenti Notturni, Op. 86",
+      "tracks": [
+       [
+        7,
+        "No. 1. Andantino"
+       ],
+       [
+        8,
+        "No. 2. Allegro"
+       ],
+       [
+        9,
+        "No. 3. Andantino"
+       ],
+       [
+        10,
+        "No. 4. Allegretto"
+       ],
+       [
+        11,
+        "No. 5. Andantino"
+       ],
+       [
+        12,
+        "No. 6. Allegretto"
+       ],
+       [
+        13,
+        "No. 7. Andante"
+       ],
+       [
+        14,
+        "No. 8. Allegretto"
+       ],
+       [
+        15,
+        "No. 9. Grazioso"
+       ],
+       [
+        16,
+        "No. 10. Allegretto"
+       ],
+       [
+        17,
+        "No. 11. Larghetto"
+       ],
+       [
+        18,
+        "No. 12. Allegro"
+       ],
+       [
+        19,
+        "No. 13. Maestoso"
+       ],
+       [
+        20,
+        "No. 14. Allegro"
+       ],
+       [
+        21,
+        "No. 15. Andante"
+       ],
+       [
+        22,
+        "No. 16. Allegro"
+       ],
+       [
+        23,
+        "No. 17. Grazioso"
+       ],
+       [
+        24,
+        "No. 18. Allegretto"
+       ]
+      ],
+      "range": "7–24"
+     },
+     {
+      "title": "Serenade, Op. 127",
+      "tracks": [
+       [
+        25,
+        "I. Maestoso"
+       ],
+       [
+        26,
+        "II. Minuetto. Allegretto"
+       ],
+       [
+        27,
+        "III. Andantino Mosso"
+       ],
+       [
+        28,
+        "IV. Rondo. Allegro"
+       ]
+      ],
+      "range": "25–28"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Mikael Helasvuo",
+   "Jukka Savijoki"
+  ],
+  "tracktext": "Grande Sérénade, Op. 82 I. Theme And Variations II. Menuetto & Trio III. Allegro Brillante IV. Marcia. Maestoso Variations, Op. 84 Introduzione. Andante Sostenuto Allegretto Divertimenti Notturni, Op. 86 No. 1. Andantino No. 2. Allegro No. 3. Andantino No. 4. Allegretto No. 5. Andantino No. 6. Allegretto No. 7. Andante No. 8. Allegretto No. 9. Grazioso No. 10. Allegretto No. 11. Larghetto No. 12. Allegro No. 13. Maestoso No. 14. Allegro No. 15. Andante No. 16. Allegro No. 17. Grazioso No. 18. Allegretto Serenade, Op. 127 I. Maestoso II. Minuetto. Allegretto III. Andantino Mosso IV. Rondo. Allegro",
+  "back": true,
+  "cover": true,
+  "ocr": "The Complete Works For Flute And Guitar, Volume 2, Mikael Helasvuo, Jukka Savijoki, BIS BIS-CD-412, DDD, 1989 {P}",
+  "raw": "The Complete Works For Flute And Guitar, Volume 2, Mikael Helasvuo, Jukka Savijoki, BIS BIS-CD-412, DDD, 1989 {P}",
+  "lines": [
+   867
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/9466061"
+  ],
+  "country": "Sweden",
+  "desc": "Giuliani: The Complete Works For Flute And Guitar, Volume 2, Mikael Helasvuo, Jukka Savijoki.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590004128",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 2
+  },
+  "shelfName": "GLNX · Giuliani"
  },
  {
   "id": "GLAS-001",
@@ -194087,6 +195644,179 @@ window.ALBUMS = [
   "shelfName": "HNDL · Handel"
  },
  {
+  "id": "HNDL-044",
+  "file": "HNDL-044",
+  "shelf": "HNDL",
+  "section": "COMPOSER",
+  "title": "Neun Deutsche Arien",
+  "composers": [
+   "George Frideric Handel"
+  ],
+  "performers": [
+   "Christina Högman",
+   "I Quattro Temperamenti"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-403"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1989",
+  "year": 1989,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "Neun Deutsche Arien",
+      "tracks": [
+       [
+        1,
+        "Künft'ger Zeiten Eitler Kummer, HWV 202"
+       ],
+       [
+        2,
+        "Das Zitternde Glänzen Der Spielenden Wasser, HWV 203"
+       ],
+       [
+        3,
+        "Süsser Blumen Ambraflicken, HWV 204"
+       ],
+       [
+        4,
+        "Süsser Stille, Sanfte Quelle, HWV 205"
+       ],
+       [
+        5,
+        "Singe Seele, Gott Zum Preise, HWV 206"
+       ],
+       [
+        6,
+        "Meine Seele Hört Im Sehen, HW 207"
+       ],
+       [
+        7,
+        "Die Ihr Aus Dunkeln Grüften, HWV 208"
+       ],
+       [
+        8,
+        "In Den Angenehmen Büschen, HWV 209"
+       ],
+       [
+        9,
+        "Flammende Rose, Zierde Der Erden, HWV 210"
+       ]
+      ],
+      "range": "1–9"
+     }
+    ]
+   },
+   {
+    "disc": 10,
+    "items": [
+     {
+      "title": "Hush, Ye Pretty Warbling Quire (Acis And Galatea)",
+      "tracks": [
+       [
+        1,
+        "Recitative"
+       ],
+       [
+        2,
+        "Aria"
+       ]
+      ],
+      "range": "1–2"
+     }
+    ]
+   },
+   {
+    "disc": 11,
+    "items": [
+     {
+      "title": "Nel Dolce Dell' Oblio, Cantata",
+      "tracks": [
+       [
+        1,
+        "Recitative"
+       ],
+       [
+        2,
+        "Aria"
+       ],
+       [
+        3,
+        "Recitative"
+       ],
+       [
+        4,
+        "Aria"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Sonate C-moll (Trio Sonata In C Minor HWV 386a)",
+      "tracks": [
+       [
+        12,
+        "Andante"
+       ],
+       [
+        13,
+        "Allegro"
+       ],
+       [
+        14,
+        "Andante"
+       ],
+       [
+        15,
+        "Allegro"
+       ]
+      ],
+      "range": "12–15"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Christina Högman",
+   "I Quattro Temperamenti"
+  ],
+  "tracktext": "Neun Deutsche Arien Künft'ger Zeiten Eitler Kummer, HWV 202 Das Zitternde Glänzen Der Spielenden Wasser, HWV 203 Süsser Blumen Ambraflicken, HWV 204 Süsser Stille, Sanfte Quelle, HWV 205 Singe Seele, Gott Zum Preise, HWV 206 Meine Seele Hört Im Sehen, HW 207 Die Ihr Aus Dunkeln Grüften, HWV 208 In Den Angenehmen Büschen, HWV 209 Flammende Rose, Zierde Der Erden, HWV 210 Hush, Ye Pretty Warbling Quire (Acis And Galatea) Recitative Aria Nel Dolce Dell' Oblio, Cantata Recitative Aria Recitative Aria Sonate C-moll (Trio Sonata In C Minor HWV 386a) Andante Allegro Andante Allegro",
+  "back": true,
+  "cover": true,
+  "ocr": "Neun Deutsche Arien, Christina Högman, I Quattro Temperamenti, BIS BIS-CD-403, DDD, 1989 {P}",
+  "raw": "Neun Deutsche Arien, Christina Högman, I Quattro Temperamenti, BIS BIS-CD-403, DDD, 1989 {P}",
+  "lines": [
+   949
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/13135868"
+  ],
+  "country": "Sweden",
+  "desc": "Handel: Neun Deutsche Arien, Christina Högman, I Quattro Temperamenti.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590004036",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "HNDL · Handel"
+ },
+ {
   "id": "MHLR-047",
   "file": "MHLR-047",
   "shelf": "MHLR",
@@ -211971,6 +213701,109 @@ window.ALBUMS = [
    "n": 1
   },
   "shelfName": "PGNN · Paganini"
+ },
+ {
+  "id": "LRSS-001",
+  "file": "LRSS-001",
+  "shelf": "LRSS",
+  "section": "COMPOSER",
+  "title": "Symphony No. 1 In D Major, Op. 2, Symphony No. 2, Op. 17",
+  "composers": [
+   "Lars-Erik Larsson"
+  ],
+  "performers": [
+   "Helsingborgs Symfoniorkester",
+   "Hans-Peter Frank"
+  ],
+  "instruments": [],
+  "genre": "Symphony",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-426"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1989",
+  "year": 1989,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No. 1 In D Major, Op. 2",
+      "tracks": [
+       [
+        1,
+        "I. Allegro Moderato"
+       ],
+       [
+        2,
+        "II. Adagio"
+       ],
+       [
+        3,
+        "III. Scherzo, Allegro Vivace"
+       ],
+       [
+        4,
+        "IV. Finale, Allegro Con Spirito"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No. 2, Op. 17",
+      "tracks": [
+       [
+        5,
+        "I. Allegro Con Moto"
+       ],
+       [
+        6,
+        "II. Andante"
+       ],
+       [
+        7,
+        "III. Moderato, Prestissimo"
+       ]
+      ],
+      "range": "5–7"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Helsingborgs Symfoniorkester",
+   "Hans-Peter Frank"
+  ],
+  "tracktext": "Symphony No. 1 In D Major, Op. 2 I. Allegro Moderato II. Adagio III. Scherzo, Allegro Vivace IV. Finale, Allegro Con Spirito Symphony No. 2, Op. 17 I. Allegro Con Moto II. Andante III. Moderato, Prestissimo",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphony No. 1 In D Major, Op. 2, Symphony No. 2, Op. 17, Helsingborgs Symfoniorkester, Hans-Peter Frank, BIS BIS-CD-426, DDD, 1989 {P}",
+  "raw": "Symphony No. 1 In D Major, Op. 2, Symphony No. 2, Op. 17, Helsingborgs Symfoniorkester, Hans-Peter Frank, BIS BIS-CD-426, DDD, 1989 {P}",
+  "lines": [
+   1037
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/9441195"
+  ],
+  "country": "Sweden",
+  "desc": "Larsson: Symphony No. 1 In D Major, Op. 2, Symphony No. 2, Op. 17, Helsingborgs Symfoniorkester, Hans-Peter Frank.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590004265",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 2
+  },
+  "shelfName": "LRSS · Larsson"
  },
  {
   "id": "MSCN-002",
@@ -250158,6 +251991,315 @@ window.ALBUMS = [
   "shelfName": "MTNU · Martinů"
  },
  {
+  "id": "MTNU-003",
+  "file": "MTNU-003",
+  "shelf": "MTNU",
+  "section": "COMPOSER",
+  "title": "Symphonies No.5 & No.6",
+  "composers": [
+   "Bohuslav Martinů"
+  ],
+  "performers": [
+   "Bamberger Symphoniker",
+   "Neeme Järvi"
+  ],
+  "instruments": [],
+  "genre": "Symphony",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-402"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1988",
+  "year": 1988,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No.5",
+      "tracks": [
+       [
+        1,
+        "Adagio - Allegro"
+       ],
+       [
+        2,
+        "Larghetto"
+       ],
+       [
+        3,
+        "Lento - Allegro"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Symphony No.6 \"Fantaisies Symphoniques\"",
+      "tracks": [
+       [
+        4,
+        "Lento - Allegro"
+       ],
+       [
+        5,
+        "Poco Allegro"
+       ],
+       [
+        6,
+        "Lento"
+       ]
+      ],
+      "range": "4–6"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Bamberger Symphoniker",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Symphony No.5 Adagio - Allegro Larghetto Lento - Allegro Symphony No.6 \"Fantaisies Symphoniques\" Lento - Allegro Poco Allegro Lento",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphonies No.5 & No.6, Bamberger Symphoniker, Neeme Järvi, BIS BIS-CD-402, DDD, 1988 {P}",
+  "raw": "Symphonies No.5 & No.6, Bamberger Symphoniker, Neeme Järvi, BIS BIS-CD-402, DDD, 1988 {P}",
+  "lines": [
+   1214
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/2313300"
+  ],
+  "country": "Europe",
+  "desc": "Martinů: Symphonies No.5 & No.6, Bamberger Symphoniker, Neeme Järvi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590004029",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MTNU · Martinů"
+ },
+ {
+  "id": "MTNU-004",
+  "file": "MTNU-004",
+  "shelf": "MTNU",
+  "section": "COMPOSER",
+  "title": "Symphonies No.1 & No.2",
+  "composers": [
+   "Bohuslav Martinů"
+  ],
+  "performers": [
+   "Bamberger Symphoniker",
+   "Neeme Järvi"
+  ],
+  "instruments": [],
+  "genre": "Symphony",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-362"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1987",
+  "year": 1987,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No.1 ",
+      "tracks": [
+       [
+        1,
+        "Moderato"
+       ],
+       [
+        2,
+        "Allegro"
+       ],
+       [
+        3,
+        "Largo"
+       ],
+       [
+        4,
+        "Allegro Non Troppo"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No.2",
+      "tracks": [
+       [
+        5,
+        "Allegro Moderato"
+       ],
+       [
+        6,
+        "Andante Moderato"
+       ],
+       [
+        7,
+        "Poco Allegro"
+       ],
+       [
+        8,
+        "Allegro"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Bamberger Symphoniker",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Symphony No.1  Moderato Allegro Largo Allegro Non Troppo Symphony No.2 Allegro Moderato Andante Moderato Poco Allegro Allegro",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphonies No.1 & No.2, Bamberger Symphoniker, Neeme Järvi, BIS BIS-CD-362, DDD, 1987 {P}",
+  "raw": "Symphonies No.1 & No.2, Bamberger Symphoniker, Neeme Järvi, BIS BIS-CD-362, DDD, 1987 {P}",
+  "lines": [
+   1214
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/2313270"
+  ],
+  "country": "Sweden",
+  "desc": "Martinů: Symphonies No.1 & No.2, Bamberger Symphoniker, Neeme Järvi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003626",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MTNU · Martinů"
+ },
+ {
+  "id": "MTNU-005",
+  "file": "MTNU-005",
+  "shelf": "MTNU",
+  "section": "COMPOSER",
+  "title": "Symphonies No.3 & No.4",
+  "composers": [
+   "Bohuslav Martinů"
+  ],
+  "performers": [
+   "Bamberger Symphoniker",
+   "Neeme Järvi"
+  ],
+  "instruments": [],
+  "genre": "Symphony",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-363"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1987",
+  "year": 1987,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No.3",
+      "tracks": [
+       [
+        1,
+        "Allegro Poco Moderato"
+       ],
+       [
+        2,
+        "Largo"
+       ],
+       [
+        3,
+        "Allegro. Andante"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Symphony No.4",
+      "tracks": [
+       [
+        4,
+        "Poco Moderato"
+       ],
+       [
+        5,
+        "Allegro Vivo"
+       ],
+       [
+        6,
+        "Largo"
+       ],
+       [
+        7,
+        "Poco Allegro"
+       ]
+      ],
+      "range": "4–7"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Bamberger Symphoniker",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Symphony No.3 Allegro Poco Moderato Largo Allegro. Andante Symphony No.4 Poco Moderato Allegro Vivo Largo Poco Allegro",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphonies No.3 & No.4, Bamberger Symphoniker, Neeme Järvi, BIS BIS-CD-363, DDD, 1987 {P}",
+  "raw": "Symphonies No.3 & No.4, Bamberger Symphoniker, Neeme Järvi, BIS BIS-CD-363, DDD, 1987 {P}",
+  "lines": [
+   1214
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/2313289"
+  ],
+  "country": "Sweden",
+  "desc": "Martinů: Symphonies No.3 & No.4, Bamberger Symphoniker, Neeme Järvi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003633",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MTNU · Martinů"
+ },
+ {
   "id": "MESN-001",
   "file": "MESN-001",
   "shelf": "MESN",
@@ -250369,6 +252511,111 @@ window.ALBUMS = [
   "barcode": "028943992923",
   "added": {
    "on": "2026-12-29",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MESN · Messiaen"
+ },
+ {
+  "id": "MESN-003",
+  "file": "MESN-003",
+  "shelf": "MESN",
+  "section": "COMPOSER",
+  "title": "The Complete Organ Music, Volume 2 - La Nativité Du Seigneur",
+  "composers": [
+   "Olivier Messiaen"
+  ],
+  "performers": [
+   "Hans-Ola Ericsson"
+  ],
+  "instruments": [
+   "Organ"
+  ],
+  "genre": "Instrumental",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-410"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1989",
+  "year": 1989,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "La Nativité Du Seigneur, 9 Méditations Pour Orgue",
+      "tracks": [
+       [
+        1,
+        "La Vierge Et L'Enfant"
+       ],
+       [
+        2,
+        "Les Bergers"
+       ],
+       [
+        3,
+        "Desseins Éternels"
+       ],
+       [
+        4,
+        "Le Verbe"
+       ],
+       [
+        5,
+        "Les Enfants De Dieu"
+       ],
+       [
+        6,
+        "Les Anges"
+       ],
+       [
+        7,
+        "Jésus Accepte La Souffrance"
+       ],
+       [
+        8,
+        "Les Mages"
+       ],
+       [
+        9,
+        "Dieu Parmi Nous"
+       ]
+      ],
+      "range": "1–9"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Hans-Ola Ericsson"
+  ],
+  "tracktext": "La Nativité Du Seigneur, 9 Méditations Pour Orgue La Vierge Et L'Enfant Les Bergers Desseins Éternels Le Verbe Les Enfants De Dieu Les Anges Jésus Accepte La Souffrance Les Mages Dieu Parmi Nous",
+  "back": true,
+  "cover": true,
+  "ocr": "The Complete Organ Music, Volume 2 - La Nativité Du Seigneur, Hans-Ola Ericsson, BIS BIS-CD-410, DDD, 1989 {P}",
+  "raw": "The Complete Organ Music, Volume 2 - La Nativité Du Seigneur, Hans-Ola Ericsson, BIS BIS-CD-410, DDD, 1989 {P}",
+  "lines": [
+   1216
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/3504782"
+  ],
+  "country": "Europe",
+  "desc": "Messiaen: The Complete Organ Music, Volume 2 - La Nativité Du Seigneur, Hans-Ola Ericsson.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590004104",
+  "added": {
+   "on": "2027-01-01",
    "from": "Discogs",
    "n": 1
   },
@@ -299583,6 +301830,125 @@ window.ALBUMS = [
   "shelfName": "MZRT · Mozart"
  },
  {
+  "id": "MZRT-175",
+  "file": "MZRT-175",
+  "shelf": "MZRT",
+  "section": "COMPOSER",
+  "title": "Transcriptions For Organ Duet",
+  "composers": [
+   "W. A. Mozart"
+  ],
+  "performers": [
+   "Hans Van Nieuwkoop",
+   "Jacques Van Oortmerssen"
+  ],
+  "instruments": [
+   "Organ"
+  ],
+  "genre": "Instrumental",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-418"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1989",
+  "year": 1989,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Eine Kleine Nachtmusik, K.V. 525",
+      "tracks": [
+       [
+        1,
+        "I. Allegro"
+       ],
+       [
+        2,
+        "II. Romanze"
+       ],
+       [
+        3,
+        "III. Menuetto"
+       ],
+       [
+        4,
+        "IV. Rondo"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Quartet in C, K.V. Anh. 171 (285b)",
+      "tracks": [
+       [
+        5,
+        "Variations"
+       ]
+      ],
+      "range": "5"
+     },
+     {
+      "title": "Symphony No. 40 In G Minor, K.V. 550",
+      "tracks": [
+       [
+        6,
+        "I. Molto Allegro"
+       ],
+       [
+        7,
+        "II. Andante"
+       ],
+       [
+        8,
+        "III. Menuetto"
+       ],
+       [
+        9,
+        "IV. Rondo"
+       ]
+      ],
+      "range": "6–9"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Hans Van Nieuwkoop",
+   "Jacques Van Oortmerssen"
+  ],
+  "tracktext": "Eine Kleine Nachtmusik, K.V. 525 I. Allegro II. Romanze III. Menuetto IV. Rondo Quartet in C, K.V. Anh. 171 (285b) Variations Symphony No. 40 In G Minor, K.V. 550 I. Molto Allegro II. Andante III. Menuetto IV. Rondo",
+  "back": true,
+  "cover": true,
+  "ocr": "Transcriptions For Organ Duet, Hans Van Nieuwkoop, Jacques Van Oortmerssen, BIS BIS-CD-418, 1989 {P}",
+  "raw": "Transcriptions For Organ Duet, Hans Van Nieuwkoop, Jacques Van Oortmerssen, BIS BIS-CD-418, 1989 {P}",
+  "lines": [
+   1412
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/16076830"
+  ],
+  "country": "Sweden",
+  "desc": "Mozart: Transcriptions For Organ Duet, Hans Van Nieuwkoop, Jacques Van Oortmerssen.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590004180",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "MZRT · Mozart"
+ },
+ {
   "id": "MSGS-001",
   "file": "MSGS-001",
   "shelf": "MSGS",
@@ -300172,6 +302538,172 @@ window.ALBUMS = [
    "id": "5 75172 2",
    "file": "75172",
    "back": true
+  },
+  "shelfName": "MSGS · Mussorgsky"
+ },
+ {
+  "id": "MSGS-004",
+  "file": "MSGS-004",
+  "shelf": "MSGS",
+  "section": "COMPOSER",
+  "title": "Pictures At An Exhibition - Night On A Bare Mountain - Songs & Dances Of Death",
+  "composers": [
+   "Modest Mussorgsky"
+  ],
+  "performers": [
+   "Martti Talvela",
+   "Radion Sinfoniaorkesteri",
+   "Leif Segerstam",
+   "Neeme Järvi"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Song",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-325"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1986",
+  "year": 1986,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Pictures At An Exibition",
+      "tracks": [
+       [
+        1,
+        "Promenade 1"
+       ],
+       [
+        2,
+        "Gnomus"
+       ],
+       [
+        3,
+        "Promenade 2"
+       ],
+       [
+        4,
+        "Il Vecchio Castello"
+       ],
+       [
+        5,
+        "Promenade 3"
+       ],
+       [
+        6,
+        "Tuileries. Dispute D'enfants Apres Jeux"
+       ],
+       [
+        7,
+        "Bydlo"
+       ],
+       [
+        8,
+        "Promenade 4"
+       ],
+       [
+        9,
+        "Ballet Of The Chickens In Their Eggs"
+       ],
+       [
+        10,
+        "Two Polish Jews - Rich And Poor"
+       ],
+       [
+        11,
+        "Promenade 5"
+       ],
+       [
+        12,
+        "Limogoes. Le Marche"
+       ],
+       [
+        13,
+        "Catacombae"
+       ],
+       [
+        14,
+        "Con Mortuis In Lingua Mortua"
+       ],
+       [
+        15,
+        "The Hunt On Fowl's Legs (Baba Yaga)"
+       ],
+       [
+        16,
+        "The Great Gate Of Kiev"
+       ]
+      ],
+      "range": "1–16"
+     },
+     {
+      "title": "Night On A Bare Mountain",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Songs And Dances Of Death",
+      "tracks": [
+       [
+        18,
+        "I. Lullaby"
+       ],
+       [
+        19,
+        "II. Serenade"
+       ],
+       [
+        20,
+        "III. Trepak"
+       ],
+       [
+        21,
+        "IV. The Warrior"
+       ]
+      ],
+      "range": "18–21"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Martti Talvela",
+   "Radion Sinfoniaorkesteri",
+   "Leif Segerstam",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Pictures At An Exibition Promenade 1 Gnomus Promenade 2 Il Vecchio Castello Promenade 3 Tuileries. Dispute D'enfants Apres Jeux Bydlo Promenade 4 Ballet Of The Chickens In Their Eggs Two Polish Jews - Rich And Poor Promenade 5 Limogoes. Le Marche Catacombae Con Mortuis In Lingua Mortua The Hunt On Fowl's Legs (Baba Yaga) The Great Gate Of Kiev Night On A Bare Mountain  Songs And Dances Of Death I. Lullaby II. Serenade III. Trepak IV. The Warrior",
+  "back": false,
+  "cover": true,
+  "ocr": "Pictures At An Exhibition - Night On A Bare Mountain - Songs & Dances Of Death, Martti Talvela, Radion Sinfoniaorkesteri, Leif Segerstam, Neeme Järvi, BIS BIS-CD-325, 1986 {P}",
+  "raw": "Pictures At An Exhibition - Night On A Bare Mountain - Songs & Dances Of Death, Martti Talvela, Radion Sinfoniaorkesteri, Leif Segerstam, Neeme Järvi, BIS BIS-CD-325, 1986 {P}",
+  "lines": [
+   1417
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/1934765"
+  ],
+  "country": "Europe",
+  "desc": "Mussorgsky: Pictures At An Exhibition - Night On A Bare Mountain - Songs & Dances Of Death, Martti Talvela, Radion Sinfoniaorkesteri, Leif Segerstam.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003251",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
   },
   "shelfName": "MSGS · Mussorgsky"
  },
@@ -301092,6 +303624,106 @@ window.ALBUMS = [
    "n": 2
   },
   "shelfName": "OSTR · Oestreich"
+ },
+ {
+  "id": "NLSN-004",
+  "file": "NLSN-004",
+  "shelf": "NLSN",
+  "section": "COMPOSER",
+  "title": "Overture To \"Maskarade\" / Symphony No.3 Op.27 / Concerto For Clarinet & Orchestra Op.57",
+  "composers": [
+   "Carl Nielsen"
+  ],
+  "performers": [
+   "Olle Schill",
+   "Göteborgs Symfoniker",
+   "Myung-Whun Chung"
+  ],
+  "instruments": [
+   "Clarinet",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-321"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Overture To \"Maskarade\" (1906)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Concerto For Clarinet & Orch. Op. 57",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Symphony No. 3 \"Sinfonia Espansiva\" Op. 27",
+      "tracks": [
+       [
+        3,
+        "Allegro Espansivo"
+       ],
+       [
+        4,
+        "Andante Pastorale"
+       ],
+       [
+        5,
+        "Allegretto Un Poco"
+       ],
+       [
+        6,
+        "Finale. Allegro"
+       ]
+      ],
+      "range": "3–6"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Olle Schill",
+   "Göteborgs Symfoniker",
+   "Myung-Whun Chung"
+  ],
+  "tracktext": "Overture To \"Maskarade\" (1906)  Concerto For Clarinet & Orch. Op. 57  Symphony No. 3 \"Sinfonia Espansiva\" Op. 27 Allegro Espansivo Andante Pastorale Allegretto Un Poco Finale. Allegro",
+  "back": true,
+  "cover": true,
+  "ocr": "Overture To \"Maskarade\" / Symphony No.3 Op.27 / Concerto For Clarinet & Orchestra Op.57, Olle Schill, Göteborgs Symfoniker, Myung-Whun Chung, BIS BIS-CD-321, DDD",
+  "raw": "Overture To \"Maskarade\" / Symphony No.3 Op.27 / Concerto For Clarinet & Orchestra Op.57, Olle Schill, Göteborgs Symfoniker, Myung-Whun Chung, BIS BIS-CD-321, DDD",
+  "lines": [
+   1424
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/3302965"
+  ],
+  "country": "Europe",
+  "desc": "Nielsen: Overture To \"Maskarade\" / Symphony No.3 Op.27 / Concerto For Clarinet & Orchestra Op.57, Olle Schill, Göteborgs Symfoniker, Myung-Whun Chung.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003213",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "NLSN · Nielsen"
  },
  {
   "id": "OFBH-001",
@@ -303198,6 +305830,132 @@ window.ALBUMS = [
    "n": 2
   },
   "shelfName": "PNCH · Ponchielli"
+ },
+ {
+  "id": "PRNX-001",
+  "file": "PRNX-001",
+  "shelf": "PRNX",
+  "section": "COMPOSER",
+  "title": "Ramuntcho suites 1 & 2 - Piano Concerto In C Minor",
+  "composers": [
+   "Gabriel Pierné"
+  ],
+  "performers": [
+   "Dag Achatz",
+   "Philharmonie De Lorraine",
+   "Jacques Houtmann"
+  ],
+  "instruments": [
+   "Piano",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-381"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1988",
+  "year": 1988,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Ramuntcho, Musique de Scène Pour Le Drame de Pierre Loti, Suite 1",
+      "tracks": [
+       [
+        1,
+        "Ouverture"
+       ],
+       [
+        2,
+        "Le Jardin de Gracieuse"
+       ],
+       [
+        3,
+        "La Chambre de Franchita"
+       ],
+       [
+        4,
+        "Fandango"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Ramuntcho, Musique de Scène Pour Le Drame de Pierre Loti, Suite 2",
+      "tracks": [
+       [
+        5,
+        "La Cidrerie"
+       ],
+       [
+        6,
+        "Le Couvent"
+       ],
+       [
+        7,
+        "Rapsodie Basque"
+       ]
+      ],
+      "range": "5–7"
+     },
+     {
+      "title": "Piano Concerto In C Minor, Op.42",
+      "tracks": [
+       [
+        8,
+        "Allegro"
+       ],
+       [
+        9,
+        "Scherzando"
+       ],
+       [
+        10,
+        "Final"
+       ]
+      ],
+      "range": "8–10"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Dag Achatz",
+   "Philharmonie De Lorraine",
+   "Jacques Houtmann"
+  ],
+  "tracktext": "Ramuntcho, Musique de Scène Pour Le Drame de Pierre Loti, Suite 1 Ouverture Le Jardin de Gracieuse La Chambre de Franchita Fandango Ramuntcho, Musique de Scène Pour Le Drame de Pierre Loti, Suite 2 La Cidrerie Le Couvent Rapsodie Basque Piano Concerto In C Minor, Op.42 Allegro Scherzando Final",
+  "back": true,
+  "cover": true,
+  "ocr": "Ramuntcho suites 1 & 2 - Piano Concerto In C Minor, Dag Achatz, Philharmonie De Lorraine, Jacques Houtmann, BIS BIS-CD-381, DDD, 1988 {P}",
+  "raw": "Ramuntcho suites 1 & 2 - Piano Concerto In C Minor, Dag Achatz, Philharmonie De Lorraine, Jacques Houtmann, BIS BIS-CD-381, DDD, 1988 {P}",
+  "lines": [
+   1444
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/15737667"
+  ],
+  "country": "Europe",
+  "desc": "Pierné: Ramuntcho suites 1 & 2 - Piano Concerto In C Minor, Dag Achatz, Philharmonie De Lorraine, Jacques Houtmann.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003817",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 2
+  },
+  "shelfName": "PRNX · Pierné"
  },
  {
   "id": "PLNC-001",
@@ -342523,6 +345281,113 @@ window.ALBUMS = [
   "shelfName": "SCHC · Schoeck"
  },
  {
+  "id": "SCHH-002",
+  "file": "SCHH-002",
+  "shelf": "SCHH",
+  "section": "COMPOSER",
+  "title": "4. Concerto Grosso - 5. Sinfonie; Pianissimo",
+  "composers": [
+   "Alfred Schnittke"
+  ],
+  "performers": [
+   "Göteborgs Symfoniker",
+   "Neeme Järvi"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-427"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1988",
+  "year": 1988,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 1,
+    "items": [
+     {
+      "title": "4. Concerto Grosso - 5. Sinfonie",
+      "tracks": [
+       [
+        1,
+        "Allegro"
+       ],
+       [
+        2,
+        "Allegretto"
+       ]
+      ],
+      "range": "1–2"
+     }
+    ]
+   },
+   {
+    "disc": 3,
+    "items": [
+     {
+      "title": "4. Concerto Grosso - 5. Sinfonie",
+      "tracks": [
+       [
+        1,
+        "3/1. Lento"
+       ],
+       [
+        2,
+        "3/2. Allegro"
+       ],
+       [
+        4,
+        "Lento"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Pianissimo",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Göteborgs Symfoniker",
+   "Neeme Järvi"
+  ],
+  "tracktext": "4. Concerto Grosso - 5. Sinfonie Allegro Allegretto 4. Concerto Grosso - 5. Sinfonie 3/1. Lento 3/2. Allegro Lento Pianissimo ",
+  "back": true,
+  "cover": true,
+  "ocr": "4. Concerto Grosso - 5. Sinfonie; Pianissimo, Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-427, DDD, 1988 {P}",
+  "raw": "4. Concerto Grosso - 5. Sinfonie; Pianissimo, Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-427, DDD, 1988 {P}",
+  "lines": [
+   1651
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/2512773"
+  ],
+  "country": "Sweden",
+  "desc": "Schnittke: 4. Concerto Grosso - 5. Sinfonie; Pianissimo, Göteborgs Symfoniker, Neeme Järvi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590004272",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SCHH · Schnittke"
+ },
+ {
   "id": "SCHN-001",
   "file": "SCHN-001",
   "shelf": "SCHN",
@@ -363194,6 +366059,222 @@ window.ALBUMS = [
   "shelfName": "SCHM · Schumann"
  },
  {
+  "id": "SCHM-027",
+  "file": "SCHM-027",
+  "shelf": "SCHM",
+  "section": "COMPOSER",
+  "title": "Symphonies N°3 In E Flat, Op.97 \"Rhenish\", N°4 In D Minor, Op.120 - Re-orchestrated by Gustav Mahler",
+  "composers": [
+   "Robert Schumann"
+  ],
+  "performers": [
+   "Bergen Filharmoniske Orkester",
+   "Aldo Ceccato"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Symphony",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-394"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1988",
+  "year": 1988,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No.3 In E Flat Major, Op.97, 'Renish'",
+      "tracks": [
+       [
+        1,
+        "I. Lebhaft"
+       ],
+       [
+        2,
+        "II. Scherzo. Sehr Mässig"
+       ],
+       [
+        3,
+        "III. Nicht Schnell"
+       ],
+       [
+        4,
+        "IV. Feierlich"
+       ],
+       [
+        5,
+        "V. Lebhaft"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Symphony No.4 In D Minor, Op.120",
+      "tracks": [
+       [
+        6,
+        "I. Ziemlich Langsam — Lebhaft"
+       ],
+       [
+        7,
+        "II. Romanze. Ziemlich Langsam"
+       ],
+       [
+        8,
+        "III. Scherzo. Lebhaft"
+       ]
+      ],
+      "range": "6–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Bergen Filharmoniske Orkester",
+   "Aldo Ceccato"
+  ],
+  "tracktext": "Symphony No.3 In E Flat Major, Op.97, 'Renish' I. Lebhaft II. Scherzo. Sehr Mässig III. Nicht Schnell IV. Feierlich V. Lebhaft Symphony No.4 In D Minor, Op.120 I. Ziemlich Langsam — Lebhaft II. Romanze. Ziemlich Langsam III. Scherzo. Lebhaft",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphonies N°3 In E Flat, Op.97 \"Rhenish\", N°4 In D Minor, Op.120 - Re-orchestrated by Gustav Mahler, Bergen Filharmoniske Orkester, Aldo Ceccato, BIS BIS-CD-394, DDD, 1988 {P}",
+  "raw": "Symphonies N°3 In E Flat, Op.97 \"Rhenish\", N°4 In D Minor, Op.120 - Re-orchestrated by Gustav Mahler, Bergen Filharmoniske Orkester, Aldo Ceccato, BIS BIS-CD-394, DDD, 1988 {P}",
+  "lines": [
+   1751
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/15388850"
+  ],
+  "country": "Sweden",
+  "desc": "Schumann: Symphonies N°3 In E Flat, Op.97 \"Rhenish\", N°4 In D Minor, Op.120 - Re-orchestrated by Gustav Mahler, Bergen Filharmoniske Orkester, Aldo Ceccato.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003947",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SCHM · Schumann"
+ },
+ {
+  "id": "SCHM-028",
+  "file": "SCHM-028",
+  "shelf": "SCHM",
+  "section": "COMPOSER",
+  "title": "Symphonies (No.1 In B Flat, Op.38, «Spring» / No.2 In C, Op.61)",
+  "composers": [
+   "Robert Schumann"
+  ],
+  "performers": [
+   "Bergen Filharmoniske Orkester",
+   "Aldo Ceccato"
+  ],
+  "instruments": [],
+  "genre": "Symphony",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-361"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1987",
+  "year": 1987,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No.1 In B Flat Major, Op.38, \"Spring\" (1841)",
+      "tracks": [
+       [
+        1,
+        "Andante Un Poco Maestoso — Allegro Molto Vivace"
+       ],
+       [
+        2,
+        "Larghetto"
+       ],
+       [
+        3,
+        "Scherzo. Molto Vivace"
+       ],
+       [
+        4,
+        "Allegro Animato E Grazioso"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No.2 In C Major, Op.61 (1845-6)",
+      "tracks": [
+       [
+        5,
+        "Sostenuto Assai — Allegro Ma Non Troppo"
+       ],
+       [
+        6,
+        "Scherzo. Allegro Vivace"
+       ],
+       [
+        7,
+        "Adagio Espressivo"
+       ],
+       [
+        8,
+        "Allegro Molto Vivace"
+       ]
+      ],
+      "range": "5–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Bergen Filharmoniske Orkester",
+   "Aldo Ceccato"
+  ],
+  "tracktext": "Symphony No.1 In B Flat Major, Op.38, \"Spring\" (1841) Andante Un Poco Maestoso — Allegro Molto Vivace Larghetto Scherzo. Molto Vivace Allegro Animato E Grazioso Symphony No.2 In C Major, Op.61 (1845-6) Sostenuto Assai — Allegro Ma Non Troppo Scherzo. Allegro Vivace Adagio Espressivo Allegro Molto Vivace",
+  "back": false,
+  "cover": true,
+  "ocr": "Symphonies (No.1 In B Flat, Op.38, «Spring» / No.2 In C, Op.61), Bergen Filharmoniske Orkester, Aldo Ceccato, BIS BIS-CD-361, DDD, 1987 {P}",
+  "raw": "Symphonies (No.1 In B Flat, Op.38, «Spring» / No.2 In C, Op.61), Bergen Filharmoniske Orkester, Aldo Ceccato, BIS BIS-CD-361, DDD, 1987 {P}",
+  "lines": [
+   1751
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/3327888"
+  ],
+  "country": "Sweden",
+  "desc": "Schumann: Symphonies (No.1 In B Flat, Op.38, «Spring» / No.2 In C, Op.61), Bergen Filharmoniske Orkester, Aldo Ceccato.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003619",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SCHM · Schumann"
+ },
+ {
   "id": "SCRB-001",
   "file": "SCRB-001",
   "shelf": "SCRB",
@@ -377582,6 +380663,773 @@ window.ALBUMS = [
   "shelfName": "SLCH · Silcher"
  },
  {
+  "id": "SBLS-019",
+  "file": "SBLS-019",
+  "shelf": "SBLS",
+  "section": "COMPOSER",
+  "title": "Violin Concerto In D Minor, Op.47 (Overture In A Minor ✱ Menuetto ✱ In Memoriam)",
+  "composers": [
+   "Jean Sibelius"
+  ],
+  "performers": [
+   "Göteborgs Symfoniker",
+   "Silvia Marcovici",
+   "Neeme Järvi"
+  ],
+  "instruments": [
+   "Violin"
+  ],
+  "genre": "Concerto",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-372"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1987",
+  "year": 1987,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Violin Concerto In D Minor, Op.47",
+      "tracks": [
+       [
+        1,
+        "Allegro Moderato"
+       ],
+       [
+        2,
+        "Adagio Di Molto"
+       ],
+       [
+        3,
+        "Allegro, Ma Non Tanto"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Overture In A Minor (1902)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Menuetto (1894)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "In Memoriam, Op.59 (Funeral March For Large Orchestra)",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Göteborgs Symfoniker",
+   "Silvia Marcovici",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Violin Concerto In D Minor, Op.47 Allegro Moderato Adagio Di Molto Allegro, Ma Non Tanto Overture In A Minor (1902)  Menuetto (1894)  In Memoriam, Op.59 (Funeral March For Large Orchestra) ",
+  "back": true,
+  "cover": true,
+  "ocr": "Violin Concerto In D Minor, Op.47 (Overture In A Minor ✱ Menuetto ✱ In Memoriam), Göteborgs Symfoniker, Silvia Marcovici, Neeme Järvi, BIS BIS-CD-372, DDD, 1987 {P}",
+  "raw": "Violin Concerto In D Minor, Op.47 (Overture In A Minor ✱ Menuetto ✱ In Memoriam), Göteborgs Symfoniker, Silvia Marcovici, Neeme Järvi, BIS BIS-CD-372, DDD, 1987 {P}",
+  "lines": [
+   1804
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/3334273"
+  ],
+  "country": "Sweden",
+  "desc": "Sibelius: Violin Concerto In D Minor, Op.47 (Overture In A Minor ✱ Menuetto ✱ In Memoriam), Göteborgs Symfoniker, Silvia Marcovici, Neeme Järvi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003725",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SBLS · Sibelius"
+ },
+ {
+  "id": "SBLS-020",
+  "file": "SBLS-020",
+  "shelf": "SBLS",
+  "section": "COMPOSER",
+  "title": "Pohjola's Daughter - Tapiola (Rakastava - Impromptu For Strings)",
+  "composers": [
+   "Jean Sibelius"
+  ],
+  "performers": [
+   "Göteborgs Symfoniker",
+   "Neeme Järvi"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-312"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Pohjola's Daughter, Op.49",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Rakastava, Op.14",
+      "tracks": [
+       [
+        2,
+        "The Lover"
+       ],
+       [
+        3,
+        "The Path Of His Beloved"
+       ],
+       [
+        4,
+        "Good Evening! .... Farewell!"
+       ]
+      ],
+      "range": "2–4"
+     },
+     {
+      "title": "Tapiola, Op.112",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Impromptu For String Orchestra \"Andante Lirico\"",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Göteborgs Symfoniker",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Pohjola's Daughter, Op.49  Rakastava, Op.14 The Lover The Path Of His Beloved Good Evening! .... Farewell! Tapiola, Op.112  Impromptu For String Orchestra \"Andante Lirico\" ",
+  "back": true,
+  "cover": true,
+  "ocr": "Pohjola's Daughter - Tapiola (Rakastava - Impromptu For Strings), Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-312, DDD",
+  "raw": "Pohjola's Daughter - Tapiola (Rakastava - Impromptu For Strings), Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-312, DDD",
+  "lines": [
+   1804
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/3334365"
+  ],
+  "country": "Sweden",
+  "desc": "Sibelius: Pohjola's Daughter - Tapiola (Rakastava - Impromptu For Strings), Göteborgs Symfoniker, Neeme Järvi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003121",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SBLS · Sibelius"
+ },
+ {
+  "id": "SBLS-021",
+  "file": "SBLS-021",
+  "shelf": "SBLS",
+  "section": "COMPOSER",
+  "title": "Kullervo, Op.7",
+  "composers": [
+   "Jean Sibelius"
+  ],
+  "performers": [
+   "Karita Mattila",
+   "Jorma Hynninen",
+   "Mieskuoro Laulun Ystävät",
+   "Göteborgs Symfoniker",
+   "Neeme Järvi"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-313"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Kullervo, Op.7",
+      "tracks": [
+       [
+        1,
+        "Introduktion"
+       ],
+       [
+        2,
+        "Kullervo's Youth"
+       ],
+       [
+        3,
+        "Kullervo And His Sister"
+       ],
+       [
+        4,
+        "Kullervo Goes To War"
+       ],
+       [
+        5,
+        "Kullervo's Death"
+       ]
+      ],
+      "range": "1–5"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Karita Mattila",
+   "Jorma Hynninen",
+   "Mieskuoro Laulun Ystävät",
+   "Göteborgs Symfoniker",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Kullervo, Op.7 Introduktion Kullervo's Youth Kullervo And His Sister Kullervo Goes To War Kullervo's Death",
+  "back": true,
+  "cover": true,
+  "ocr": "Kullervo, Op.7, Karita Mattila, Jorma Hynninen, Mieskuoro Laulun Ystävät, Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-313, DDD",
+  "raw": "Kullervo, Op.7, Karita Mattila, Jorma Hynninen, Mieskuoro Laulun Ystävät, Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-313, DDD",
+  "lines": [
+   1804
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/6010111"
+  ],
+  "country": "Sweden",
+  "desc": "Sibelius: Kullervo, Op.7, Karita Mattila, Jorma Hynninen, Mieskuoro Laulun Ystävät.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003138",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SBLS · Sibelius"
+ },
+ {
+  "id": "SBLS-022",
+  "file": "SBLS-022",
+  "shelf": "SBLS",
+  "section": "COMPOSER",
+  "title": "Symphony No.7 In C, Op.105 / \"Kuolema\", Op.44 & Op.62 – Night Ride And Sunrise, Op.55",
+  "composers": [
+   "Jean Sibelius"
+  ],
+  "performers": [
+   "Göteborgs Symfoniker",
+   "Neeme Järvi"
+  ],
+  "instruments": [],
+  "genre": "Symphony",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-311"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No.7 In C, Op.105",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Incidental Music To \"Kuolema\" (Death)",
+      "tracks": [
+       [
+        2,
+        "Valse Triste, Op.44 No.1"
+       ],
+       [
+        3,
+        "Scene With Cranes, Op.44 No.2"
+       ],
+       [
+        4,
+        "Canzonetta, Op. 62a"
+       ],
+       [
+        5,
+        "Valse Romantique, Op.62b"
+       ]
+      ],
+      "range": "2–5"
+     },
+     {
+      "title": "Night-Ride And Sunset, Op.55",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Göteborgs Symfoniker",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Symphony No.7 In C, Op.105  Incidental Music To \"Kuolema\" (Death) Valse Triste, Op.44 No.1 Scene With Cranes, Op.44 No.2 Canzonetta, Op. 62a Valse Romantique, Op.62b Night-Ride And Sunset, Op.55 ",
+  "back": false,
+  "cover": true,
+  "ocr": "Symphony No.7 In C, Op.105 / \"Kuolema\", Op.44 & Op.62 – Night Ride And Sunrise, Op.55, Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-311",
+  "raw": "Symphony No.7 In C, Op.105 / \"Kuolema\", Op.44 & Op.62 – Night Ride And Sunrise, Op.55, Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-311",
+  "lines": [
+   1804
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/3334185"
+  ],
+  "country": "Sweden",
+  "desc": "Sibelius: Symphony No.7 In C, Op.105 / \"Kuolema\", Op.44 & Op.62 – Night Ride And Sunrise, Op.55, Göteborgs Symfoniker, Neeme Järvi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003114",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SBLS · Sibelius"
+ },
+ {
+  "id": "SBLS-023",
+  "file": "SBLS-023",
+  "shelf": "SBLS",
+  "section": "COMPOSER",
+  "title": "The Origin Of Fire (Tulen Synty), Op.32 / Sandels, Op.28",
+  "composers": [
+   "Jean Sibelius"
+  ],
+  "performers": [
+   "Göteborgs Symfoniker",
+   "Sauli Tiilikainen",
+   "Neeme Järvi"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-314"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Tulen Synty (The Origin Of Fire - Kalevala), Op.32",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Sandels, Op.28",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Suomen Jääkärien Marssi (Finnish Jäger March), Op.91, No.1",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Har Du Mod? (Have You Courage?), Op.31 No.2",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Aternarnes Sång (Song Of The Athenians), Op.31, No.3",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Academic March (1919)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Finlandia, Op.26, With Male Chorus",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Göteborgs Symfoniker",
+   "Sauli Tiilikainen",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Tulen Synty (The Origin Of Fire - Kalevala), Op.32  Sandels, Op.28  Suomen Jääkärien Marssi (Finnish Jäger March), Op.91, No.1  Har Du Mod? (Have You Courage?), Op.31 No.2  Aternarnes Sång (Song Of The Athenians), Op.31, No.3  Academic March (1919)  Finlandia, Op.26, With Male Chorus ",
+  "back": true,
+  "cover": true,
+  "ocr": "The Origin Of Fire (Tulen Synty), Op.32 / Sandels, Op.28, Göteborgs Symfoniker, Sauli Tiilikainen, Neeme Järvi, BIS BIS-CD-314, DDD",
+  "raw": "The Origin Of Fire (Tulen Synty), Op.32 / Sandels, Op.28, Göteborgs Symfoniker, Sauli Tiilikainen, Neeme Järvi, BIS BIS-CD-314, DDD",
+  "lines": [
+   1804
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/5769399"
+  ],
+  "country": "Europe",
+  "desc": "Sibelius: The Origin Of Fire (Tulen Synty), Op.32 / Sandels, Op.28, Göteborgs Symfoniker, Sauli Tiilikainen, Neeme Järvi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003145",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SBLS · Sibelius"
+ },
+ {
+  "id": "SBLS-024",
+  "file": "SBLS-024",
+  "shelf": "SBLS",
+  "section": "COMPOSER",
+  "title": "Spring Song / The Bard",
+  "composers": [
+   "Jean Sibelius"
+  ],
+  "performers": [
+   "Göteborgs Symfoniker",
+   "Neeme Järvi"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-384"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Spring Song, Op.16 (1902)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "The Bard, Op.64 (1913)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Valse Lyrique, Op.96a (1920)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Autrefois, Op.96b (1919/20)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Valse Chevaleresque, Op.96c (1921)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Suite Mignonne, Op.98a (1921)",
+      "tracks": [
+       [
+        6,
+        "Petite Scène"
+       ],
+       [
+        7,
+        "Polka"
+       ],
+       [
+        8,
+        "Epilogue"
+       ]
+      ],
+      "range": "6–8"
+     },
+     {
+      "title": "Suite Champêtre, Op.98b (1922)",
+      "tracks": [
+       [
+        9,
+        "Pièce Caractéristique"
+       ],
+       [
+        10,
+        "Mélodie Élégiaque"
+       ],
+       [
+        11,
+        "Danse"
+       ]
+      ],
+      "range": "9–11"
+     },
+     {
+      "title": "Suite Caractéristique, Op.100 (1922)",
+      "tracks": [
+       [
+        12,
+        "Vivio"
+       ],
+       [
+        13,
+        "Lento"
+       ],
+       [
+        14,
+        "Commodo"
+       ]
+      ],
+      "range": "12–14"
+     },
+     {
+      "title": "Presto (D-Duuri) Jousiorkesterille (For String Orchestra), Op.4 (1894)",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Göteborgs Symfoniker",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Spring Song, Op.16 (1902)  The Bard, Op.64 (1913)  Valse Lyrique, Op.96a (1920)  Autrefois, Op.96b (1919/20)  Valse Chevaleresque, Op.96c (1921)  Suite Mignonne, Op.98a (1921) Petite Scène Polka Epilogue Suite Champêtre, Op.98b (1922) Pièce Caractéristique Mélodie Élégiaque Danse Suite Caractéristique, Op.100 (1922) Vivio Lento Commodo Presto (D-Duuri) Jousiorkesterille (For String Orchestra), Op.4 (1894) ",
+  "back": true,
+  "cover": true,
+  "ocr": "Spring Song / The Bard, Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-384, DDD",
+  "raw": "Spring Song / The Bard, Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-384, DDD",
+  "lines": [
+   1804
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/6010021"
+  ],
+  "country": "Sweden",
+  "desc": "Sibelius: Spring Song / The Bard, Göteborgs Symfoniker, Neeme Järvi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003848",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SBLS · Sibelius"
+ },
+ {
+  "id": "SBLS-025",
+  "file": "SBLS-025",
+  "shelf": "SBLS",
+  "section": "COMPOSER",
+  "title": "Swanwhite Suite, Op.54 / Belshazzar's Feast Suite, Op.51",
+  "composers": [
+   "Jean Sibelius"
+  ],
+  "performers": [
+   "Göteborgs Symfoniker",
+   "Neeme Järvi"
+  ],
+  "instruments": [],
+  "genre": "Instrumental",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-359"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1987",
+  "year": 1987,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "\"Swanwhite\" (Svanevit) Suite, Op.54 (1908)",
+      "tracks": [
+       [
+        1,
+        "The Peacock"
+       ],
+       [
+        2,
+        "The Harp"
+       ],
+       [
+        3,
+        "The Maidens With Roses"
+       ],
+       [
+        4,
+        "Listen! The Robin Sings"
+       ],
+       [
+        5,
+        "The Prince Alone"
+       ],
+       [
+        6,
+        "Swanwhite And The Prince"
+       ],
+       [
+        7,
+        "Song Of Praise"
+       ]
+      ],
+      "range": "1–7"
+     },
+     {
+      "title": "\"Belshazzar's Feast\" (Belsazars Gästabud) Suite, Op.51 (1906-07)",
+      "tracks": [
+       [
+        8,
+        "Oriental Procession"
+       ],
+       [
+        9,
+        "Solitude"
+       ],
+       [
+        10,
+        "Nocturne"
+       ],
+       [
+        11,
+        "Khadra's Dance"
+       ]
+      ],
+      "range": "8–11"
+     },
+     {
+      "title": "The Dryad, Op.45 No.1 (1910)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Dance Intermezzo, Op.45 No.2 (1907)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Pan And Echo, Op.53 (1906)",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Göteborgs Symfoniker",
+   "Neeme Järvi"
+  ],
+  "tracktext": "\"Swanwhite\" (Svanevit) Suite, Op.54 (1908) The Peacock The Harp The Maidens With Roses Listen! The Robin Sings The Prince Alone Swanwhite And The Prince Song Of Praise \"Belshazzar's Feast\" (Belsazars Gästabud) Suite, Op.51 (1906-07) Oriental Procession Solitude Nocturne Khadra's Dance The Dryad, Op.45 No.1 (1910)  Dance Intermezzo, Op.45 No.2 (1907)  Pan And Echo, Op.53 (1906) ",
+  "back": true,
+  "cover": true,
+  "ocr": "Swanwhite Suite, Op.54 / Belshazzar's Feast Suite, Op.51, Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-359, DDD, 1987 {P}",
+  "raw": "Swanwhite Suite, Op.54 / Belshazzar's Feast Suite, Op.51, Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-359, DDD, 1987 {P}",
+  "lines": [
+   1804
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/6032930"
+  ],
+  "country": "Europe",
+  "desc": "Sibelius: Swanwhite Suite, Op.54 / Belshazzar's Feast Suite, Op.51, Göteborgs Symfoniker, Neeme Järvi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003596",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SBLS · Sibelius"
+ },
+ {
   "id": "SMTN-001",
   "file": "SMTN-001",
   "shelf": "SMTN",
@@ -377926,6 +381774,100 @@ window.ALBUMS = [
   "shelfName": "STRF · Strauss family",
   "match": "catno",
   "barcode": "5014682852722"
+ },
+ {
+  "id": "STNH-001",
+  "file": "STNH-001",
+  "shelf": "STNH",
+  "section": "COMPOSER",
+  "title": "Serenade, Op. 31",
+  "composers": [
+   "Wilhelm Stenhammar"
+  ],
+  "performers": [
+   "Göteborgs Symfoniker",
+   "Neeme Järvi"
+  ],
+  "instruments": [
+   "Orchestra"
+  ],
+  "genre": "Orchestral",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-310"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1986",
+  "year": 1986,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Serenade, Op. 31 (Suecia)",
+      "tracks": [
+       [
+        1,
+        "Overtura. Allegrissimo"
+       ],
+       [
+        2,
+        "Reverenza. Tempo Di Menuetto, Tranquillo E Grazioso"
+       ],
+       [
+        3,
+        "Canzonetta. Tempo Di Valse, Un Poco Tranquillo"
+       ],
+       [
+        4,
+        "Scherzo. Presto"
+       ],
+       [
+        5,
+        "Notturno. Andante Sostenuto"
+       ],
+       [
+        6,
+        "Finale. Tempo Moderato"
+       ]
+      ],
+      "range": "1–6"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Göteborgs Symfoniker",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Serenade, Op. 31 (Suecia) Overtura. Allegrissimo Reverenza. Tempo Di Menuetto, Tranquillo E Grazioso Canzonetta. Tempo Di Valse, Un Poco Tranquillo Scherzo. Presto Notturno. Andante Sostenuto Finale. Tempo Moderato",
+  "back": true,
+  "cover": true,
+  "ocr": "Serenade, Op. 31, Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-310, DDD, 1986 {P}",
+  "raw": "Serenade, Op. 31, Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-310, DDD, 1986 {P}",
+  "lines": [
+   1810
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/11457074"
+  ],
+  "country": "Sweden",
+  "desc": "Stenhammar: Serenade, Op. 31, Göteborgs Symfoniker, Neeme Järvi.",
+  "rip": "none",
+  "match": "catno",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 2
+  },
+  "shelfName": "STNH · Stenhammar"
  },
  {
   "id": "STRS-001",
@@ -389552,6 +393494,238 @@ window.ALBUMS = [
   "shelfName": "SKXX · Suk"
  },
  {
+  "id": "STRV-023",
+  "file": "STRV-023",
+  "shelf": "STRV",
+  "section": "COMPOSER",
+  "title": "Symphony Of Psalms / The Rite Of Spring",
+  "composers": [
+   "Igor Stravinsky"
+  ],
+  "performers": [
+   "Sveriges Radios Symfoniorkester",
+   "Sixten Ehrling"
+  ],
+  "instruments": [],
+  "genre": "Sacred choral",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-400"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1988",
+  "year": 1988,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony De Psaumes (Symphony Of Psalms)",
+      "tracks": [
+       [
+        1,
+        "Exaudi Oratorionem Mea, Domine"
+       ],
+       [
+        2,
+        "Expectans Expectavi, Dominum"
+       ],
+       [
+        3,
+        "Laudate Dominum"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Le Sacre Du Printemps (The Rite Of Spring)",
+      "tracks": [
+       [
+        4,
+        "Première Partie: L'adoration De La Terre"
+       ],
+       [
+        5,
+        "Deuxième Partie: Le Sacrifice"
+       ]
+      ],
+      "range": "4–5"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Sveriges Radios Symfoniorkester",
+   "Sixten Ehrling"
+  ],
+  "tracktext": "Symphony De Psaumes (Symphony Of Psalms) Exaudi Oratorionem Mea, Domine Expectans Expectavi, Dominum Laudate Dominum Le Sacre Du Printemps (The Rite Of Spring) Première Partie: L'adoration De La Terre Deuxième Partie: Le Sacrifice",
+  "back": false,
+  "cover": true,
+  "ocr": "Symphony Of Psalms / The Rite Of Spring, Sveriges Radios Symfoniorkester, Sixten Ehrling, BIS BIS-CD-400, DDD, 1988 {P}",
+  "raw": "Symphony Of Psalms / The Rite Of Spring, Sveriges Radios Symfoniorkester, Sixten Ehrling, BIS BIS-CD-400, DDD, 1988 {P}",
+  "lines": [
+   1857
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/10132562"
+  ],
+  "country": "Sweden",
+  "desc": "Stravinsky: Symphony Of Psalms / The Rite Of Spring, Sveriges Radios Symfoniorkester, Sixten Ehrling.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590004005",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "STRV · Stravinsky"
+ },
+ {
+  "id": "STRV-024",
+  "file": "STRV-024",
+  "shelf": "STRV",
+  "section": "COMPOSER",
+  "title": "The Russian Cello",
+  "composers": [
+   "Igor Stravinsky",
+   "Dmitri Shostakovich",
+   "Alfred Schnittke"
+  ],
+  "performers": [
+   "Torleif Thedéen",
+   "Roland Pöntinen"
+  ],
+  "instruments": [
+   "Cello"
+  ],
+  "genre": "Anthology",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-336"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Suite Italienne Pour Violoncelle Et Piano (1932)",
+      "tracks": [
+       [
+        1,
+        "Introduzione"
+       ],
+       [
+        2,
+        "Serenata"
+       ],
+       [
+        3,
+        "Aria"
+       ],
+       [
+        4,
+        "Tarantella"
+       ],
+       [
+        5,
+        "Minuetto"
+       ],
+       [
+        6,
+        "Finale"
+       ]
+      ],
+      "range": "1–6"
+     },
+     {
+      "title": "Sonata In D Minor, Op. 40",
+      "tracks": [
+       [
+        7,
+        "Allegro Non Troppo"
+       ],
+       [
+        8,
+        "Allegro"
+       ],
+       [
+        9,
+        "Largo"
+       ],
+       [
+        10,
+        "Allegro"
+       ]
+      ],
+      "range": "7–10"
+     },
+     {
+      "title": "Sonata For Cello And Piano (1978)",
+      "tracks": [
+       [
+        11,
+        "Largo"
+       ],
+       [
+        12,
+        "Presto"
+       ],
+       [
+        13,
+        "Largo"
+       ]
+      ],
+      "range": "11–13"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Torleif Thedéen",
+   "Roland Pöntinen"
+  ],
+  "tracktext": "Suite Italienne Pour Violoncelle Et Piano (1932) Introduzione Serenata Aria Tarantella Minuetto Finale Sonata In D Minor, Op. 40 Allegro Non Troppo Allegro Largo Allegro Sonata For Cello And Piano (1978) Largo Presto Largo",
+  "back": true,
+  "cover": true,
+  "ocr": "The Russian Cello, Torleif Thedéen, Roland Pöntinen, BIS BIS-CD-336, DDD",
+  "raw": "The Russian Cello, Torleif Thedéen, Roland Pöntinen, BIS BIS-CD-336, DDD",
+  "lines": [
+   1857
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/3639073"
+  ],
+  "country": "Scandinavia",
+  "desc": "Stravinsky / Shostakovich / Schnittke: The Russian Cello, Torleif Thedéen, Roland Pöntinen.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003367",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "STRV · Stravinsky"
+ },
+ {
   "id": "SVDN-001",
   "file": "SVDN-001",
   "shelf": "SVDN",
@@ -389965,6 +394139,127 @@ window.ALBUMS = [
    "n": 1
   },
   "shelfName": "SZMN · Szymanowski"
+ },
+ {
+  "id": "SVDN-002",
+  "file": "SVDN-002",
+  "shelf": "SVDN",
+  "section": "COMPOSER",
+  "title": "The Two Symphonies / Two Swedish Folk Tunes For Strings",
+  "composers": [
+   "Johan Svendsen"
+  ],
+  "performers": [
+   "Göteborgs Symfoniker",
+   "Neeme Järvi"
+  ],
+  "instruments": [],
+  "genre": "Symphony",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-347"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1987",
+  "year": 1987,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No.1 In D Major, Op. 4",
+      "tracks": [
+       [
+        1,
+        "Molto Allegro"
+       ],
+       [
+        2,
+        "Andante"
+       ],
+       [
+        3,
+        "Allegro Scherzando"
+       ],
+       [
+        4,
+        "Finale: Maestoso"
+       ]
+      ],
+      "range": "1–4"
+     },
+     {
+      "title": "Symphony No.2 In B Flat Major, Op. 15",
+      "tracks": [
+       [
+        5,
+        "Allegro"
+       ],
+       [
+        6,
+        "Andante Sostenuto"
+       ],
+       [
+        7,
+        "Intermezzo: Allegro Giusto"
+       ],
+       [
+        8,
+        "Finale: Andante - Allegro Con Fuoco"
+       ]
+      ],
+      "range": "5–8"
+     },
+     {
+      "title": "Two Swedish Folk Tunes, For String Orchestra",
+      "tracks": [
+       [
+        9,
+        "Allt Under Himmelens Fäste"
+       ],
+       [
+        10,
+        "Du Gamla, Du Friska, Du Fjellhöga Nord (Swedish National Anthem)"
+       ]
+      ],
+      "range": "9–10"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Göteborgs Symfoniker",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Symphony No.1 In D Major, Op. 4 Molto Allegro Andante Allegro Scherzando Finale: Maestoso Symphony No.2 In B Flat Major, Op. 15 Allegro Andante Sostenuto Intermezzo: Allegro Giusto Finale: Andante - Allegro Con Fuoco Two Swedish Folk Tunes, For String Orchestra Allt Under Himmelens Fäste Du Gamla, Du Friska, Du Fjellhöga Nord (Swedish National Anthem)",
+  "back": true,
+  "cover": true,
+  "ocr": "The Two Symphonies / Two Swedish Folk Tunes For Strings, Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-347, DDD, 1987 {P}",
+  "raw": "The Two Symphonies / Two Swedish Folk Tunes For Strings, Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-347, DDD, 1987 {P}",
+  "lines": [
+   1859
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/8510143"
+  ],
+  "country": "Scandinavia",
+  "desc": "Svendsen: The Two Symphonies / Two Swedish Folk Tunes For Strings, Göteborgs Symfoniker, Neeme Järvi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003473",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "SVDN · Svendsen"
  },
  {
   "id": "TNYV-001",
@@ -400089,6 +404384,110 @@ window.ALBUMS = [
   "shelfName": "TCHK · Tchaikovsky"
  },
  {
+  "id": "TCHK-059",
+  "file": "TCHK-059",
+  "shelf": "TCHK",
+  "section": "COMPOSER",
+  "title": "Piano Concerto No. 1 / Piano Concerto In A Minor",
+  "composers": [
+   "Pyotr Ilyich Tchaikovsky",
+   "Edvard Grieg"
+  ],
+  "performers": [
+   "Roland Pöntinen",
+   "Bamberger Symphoniker",
+   "Leif Segerstam"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Concerto",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-375"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1987",
+  "year": 1987,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Piano Concerto No.1 In B Flat Minor, Op. 23",
+      "tracks": [
+       [
+        1,
+        "Allegro Non Troppo E Molto Maestoso"
+       ],
+       [
+        2,
+        "Andantino Simplice"
+       ],
+       [
+        3,
+        "Allegro Con Fuoco"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Piano Concerto In A Minor, Op. 16",
+      "tracks": [
+       [
+        4,
+        "Allegro Molto Moderato"
+       ],
+       [
+        5,
+        "Adagio"
+       ],
+       [
+        6,
+        "Allegro Moderato Molto E Marcato"
+       ]
+      ],
+      "range": "4–6"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Roland Pöntinen",
+   "Bamberger Symphoniker",
+   "Leif Segerstam"
+  ],
+  "tracktext": "Piano Concerto No.1 In B Flat Minor, Op. 23 Allegro Non Troppo E Molto Maestoso Andantino Simplice Allegro Con Fuoco Piano Concerto In A Minor, Op. 16 Allegro Molto Moderato Adagio Allegro Moderato Molto E Marcato",
+  "back": true,
+  "cover": true,
+  "ocr": "Piano Concerto No. 1 / Piano Concerto In A Minor, Roland Pöntinen, Bamberger Symphoniker, Leif Segerstam, BIS BIS-CD-375, DDD, 1987 {P}",
+  "raw": "Piano Concerto No. 1 / Piano Concerto In A Minor, Roland Pöntinen, Bamberger Symphoniker, Leif Segerstam, BIS BIS-CD-375, DDD, 1987 {P}",
+  "lines": [
+   1918
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/15058879"
+  ],
+  "country": "Sweden",
+  "desc": "Tchaikovsky / Grieg: Piano Concerto No. 1 / Piano Concerto In A Minor, Roland Pöntinen, Bamberger Symphoniker, Leif Segerstam.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003756",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "TCHK · Tchaikovsky"
+ },
+ {
   "id": "TLMN-001",
   "file": "TLMN-001",
   "shelf": "TLMN",
@@ -400267,6 +404666,759 @@ window.ALBUMS = [
   "shelfName": "TLMN · Telemann",
   "match": "catno",
   "barcode": "034571151083"
+ },
+ {
+  "id": "TBNX-001",
+  "file": "TBNX-001",
+  "shelf": "TBNX",
+  "section": "COMPOSER",
+  "title": "Sinfonietta On Estonian Motifs / Piano Concertino / Symphony No.7",
+  "composers": [
+   "Eduard Tubin"
+  ],
+  "performers": [
+   "Göteborgs Symfoniker",
+   "Roland Pöntinen",
+   "Neeme Järvi"
+  ],
+  "instruments": [
+   "Piano",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-401"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1988",
+  "year": 1988,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Sinfonietta On Estonian Motifs",
+      "tracks": [
+       [
+        1,
+        "Allegro Vivace E Grazioso"
+       ],
+       [
+        2,
+        "Ostinato. Largo"
+       ],
+       [
+        3,
+        "Finale. Allegro Molto Moderato"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Concertino For Piano And Orchestra",
+      "tracks": [
+       [
+        4,
+        "Allegro Vivace"
+       ],
+       [
+        5,
+        "Quasi Andante"
+       ],
+       [
+        6,
+        "Allegro Giocoso, Ma Non Troppo"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Symphony No.7",
+      "tracks": [
+       [
+        7,
+        "Allegro Moderato"
+       ],
+       [
+        8,
+        "Larghetto"
+       ],
+       [
+        9,
+        "Allegro Marciale"
+       ]
+      ],
+      "range": "7–9"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Göteborgs Symfoniker",
+   "Roland Pöntinen",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Sinfonietta On Estonian Motifs Allegro Vivace E Grazioso Ostinato. Largo Finale. Allegro Molto Moderato Concertino For Piano And Orchestra Allegro Vivace Quasi Andante Allegro Giocoso, Ma Non Troppo Symphony No.7 Allegro Moderato Larghetto Allegro Marciale",
+  "back": true,
+  "cover": true,
+  "ocr": "Sinfonietta On Estonian Motifs / Piano Concertino / Symphony No.7, Göteborgs Symfoniker, Roland Pöntinen, Neeme Järvi, BIS BIS-CD-401, DDD, 1988 {P}",
+  "raw": "Sinfonietta On Estonian Motifs / Piano Concertino / Symphony No.7, Göteborgs Symfoniker, Roland Pöntinen, Neeme Järvi, BIS BIS-CD-401, DDD, 1988 {P}",
+  "lines": [
+   1923
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/14443997"
+  ],
+  "country": "Europe",
+  "desc": "Tubin: Sinfonietta On Estonian Motifs / Piano Concertino / Symphony No.7, Göteborgs Symfoniker, Roland Pöntinen, Neeme Järvi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590004012",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 2
+  },
+  "shelfName": "TBNX · Tubin"
+ },
+ {
+  "id": "TBNX-002",
+  "file": "TBNX-002",
+  "shelf": "TBNX",
+  "section": "COMPOSER",
+  "title": "Symphony No.1 / Balalaika Concerto / Music For Strings",
+  "composers": [
+   "Eduard Tubin"
+  ],
+  "performers": [
+   "Эммануил Шейнкман",
+   "Sveriges Radios Symfoniorkester",
+   "Neeme Järvi"
+  ],
+  "instruments": [],
+  "genre": "Concerto",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-351"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1987",
+  "year": 1987,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No.1 In C Minor (1931-34)",
+      "tracks": [
+       [
+        1,
+        "Adagio. Allegro Feroce"
+       ],
+       [
+        2,
+        "Allegretto Moderato"
+       ],
+       [
+        3,
+        "Sostenuto Assai Quasi Largo E Poco Maestoso"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Concerto For Balalaika And Orchestra (1964) ",
+      "tracks": [
+       [
+        4,
+        "Andante Ma Rubato. Poco Allegretto. Allegro Non Troppo"
+       ],
+       [
+        5,
+        "Andante Sostenuto"
+       ],
+       [
+        6,
+        "Allegro Giocoso"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Music For Strings (1962-63)",
+      "tracks": [
+       [
+        7,
+        "Moderato"
+       ],
+       [
+        8,
+        "Allegro"
+       ],
+       [
+        9,
+        "Adagio"
+       ]
+      ],
+      "range": "7–9"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Эммануил Шейнкман",
+   "Sveriges Radios Symfoniorkester",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Symphony No.1 In C Minor (1931-34) Adagio. Allegro Feroce Allegretto Moderato Sostenuto Assai Quasi Largo E Poco Maestoso Concerto For Balalaika And Orchestra (1964)  Andante Ma Rubato. Poco Allegretto. Allegro Non Troppo Andante Sostenuto Allegro Giocoso Music For Strings (1962-63) Moderato Allegro Adagio",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphony No.1 / Balalaika Concerto / Music For Strings, Эммануил Шейнкман, Sveriges Radios Symfoniorkester, Neeme Järvi, BIS BIS-CD-351, DDD, 1987 {P}",
+  "raw": "Symphony No.1 / Balalaika Concerto / Music For Strings, Эммануил Шейнкман, Sveriges Radios Symfoniorkester, Neeme Järvi, BIS BIS-CD-351, DDD, 1987 {P}",
+  "lines": [
+   1923
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/10145165"
+  ],
+  "country": "Europe",
+  "desc": "Tubin: Symphony No.1 / Balalaika Concerto / Music For Strings, Эммануил Шейнкман, Sveriges Radios Symfoniorkester, Neeme Järvi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003510",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "TBNX · Tubin"
+ },
+ {
+  "id": "TBNX-003",
+  "file": "TBNX-003",
+  "shelf": "TBNX",
+  "section": "COMPOSER",
+  "title": "Symphony No.2 (1937) \"The Legendary\" / Symphony No.6 (1954)",
+  "composers": [
+   "Eduard Tubin"
+  ],
+  "performers": [
+   "Bengt Forsberg",
+   "Björn Sjögren",
+   "Bernt Lysell",
+   "Sveriges Radios Symfoniorkester",
+   "Neeme Järvi"
+  ],
+  "instruments": [],
+  "genre": "Symphony",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-304"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1985",
+  "year": 1985,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony Nr. 2 (The Legendary)",
+      "tracks": [
+       [
+        1,
+        "Légendaire"
+       ],
+       [
+        2,
+        "Sostenuto Assai, Grave E Funebre"
+       ],
+       [
+        3,
+        "Tempestoso, Ma Non Troppo Allegro (Quasi Toccata)"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Symphony Nr. 6 (1954)",
+      "tracks": [
+       [
+        4,
+        "Andante Sostenuto, Ma Ritmico"
+       ],
+       [
+        5,
+        "Molto Allegro"
+       ],
+       [
+        6,
+        "Festoso"
+       ]
+      ],
+      "range": "4–6"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Bengt Forsberg",
+   "Björn Sjögren",
+   "Bernt Lysell",
+   "Sveriges Radios Symfoniorkester",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Symphony Nr. 2 (The Legendary) Légendaire Sostenuto Assai, Grave E Funebre Tempestoso, Ma Non Troppo Allegro (Quasi Toccata) Symphony Nr. 6 (1954) Andante Sostenuto, Ma Ritmico Molto Allegro Festoso",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphony No.2 (1937) \"The Legendary\" / Symphony No.6 (1954), Bengt Forsberg, Björn Sjögren, Bernt Lysell, Sveriges Radios Symfoniorkester, Neeme Järvi, BIS BIS-CD-304, 1985 {P}",
+  "raw": "Symphony No.2 (1937) \"The Legendary\" / Symphony No.6 (1954), Bengt Forsberg, Björn Sjögren, Bernt Lysell, Sveriges Radios Symfoniorkester, Neeme Järvi, BIS BIS-CD-304, 1985 {P}",
+  "lines": [
+   1923
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/3363236"
+  ],
+  "country": "Scandinavia",
+  "desc": "Tubin: Symphony No.2 (1937) \"The Legendary\" / Symphony No.6 (1954), Bengt Forsberg, Björn Sjögren, Bernt Lysell.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003046",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "TBNX · Tubin"
+ },
+ {
+  "id": "TBNX-004",
+  "file": "TBNX-004",
+  "shelf": "TBNX",
+  "section": "COMPOSER",
+  "title": "Symphonies Nos. 3 And 8",
+  "composers": [
+   "Eduard Tubin"
+  ],
+  "performers": [
+   "Bernt Lysell",
+   "Sveriges Radios Symfoniorkester",
+   "Neeme Järvi"
+  ],
+  "instruments": [],
+  "genre": "Symphony",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-342"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1987",
+  "year": 1987,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No. 3 In D Minor (\"Heroic\")",
+      "tracks": [
+       [
+        1,
+        "Largo - Energico"
+       ],
+       [
+        2,
+        "Molto Allegro E Tempestoso"
+       ],
+       [
+        3,
+        "Largo, Maestoso"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Symphony No. 8",
+      "tracks": [
+       [
+        4,
+        "Andante Quasi Adagio"
+       ],
+       [
+        5,
+        "Allegro Moderato"
+       ],
+       [
+        6,
+        "Allegro Vivace"
+       ],
+       [
+        7,
+        "Lento, Tenuto E Maestoso"
+       ]
+      ],
+      "range": "4–7"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Bernt Lysell",
+   "Sveriges Radios Symfoniorkester",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Symphony No. 3 In D Minor (\"Heroic\") Largo - Energico Molto Allegro E Tempestoso Largo, Maestoso Symphony No. 8 Andante Quasi Adagio Allegro Moderato Allegro Vivace Lento, Tenuto E Maestoso",
+  "back": true,
+  "cover": true,
+  "ocr": "Symphonies Nos. 3 And 8, Bernt Lysell, Sveriges Radios Symfoniorkester, Neeme Järvi, BIS BIS-CD-342, DDD, 1987 {P}",
+  "raw": "Symphonies Nos. 3 And 8, Bernt Lysell, Sveriges Radios Symfoniorkester, Neeme Järvi, BIS BIS-CD-342, DDD, 1987 {P}",
+  "lines": [
+   1923
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/7745469"
+  ],
+  "country": "US",
+  "desc": "Tubin: Symphonies Nos. 3 And 8, Bernt Lysell, Sveriges Radios Symfoniorkester, Neeme Järvi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003428",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "TBNX · Tubin"
+ },
+ {
+  "id": "TBNX-005",
+  "file": "TBNX-005",
+  "shelf": "TBNX",
+  "section": "COMPOSER",
+  "title": "Symphony No.5 – Suite From The Ballet \"Kratt\"",
+  "composers": [
+   "Eduard Tubin"
+  ],
+  "performers": [
+   "Bamberger Symphoniker",
+   "Neeme Järvi"
+  ],
+  "instruments": [],
+  "genre": "Ballet",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-306"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1986",
+  "year": 1986,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Symphony No. 5 In B Minor",
+      "tracks": [
+       [
+        1,
+        "Allegro Energico"
+       ],
+       [
+        2,
+        "Andante"
+       ],
+       [
+        3,
+        "Allegro Assai"
+       ]
+      ],
+      "range": "1–3"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Bamberger Symphoniker",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Symphony No. 5 In B Minor Allegro Energico Andante Allegro Assai",
+  "back": false,
+  "cover": true,
+  "ocr": "Symphony No.5 – Suite From The Ballet \"Kratt\", Bamberger Symphoniker, Neeme Järvi, BIS BIS-CD-306, DDD, 1986 {P}",
+  "raw": "Symphony No.5 – Suite From The Ballet \"Kratt\", Bamberger Symphoniker, Neeme Järvi, BIS BIS-CD-306, DDD, 1986 {P}",
+  "lines": [
+   1923
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/3363266"
+  ],
+  "country": "Scandinavia",
+  "desc": "Tubin: Symphony No.5 – Suite From The Ballet \"Kratt\", Bamberger Symphoniker, Neeme Järvi.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003060",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "TBNX · Tubin"
+ },
+ {
+  "id": "TBNX-006",
+  "file": "TBNX-006",
+  "shelf": "TBNX",
+  "section": "COMPOSER",
+  "title": "Requiem For Fallen Soldiers - Symphony No.10",
+  "composers": [
+   "Eduard Tubin"
+  ],
+  "performers": [
+   "Lunds Studentsångare",
+   "Göteborgs Symfoniker",
+   "Janåke Larson",
+   "Håkan Hardenberger",
+   "Neeme Järvi"
+  ],
+  "instruments": [],
+  "genre": "Sacred choral",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-297"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1987",
+  "year": 1987,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Requiem For Fallen Soldiers (1979)",
+      "tracks": [
+       [
+        1,
+        "Andante"
+       ],
+       [
+        2,
+        "Allegro"
+       ],
+       [
+        3,
+        "Molto Lento"
+       ],
+       [
+        4,
+        "Lento Marciale"
+       ],
+       [
+        5,
+        "Largo"
+       ]
+      ],
+      "range": "1–5"
+     },
+     {
+      "title": "Symphony No.10 (1973)",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Lunds Studentsångare",
+   "Göteborgs Symfoniker",
+   "Janåke Larson",
+   "Håkan Hardenberger",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Requiem For Fallen Soldiers (1979) Andante Allegro Molto Lento Lento Marciale Largo Symphony No.10 (1973) ",
+  "back": true,
+  "cover": true,
+  "ocr": "Requiem For Fallen Soldiers - Symphony No.10, Lunds Studentsångare, Göteborgs Symfoniker, Janåke Larson, Håkan Hardenberger, Neeme Järvi, BIS BIS-CD-297, 1987 {P}",
+  "raw": "Requiem For Fallen Soldiers - Symphony No.10, Lunds Studentsångare, Göteborgs Symfoniker, Janåke Larson, Håkan Hardenberger, Neeme Järvi, BIS BIS-CD-297, 1987 {P}",
+  "lines": [
+   1923
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/11457195"
+  ],
+  "country": "Sweden",
+  "desc": "Tubin: Requiem For Fallen Soldiers - Symphony No.10, Lunds Studentsångare, Göteborgs Symfoniker, Janåke Larson.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590002971",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "TBNX · Tubin"
+ },
+ {
+  "id": "TBNX-007",
+  "file": "TBNX-007",
+  "shelf": "TBNX",
+  "section": "COMPOSER",
+  "title": "Double Bass Concerto, Valse Triste, Ballade For Violin And Orchestra, Violin Concerto No. 2, Estonian Dance Suite",
+  "composers": [
+   "Eduard Tubin"
+  ],
+  "performers": [
+   "Håkan Ehrén",
+   "Gustavo Garcia",
+   "Göteborgs Symfoniker",
+   "Neeme Järvi"
+  ],
+  "instruments": [
+   "Violin",
+   "Orchestra"
+  ],
+  "genre": "Concerto",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-337"
+  ],
+  "discs": 1,
+  "sound": "AAD/DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1989",
+  "year": 1989,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Concerto For Double Bass And Orchestra [1948]",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Valse Triste",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Ballade For Violin And Orchestra",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Violin Concerto No. 2 [1945]",
+      "tracks": [
+       [
+        4,
+        "Andante"
+       ],
+       [
+        5,
+        "Allegro Marciale Vivace"
+       ],
+       [
+        6,
+        "Adagio, Quasi Recitativo. Allegro Ma Non Troppo, Ma Energico"
+       ]
+      ],
+      "range": "4–6"
+     },
+     {
+      "title": "Estonian Dance Suite [1938]",
+      "tracks": [
+       [
+        7,
+        "Ristpulkade Tants"
+       ],
+       [
+        8,
+        "Pikk Ingliska"
+       ],
+       [
+        9,
+        "Setu Tants"
+       ]
+      ],
+      "range": "7–9"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Håkan Ehrén",
+   "Gustavo Garcia",
+   "Göteborgs Symfoniker",
+   "Neeme Järvi"
+  ],
+  "tracktext": "Concerto For Double Bass And Orchestra [1948]  Valse Triste  Ballade For Violin And Orchestra  Violin Concerto No. 2 [1945] Andante Allegro Marciale Vivace Adagio, Quasi Recitativo. Allegro Ma Non Troppo, Ma Energico Estonian Dance Suite [1938] Ristpulkade Tants Pikk Ingliska Setu Tants",
+  "back": false,
+  "cover": true,
+  "ocr": "Double Bass Concerto, Valse Triste, Ballade For Violin And Orchestra, Violin Concerto No. 2, Estonian Dance Suite, Håkan Ehrén, Gustavo Garcia, Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-337, AAD/DDD, 1989 {P}",
+  "raw": "Double Bass Concerto, Valse Triste, Ballade For Violin And Orchestra, Violin Concerto No. 2, Estonian Dance Suite, Håkan Ehrén, Gustavo Garcia, Göteborgs Symfoniker, Neeme Järvi, BIS BIS-CD-337, AAD/DDD, 1989 {P}",
+  "lines": [
+   1923
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/7878757"
+  ],
+  "country": "Sweden",
+  "desc": "Tubin: Double Bass Concerto, Valse Triste, Ballade For Violin And Orchestra, Violin Concerto No. 2, Estonian Dance Suite, Håkan Ehrén, Gustavo Garcia, Göteborgs Symfoniker.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003374",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  },
+  "shelfName": "TBNX · Tubin"
  },
  {
   "id": "TNAG-001",
@@ -515809,6 +520961,989 @@ window.ALBUMS = [
   "added": {
    "on": "2027-01-01",
    "from": "Apple Music",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-232",
+  "file": "MISC-232",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "The Burlesque Trombone",
+  "composers": [
+   "Roland Pöntinen",
+   "Folke Rabe",
+   "Kazimierz Serocki",
+   "Leonard Bernstein",
+   "Jean-Michel Defaye",
+   "Jacques Casterède",
+   "Henri Dutilleux",
+   "Frédéric Chopin",
+   "Julius Jacobsen"
+  ],
+  "performers": [
+   "Christian Lindberg",
+   "Roland Pöntinen"
+  ],
+  "instruments": [],
+  "genre": "Anthology",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-318"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1986",
+  "year": 1986,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Basta For Trombone Solo (1982)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Sonatina Na Puzon I Fortepian (1955)",
+      "tracks": [
+       [
+        2,
+        "Allegro"
+       ],
+       [
+        3,
+        "Andante Molto Sostenuto"
+       ],
+       [
+        4,
+        "Allegro Vivace"
+       ]
+      ],
+      "range": "2–4"
+     },
+     {
+      "title": "Elegy For Mippy II (1950)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Deux Danses (1950)",
+      "tracks": [
+       [
+        6,
+        "Danse Sacrée"
+       ],
+       [
+        7,
+        "Danse Profane"
+       ]
+      ],
+      "range": "6–7"
+     },
+     {
+      "title": "Sonatine Pour Trombone Et Piano (1958)",
+      "tracks": [
+       [
+        8,
+        "Allegro Vivo"
+       ],
+       [
+        9,
+        "Andante Sostenuto"
+       ],
+       [
+        10,
+        "Allegro"
+       ]
+      ],
+      "range": "8–10"
+     },
+     {
+      "title": "Choral, Cadence Et Fugato",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Valse Op. 64 No. 1 (The Minute Waltz)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Sonata Serioso",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Camera Per Trombone E Fortepiano",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Christian Lindberg",
+   "Roland Pöntinen"
+  ],
+  "tracktext": "Basta For Trombone Solo (1982)  Sonatina Na Puzon I Fortepian (1955) Allegro Andante Molto Sostenuto Allegro Vivace Elegy For Mippy II (1950)  Deux Danses (1950) Danse Sacrée Danse Profane Sonatine Pour Trombone Et Piano (1958) Allegro Vivo Andante Sostenuto Allegro Choral, Cadence Et Fugato  Valse Op. 64 No. 1 (The Minute Waltz)  Sonata Serioso  Camera Per Trombone E Fortepiano ",
+  "back": false,
+  "cover": true,
+  "ocr": "The Burlesque Trombone, Christian Lindberg, Roland Pöntinen, BIS BIS-CD-318, DDD, 1986 {P}",
+  "raw": "The Burlesque Trombone, Christian Lindberg, Roland Pöntinen, BIS BIS-CD-318, DDD, 1986 {P}",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/9193471"
+  ],
+  "country": "Sweden",
+  "desc": "Pöntinen / Rabe / Serocki: The Burlesque Trombone, Christian Lindberg, Roland Pöntinen.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003183",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-233",
+  "file": "MISC-233",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "The Romantic Trombone",
+  "composers": [
+   "Joseph-Guy Ropartz",
+   "Giuseppe Saverio Mercadante",
+   "Camille Saint-Saëns",
+   "Philippe Gaubert",
+   "Joseph Jongen",
+   "Sigismund Stojowski",
+   "Hugo Alfvén",
+   "Carl Maria von Weber"
+  ],
+  "performers": [
+   "Christian Lindberg",
+   "Roland Pöntinen"
+  ],
+  "instruments": [],
+  "genre": "Anthology",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-298"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "",
+  "year": null,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Pièce En Mi Bémol Mineur (Piece In E Flat Minor)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Salve Maria",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Cavatine Op. 144",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Morceau Symphonique",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Aria Et Polonaise Op. 128",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Fantaisie",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Vallflickans Dans",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Romance",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Christian Lindberg",
+   "Roland Pöntinen"
+  ],
+  "tracktext": "Pièce En Mi Bémol Mineur (Piece In E Flat Minor)  Salve Maria  Cavatine Op. 144  Morceau Symphonique  Aria Et Polonaise Op. 128  Fantaisie  Vallflickans Dans  Romance ",
+  "back": false,
+  "cover": true,
+  "ocr": "The Romantic Trombone, Christian Lindberg, Roland Pöntinen, BIS BIS-CD-298",
+  "raw": "The Romantic Trombone, Christian Lindberg, Roland Pöntinen, BIS BIS-CD-298",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/11493476"
+  ],
+  "country": "Sweden",
+  "desc": "Ropartz / Mercadante / Saint-Saëns: The Romantic Trombone, Christian Lindberg, Roland Pöntinen.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590002988",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-234",
+  "file": "MISC-234",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "The Solitary Trombone",
+  "composers": [
+   "Luciano Berio",
+   "Iannis Xenakis",
+   "Mauricio Kagel",
+   "Anders Eliasson",
+   "John Cage",
+   "Karlheinz Stockhausen"
+  ],
+  "performers": [
+   "Christian Lindberg"
+  ],
+  "instruments": [],
+  "genre": "Anthology",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-388"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1989",
+  "year": 1989,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Sequenza V Per Trombone Solo (1966)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Keren Per Trombone Solo (1986)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Atem Für Einen Bläser (1969/70)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Disegno Per Trombone (1985)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Solo For Sliding Trombone (1957/58)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "In Freundschaft Für Solo-Posaune, Werk 46 12/13 (1977/78)",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Christian Lindberg"
+  ],
+  "tracktext": "Sequenza V Per Trombone Solo (1966)  Keren Per Trombone Solo (1986)  Atem Für Einen Bläser (1969/70)  Disegno Per Trombone (1985)  Solo For Sliding Trombone (1957/58)  In Freundschaft Für Solo-Posaune, Werk 46 12/13 (1977/78) ",
+  "back": true,
+  "cover": true,
+  "ocr": "The Solitary Trombone, Christian Lindberg, BIS BIS-CD-388, DDD, 1989 {P}",
+  "raw": "The Solitary Trombone, Christian Lindberg, BIS BIS-CD-388, DDD, 1989 {P}",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/2266136"
+  ],
+  "country": "Sweden",
+  "desc": "Berio / Xenakis / Kagel: The Solitary Trombone, Christian Lindberg.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003886",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-235",
+  "file": "MISC-235",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "Romantic Trombone Concertos",
+  "composers": [
+   "Ferdinand David",
+   "Alexandre Guilmant",
+   "Launy Grøndahl",
+   "Gunnar De Frumerie"
+  ],
+  "performers": [
+   "Christian Lindberg",
+   "Bamberger Symphoniker",
+   "Leif Segerstam"
+  ],
+  "instruments": [],
+  "genre": "Concerto",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-378"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1988",
+  "year": 1988,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Trombone Concertino, Op. 4",
+      "tracks": [
+       [
+        1,
+        "Allegro Maestoso"
+       ],
+       [
+        2,
+        "Andante Marcia Funebre"
+       ],
+       [
+        3,
+        "Allegro Maestoso"
+       ]
+      ],
+      "range": "1–3"
+     },
+     {
+      "title": "Morceau Symphonique, Op. 88",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Concerto For Trombone And Orchestra",
+      "tracks": [
+       [
+        5,
+        "Moderato Assai Ma Molto Maestoso"
+       ],
+       [
+        6,
+        "Quasi Una Leggenda: Andante Grave"
+       ],
+       [
+        7,
+        "Finale. Maestoso"
+       ]
+      ],
+      "range": "5–7"
+     },
+     {
+      "title": "Concerto For Trombone And Orchestra, Op. 81",
+      "tracks": [
+       [
+        8,
+        "Con Moto Moderato"
+       ],
+       [
+        9,
+        "Andante"
+       ],
+       [
+        10,
+        "Allegretto Amabile"
+       ]
+      ],
+      "range": "8–10"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Christian Lindberg",
+   "Bamberger Symphoniker",
+   "Leif Segerstam"
+  ],
+  "tracktext": "Trombone Concertino, Op. 4 Allegro Maestoso Andante Marcia Funebre Allegro Maestoso Morceau Symphonique, Op. 88  Concerto For Trombone And Orchestra Moderato Assai Ma Molto Maestoso Quasi Una Leggenda: Andante Grave Finale. Maestoso Concerto For Trombone And Orchestra, Op. 81 Con Moto Moderato Andante Allegretto Amabile",
+  "back": false,
+  "cover": true,
+  "ocr": "Romantic Trombone Concertos, Christian Lindberg, Bamberger Symphoniker, Leif Segerstam, BIS BIS-CD-378, 1988 {P}",
+  "raw": "Romantic Trombone Concertos, Christian Lindberg, Bamberger Symphoniker, Leif Segerstam, BIS BIS-CD-378, 1988 {P}",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/4616700"
+  ],
+  "country": "Sweden",
+  "desc": "David / Guilmant / Grøndahl: Romantic Trombone Concertos, Christian Lindberg, Bamberger Symphoniker, Leif Segerstam.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003787",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-236",
+  "file": "MISC-236",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "La Serenissima I (Lute Music In Venice 1500-1550)",
+  "composers": [
+   "Joan Ambrosio Dalza",
+   "Giovanni Maria Da Crema",
+   "Vincenzo Capirola",
+   "Francesco Canova da Milano",
+   "Francesco Spinacino",
+   "Josquin Des Prés",
+   "Hayne Van Ghizeghem"
+  ],
+  "performers": [
+   "Jakob Lindberg"
+  ],
+  "instruments": [
+   "Lute"
+  ],
+  "genre": "Anthology",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-399"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1988",
+  "year": 1988,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [],
+  "credits": [
+   "Jakob Lindberg"
+  ],
+  "tracktext": "",
+  "back": true,
+  "cover": true,
+  "ocr": "La Serenissima I (Lute Music In Venice 1500-1550), Jakob Lindberg, BIS BIS-CD-399, 1988 {P}",
+  "raw": "La Serenissima I (Lute Music In Venice 1500-1550), Jakob Lindberg, BIS BIS-CD-399, 1988 {P}",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/14444562"
+  ],
+  "country": "Sweden",
+  "desc": "Dalza / Crema / Capirola: La Serenissima I (Lute Music In Venice 1500-1550), Jakob Lindberg.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003992",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-237",
+  "file": "MISC-237",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "The Russian Viola",
+  "composers": [
+   "Anton Rubinstein",
+   "Mikhail Ivanovich Glinka",
+   "Alexander Glazunov",
+   "Igor Stravinsky",
+   "Dmitri Shostakovich"
+  ],
+  "performers": [
+   "Nobuko Imai",
+   "Roland Pöntinen"
+  ],
+  "instruments": [
+   "Viola"
+  ],
+  "genre": "Anthology",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-358"
+  ],
+  "discs": 1,
+  "sound": "",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1987",
+  "year": 1987,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Nocturne, Op.11 No.2",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Viola Sonata In D Minor (1825-28)",
+      "tracks": [
+       [
+        2,
+        "Allegro Moderato"
+       ],
+       [
+        3,
+        "Larghetto Ma Non Troppo (Andante)"
+       ]
+      ],
+      "range": "2–3"
+     },
+     {
+      "title": "Elegie, Op.44",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Elégie Per Viola Sola (1944)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Sonata For Viola And Piano, Op.147",
+      "tracks": [
+       [
+        6,
+        "Moderato"
+       ],
+       [
+        7,
+        "Allegretto"
+       ],
+       [
+        8,
+        "Adagio"
+       ]
+      ],
+      "range": "6–8"
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Nobuko Imai",
+   "Roland Pöntinen"
+  ],
+  "tracktext": "Nocturne, Op.11 No.2  Viola Sonata In D Minor (1825-28) Allegro Moderato Larghetto Ma Non Troppo (Andante) Elegie, Op.44  Elégie Per Viola Sola (1944)  Sonata For Viola And Piano, Op.147 Moderato Allegretto Adagio",
+  "back": false,
+  "cover": true,
+  "ocr": "The Russian Viola, Nobuko Imai, Roland Pöntinen, BIS BIS-CD-358, 1987 {P}",
+  "raw": "The Russian Viola, Nobuko Imai, Roland Pöntinen, BIS BIS-CD-358, 1987 {P}",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/3640715"
+  ],
+  "country": "Scandinavia",
+  "desc": "Rubinstein / Glinka / Glazunov: The Russian Viola, Nobuko Imai, Roland Pöntinen.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003589",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-238",
+  "file": "MISC-238",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "The Winter Trombone",
+  "composers": [
+   "Georg Philipp Telemann",
+   "Antonio Vivaldi",
+   "Lars-Erik Larsson",
+   "Darius Milhaud",
+   "Roland Pöntinen"
+  ],
+  "performers": [
+   "Christian Lindberg",
+   "Snyko",
+   "Okko Kamu"
+  ],
+  "instruments": [],
+  "genre": "Anthology",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-348"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1988",
+  "year": 1988,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "\"Inverno\" (\"Winter\") From \"The Four Seasons\", Op.8 No.4 - Allegro Non Molto",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "\"Inverno\" (\"Winter\") From \"The Four Seasons\", Op.8 No.4 - Largo",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "\"Inverno\" (\"Winter\") From \"The Four Seasons\", Op.8 No.4 - Allegro",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Concertino D'Hiver (1953) For Trombone And Strings",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Concertino For Trombone And Strings, Op.45 No.7 - Preludium",
+      "tracks": [
+       [
+        5,
+        "Allegro Pomposo"
+       ]
+      ],
+      "range": "5"
+     },
+     {
+      "title": "Concertino For Trombone And Strings, Op.45 No.7 - Aria",
+      "tracks": [
+       [
+        6,
+        "Andante Sostenuto"
+       ]
+      ],
+      "range": "6"
+     },
+     {
+      "title": "Concertino For Trombone And Strings, Op.45 No.7 - Finale",
+      "tracks": [
+       [
+        7,
+        "Allegro Giocoso"
+       ]
+      ],
+      "range": "7"
+     },
+     {
+      "title": "Concerto In C Minor - Grave",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Concerto In C Minor - Allegro",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Concerto In C Minor - Andante",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Concerto In C Minor - Vivace",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Bla Vinter (Blue Winter) (1987)",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Christian Lindberg",
+   "Snyko",
+   "Okko Kamu"
+  ],
+  "tracktext": "\"Inverno\" (\"Winter\") From \"The Four Seasons\", Op.8 No.4 - Allegro Non Molto  \"Inverno\" (\"Winter\") From \"The Four Seasons\", Op.8 No.4 - Largo  \"Inverno\" (\"Winter\") From \"The Four Seasons\", Op.8 No.4 - Allegro  Concertino D'Hiver (1953) For Trombone And Strings  Concertino For Trombone And Strings, Op.45 No.7 - Preludium Allegro Pomposo Concertino For Trombone And Strings, Op.45 No.7 - Aria Andante Sostenuto Concertino For Trombone And Strings, Op.45 No.7 - Finale Allegro Giocoso Concerto In C Minor - Grave  Concerto In C Minor - Allegro  Concerto In C Minor - Andante  Concerto In C Minor - Vivace  Bla Vinter (Blue Winter) (1987) ",
+  "back": false,
+  "cover": true,
+  "ocr": "The Winter Trombone, Christian Lindberg, Snyko, Okko Kamu, BIS BIS-CD-348, DDD, 1988 {P}",
+  "raw": "The Winter Trombone, Christian Lindberg, Snyko, Okko Kamu, BIS BIS-CD-348, DDD, 1988 {P}",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/10981931"
+  ],
+  "country": "Sweden",
+  "desc": "Telemann / Vivaldi / Larsson: The Winter Trombone, Christian Lindberg, Snyko, Okko Kamu.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590003480",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
+   "n": 1
+  }
+ },
+ {
+  "id": "MISC-239",
+  "file": "MISC-239",
+  "shelf": "MISC",
+  "section": "MISC",
+  "title": "Complete Piano Works",
+  "composers": [],
+  "performers": [
+   "Dag Achatz"
+  ],
+  "instruments": [
+   "Piano"
+  ],
+  "genre": "Instrumental",
+  "label": "BIS",
+  "catalog": [
+   "BIS-CD-404"
+  ],
+  "discs": 1,
+  "sound": "DDD",
+  "priceCode": "",
+  "recorded": "",
+  "mastered": "",
+  "published": "1989",
+  "year": 1989,
+  "yearInferred": false,
+  "original": "",
+  "extra": [],
+  "tracks": [
+   {
+    "disc": 0,
+    "items": [
+     {
+      "title": "Impromptu In Two Keys",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Rialto Ripples (Rag)",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "18 Song Hits",
+      "tracks": [
+       [
+        3,
+        "The Man I Love"
+       ],
+       [
+        4,
+        "Swanee"
+       ],
+       [
+        5,
+        "Nobody But You"
+       ],
+       [
+        6,
+        "I'll Build A Stairway To Paradise"
+       ],
+       [
+        7,
+        "Do It Again"
+       ],
+       [
+        8,
+        "Fascinating Rhythm"
+       ],
+       [
+        9,
+        "Oh, Lady Be Good"
+       ],
+       [
+        10,
+        "Do Do Do"
+       ],
+       [
+        11,
+        "Somebody Loves Me"
+       ],
+       [
+        12,
+        "Sweet And Low Down"
+       ],
+       [
+        13,
+        "Clap Yo' Hands"
+       ],
+       [
+        14,
+        "My One And Only"
+       ],
+       [
+        15,
+        "S'Wonderful"
+       ],
+       [
+        16,
+        "I Got Rhythm"
+       ],
+       [
+        17,
+        "Who Cares?"
+       ],
+       [
+        18,
+        "Strike Up The Band"
+       ],
+       [
+        19,
+        "The Certain Feeling"
+       ],
+       [
+        20,
+        "Liza"
+       ]
+      ],
+      "range": "3–20"
+     },
+     {
+      "title": "Prelude I",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Prelude II",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Prelude III",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Merry Andrew",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Three-Quarter Blues",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Promenade",
+      "tracks": [],
+      "range": ""
+     },
+     {
+      "title": "Rhapsody In Blue",
+      "tracks": [],
+      "range": ""
+     }
+    ]
+   }
+  ],
+  "credits": [
+   "Dag Achatz"
+  ],
+  "tracktext": "Impromptu In Two Keys  Rialto Ripples (Rag)  18 Song Hits The Man I Love Swanee Nobody But You I'll Build A Stairway To Paradise Do It Again Fascinating Rhythm Oh, Lady Be Good Do Do Do Somebody Loves Me Sweet And Low Down Clap Yo' Hands My One And Only S'Wonderful I Got Rhythm Who Cares? Strike Up The Band The Certain Feeling Liza Prelude I  Prelude II  Prelude III  Merry Andrew  Three-Quarter Blues  Promenade  Rhapsody In Blue ",
+  "back": false,
+  "cover": true,
+  "ocr": "Complete Piano Works, Dag Achatz, BIS BIS-CD-404, DDD, 1989 {P}",
+  "raw": "Complete Piano Works, Dag Achatz, BIS BIS-CD-404, DDD, 1989 {P}",
+  "lines": [
+   2231
+  ],
+  "discogs": [
+   "https://www.discogs.com/release/10576100"
+  ],
+  "country": "Europe",
+  "desc": "Various: Complete Piano Works, Dag Achatz.",
+  "rip": "none",
+  "match": "barcode",
+  "barcode": "7318590004043",
+  "added": {
+   "on": "2027-01-01",
+   "from": "Discogs",
    "n": 1
   }
  },
